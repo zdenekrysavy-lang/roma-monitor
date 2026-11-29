@@ -1,37 +1,118 @@
 {
-  "generated_utc": "2026-11-29T02:41:45+00:00",
-  "count": 20,
+  "generated_utc": "2026-11-29T07:47:07+00:00",
+  "count": 28,
   "sources": {
     "profile": "cz",
-    "google_news": 128,
+    "google_news": 132,
     "google_news_status": "ok",
     "gdelt": 0,
     "gdelt_status": "disabled",
     "gdelt_note": "GDELT je v tomto profilu vypnutý",
     "feeds": 0,
-    "news_feeds": 4,
+    "news_feeds": 3,
     "watch": 3,
-    "before_dedup": 81,
-    "total": 68,
-    "skipped_seen": 46,
-    "gn_resolved": 20,
-    "gn_resolve_tried": 20,
-    "dropped_after_resolve": 2,
-    "new": 20,
-    "carried_over": 0,
+    "before_dedup": 89,
+    "total": 76,
+    "skipped_seen": 66,
+    "gn_resolved": 10,
+    "gn_resolve_tried": 10,
+    "dropped_after_resolve": 0,
+    "new": 10,
+    "carried_over": 18,
     "window_start": "2026-11-28T07:46:59+00:00",
-    "publish_run": false,
+    "publish_run": true,
     "vps_trigger": "ok"
   },
   "candidates": [
     {
-      "title": "V Německu odsoudili „holandského Hitlera“",
-      "url": "https://www.novinky.cz/clanek/zahranicni-evropa-v-nemecku-odsoudili-holandskeho-hitlera-miluji-vudce-rekl-pred-vynesenim-rozsudku-40611033",
-      "source": "https://www.novinky.cz/rss",
-      "snippet": "Okresní soud v německém Münsteru v pátek odsoudil k trestu odnětí svobody v délce osmi měsíců s podmíněným odkladem Stefana Wijkampa, obdivovatele nacistického vůdce Adolfa Hitlera. Informovala o tom stanice WDR, která jej označila jako „holandského Hitlera“. Odsoudili jej za podněcování k nenávisti",
-      "published": "Sat, 28 Nov 2026 14:46:44 +0100",
+      "title": "Kraj představil strategii romské integrace. Vyloučené lokality jsou i v Kolíně - Kolínský deník",
+      "url": "https://kolinsky.denik.cz/zpravy-region/kraj-predstavil-strategii-romske-integrace-vyloucene-lokality-jsou-i-v-koline/",
+      "source": "Kolínský deník",
+      "snippet": "Kraj představil strategii romské integrace. Vyloučené lokality jsou i v Kolíně Kolínský deník",
+      "published": "Fri, 27 Nov 2026 13:26:38 GMT",
       "lang": "cs",
-      "collected_utc": "2026-11-29T02:41:45+00:00"
+      "collected_utc": "2026-11-29T07:47:07+00:00"
+    },
+    {
+      "title": "Tragický požár na Slovensku: Zemřely tři děti, o domov přišlo 20 rodin - Deník.cz",
+      "url": "https://www.denik.cz/evropa/pozar-domu-na-slovensku-zemrely-tri-deti/",
+      "source": "Deník.cz",
+      "snippet": "Tragický požár na Slovensku: Zemřely tři děti, o domov přišlo 20 rodin Deník.cz",
+      "published": "Fri, 27 Nov 2026 15:23:11 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-11-29T07:47:07+00:00"
+    },
+    {
+      "title": "Španělé jdou k volbám. Poprvé od konce diktatury může být ve vládě krajní pravice - iDNES.cz",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/spanele-jdou-k-volbam-poprve-od-konce-diktatury-muze-byt-ve-vlade-krajni-pravice.A261128_121329_zahranicni_bro",
+      "source": "iDNES.cz",
+      "snippet": "Španělé jdou k volbám. Poprvé od konce diktatury může být ve vládě krajní pravice iDNES.cz",
+      "published": "Sat, 28 Nov 2026 10:02:00 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-11-29T07:47:07+00:00"
+    },
+    {
+      "title": "Krajně pravicový Vox uhranul mladé. Španělsko čekají možná nejdůležitější volby od Francovy éry - CNN Prima NEWS",
+      "url": "https://cnn.iprima.cz/krajne-pravicovy-vox-uhranul-mlade-spanelsko-cekaji-mozna-nejdulezitejsi-volby-od-francovy-ery-528329",
+      "source": "CNN Prima NEWS",
+      "snippet": "Krajně pravicový Vox uhranul mladé. Španělsko čekají možná nejdůležitější volby od Francovy éry CNN Prima NEWS",
+      "published": "Fri, 27 Nov 2026 09:37:09 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-11-29T07:47:07+00:00"
+    },
+    {
+      "title": "Ve Španělsku se bude nejspíš přepřahat. Ve volbách má největší šance pravicová opozice - Novinky",
+      "url": "https://www.novinky.cz/clanek/zahranicni-ve-spanelsku-se-bude-nejspis-preprahat-ve-volbach-ma-nejvetsi-sance-pravicova-opozice-40610931",
+      "source": "Novinky",
+      "snippet": "Ve Španělsku se bude nejspíš přepřahat. Ve volbách má největší šance pravicová opozice Novinky",
+      "published": "Sat, 28 Nov 2026 15:01:36 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-11-29T07:47:07+00:00"
+    },
+    {
+      "title": "V Německu odsoudili „holandského Hitlera“ - Novinky",
+      "url": "https://www.novinky.cz/clanek/zahranicni-evropa-v-nemecku-odsoudili-holandskeho-hitlera-miluji-vudce-rekl-pred-vynesenim-rozsudku-40611033",
+      "source": "Novinky",
+      "snippet": "V Německu odsoudili „holandského Hitlera“ Novinky",
+      "published": "Sat, 28 Nov 2026 13:46:44 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-11-29T07:47:07+00:00"
+    },
+    {
+      "title": "Přístavba bezohledného souseda uvěznila důchodyni. Z okna vidí jen holou zeď! - Blesk.cz",
+      "url": "https://www.blesk.cz/galerie/radce-ombudsman-blesku/358268/ombudsman-blesku-pristavba-bezohledneho-souseda-uveznila-duchodyni-z-okna-vidi-jen-holou-zed?foto=2",
+      "source": "Blesk.cz",
+      "snippet": "Přístavba bezohledného souseda uvěznila důchodyni. Z okna vidí jen holou zeď! Blesk.cz",
+      "published": "Sun, 29 Nov 2026 03:34:38 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-11-29T07:47:07+00:00"
+    },
+    {
+      "title": "Dětský ombudsman Martin Beneš | iROZHLAS - spolehlivé zprávy - iROZHLAS",
+      "url": "https://www.irozhlas.cz/fotogalerie/9659354",
+      "source": "iROZHLAS",
+      "snippet": "Dětský ombudsman Martin Beneš | iROZHLAS - spolehlivé zprávy iROZHLAS",
+      "published": "Fri, 27 Nov 2026 16:03:58 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-11-29T07:47:07+00:00"
+    },
+    {
+      "title": "Z koupelny za 210 tisíc teče voda až do kuchyně! Bizarní hovor o zpackané rekonstrukci vyděsil i Ombudsmana Blesku! - Blesk.cz",
+      "url": "https://www.blesk.cz/galerie/radce-pravni-poradna/934511/z-koupelny-za-210-tisic-tece-voda-az-do-kuchyne-bizarni-hovor-o-zpackane-rekonstrukci-vydesil-i-ombudsmana-blesku?foto=11",
+      "source": "Blesk.cz",
+      "snippet": "Z koupelny za 210 tisíc teče voda až do kuchyně! Bizarní hovor o zpackané rekonstrukci vyděsil i Ombudsmana Blesku! Blesk.cz",
+      "published": "Sat, 28 Nov 2026 18:37:51 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-11-29T07:47:07+00:00"
+    },
+    {
+      "title": "Z TOT se vrátilo dalších 23 Ukrajinců - České noviny",
+      "url": "https://www.ceskenoviny.cz/ukrinform/cesky/zprava.php?id=1467831",
+      "source": "České noviny",
+      "snippet": "Z TOT se vrátilo dalších 23 Ukrajinců České noviny",
+      "published": "Sun, 29 Nov 2026 02:20:00 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-11-29T07:47:07+00:00"
     },
     {
       "title": "Žena kentaur. Fotograf stvořil černou bohyni, feministky ho vinily z rasismu",
@@ -174,15 +255,6 @@
       "source": "ČT24",
       "snippet": "Pracujeme na podobné misi jako v Oleškách, prozradil ukrajinský ombudsman ČT24",
       "published": "Sat, 28 Nov 2026 14:13:29 GMT",
-      "lang": "cs",
-      "collected_utc": "2026-11-29T02:41:45+00:00"
-    },
-    {
-      "title": "Dětský ombudsman Martin Beneš | iROZHLAS - spolehlivé zprávy - iROZHLAS",
-      "url": "https://www.irozhlas.cz/fotogalerie/9659354?fid=12122651",
-      "source": "iROZHLAS",
-      "snippet": "Dětský ombudsman Martin Beneš | iROZHLAS - spolehlivé zprávy iROZHLAS",
-      "published": "Fri, 27 Nov 2026 10:58:31 GMT",
       "lang": "cs",
       "collected_utc": "2026-11-29T02:41:45+00:00"
     },
