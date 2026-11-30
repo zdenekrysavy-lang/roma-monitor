@@ -1,280 +1,253 @@
 {
-  "generated_utc": "2026-11-29T07:47:07+00:00",
-  "count": 28,
+  "generated_utc": "2026-11-30T03:00:31+00:00",
+  "count": 25,
   "sources": {
     "profile": "cz",
-    "google_news": 132,
+    "google_news": 110,
     "google_news_status": "ok",
     "gdelt": 0,
     "gdelt_status": "disabled",
     "gdelt_note": "GDELT je v tomto profilu vypnutý",
     "feeds": 0,
-    "news_feeds": 3,
+    "news_feeds": 4,
     "watch": 3,
-    "before_dedup": 89,
-    "total": 76,
-    "skipped_seen": 66,
-    "gn_resolved": 10,
-    "gn_resolve_tried": 10,
-    "dropped_after_resolve": 0,
-    "new": 10,
-    "carried_over": 18,
-    "window_start": "2026-11-28T07:46:59+00:00",
-    "publish_run": true,
+    "before_dedup": 77,
+    "total": 68,
+    "skipped_seen": 41,
+    "gn_resolved": 25,
+    "gn_resolve_tried": 25,
+    "dropped_after_resolve": 2,
+    "new": 25,
+    "carried_over": 0,
+    "window_start": "2026-11-29T07:47:07+00:00",
+    "publish_run": false,
     "vps_trigger": "ok"
   },
   "candidates": [
     {
-      "title": "Kraj představil strategii romské integrace. Vyloučené lokality jsou i v Kolíně - Kolínský deník",
-      "url": "https://kolinsky.denik.cz/zpravy-region/kraj-predstavil-strategii-romske-integrace-vyloucene-lokality-jsou-i-v-koline/",
-      "source": "Kolínský deník",
-      "snippet": "Kraj představil strategii romské integrace. Vyloučené lokality jsou i v Kolíně Kolínský deník",
-      "published": "Fri, 27 Nov 2026 13:26:38 GMT",
+      "title": "Stoupněte si někdy na nádraží, řekla Schillerová Jurečkovi. V Partii se přeli o rozpočet i plošné slevy",
+      "url": "https://www.forum24.cz/stoupnete-si-nekdy-na-nadrazi-rekla-schillerova-jureckovi-v-partii-se-preli-o-rozpocet-i-plosne-slevy",
+      "source": "https://www.forum24.cz/feed/",
+      "snippet": "Státní rozpočet se schodkem 386 miliard korun, konsolidace veřejných financí, možné další sektorové daně, plánované slevy na jízdném, povodňová pomoc, financování sociálních služeb i fungování takzvané superdávky byly hlavními tématy nedělní debaty v pořadu Partie Terezie Tománkové. Diskutovali v ní",
+      "published": "Sun, 29 Nov 2026 12:25:00 +0100",
       "lang": "cs",
-      "collected_utc": "2026-11-29T07:47:07+00:00"
+      "collected_utc": "2026-11-30T03:00:31+00:00"
     },
     {
-      "title": "Tragický požár na Slovensku: Zemřely tři děti, o domov přišlo 20 rodin - Deník.cz",
-      "url": "https://www.denik.cz/evropa/pozar-domu-na-slovensku-zemrely-tri-deti/",
-      "source": "Deník.cz",
-      "snippet": "Tragický požár na Slovensku: Zemřely tři děti, o domov přišlo 20 rodin Deník.cz",
-      "published": "Fri, 27 Nov 2026 15:23:11 GMT",
+      "title": "Báli se ubytovny, po osmi letech je nádražní budova obce: Místo tu najdou spolky",
+      "url": "https://www.blesk.cz/clanek/regiony-plzen/853323/bali-se-ubytovny-po-osmi-letech-je-nadrazni-budova-obce-misto-tu-najdou-spolky.html",
+      "source": "https://www.blesk.cz/rss",
+      "snippet": "Lužany na jihu Plzeňska získaly od státu patrovou budovu nádraží. Přestaví ji na komunitní centrum s klubovnami pro spolky a vzniknout by tu měl i nouzový byt.",
+      "published": "Sun, 29 Nov 2026 12:05:00 +0100",
       "lang": "cs",
-      "collected_utc": "2026-11-29T07:47:07+00:00"
+      "collected_utc": "2026-11-30T03:00:31+00:00"
     },
     {
-      "title": "Španělé jdou k volbám. Poprvé od konce diktatury může být ve vládě krajní pravice - iDNES.cz",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/spanele-jdou-k-volbam-poprve-od-konce-diktatury-muze-byt-ve-vlade-krajni-pravice.A261128_121329_zahranicni_bro",
+      "title": "Kuchařky versus excelové tabulky. Jak to dopadne, když experti ignorují hlas lidu - Lidovky.cz",
+      "url": "https://www.lidovky.cz/orientace/reforma-skola-jidelna-obed-jidlo-kucharka-expert-vlada-penize.A261127_190433_ln-orientace_lval",
+      "source": "Lidovky.cz",
+      "snippet": "Kuchařky versus excelové tabulky. Jak to dopadne, když experti ignorují hlas lidu Lidovky.cz",
+      "published": "Fri, 27 Nov 2026 08:00:00 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-11-30T03:00:31+00:00"
+    },
+    {
+      "title": "Williamsové v Málaze čelili rasismu. Co teď čeká viníka? - FotbalPortal.cz",
+      "url": "https://www.fotbalportal.cz/spanelsko/primera-division/82169-williamsove-v-malaze-celili-rasismu-co-ceka-vinika/",
+      "source": "FotbalPortal.cz",
+      "snippet": "Williamsové v Málaze čelili rasismu. Co teď čeká viníka? FotbalPortal.cz",
+      "published": "Sun, 29 Nov 2026 12:40:00 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-11-30T03:00:31+00:00"
+    },
+    {
+      "title": "Žena kentaur. Fotograf stvořil černou bohyni, feministky ho vinily z rasismu - iDNES.cz",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/grace-jonesova-goude-gender-fotografie-umeni-queer-nicitel-conan.A261126_091720_zahranicni_jhr",
       "source": "iDNES.cz",
-      "snippet": "Španělé jdou k volbám. Poprvé od konce diktatury může být ve vládě krajní pravice iDNES.cz",
-      "published": "Sat, 28 Nov 2026 10:02:00 GMT",
+      "snippet": "Žena kentaur. Fotograf stvořil černou bohyni, feministky ho vinily z rasismu iDNES.cz",
+      "published": "Sat, 28 Nov 2026 23:00:24 GMT",
       "lang": "cs",
-      "collected_utc": "2026-11-29T07:47:07+00:00"
+      "collected_utc": "2026-11-30T03:00:31+00:00"
     },
     {
-      "title": "Krajně pravicový Vox uhranul mladé. Španělsko čekají možná nejdůležitější volby od Francovy éry - CNN Prima NEWS",
-      "url": "https://cnn.iprima.cz/krajne-pravicovy-vox-uhranul-mlade-spanelsko-cekaji-mozna-nejdulezitejsi-volby-od-francovy-ery-528329",
+      "title": "Krajní pravice v koalici poprvé od smrti diktátora Franca? Španělé hlasují v předčasných volbách - iROZHLAS",
+      "url": "https://www.irozhlas.cz/zpravy-svet/krajni-pravice-v-koalici-poprve-od-smrti-diktatora-franca-spanele-hlasuji-v_2611291530_aha",
+      "source": "iROZHLAS",
+      "snippet": "Krajní pravice v koalici poprvé od smrti diktátora Franca? Španělé hlasují v předčasných volbách iROZHLAS",
+      "published": "Sun, 29 Nov 2026 14:30:00 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-11-30T03:00:31+00:00"
+    },
+    {
+      "title": "Španělé volí. Poprvé od konce diktatury může být ve vládě krajní pravice - iDNES.tv",
+      "url": "https://tv.idnes.cz/zahranicni/spanelsko-volby-veolbni-mistnost-rozhodovani-pravice.V261129_095011_tv-zahranicni_pech",
+      "source": "iDNES.tv",
+      "snippet": "Španělé volí. Poprvé od konce diktatury může být ve vládě krajní pravice iDNES.tv",
+      "published": "Sun, 29 Nov 2026 17:28:00 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-11-30T03:00:31+00:00"
+    },
+    {
+      "title": "Lidovci vyhráli španělské volby, s krajní pravicí mají většinu. Sánchez uznal porážku - Aktuálně.cz",
+      "url": "https://zpravy.aktualne.cz/zahranici/ve-spanelsku-skoncily-predcasne-volby-podle-pruzkumu-vyhrala-opozicni-lidova-strana/r~aaa296c7ba1f16e3e99c967a39e5a7e9/",
+      "source": "Aktuálně.cz",
+      "snippet": "Lidovci vyhráli španělské volby, s krajní pravicí mají většinu. Sánchez uznal porážku Aktuálně.cz",
+      "published": "Sun, 29 Nov 2026 19:18:00 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-11-30T03:00:31+00:00"
+    },
+    {
+      "title": "Krajní pravice míří ve Španělsku do vlády. Vítězem jsou lidovci, Sánchez uznal porážku - CNN Prima NEWS",
+      "url": "https://cnn.iprima.cz/pruzkumy-vesti-uspech-krajni-pravice-mohla-by-se-dostat-do-vlady-528464",
       "source": "CNN Prima NEWS",
-      "snippet": "Krajně pravicový Vox uhranul mladé. Španělsko čekají možná nejdůležitější volby od Francovy éry CNN Prima NEWS",
-      "published": "Fri, 27 Nov 2026 09:37:09 GMT",
+      "snippet": "Krajní pravice míří ve Španělsku do vlády. Vítězem jsou lidovci, Sánchez uznal porážku CNN Prima NEWS",
+      "published": "Sat, 28 Nov 2026 18:40:06 GMT",
       "lang": "cs",
-      "collected_utc": "2026-11-29T07:47:07+00:00"
+      "collected_utc": "2026-11-30T03:00:31+00:00"
     },
     {
-      "title": "Ve Španělsku se bude nejspíš přepřahat. Ve volbách má největší šance pravicová opozice - Novinky",
-      "url": "https://www.novinky.cz/clanek/zahranicni-ve-spanelsku-se-bude-nejspis-preprahat-ve-volbach-ma-nejvetsi-sance-pravicova-opozice-40610931",
-      "source": "Novinky",
-      "snippet": "Ve Španělsku se bude nejspíš přepřahat. Ve volbách má největší šance pravicová opozice Novinky",
-      "published": "Sat, 28 Nov 2026 15:01:36 GMT",
+      "title": "Chtěl posílit svou vládu, vyhlásil předčasné volby. Sánchezův risk prověří nedělní hlasování - E15.cz",
+      "url": "https://www.e15.cz/zahranicni/geopolitika/chtel-posilit-svou-vladu-vyhlasil-predcasne-volby-sanchezuv-risk-proveri-nedelni-hlasovani-1437591",
+      "source": "E15.cz",
+      "snippet": "Chtěl posílit svou vládu, vyhlásil předčasné volby. Sánchezův risk prověří nedělní hlasování E15.cz",
+      "published": "Sun, 29 Nov 2026 08:30:00 GMT",
       "lang": "cs",
-      "collected_utc": "2026-11-29T07:47:07+00:00"
+      "collected_utc": "2026-11-30T03:00:31+00:00"
     },
     {
-      "title": "V Německu odsoudili „holandského Hitlera“ - Novinky",
-      "url": "https://www.novinky.cz/clanek/zahranicni-evropa-v-nemecku-odsoudili-holandskeho-hitlera-miluji-vudce-rekl-pred-vynesenim-rozsudku-40611033",
-      "source": "Novinky",
-      "snippet": "V Německu odsoudili „holandského Hitlera“ Novinky",
-      "published": "Sat, 28 Nov 2026 13:46:44 GMT",
+      "title": "Petr Jedlička: Španělské volby jsou nevyzpytatelné. Do výsledku promluví i regiony - Deník Referendum",
+      "url": "https://denikreferendum.cz/clanek/239650-spanelske-volby-jsou-nevyzpytatelne-do-vysledku-promluvi-i-regiony",
+      "source": "Deník Referendum",
+      "snippet": "Petr Jedlička: Španělské volby jsou nevyzpytatelné. Do výsledku promluví i regiony Deník Referendum",
+      "published": "Sun, 29 Nov 2026 07:37:00 GMT",
       "lang": "cs",
-      "collected_utc": "2026-11-29T07:47:07+00:00"
+      "collected_utc": "2026-11-30T03:00:31+00:00"
+    },
+    {
+      "title": "Španělské volby podle většiny odhadů vyhrála Lidová strana - ČT24",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/spanele-si-zvoli-novy-parlament-premierovi-socialiste-ztraceji-380045",
+      "source": "ČT24",
+      "snippet": "Španělské volby podle většiny odhadů vyhrála Lidová strana ČT24",
+      "published": "Sun, 29 Nov 2026 04:41:09 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-11-30T03:00:31+00:00"
+    },
+    {
+      "title": "Průběžné výsledky potvrzují vítězství pravice ve španělských volbách. Jsou sečteny dvě třetiny hlasů - iROZHLAS",
+      "url": "https://www.irozhlas.cz/zpravy-svet/podle-pruzkumu-ve-spanelskych-volbach-vyhrali-lidovci-porazili-socialisty_2611292058_aha",
+      "source": "iROZHLAS",
+      "snippet": "Průběžné výsledky potvrzují vítězství pravice ve španělských volbách. Jsou sečteny dvě třetiny hlasů iROZHLAS",
+      "published": "Sun, 29 Nov 2026 19:58:00 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-11-30T03:00:31+00:00"
+    },
+    {
+      "title": "Nápad za miliardy? Volejte Dejvice! - RESPEKT",
+      "url": "https://www.respekt.cz/tydenik/2026/49/napad-za-miliardy-volejte-dejvice",
+      "source": "RESPEKT",
+      "snippet": "Nápad za miliardy? Volejte Dejvice! RESPEKT",
+      "published": "Sun, 29 Nov 2026 11:16:35 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-11-30T03:00:31+00:00"
+    },
+    {
+      "title": "Osm a půl roku u moci může skončit. Španělští socialisté podle průzkumů prohráli volby - E15.cz",
+      "url": "https://www.e15.cz/zahranicni/osm-a-pul-roku-u-moci-muze-skoncit-spanelsti-socialiste-podle-pruzkumu-prohrali-volby-1437679",
+      "source": "E15.cz",
+      "snippet": "Osm a půl roku u moci může skončit. Španělští socialisté podle průzkumů prohráli volby E15.cz",
+      "published": "Sun, 29 Nov 2026 19:45:00 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-11-30T03:00:31+00:00"
+    },
+    {
+      "title": "Schillerová hájila rozpočet. Jste zoufalá, berete nejchudším, řekl jí Jurečka - iDNES.cz",
+      "url": "https://www.idnes.cz/zpravy/domaci/jurecka-schillerova-statni-dluh-investice-socialni-politika.A261129_103333_domaci_jira",
+      "source": "iDNES.cz",
+      "snippet": "Schillerová hájila rozpočet. Jste zoufalá, berete nejchudším, řekl jí Jurečka iDNES.cz",
+      "published": "Sun, 29 Nov 2026 10:50:00 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-11-30T03:00:31+00:00"
+    },
+    {
+      "title": "Nová \"Matiční\" v Břeclavi: Lidé chtějí zeď, která je oddělí od nájemníků ubytovny - Blesk.cz",
+      "url": "https://www.blesk.cz/galerie/regiony-brno/855446/nova-maticni-v-breclavi-lide-chteji-zed-ktera-je-oddeli-od-najemniku-ubytovny?foto=2",
+      "source": "Blesk.cz",
+      "snippet": "Nová \"Matiční\" v Břeclavi: Lidé chtějí zeď, která je oddělí od nájemníků ubytovny Blesk.cz",
+      "published": "Sun, 29 Nov 2026 06:24:01 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-11-30T03:00:31+00:00"
+    },
+    {
+      "title": "„Ubytujte lidi bez domova!“ vyzývají pražské politiky neziskovky. Magistrát proto otevře dvě nové ubytovny - Blesk.cz",
+      "url": "https://www.blesk.cz/galerie/regiony-praha/1147834/ubytujte-lidi-bez-domova-vyzyvaji-prazske-politiky-neziskovky-magistrat-proto-otevre-dve-nove-ubytovny?foto=5",
+      "source": "Blesk.cz",
+      "snippet": "„Ubytujte lidi bez domova!“ vyzývají pražské politiky neziskovky. Magistrát proto otevře dvě nové ubytovny Blesk.cz",
+      "published": "Sun, 29 Nov 2026 04:39:11 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-11-30T03:00:31+00:00"
+    },
+    {
+      "title": "Nestačí říct, že to nejde. Neslyšící narážejí na odmítnutí běžně, může to být diskriminace - Deník N",
+      "url": "https://denikn.cz/2256054/nestaci-rict-ze-to-nejde-neslysici-narazeji-na-odmitnuti-bezne-muze-to-byt-diskriminace/",
+      "source": "Deník N",
+      "snippet": "Nestačí říct, že to nejde. Neslyšící narážejí na odmítnutí běžně, může to být diskriminace Deník N",
+      "published": "Sun, 29 Nov 2026 22:11:04 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-11-30T03:00:31+00:00"
+    },
+    {
+      "title": "Izrael chce poprvé uplatnit zákon žádající trest smrti pro odsouzené Palestince - Seznam Zprávy",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-izrael-chce-poprve-uplatnit-zakon-zadajici-trest-smrti-pro-odsouzene-palestince-321795",
+      "source": "Seznam Zprávy",
+      "snippet": "Izrael chce poprvé uplatnit zákon žádající trest smrti pro odsouzené Palestince Seznam Zprávy",
+      "published": "Sun, 29 Nov 2026 17:52:30 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-11-30T03:00:31+00:00"
+    },
+    {
+      "title": "Ohrožené děti často končí tam, kde je volná postel, říká dětský ombudsman - České noviny",
+      "url": "https://www.ceskenoviny.cz/zpravy/2907912",
+      "source": "České noviny",
+      "snippet": "Ohrožené děti často končí tam, kde je volná postel, říká dětský ombudsman České noviny",
+      "published": "Sat, 28 Nov 2026 04:00:00 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-11-30T03:00:31+00:00"
     },
     {
       "title": "Přístavba bezohledného souseda uvěznila důchodyni. Z okna vidí jen holou zeď! - Blesk.cz",
-      "url": "https://www.blesk.cz/galerie/radce-ombudsman-blesku/358268/ombudsman-blesku-pristavba-bezohledneho-souseda-uveznila-duchodyni-z-okna-vidi-jen-holou-zed?foto=2",
+      "url": "https://www.blesk.cz/galerie/radce-ombudsman-blesku/358268/ombudsman-blesku-pristavba-bezohledneho-souseda-uveznila-duchodyni-z-okna-vidi-jen-holou-zed?foto=5",
       "source": "Blesk.cz",
       "snippet": "Přístavba bezohledného souseda uvěznila důchodyni. Z okna vidí jen holou zeď! Blesk.cz",
-      "published": "Sun, 29 Nov 2026 03:34:38 GMT",
+      "published": "Sun, 29 Nov 2026 03:37:24 GMT",
       "lang": "cs",
-      "collected_utc": "2026-11-29T07:47:07+00:00"
+      "collected_utc": "2026-11-30T03:00:31+00:00"
     },
     {
-      "title": "Dětský ombudsman Martin Beneš | iROZHLAS - spolehlivé zprávy - iROZHLAS",
-      "url": "https://www.irozhlas.cz/fotogalerie/9659354",
-      "source": "iROZHLAS",
-      "snippet": "Dětský ombudsman Martin Beneš | iROZHLAS - spolehlivé zprávy iROZHLAS",
-      "published": "Fri, 27 Nov 2026 16:03:58 GMT",
+      "title": "Roubenku rozsáhlý požár zcela zlikvidoval - Krimi Plzeň",
+      "url": "https://krimi-plzen.cz/a/pozar-2026-11-26-190247/",
+      "source": "Krimi Plzeň",
+      "snippet": "Roubenku rozsáhlý požár zcela zlikvidoval Krimi Plzeň",
+      "published": "Fri, 27 Nov 2026 09:12:07 GMT",
       "lang": "cs",
-      "collected_utc": "2026-11-29T07:47:07+00:00"
+      "collected_utc": "2026-11-30T03:00:31+00:00"
     },
     {
-      "title": "Z koupelny za 210 tisíc teče voda až do kuchyně! Bizarní hovor o zpackané rekonstrukci vyděsil i Ombudsmana Blesku! - Blesk.cz",
-      "url": "https://www.blesk.cz/galerie/radce-pravni-poradna/934511/z-koupelny-za-210-tisic-tece-voda-az-do-kuchyne-bizarni-hovor-o-zpackane-rekonstrukci-vydesil-i-ombudsmana-blesku?foto=11",
-      "source": "Blesk.cz",
-      "snippet": "Z koupelny za 210 tisíc teče voda až do kuchyně! Bizarní hovor o zpackané rekonstrukci vyděsil i Ombudsmana Blesku! Blesk.cz",
-      "published": "Sat, 28 Nov 2026 18:37:51 GMT",
-      "lang": "cs",
-      "collected_utc": "2026-11-29T07:47:07+00:00"
-    },
-    {
-      "title": "Z TOT se vrátilo dalších 23 Ukrajinců - České noviny",
-      "url": "https://www.ceskenoviny.cz/ukrinform/cesky/zprava.php?id=1467831",
+      "title": "Jílka: Počet dětí ve školských pobytových zařízeních lze snížit podporou rodin - České noviny",
+      "url": "https://www.ceskenoviny.cz/zpravy/2907913",
       "source": "České noviny",
-      "snippet": "Z TOT se vrátilo dalších 23 Ukrajinců České noviny",
-      "published": "Sun, 29 Nov 2026 02:20:00 GMT",
+      "snippet": "Jílka: Počet dětí ve školských pobytových zařízeních lze snížit podporou rodin České noviny",
+      "published": "Sat, 28 Nov 2026 04:00:00 GMT",
       "lang": "cs",
-      "collected_utc": "2026-11-29T07:47:07+00:00"
+      "collected_utc": "2026-11-30T03:00:31+00:00"
     },
     {
-      "title": "Žena kentaur. Fotograf stvořil černou bohyni, feministky ho vinily z rasismu",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/grace-jonesova-goude-gender-fotografie-umeni-queer-nicitel-conan.A261126_091720_zahranicni_jhr#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
-      "source": "https://servis.idnes.cz/rss.aspx?c=zpravodaj",
-      "snippet": "Grace Jonesová překračovala mnohá tabu. Černošská modelka, zpěvačka a herečka proslula svým divokým půvabem a provokovala překračováním genderových hranic. K její slávě výrazně přispěla i spolupráce s fotografem Jean-Paulem Goudem. Jejich společný příběh přináší další díl seriálu Slavné fotografie.",
-      "published": "Sat, 28 Nov 2026 23:00:00 GMT",
+      "title": "Dětský ombudsman upozornil na nedostatek péče, která odpovídá potřebám dětí - TrendySvet.cz",
+      "url": "https://www.trendysvet.cz/clanek/detsky-ombudsman-upozornil-na-nedostatek-pece-ktera-odpovida-potrebam-deti",
+      "source": "TrendySvet.cz",
+      "snippet": "Dětský ombudsman upozornil na nedostatek péče, která odpovídá potřebám dětí TrendySvet.cz",
+      "published": "Sun, 29 Nov 2026 18:40:48 GMT",
       "lang": "cs",
-      "collected_utc": "2026-11-29T02:41:45+00:00"
-    },
-    {
-      "title": "R O Z S U D E K J M É N E M R E P U B L I K Y - Vyhledávač NSS",
-      "url": "https://vyhledavac.nssoud.cz/DokumentOriginal/Index/787865",
-      "source": "Vyhledávač NSS",
-      "snippet": "R O Z S U D E K J M É N E M R E P U B L I K Y Vyhledávač NSS",
-      "published": "Fri, 27 Nov 2026 08:00:00 GMT",
-      "lang": "cs",
-      "collected_utc": "2026-11-29T02:41:45+00:00"
-    },
-    {
-      "title": "„Kolik Romů máte ve třídách?“ Ředitelé škol opět počítají, řídit se mají vzhledem - Blesk.cz",
-      "url": "https://www.blesk.cz/galerie/zpravy-domaci/806086/kolik-romu-mate-ve-tridach-reditele-skol-opet-pocitaji-ridit-se-maji-vzhledem?foto=0",
-      "source": "Blesk.cz",
-      "snippet": "„Kolik Romů máte ve třídách?“ Ředitelé škol opět počítají, řídit se mají vzhledem Blesk.cz",
-      "published": "Fri, 27 Nov 2026 21:36:20 GMT",
-      "lang": "cs",
-      "collected_utc": "2026-11-29T02:41:45+00:00"
-    },
-    {
-      "title": "Tragické výročí: Před 78 lety odjel z Hodonína u Kunštátu poslední vlak do vyhlazovacího tábora - Blesk.cz",
-      "url": "https://www.blesk.cz/galerie/regiony-brno/1071074/v-pamatniku-holokaustu-romu-a-sintu-v-hodonine-u-kunstatu-si-pripomneli-78-vyroci-odjezdu-posledniho-vlaku-do-vyhlazovaciho-tabora?foto=0",
-      "source": "Blesk.cz",
-      "snippet": "Tragické výročí: Před 78 lety odjel z Hodonína u Kunštátu poslední vlak do vyhlazovacího tábora Blesk.cz",
-      "published": "Sat, 28 Nov 2026 01:20:05 GMT",
-      "lang": "cs",
-      "collected_utc": "2026-11-29T02:41:45+00:00"
-    },
-    {
-      "title": "Pestrobarevný rej kostýmů a balkánská dechovka: Romský festival Khamoro se po roce vrátil do Prahy - Blesk.cz",
-      "url": "https://www.blesk.cz/galerie/regiony-praha/1325634/pestrobarevny-rej-kostymu-a-balkanska-dechovka-romsky-festival-khamoro-se-po-roce-vratil-do-prahy?foto=5",
-      "source": "Blesk.cz",
-      "snippet": "Pestrobarevný rej kostýmů a balkánská dechovka: Romský festival Khamoro se po roce vrátil do Prahy Blesk.cz",
-      "published": "Fri, 27 Nov 2026 22:04:26 GMT",
-      "lang": "cs",
-      "collected_utc": "2026-11-29T02:41:45+00:00"
-    },
-    {
-      "title": "Felix Slováček nad jeho osudem kroutí hlavou: Ondřej Provazník mohl udělat velkou kariéru. Místo toho skončil ve vězení - Tiscali.cz",
-      "url": "https://www.tiscali.cz/felix-slovacek-nad-jeho-osudem-krouti-hlavou-ondrej-provaznik-mohl-udelat-velkou-karieru-misto-toho-skoncil-ve-vezeni-815365",
-      "source": "Tiscali.cz",
-      "snippet": "Felix Slováček nad jeho osudem kroutí hlavou: Ondřej Provazník mohl udělat velkou kariéru. Místo toho skončil ve vězení Tiscali.cz",
-      "published": "Fri, 27 Nov 2026 05:48:26 GMT",
-      "lang": "cs",
-      "collected_utc": "2026-11-29T02:41:45+00:00"
-    },
-    {
-      "title": "Tragický požár romské osady na východě Slovenska... | iROZHLAS - spolehlivé zprávy - iROZHLAS",
-      "url": "https://www.irozhlas.cz/fotogalerie/9659293",
-      "source": "iROZHLAS",
-      "snippet": "Tragický požár romské osady na východě Slovenska... | iROZHLAS - spolehlivé zprávy iROZHLAS",
-      "published": "Sat, 28 Nov 2026 13:09:07 GMT",
-      "lang": "cs",
-      "collected_utc": "2026-11-29T02:41:45+00:00"
-    },
-    {
-      "title": "Strhl by se hejt, že Český slavík je černoch. Nevím, jestli bych to dal. Ben Cristovao o tom, proč netouží po Slavíkovi - Expres.cz",
-      "url": "https://www.expres.cz/celebrity/prisel-by-hejt-ze-cesky-slavik-je-cernoch-ben-cristovao-vysvetlil-proc-o-slavika-moc-nestoji.A261128_111133_dx-celebrity_lare",
-      "source": "Expres.cz",
-      "snippet": "Strhl by se hejt, že Český slavík je černoch. Nevím, jestli bych to dal. Ben Cristovao o tom, proč netouží po Slavíkovi Expres.cz",
-      "published": "Sat, 28 Nov 2026 18:30:00 GMT",
-      "lang": "cs",
-      "collected_utc": "2026-11-29T02:41:45+00:00"
-    },
-    {
-      "title": "Nový zákon před soudem 21. století, aneb extrémismus Doslovismu Bible - Seznam",
-      "url": "https://medium.seznam.cz/clanek/gnosticismus-novy-zakon-pred-soudem-21-stoleti-aneb-extremismus-doslovismu-bible-352895",
-      "source": "Seznam",
-      "snippet": "Nový zákon před soudem 21. století, aneb extrémismus Doslovismu Bible Seznam",
-      "published": "Sat, 28 Nov 2026 22:25:06 GMT",
-      "lang": "cs",
-      "collected_utc": "2026-11-29T02:41:45+00:00"
-    },
-    {
-      "title": "Nezůstat potichu. Igor Levit, umělec Pražského jara 2027, exkluzivně v pořadu Akademie na ČRo Vltava - iROZHLAS",
-      "url": "https://www.irozhlas.cz/kultura/hudba/nezustat-potichu-igor-levit-umelec-prazskeho-jara-2027-exkluzivne-v-poradu_2611281000_aru",
-      "source": "iROZHLAS",
-      "snippet": "Nezůstat potichu. Igor Levit, umělec Pražského jara 2027, exkluzivně v pořadu Akademie na ČRo Vltava iROZHLAS",
-      "published": "Sat, 28 Nov 2026 09:00:00 GMT",
-      "lang": "cs",
-      "collected_utc": "2026-11-29T02:41:45+00:00"
-    },
-    {
-      "title": "Pražský důchod ani superdávka často nestačí na nájem. Senioři mohou skončit v mínusu - Metro.cz",
-      "url": "https://www.metro.cz/spolecnost/prazsky-duchod-ani-superdavka-casto-nestaci-na-najem-seniori-mohou-skoncit-v-minusu.A261123_092912_metro-spolecnost_pzak",
-      "source": "Metro.cz",
-      "snippet": "Pražský důchod ani superdávka často nestačí na nájem. Senioři mohou skončit v mínusu Metro.cz",
-      "published": "Sat, 28 Nov 2026 14:29:00 GMT",
-      "lang": "cs",
-      "collected_utc": "2026-11-29T02:41:45+00:00"
-    },
-    {
-      "title": "Přibývá útoků na úředníky. Útočníci se dožadují dávek za každou cenu - TN.cz",
-      "url": "https://tn.nova.cz/zpravodajstvi/clanek/662463-pribyva-utoku-na-uredniky-utocnici-se-dozaduji-davek-za-kazdou-cenu",
-      "source": "TN.cz",
-      "snippet": "Přibývá útoků na úředníky. Útočníci se dožadují dávek za každou cenu TN.cz",
-      "published": "Sat, 28 Nov 2026 20:16:00 GMT",
-      "lang": "cs",
-      "collected_utc": "2026-11-29T02:41:45+00:00"
-    },
-    {
-      "title": "Stát si zjistí zůstatek na účtu i to, co vlastníte. Jak funguje majetkový test u superdávky - Dotyk",
-      "url": "https://www.dotyk.cz/lifestyle/superdavka-kontrola-uctu-a-majetku/",
-      "source": "Dotyk",
-      "snippet": "Stát si zjistí zůstatek na účtu i to, co vlastníte. Jak funguje majetkový test u superdávky Dotyk",
-      "published": "Fri, 27 Nov 2026 04:10:37 GMT",
-      "lang": "cs",
-      "collected_utc": "2026-11-29T02:41:45+00:00"
-    },
-    {
-      "title": "Bývalou ubytovnu v Hradci chtějí dva investoři. Oba v ní plánují byty pro seniory - Hradecká Drbna",
-      "url": "https://hradecka.drbna.cz/hradecko/906747-hradec-kralove-ma-dve-nabidky-na-koupi-byvale-nemocnicni-ubytovny-se-177.html",
-      "source": "Hradecká Drbna",
-      "snippet": "Bývalou ubytovnu v Hradci chtějí dva investoři. Oba v ní plánují byty pro seniory Hradecká Drbna",
-      "published": "Thu, 26 Nov 2026 08:03:05 GMT",
-      "lang": "cs",
-      "collected_utc": "2026-11-29T02:41:45+00:00"
-    },
-    {
-      "title": "Leporelo 31. Jednotná základní škola po 35 letech transformace českého školství - Seznam",
-      "url": "https://medium.seznam.cz/clanek/jiri-bochez-leporelo-31-jednotna-zakladni-skola-po-35-letech-transformace-ceskeho-skolstvi-351621",
-      "source": "Seznam",
-      "snippet": "Leporelo 31. Jednotná základní škola po 35 letech transformace českého školství Seznam",
-      "published": "Sat, 28 Nov 2026 12:05:45 GMT",
-      "lang": "cs",
-      "collected_utc": "2026-11-29T02:41:45+00:00"
-    },
-    {
-      "title": "Pracujeme na podobné misi jako v Oleškách, prozradil ukrajinský ombudsman - ČT24",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/pracujeme-na-podobne-misi-jako-v-oleskach-prozradil-ukrajinsky-ombudsman-380033",
-      "source": "ČT24",
-      "snippet": "Pracujeme na podobné misi jako v Oleškách, prozradil ukrajinský ombudsman ČT24",
-      "published": "Sat, 28 Nov 2026 14:13:29 GMT",
-      "lang": "cs",
-      "collected_utc": "2026-11-29T02:41:45+00:00"
-    },
-    {
-      "title": "Bratrům Jetelovým chtějí zvednout nájem o 77% - Blesk.cz",
-      "url": "https://www.blesk.cz/galerie/radce-pravni-poradna/435254/ombudsman-blesku-bratrum-jetelovym-chteji-zvednout-najem-o-77?foto=1",
-      "source": "Blesk.cz",
-      "snippet": "Bratrům Jetelovým chtějí zvednout nájem o 77% Blesk.cz",
-      "published": "Sat, 28 Nov 2026 10:15:25 GMT",
-      "lang": "cs",
-      "collected_utc": "2026-11-29T02:41:45+00:00"
-    },
-    {
-      "title": "Na Ukrajinu se z okupovaných území a Ruska vrátilo devět dětí, oznámil Kyjev - České noviny",
-      "url": "https://www.ceskenoviny.cz/zpravy/2907725",
-      "source": "České noviny",
-      "snippet": "Na Ukrajinu se z okupovaných území a Ruska vrátilo devět dětí, oznámil Kyjev České noviny",
-      "published": "Fri, 27 Nov 2026 14:27:00 GMT",
-      "lang": "cs",
-      "collected_utc": "2026-11-29T02:41:45+00:00"
+      "collected_utc": "2026-11-30T03:00:31+00:00"
     }
   ]
 }
