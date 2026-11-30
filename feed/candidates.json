@@ -1,29 +1,470 @@
 {
-  "generated_utc": "2026-11-30T02:57:05+00:00",
-  "count": 145,
+  "generated_utc": "2026-11-30T07:43:52+00:00",
+  "count": 194,
   "sources": {
     "profile": "world",
-    "google_news": 127,
+    "google_news": 147,
     "google_news_status": "ok",
-    "gdelt": 195,
+    "gdelt": 202,
     "gdelt_status": "ok",
     "gdelt_note": "",
     "feeds": 30,
     "news_feeds": 0,
-    "watch": 4,
-    "before_dedup": 336,
-    "total": 309,
-    "skipped_seen": 162,
-    "gn_resolved": 66,
-    "gn_resolve_tried": 70,
-    "dropped_after_resolve": 2,
-    "new": 145,
-    "carried_over": 0,
+    "watch": 3,
+    "before_dedup": 363,
+    "total": 330,
+    "skipped_seen": 281,
+    "gn_resolved": 29,
+    "gn_resolve_tried": 36,
+    "dropped_after_resolve": 0,
+    "new": 49,
+    "carried_over": 145,
     "window_start": "2026-11-29T07:43:56+00:00",
-    "publish_run": false,
+    "publish_run": true,
     "vps_trigger": "ok"
   },
   "candidates": [
+    {
+      "title": "Odovzdali ocenenia Roma Spirit 2026 - Denník N",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBxWEtONzUtTVBVZEFlYVJKR1JDNEt4RE9sX3c4Ukx6M0V0QlktZXNtSjVOYklUWlZ2SldsT1p2TnZIamhPNWVkWFZUQUdSdldVMDN4b3VxUGtxN0hzeHc?oc=5",
+      "source": "Denník N",
+      "snippet": "Odovzdali ocenenia Roma Spirit 2026 Denník N",
+      "published": "Mon, 30 Nov 2026 06:54:36 GMT",
+      "lang": "sk",
+      "collected_utc": "2026-11-30T07:43:52+00:00"
+    },
+    {
+      "title": "Tintoretto’s masterpiece arrives at Fiumicino Airport - inITALY",
+      "url": "https://www.initaly.it/en/articolo/il-tintoretto-arriva-al-terminal-1-di-fiumicino-45193",
+      "source": "inITALY",
+      "snippet": "Tintoretto’s masterpiece arrives at Fiumicino Airport inITALY",
+      "published": "Mon, 30 Nov 2026 06:27:53 GMT",
+      "lang": "en",
+      "collected_utc": "2026-11-30T07:43:52+00:00"
+    },
+    {
+      "title": "Jennifer Andreu receives the Mexico–Italy Excellence Award - inITALY",
+      "url": "https://www.initaly.it/en/articolo/a-jennifer-andreu-il-premio-d-eccellenza-messico-italia-45167",
+      "source": "inITALY",
+      "snippet": "Jennifer Andreu receives the Mexico–Italy Excellence Award inITALY",
+      "published": "Sun, 29 Nov 2026 23:58:36 GMT",
+      "lang": "en",
+      "collected_utc": "2026-11-30T07:43:52+00:00"
+    },
+    {
+      "title": "Paul Kostabi presents The Shape of Restlessness in Nepi - inITALY",
+      "url": "https://www.initaly.it/en/articolo/paul-kostabi-porta-a-nepi-la-mostra-la-forma-dellirrequietezza-45178",
+      "source": "inITALY",
+      "snippet": "Paul Kostabi presents The Shape of Restlessness in Nepi inITALY",
+      "published": "Mon, 30 Nov 2026 04:29:17 GMT",
+      "lang": "en",
+      "collected_utc": "2026-11-30T07:43:52+00:00"
+    },
+    {
+      "title": "Sanremo presents its Festival management model at the Anci assembly - inITALY",
+      "url": "https://www.initaly.it/en/articolo/sanremo-presenta-all-anci-il-modello-per-gestire-il-festival-45161",
+      "source": "inITALY",
+      "snippet": "Sanremo presents its Festival management model at the Anci assembly inITALY",
+      "published": "Sun, 29 Nov 2026 22:24:08 GMT",
+      "lang": "en",
+      "collected_utc": "2026-11-30T07:43:52+00:00"
+    },
+    {
+      "title": "Ancona plans a New Year’s Eve celebration with national appeal - inITALY",
+      "url": "https://www.initaly.it/en/articolo/ancona-prepara-un-capodanno-di-richiamo-nazionale-45188",
+      "source": "inITALY",
+      "snippet": "Ancona plans a New Year’s Eve celebration with national appeal inITALY",
+      "published": "Mon, 30 Nov 2026 05:21:55 GMT",
+      "lang": "en",
+      "collected_utc": "2026-11-30T07:43:52+00:00"
+    },
+    {
+      "title": "FAI brings nativity scenes, local products and fragrances to Turin - inITALY",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQnAwZnJmb015VDVCVmpuQjU1YW1MQVZDa0pHWWd4enA5dWdoWEFBRVdUWlV0SFBlVUpSeFM1VFBmQnJZbjZ2bENGRkxqeF95RDB0M2NKaWV6Uy00VGFnemF4aUpRZzVScDJVd1VHWDhsZ1RiNlQxVXU4YjhVaDlOd3VJcFJfVnVZVWVlLVkyREhXQ09Xa3lyM3Z6RGs4NUdZWHFR?oc=5",
+      "source": "inITALY",
+      "snippet": "FAI brings nativity scenes, local products and fragrances to Turin inITALY",
+      "published": "Sun, 29 Nov 2026 11:56:53 GMT",
+      "lang": "en",
+      "collected_utc": "2026-11-30T07:43:52+00:00"
+    },
+    {
+      "title": "Castel Art Festival brings three days of culture to Castelnuovo Don Bosco - inITALY",
+      "url": "https://www.initaly.it/en/articolo/castel-art-festival-tre-giorni-di-cultura-a-castelnuovo-don-bosco-45109",
+      "source": "inITALY",
+      "snippet": "Castel Art Festival brings three days of culture to Castelnuovo Don Bosco inITALY",
+      "published": "Sun, 29 Nov 2026 12:27:15 GMT",
+      "lang": "en",
+      "collected_utc": "2026-11-30T07:43:52+00:00"
+    },
+    {
+      "title": "Cigány a kiszemelt áldozatának: „nyitva a táskája, nem hiányzik-e belőle valami?” - Hírstart",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZGg0N3liMEJGNnE0MkNVeVhPSmEtNEl0Zk5NRWdYckdHR29qSFNMRTlGeTFSOEFsZVZ3ZUFfX1h1RXNoRzVOUXVSXzdyMUVGdWJacmVHcnZhalhSSGtac19yUjFqN29xM1pjbWdQZEtuTTN3OFU4YmRlZWxsMFNjM1BaZ0VmMmpoaEtCRGVubW5SOExpU1BEbmlkbGhmWDN4a3FYX283TEZlME9GX2NmVjVn?oc=5",
+      "source": "Hírstart",
+      "snippet": "Cigány a kiszemelt áldozatának: „nyitva a táskája, nem hiányzik-e belőle valami?” Hírstart",
+      "published": "Mon, 30 Nov 2026 04:46:21 GMT",
+      "lang": "hu",
+      "collected_utc": "2026-11-30T07:43:52+00:00"
+    },
+    {
+      "title": "Ca într-un basm de Crăciun: trenul care traversează trei țări și duce turiștii la târgurile… - Mediafax",
+      "url": "https://www.mediafax.ro/social/ca-intr-un-basm-de-craciun-trenul-care-traverseaza-trei-tari-si-duce-turistii-la-targurile-din-munchen-cat-costa-o-calatorie-23851926",
+      "source": "Mediafax",
+      "snippet": "Ca într-un basm de Crăciun: trenul care traversează trei țări și duce turiștii la târgurile… Mediafax",
+      "published": "Mon, 30 Nov 2026 06:50:32 GMT",
+      "lang": "ro",
+      "collected_utc": "2026-11-30T07:43:52+00:00"
+    },
+    {
+      "title": "Ministrul Muncii cere soluții pentru românii care nu își permit o locuință - CugetLiber.ro",
+      "url": "https://cugetliber.ro/stiri-social-ministrul-muncii-cere-solutii-pentru-romanii-care-nu-isi-permit-o-locuinta-571142",
+      "source": "CugetLiber.ro",
+      "snippet": "Ministrul Muncii cere soluții pentru românii care nu își permit o locuință CugetLiber.ro",
+      "published": "Sun, 29 Nov 2026 15:38:31 GMT",
+      "lang": "ro",
+      "collected_utc": "2026-11-30T07:43:52+00:00"
+    },
+    {
+      "title": "El camino de los gitanos: el Madrid oculto que Montero Glez rescata del olvido - Elplural.com",
+      "url": "https://www.elplural.com/revista-bando/coctelera/camino-gitanos-madrid-oculto-montero-glez-rescata-olvido_805689102_amp",
+      "source": "Elplural.com",
+      "snippet": "El camino de los gitanos: el Madrid oculto que Montero Glez rescata del olvido Elplural.com",
+      "published": "Mon, 30 Nov 2026 05:00:00 GMT",
+      "lang": "es",
+      "collected_utc": "2026-11-30T07:43:52+00:00"
+    },
+    {
+      "title": "De prisión preventiva de Monforte a pista de tenis - El Progreso de Lugo",
+      "url": "https://www.elprogreso.es/ribeira-sacra/prision-preventiva-monforte-pista-tenis/202611290500002016757.amp.html",
+      "source": "El Progreso de Lugo",
+      "snippet": "De prisión preventiva de Monforte a pista de tenis El Progreso de Lugo",
+      "published": "Mon, 30 Nov 2026 04:00:00 GMT",
+      "lang": "es",
+      "collected_utc": "2026-11-30T07:43:52+00:00"
+    },
+    {
+      "title": "Así están pasando los candidatos la jornada de reflexión - El Mundo",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbVJSbU40MV9VZXd2U1NhZHFrdVAyRkQxUlhpemNjczdKVkMyNzU0Y1FfS25VNExSdXNMZ0REaWNWSVlyaDR2SDVoS01tUkZ0V3R4TktmQ1M5N3hNSTZHcmVPRmJOa3RBOVRDNUJMX1YyLXpkelJBa0JtZ0dqOWhNRGtn0gGCAUFVX3lxTE56TW5LV2JfV0ZLSkxUVHFGNy1Nbk1TWHRFNlpobTF6ZldsQ3ZlLWhBRzlhSlFyanZ2OS12OEJLdllsZldHV0laaXJZNnpSWVRCVFVIcGlMNHE2cDc1Zk9EbUx2eGJWZ0NWMGZSellvY2dkZVA2YU9OcVNBVXllRlAwSEE?oc=5",
+      "source": "El Mundo",
+      "snippet": "Así están pasando los candidatos la jornada de reflexión El Mundo",
+      "published": "Sat, 28 Nov 2026 14:37:45 GMT",
+      "lang": "es",
+      "collected_utc": "2026-11-30T07:43:52+00:00"
+    },
+    {
+      "title": "Cronicazo del fin de semana: cuáles son los números elegidos por la Gitana para tentar a la suerte en la quiniela - Crónica",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNNVdaQV9INGs3WDRSOU5Fejh0REZzS1dUN0JBVG1xbmEtdTV0NGNwUjFoWXZON0plYXVHX0w0VXBWaG5hTXg4bUdRY1Zpa1NjZ1V0US0tbThNU3R5MmxBaFZhZC13ZV9UMHpkSEdzeTNKeF9kczczeDZMcGJfZEJJMjRkX2YydTRBSnQ0YmxDdHF3ODRHR0xKYlhTTEljYU5XS0V2VXhmdXNnRE1Hc0NDdjlFQ3pQVU04YnRrYmpOMGpBaVR0ZGZyUGpVOXdGV08zZG9xV2NmYzdQdXhIamtwWHJuUFJ3bXpYMmkyRw?oc=5",
+      "source": "Crónica",
+      "snippet": "Cronicazo del fin de semana: cuáles son los números elegidos por la Gitana para tentar a la suerte en la quiniela Crónica",
+      "published": "Sat, 28 Nov 2026 17:53:00 GMT",
+      "lang": "es",
+      "collected_utc": "2026-11-30T07:43:52+00:00"
+    },
+    {
+      "title": "Une aire de grand passage pour les gens du voyage créée près de Toulouse : une nouvelle étape va être franchie - Actu.fr",
+      "url": "https://actu.fr/occitanie/aussonne_31032/une-aire-de-grand-passage-pour-les-gens-du-voyage-creee-pres-de-toulouse-une-nouvelle-etape-va-etre-franchie_65113143.html",
+      "source": "Actu.fr",
+      "snippet": "Une aire de grand passage pour les gens du voyage créée près de Toulouse : une nouvelle étape va être franchie Actu.fr",
+      "published": "Mon, 30 Nov 2026 03:06:01 GMT",
+      "lang": "fr",
+      "collected_utc": "2026-11-30T07:43:52+00:00"
+    },
+    {
+      "title": "Le lycée Jean-Monnet fait découvrir ses métiers - NRPyrenees.fr",
+      "url": "https://www.nrpyrenees.fr/2026/11/30/le-lycee-jean-monnet-fait-decouvrir-ses-metiers-13678235.php",
+      "source": "NRPyrenees.fr",
+      "snippet": "Le lycée Jean-Monnet fait découvrir ses métiers NRPyrenees.fr",
+      "published": "Mon, 30 Nov 2026 04:30:00 GMT",
+      "lang": "fr",
+      "collected_utc": "2026-11-30T07:43:52+00:00"
+    },
+    {
+      "title": "Les nouveaux leviers des Safer pour lutter contre leur contournement - La France Agricole",
+      "url": "https://www.lafranceagricole.fr/safer-societe-damenagement-foncier-et-detablissement-rural/article/906646/les-nouveaux-leviers-des-safer-pour-lutter-contre-leur-contournement",
+      "source": "La France Agricole",
+      "snippet": "Les nouveaux leviers des Safer pour lutter contre leur contournement La France Agricole",
+      "published": "Sun, 29 Nov 2026 09:24:43 GMT",
+      "lang": "fr",
+      "collected_utc": "2026-11-30T07:43:52+00:00"
+    },
+    {
+      "title": "Concerts à La Geneytouse : Mozart et spectacle musico-comique à la Maison du berger - Le Populaire du Centre",
+      "url": "https://www.lepopulaire.fr/geneytouse-87400/loisirs/concerts-a-la-geneytouse-mozart-et-spectacle-musico-comique-a-la-maison-du-berger_15095582/",
+      "source": "Le Populaire du Centre",
+      "snippet": "Concerts à La Geneytouse : Mozart et spectacle musico-comique à la Maison du berger Le Populaire du Centre",
+      "published": "Mon, 30 Nov 2026 05:48:00 GMT",
+      "lang": "fr",
+      "collected_utc": "2026-11-30T07:43:52+00:00"
+    },
+    {
+      "title": "Il donne un coup de tournevis à son beau-frère après une dispute dans cette commune du Lot-et-Garonne : le mis en cause convoqué devant la justice - PetitBleu.fr",
+      "url": "https://www.petitbleu.fr/2026/11/28/il-donne-un-coup-de-tournevis-a-son-beau-frere-apres-une-dispute-dans-cette-commune-du-lot-et-garonne-le-mis-en-cause-convoque-devant-la-justice-13676257.php",
+      "source": "PetitBleu.fr",
+      "snippet": "Il donne un coup de tournevis à son beau-frère après une dispute dans cette commune du Lot-et-Garonne : le mis en cause convoqué devant la justice PetitBleu.fr",
+      "published": "Sat, 28 Nov 2026 17:12:00 GMT",
+      "lang": "fr",
+      "collected_utc": "2026-11-30T07:43:52+00:00"
+    },
+    {
+      "title": "Il prétend avoir « essayé » des menottes trouvées par terre, demande à un policier de le libérer… et termine en garde à vue - Ouest-France",
+      "url": "https://www.ouest-france.fr/societe/faits-divers/il-pretend-avoir-essaye-des-menottes-trouvees-par-terre-demande-a-un-policier-de-le-liberer-et-termine-en-garde-a-vue-daa7d542-e997-11f1-9b33-2f81462d3339",
+      "source": "Ouest-France",
+      "snippet": "Il prétend avoir « essayé » des menottes trouvées par terre, demande à un policier de le libérer… et termine en garde à vue Ouest-France",
+      "published": "Sun, 29 Nov 2026 07:14:02 GMT",
+      "lang": "fr",
+      "collected_utc": "2026-11-30T07:43:52+00:00"
+    },
+    {
+      "title": "À Fougères, la section locale de la Ligue des droits de l’Homme se dote d’un nouveau bureau et veut se faire connaître - Ouest-France",
+      "url": "https://www.ouest-france.fr/bretagne/fougeres-35300/a-fougeres-la-section-locale-de-la-ligue-des-droits-de-lhomme-se-dote-dun-nouveau-bureau-et-veut-se-faire-connaitre-fa6090e2-ebd4-11f1-8e4e-f44a9b15a834",
+      "source": "Ouest-France",
+      "snippet": "À Fougères, la section locale de la Ligue des droits de l’Homme se dote d’un nouveau bureau et veut se faire connaître Ouest-France",
+      "published": "Sat, 28 Nov 2026 08:00:00 GMT",
+      "lang": "fr",
+      "collected_utc": "2026-11-30T07:43:52+00:00"
+    },
+    {
+      "title": "La culture en milieu rural : le bibliobus fait escale à Sainte-Valière - L'Indépendant",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORXdIZU82YVdFNEc0Vjl4SUhSdFh5TkYxdHNzRU9BeXlUTm9VWTFrcGVZQzVPeVpPZXdDR1BqejRZODJyYVlLSU44bWNvUUpNaURRRC1CeUxTV1oxQmdKY2lNY1FTSjVoXzI2QjQ2UDlPZmdEOWdDNV9FdzNGM1NJQkxVOUFfVXViOHdHbXplYzFlLV9IS0tKWkZ1NVhzQk02Yk1JSjNlREo5b2tUOTJJWnNlSHNFQ0V1YnhUbg?oc=5",
+      "source": "L'Indépendant",
+      "snippet": "La culture en milieu rural : le bibliobus fait escale à Sainte-Valière L'Indépendant",
+      "published": "Sun, 29 Nov 2026 07:26:00 GMT",
+      "lang": "fr",
+      "collected_utc": "2026-11-30T07:43:52+00:00"
+    },
+    {
+      "title": "Εμβολιασμοί σε παιδιά Ρομά στο Μεσολόγγι - www.29dytika.gr",
+      "url": "https://www.29dytika.gr/2026/11/30/%CE%B5%CE%BC%CE%B2%CE%BF%CE%BB%CE%B9%CE%B1%CF%83%CE%BC%CE%BF%CE%AF-%CF%83%CE%B5-%CF%80%CE%B1%CE%B9%CE%B4%CE%B9%CE%AC-%CF%81%CE%BF%CE%BC%CE%AC-%CF%83%CF%84%CE%BF-%CE%BC%CE%B5%CF%83%CE%BF%CE%BB%CF%8C/",
+      "source": "www.29dytika.gr",
+      "snippet": "Εμβολιασμοί σε παιδιά Ρομά στο Μεσολόγγι www.29dytika.gr",
+      "published": "Mon, 30 Nov 2026 06:30:46 GMT",
+      "lang": "el",
+      "collected_utc": "2026-11-30T07:43:52+00:00"
+    },
+    {
+      "title": "Το «φιάσκο» της επόμενης μέρας σε Νέα Ζωή Ασπροπύργου, Φυλή και Μέγαρα: Γιατί τα 13 χλμ. ξηλωμένων καλωδίων και οι 80 συλλήψεις του 2026 δεν άλλαξαν τίποτα στην πράξη - Thriassio.gr",
+      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPSnVhQVpzQzZETWlBOHJIVE9RR1ZCN3VVdVN0VnZRWjdNMGZDbmtfdWQxYzhXbHNRSkZ3UG5mMGxCOVVFVmV4cnN5UW4xRGdYd3A2NkRnQVBha08xOUZ6RTBsbzdBV0FGTEhmSkVLamtBNjdmS0JXeFRpUEpYVzY1WVZJcnNrLXFHSHBfRWhvdGc0WDVoODRwOTcwOTA2YmYtVHFRMi1lLXhMMWV0bTAtWTQ5QXA5LXpTdzVCU1ZncUhvRnBFYjBuWjY4VjRacW44S2Z2S1JHX1dXS0x3ZFhtT2czb0RGWkNaQVlGczJGdE1sazR1ZF9YNnBiaU5sSTVWekxvQVZDM3kxQTVoaGw4RTBhNA?oc=5",
+      "source": "Thriassio.gr",
+      "snippet": "Το «φιάσκο» της επόμενης μέρας σε Νέα Ζωή Ασπροπύργου, Φυλή και Μέγαρα: Γιατί τα 13 χλμ. ξηλωμένων καλωδίων και οι 80 συλλήψεις του 2026 δεν άλλαξαν τίποτα στην πράξη Thriassio.gr",
+      "published": "Mon, 30 Nov 2026 06:11:17 GMT",
+      "lang": "el",
+      "collected_utc": "2026-11-30T07:43:52+00:00"
+    },
+    {
+      "title": "Καταυλισμοί Ρομά: Η «Λερναία Ύδρα» της παραβατικότητας – Πώς οι συλληφθέντες επιστρέφουν στα ίδια σημεία λίγες ώρες μετά - Lawandorder.gr",
+      "url": "https://lawandorder.gr/katavlismoi-roma-i-lernaia-ydra-tis-paravatikotitas-pos-oi-syllifthentes-epistrefoun-sta-idia-simeia-liges-ores-meta/",
+      "source": "Lawandorder.gr",
+      "snippet": "Καταυλισμοί Ρομά: Η «Λερναία Ύδρα» της παραβατικότητας – Πώς οι συλληφθέντες επιστρέφουν στα ίδια σημεία λίγες ώρες μετά Lawandorder.gr",
+      "published": "Mon, 30 Nov 2026 05:29:46 GMT",
+      "lang": "el",
+      "collected_utc": "2026-11-30T07:43:52+00:00"
+    },
+    {
+      "title": "Σπάρτη: Ημερίδα για την εκπαίδευση, την εργασία και τα δικαιώματα των ατόμων με αναπηρία - laconiatv.gr",
+      "url": "https://www.laconiatv.gr/index.php/life-styles/koinonia/item/23692-sparti-imerida-gia-tin-ekpaidefsi-tin-ergasia-kai-ta-dikaiomata-ton-atomon-me-anapiria",
+      "source": "laconiatv.gr",
+      "snippet": "Σπάρτη: Ημερίδα για την εκπαίδευση, την εργασία και τα δικαιώματα των ατόμων με αναπηρία laconiatv.gr",
+      "published": "Mon, 30 Nov 2026 02:32:51 GMT",
+      "lang": "el",
+      "collected_utc": "2026-11-30T07:43:52+00:00"
+    },
+    {
+      "title": "11 συλλήψεις και 519 παραβάσεις του ΚΟΚ σε αστυνομικές επιχειρήσεις στην Κεντρική Μακεδονία - Thes.gr",
+      "url": "https://www.thes.gr/koinonia/11-syllipseis-kai-519-paravaseis-tou-kok-se-astynomikes-epicheiriseis-stin-kentriki-makedonia/",
+      "source": "Thes.gr",
+      "snippet": "11 συλλήψεις και 519 παραβάσεις του ΚΟΚ σε αστυνομικές επιχειρήσεις στην Κεντρική Μακεδονία Thes.gr",
+      "published": "Sun, 29 Nov 2026 15:03:46 GMT",
+      "lang": "el",
+      "collected_utc": "2026-11-30T07:43:52+00:00"
+    },
+    {
+      "title": "Κλείσιμο παλαιάς εθνικής Αντιρρίου–Ιωαννίνων λόγω πτώσης βράχων - newsfire.gr",
+      "url": "https://newsfire.gr/news/kleisimo-palaias-ethnikis-antirriou-ioanninon-logo-ptosis-vrachon/",
+      "source": "newsfire.gr",
+      "snippet": "Κλείσιμο παλαιάς εθνικής Αντιρρίου–Ιωαννίνων λόγω πτώσης βράχων newsfire.gr",
+      "published": "Sat, 28 Nov 2026 20:02:40 GMT",
+      "lang": "el",
+      "collected_utc": "2026-11-30T07:43:52+00:00"
+    },
+    {
+      "title": "Άρπαξαν 50.000 ευρώ από Βολιώτισσα χρησιμοποιώντας τη φωνή του εγγονού της – Αμοιβή 10.000 ευρώ για τον εντοπισμό των δραστών - TheNewspaper.gr",
+      "url": "https://www.thenewspaper.gr/2026/11/30/arpaxan-50000-evro-apo-voliotissa-chrisimopoiontas-ti-foni-tou-engonou-tis-amoivi-10000-evro-gia-ton-entopismo-ton-draston/",
+      "source": "TheNewspaper.gr",
+      "snippet": "Άρπαξαν 50.000 ευρώ από Βολιώτισσα χρησιμοποιώντας τη φωνή του εγγονού της – Αμοιβή 10.000 ευρώ για τον εντοπισμό των δραστών TheNewspaper.gr",
+      "published": "Mon, 30 Nov 2026 04:13:14 GMT",
+      "lang": "el",
+      "collected_utc": "2026-11-30T07:43:52+00:00"
+    },
+    {
+      "title": "Tak luksusowo mieszka Don Vasyl. Oto wnętrza domu artysty - króla Cyganów - Gazeta Pomorska",
+      "url": "https://pomorska.pl/jak-mieszka-don-vasyl-wnetrza-domu-artysty-krola-cyganow-sa-pelne-luksusu/ar/c9p2-29544697",
+      "source": "Gazeta Pomorska",
+      "snippet": "Tak luksusowo mieszka Don Vasyl. Oto wnętrza domu artysty - króla Cyganów Gazeta Pomorska",
+      "published": "Sun, 29 Nov 2026 18:02:18 GMT",
+      "lang": "pl",
+      "collected_utc": "2026-11-30T07:43:52+00:00"
+    },
+    {
+      "title": "Tak luksusowo mieszka Don Vasyl. Zobacz bogate wnętrza domu artysty! - GP24",
+      "url": "https://gp24.pl/zloto-krysztaly-i-cyganska-dusza-tak-wyglada-luksusowa-rezydencja-dona-vasyla-30-11-2026/ar/c9p2-29417133",
+      "source": "GP24",
+      "snippet": "Tak luksusowo mieszka Don Vasyl. Zobacz bogate wnętrza domu artysty! GP24",
+      "published": "Mon, 30 Nov 2026 06:11:55 GMT",
+      "lang": "pl",
+      "collected_utc": "2026-11-30T07:43:52+00:00"
+    },
+    {
+      "title": "100 grobów może zniknąć z opolskich cmentarzy. Pojawiły się na nich ostrzeżenia - NTO",
+      "url": "https://nto.pl/100-grobow-moze-zniknac-z-opolskich-cmentarzy-pojawily-sie-na-nich-ostrzezenia/ar/c1p2-29504429",
+      "source": "NTO",
+      "snippet": "100 grobów może zniknąć z opolskich cmentarzy. Pojawiły się na nich ostrzeżenia NTO",
+      "published": "Mon, 30 Nov 2026 06:59:08 GMT",
+      "lang": "pl",
+      "collected_utc": "2026-11-30T07:43:52+00:00"
+    },
+    {
+      "title": "Program tv dla Makłowicz w podróży - Pilot WP",
+      "url": "https://pilot.wp.pl/program-tv/program/maklowicz-w-podrozy-2a7dbf7c703a66bb3cfd98c529204ef1",
+      "source": "Pilot WP",
+      "snippet": "Program tv dla Makłowicz w podróży Pilot WP",
+      "published": "Sun, 29 Nov 2026 21:44:11 GMT",
+      "lang": "pl",
+      "collected_utc": "2026-11-30T07:43:52+00:00"
+    },
+    {
+      "title": "Program tv dla PitBull , sezon 2, odc. 8 - Pilot WP",
+      "url": "https://pilot.wp.pl/program-tv/serial/pitbull-691cd59020859db888ed6ecb93cebc25",
+      "source": "Pilot WP",
+      "snippet": "Program tv dla PitBull , sezon 2, odc. 8 Pilot WP",
+      "published": "Sun, 29 Nov 2026 21:44:11 GMT",
+      "lang": "pl",
+      "collected_utc": "2026-11-30T07:43:52+00:00"
+    },
+    {
+      "title": "Gafe político? Prefeita de São Domingos chama ex-adversário de vice-prefeito durante evento de Natal e provoca revolta entre aliados de Leonardo - Blog do Fabio Kamoto",
+      "url": "https://fabiokamoto.com.br/gafe-politico-prefeita-de-sao-domingos-chama-ex-adversario-de-vice-prefeito-durante-evento-de-natal-e-provoca-revolta-entre-aliados-de-leonardo/",
+      "source": "Blog do Fabio Kamoto",
+      "snippet": "Gafe político? Prefeita de São Domingos chama ex-adversário de vice-prefeito durante evento de Natal e provoca revolta entre aliados de Leonardo Blog do Fabio Kamoto",
+      "published": "Mon, 30 Nov 2026 03:01:41 GMT",
+      "lang": "pt",
+      "collected_utc": "2026-11-30T07:43:52+00:00"
+    },
+    {
+      "title": "Avrupa ilk insanlı uzay programı için tarihi kararın eşiğinde ! ",
+      "url": "https://www.bursahakimiyet.com.tr/dunya/avrupa-ilk-insanli-uzay-programi-icin-tarihi-kararin-esiginde-1761983",
+      "source": "bursahakimiyet.com.tr",
+      "snippet": "",
+      "published": "20261130T064500Z",
+      "lang": "Turkish",
+      "collected_utc": "2026-11-30T07:43:52+00:00"
+    },
+    {
+      "title": "Aur pentru Republica Moldova la Roma . Judocanul Vlad Mitru a câștigat Cupa Europeană Open",
+      "url": "https://news.yam.md/ro/story/92763981",
+      "source": "news.yam.md",
+      "snippet": "",
+      "published": "20261130T064500Z",
+      "lang": "Romanian",
+      "collected_utc": "2026-11-30T07:43:52+00:00"
+    },
+    {
+      "title": "Pleci în Italia de Crăciun ? Calendarul grevelor din decembrie care îți poate da peste cap zborurile , trenurile și taxiurile",
+      "url": "https://jurnalul.ro/stiri/externe/greve-italia-decembrie-2026-calendar-1050832.html",
+      "source": "jurnalul.ro",
+      "snippet": "",
+      "published": "20261130T064500Z",
+      "lang": "Romanian",
+      "collected_utc": "2026-11-30T07:43:52+00:00"
+    },
+    {
+      "title": "Голям празник е ! ",
+      "url": "https://www.focus-news.net/novini/Bylgaria/Golyam-praznik-e-3064337",
+      "source": "focus-news.net",
+      "snippet": "",
+      "published": "20261130T054500Z",
+      "lang": "Bulgarian",
+      "collected_utc": "2026-11-30T07:43:52+00:00"
+    },
+    {
+      "title": "Alegeri în Spania : Partidul Popular câștigă scrutinul",
+      "url": "https://www.romania-actualitati.ro/stiri/in-lume/alegeri-in-spania-partidul-popular-castiga-scrutinul-id238342.html",
+      "source": "romania-actualitati.ro",
+      "snippet": "",
+      "published": "20261130T051500Z",
+      "lang": "Romanian",
+      "collected_utc": "2026-11-30T07:43:52+00:00"
+    },
+    {
+      "title": "Sancțiunile SUA care vizează Curtea Penală Internațională",
+      "url": "https://www.sfin.ro/sanctiunile-sua-impotriva-cpi/",
+      "source": "sfin.ro",
+      "snippet": "",
+      "published": "20261130T044500Z",
+      "lang": "Romanian",
+      "collected_utc": "2026-11-30T07:43:52+00:00"
+    },
+    {
+      "title": "Xhudisti Novo Raiçeviq fiton medaljen e bronzi në European Open në Romë",
+      "url": "https://24-ore.com/xhudisti-novo-raiceviq-fiton-medaljen-e-bronzi-ne-european-open-ne-rome/",
+      "source": "24-ore.com",
+      "snippet": "",
+      "published": "20261130T044500Z",
+      "lang": "Albanian",
+      "collected_utc": "2026-11-30T07:43:52+00:00"
+    },
+    {
+      "title": "dont we believe in  rome  coincidences during a game of roulette ?.... ",
+      "url": "https://www.yourdemocracy.net.au/drupal/node/62040",
+      "source": "yourdemocracy.net.au",
+      "snippet": "",
+      "published": "20261130T043000Z",
+      "lang": "English",
+      "collected_utc": "2026-11-30T07:43:52+00:00"
+    },
+    {
+      "title": "  งานก็หนัก รักก็ร้อน ยอมเหนื่อยเพื่อให้ดี ใช่คุณไหม ? เช็กเลย !! ดวงรายสัปดาห์ 30 พฤศจิกายน - 6 ธันวาคม 2569",
+      "url": "https://praew.com/lifestyle/569529.html",
+      "source": "praew.com",
+      "snippet": "",
+      "published": "20261130T041500Z",
+      "lang": "Thai",
+      "collected_utc": "2026-11-30T07:43:52+00:00"
+    },
+    {
+      "title": "San Luis Obispo County deals on dining , lodging , happy hours",
+      "url": "https://calcoastnews.com/2026/11/san-luis-obispo-county-deals-on-dining-lodging-happy-hours-30/",
+      "source": "calcoastnews.com",
+      "snippet": "",
+      "published": "20261130T033000Z",
+      "lang": "English",
+      "collected_utc": "2026-11-30T07:43:52+00:00"
+    },
+    {
+      "title": "  โปรอาร์ม  เปิดหัวสวยหรูจบที่ 2 ร่วม /  โปรวันออน  โกงตายคว้าตั๋วแอลพีจีเอ",
+      "url": "https://www.dailynews.co.th/articles/6401048/",
+      "source": "dailynews.co.th",
+      "snippet": "",
+      "published": "20261130T031500Z",
+      "lang": "Thai",
+      "collected_utc": "2026-11-30T07:43:52+00:00"
+    },
+    {
+      "title": " ¿ Una ruta del terror ? Socios por el mundo van en búsqueda del castillo del Conde Drácula en Rumania | TV y Espectáculo",
+      "url": "https://www.biobiochile.cl/noticias/espectaculos-y-tv/tv/2026/11/29/una-ruta-del-terror-socios-por-el-mundo-van-en-busqueda-del-castillo-del-conde-dracula-en-rumania.shtml",
+      "source": "biobiochile.cl",
+      "snippet": "",
+      "published": "20261130T024500Z",
+      "lang": "Spanish",
+      "collected_utc": "2026-11-30T07:43:52+00:00"
+    },
+    {
+      "title": "Whyworry cattle property near Roma to be auctioned on February 12 | Stock & Land",
+      "url": "https://www.stockandland.com.au/story/9398794/whyworry-cattle-property-near-roma-to-be-auctioned-on-february-12/",
+      "source": "stockandland.com.au",
+      "snippet": "",
+      "published": "20261130T024500Z",
+      "lang": "English",
+      "collected_utc": "2026-11-30T07:43:52+00:00"
+    },
     {
       "title": "Weakening Laws on Denial?",
       "url": "https://rroma.org/weakening-laws-on-denial/?utm_source=rss&utm_medium=rss&utm_campaign=weakening-laws-on-denial",
