@@ -1,135 +1,123 @@
-# Kandidáti — 2026-11-30T07:47:32+00:00 (33 položek)
+# Kandidáti — 2026-12-01T07:47:16+00:00 (30 položek)
 
-_Zdroje: Google News 115 · GDELT 0 (disabled) · feedy 0 · watch 2_
+_Zdroje: Google News 112 · GDELT 0 (disabled) · feedy 2 · watch 1_
 
-1. **Lidem bez domova v Karlových Varech pomáhá přístup Housing First. Od června našlo bydlení 13 lidí** — https://www.irozhlas.cz/rss/irozhlas [cs]
-   https://www.irozhlas.cz/zpravy-domov/lidem-bez-domova-v-karlovych-varech-pomaha-pristup-housing-first-od-cervna-naslo_2611300800_jor
-   Platforma pro sociální bydlení a Armáda spásy pomohly v Karlových Varech najít od začátku června bydlení 13 lidem bez domova. Spolupracují na projektu, který využívá princip Housing First. Ten počítá 
+1. **Dobrá zpráva: Australský Nejvyšší soud posílil odpovědnost za klimatické dopady těžby uhlí** — https://amnesty.cz/feed/ [cs]
+   https://amnesty.cz/dobra-zprava-australsky-nejvyssi-soud-posilil-odpovednost-za-klimaticke-dopady-tezby-uhli/
+   Australský Nejvyšší soud vydal přelomové rozhodnutí, které posiluje odpovědnost za klimatické dopady fosilních paliv. Potvrdil, že při schvalování těžebních projektů musí příslušné úřady zvážit také m
 
-2. **Ze superdávky se zrodil superprůšvih. Místo zlepšení přinesla chaos** — https://www.seznamzpravy.cz/rss [cs]
+2. **Dobrý nástup začíná ještě před prvním pracovním dnem** — https://iqrs.cz/feed/ [cs]
+   https://iqrs.cz/dobry-nastup-zacina-jeste-pred-prvnim-pracovnim-dnem/
+   Ví tým, kdo nastupuje? Má nový člověk za kým jít, když mu hned první den nefunguje počítač? A ví, co ho čeká po zbytek týdne? S Eliškou Betty Foltýnovou, která jako HR expertka spolupracovala na proje
+
+3. **„O ty děti politikům vůbec nejde.“ Tři příběhy o tom, jak v Česku funguje inkluze** — https://denikn.cz/feed/ [cs]
+   https://denikn.cz/2229417/o-ty-deti-politikum-vubec-nejde-tri-pribehy-o-tom-jak-v-cesku-funguje-inkluze/
+   Další kolo boje o inkluzi se odehraje ve Sněmovně. Motoristé chtějí, aby ředitelé měli možnost odmítat žáky s největšími potížemi, kdyby pro ně bylo místo ve speciální škole. Deník N na třech konkrétn
+
+4. **Ministryně Zuzana Mrázová v Dublinu jednala o dostupném bydlení. Česko představilo FinHub i zkušenos - Ministerstvo pro místní rozvoj** — Ministerstvo pro místní rozvoj [cs]
+   https://www.mmr.gov.cz/cs/ostatni/web/novinky/ministryne-zuzana-mrazova-v-dublinu-jednala-o-dost
+   Ministryně Zuzana Mrázová v Dublinu jednala o dostupném bydlení. Česko představilo FinHub i zkušenos Ministerstvo pro místní rozvoj
+
+5. **Vzali jí šanci mít dceru. Po 20 letech boje proti sterilizacím žen dostala medaili od prezidenta - Seznam Zprávy** — Seznam Zprávy [cs]
+   https://www.seznamzpravy.cz/clanek/magazin-zivotni-styl-byla-jsem-mlada-romka-vzali-mi-sanci-mit-dceru-neslo-mlcet-rika-elena-gorolova-321504
+   Vzali jí šanci mít dceru. Po 20 letech boje proti sterilizacím žen dostala medaili od prezidenta Seznam Zprávy
+
+6. **V souvislostech: Libor Dvořák: Co ukázal summit velmocí - TV Noe** — TV Noe [cs]
+   https://www.tvnoe.cz/porad/47324-v-souvislostech-libor-dvorak-co-ukazal-summit-velmoci
+   V souvislostech: Libor Dvořák: Co ukázal summit velmocí TV Noe
+
+7. **Koncert kontroverzního ruského rappera Scally Milano se v Praze neuskuteční - Refresher.cz** — Refresher.cz [cs]
+   https://refresher.cz/216960-Koncert-kontroverzniho-ruskeho-rappera-Scally-Milano-se-v-Praze-neuskutecni
+   Koncert kontroverzního ruského rappera Scally Milano se v Praze neuskuteční Refresher.cz
+
+8. **Sánchezova éra po osmi letech končí. Ve Španělsku míří do vlády krajní pravice - Deník Alarm** — Deník Alarm [cs]
+   https://denikalarm.cz/2026/11/sanchezova-era-po-osmi-letech-konci-ve-spanelsku-miri-do-vlady-krajni-pravice/
+   Sánchezova éra po osmi letech končí. Ve Španělsku míří do vlády krajní pravice Deník Alarm
+
+9. **Sánchez prohrál volby, Trumpa to potěšilo, slaví i krajní pravice v Evropě - RESPEKT** — RESPEKT [cs]
+   https://www.respekt.cz/informacni-servis/sanchez-prohral-volby-trumpa-to-potesilo-slavi-i-krajni-pravice-v-evrope-2026-11-30-11-01
+   Sánchez prohrál volby, Trumpa to potěšilo, slaví i krajní pravice v Evropě RESPEKT
+
+10. **Krajní pravice míří do španělské vlády, poprvé od pádu diktátora Franca. Výsledky slaví Trump i Babiš - E15.cz** — E15.cz [cs]
+   https://www.e15.cz/zahranicni/krajni-pravice-miri-ve-spanelsku-do-vlady-poprve-od-padu-diktatora-franca-slavi-trump-i-babis-1437695
+   Krajní pravice míří do španělské vlády, poprvé od pádu diktátora Franca. Výsledky slaví Trump i Babiš E15.cz
+
+11. **Už i Norové odmítli ruské sportovce. Zacharovová se vzteká: Jste neonacisté - iDNES.cz** — iDNES.cz [cs]
+   https://www.idnes.cz/sport/ostatni/navrat-rusu-do-sportu-norsko.A261130_185215_sporty_kazdt
+   Už i Norové odmítli ruské sportovce. Zacharovová se vzteká: Jste neonacisté iDNES.cz
+
+12. **Poprvé od pádu Frankovy diktatury může krajní pravice usednout ve španělské vládě - Ekonomický magazín** — Ekonomický magazín [cs]
+   https://e-news.cz/aktuality/poprve-od-padu-frankovy-diktatury-muze-krajni-pravice-usednout-ve-spanelske-vlade/
+   Poprvé od pádu Frankovy diktatury může krajní pravice usednout ve španělské vládě Ekonomický magazín
+
+13. **Krize naštvaly Španěly – a země se obrací - Seznam Zprávy** — Seznam Zprávy [cs]
+   https://www.seznamzpravy.cz/clanek/audio-podcast-5-59-spanelsko-spanelum-krajne-pravicovy-vox-saha-po-moci-chce-resit-migraci-321818
+   Krize naštvaly Španěly – a země se obrací Seznam Zprávy
+
+14. **Experti: Ve Španělsku vyhrála nespokojenost, ze které krajní pravice těží po celé Evropě - EuroZprávy.cz** — EuroZprávy.cz [cs]
+   https://eurozpravy.cz/zahranicni/experti-ve-spanelsku-vyhrala-nespokojenost-ze-ktere-krajni-pravice-tezi-po-cele-evrope.r1hv7uxq
+   Experti: Ve Španělsku vyhrála nespokojenost, ze které krajní pravice těží po celé Evropě EuroZprávy.cz
+
+15. **Volby ve Španělsku: Zvítězil zdravý rozum, chválí Babiš. Macinku těší úspěch krajní pravice - iDNES.cz** — iDNES.cz [cs]
+   https://www.idnes.cz/zpravy/domaci/vox-volby-spanelsko-babis-kupka-politici-ocenit-rozum-sanchez.A261130_083743_domaci_sahu
+   Volby ve Španělsku: Zvítězil zdravý rozum, chválí Babiš. Macinku těší úspěch krajní pravice iDNES.cz
+
+16. **Nový starosta Třeboně Kolář: Najednou jsem za skrblíka. Jak chce řešit bydlení, Krčínův dům nebo spor ve škole? - Jižní Čechy Teď!** — Jižní Čechy Teď! [cs]
+   https://www.jcted.cz/novy-starosta-trebone-kolar-najednou-jsem-za-skrblika-jak-chce-resit-bydleni-krcinuv-dum-nebo-spor-ve-skole/
+   Nový starosta Třeboně Kolář: Najednou jsem za skrblíka. Jak chce řešit bydlení, Krčínův dům nebo spor ve škole? Jižní Čechy Teď!
+
+17. **Ze superdávky se zrodil superprůšvih. Místo zlepšení přinesla chaos - Seznam Zprávy** — Seznam Zprávy [cs]
    https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-ze-superdavky-se-zrodil-superprusvih-misto-zlepseni-prinesla-chaos-321627
-   Žadatelé o superdávku naráží na stále nová úskalí. Proces je matoucí, výpočet netransparentní, úředníci přetížení. Zranitelní lidé si finančně pohoršili. Podle ministra práce Aleše Juchelky už je však
+   Ze superdávky se zrodil superprůšvih. Místo zlepšení přinesla chaos Seznam Zprávy
 
-3. **Španělsko povede nejpravicovější vláda od smrti Franca. Sánchezovi svolání předčasných voleb nepomohlo - RESPEKT** — RESPEKT [cs]
-   https://www.respekt.cz/zahranici/spanelsko-povede-nejpravicovejsi-vlada-od-smrti-franca-sanchezovi-svolani-predcasnych-voleb-nepomohlo
-   Španělsko povede nejpravicovější vláda od smrti Franca. Sánchezovi svolání předčasných voleb nepomohlo RESPEKT
+18. **Pětka SZ: Nová ochrana na bankovkách a vedlejšák na významném postu - Seznam Zprávy** — Seznam Zprávy [cs]
+   https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-petka-sz-nova-ochrana-na-bankovkach-a-vedlejsak-na-vyznamnem-postu-321859
+   Pětka SZ: Nová ochrana na bankovkách a vedlejšák na významném postu Seznam Zprávy
 
-4. **Sánchez padl, Trump jásá. Ve Španělsku zvítězili konzervativci a krajní pravice - Newstream** — Newstream [cs]
-   https://www.newstream.cz/politika/sanchez-padl-trump-jasa-ve-spanelsku-zvitezili-konzervativci-a-krajni-pravice
-   Sánchez padl, Trump jásá. Ve Španělsku zvítězili konzervativci a krajní pravice Newstream
+19. **Měla motivovat k práci, místo toho trestá za vyšší výdělek. Jak dopadá superdávka na samoživitelky? - Prima Ženy** — Prima Ženy [cs]
+   https://zeny.iprima.cz/staci-odmena-v-praci-a-o-podporu-prijdu-samozivitelky-narazeji-na-past-superdavky-528452
+   Měla motivovat k práci, místo toho trestá za vyšší výdělek. Jak dopadá superdávka na samoživitelky? Prima Ženy
 
-5. **Evropští vůdci blahopřáli vítězům voleb, Trumpa „potěšila“ Sánchezova porážka - ČT24** — ČT24 [cs]
-   https://ct24.ceskatelevize.cz/clanek/svet/evropsti-vudci-blahoprali-vitezum-voleb-trumpa-potesila-sanchezova-porazka-380064
-   Evropští vůdci blahopřáli vítězům voleb, Trumpa „potěšila“ Sánchezova porážka ČT24
+20. **Český úředník odpracoval za měsíc přes 50 hodin navíc. Když zveřejnil svůj plat, rozpoutal diskusi - TVGURU.cz** — TVGURU.cz [cs]
+   https://www.tvguru.cz/cesky-urednik-plat-diskuse/
+   Český úředník odpracoval za měsíc přes 50 hodin navíc. Když zveřejnil svůj plat, rozpoutal diskusi TVGURU.cz
 
-6. **Sánchez prohrál? To je dobře, těšily Trumpa volby ve Španělsku. V nich uspěla i krajní pravice - CNN Prima NEWS** — CNN Prima NEWS [cs]
-   https://cnn.iprima.cz/sanchez-prohral-to-je-dobre-tesily-trumpa-volby-ve-spanelsku-v-nich-uspela-i-krajni-pravice-528473
-   Sánchez prohrál? To je dobře, těšily Trumpa volby ve Španělsku. V nich uspěla i krajní pravice CNN Prima NEWS
+21. **Lidem bez domova v Karlových Varech pomáhá přístup Housing First. Od června našlo bydlení 13 lidí - iROZHLAS** — iROZHLAS [cs]
+   https://www.irozhlas.cz/zpravy-domov/lidem-bez-domova-v-karlovych-varech-pomaha-pristup-housing-first-od-cervna-naslo_2611300800_jor
+   Lidem bez domova v Karlových Varech pomáhá přístup Housing First. Od června našlo bydlení 13 lidí iROZHLAS
 
-7. **Pavel navštíví Brno. Setká se s ochránkyní práv, dětským ombudsmanem i studenty - iDNES.cz** — iDNES.cz [cs]
-   https://www.idnes.cz/brno/zpravy/prezident-petr-pavel-listopad-2026-navsteva-brno-ombudsmanka-masarykova-univerzita.A261127_111748_brno-zpravy_azu
-   Pavel navštíví Brno. Setká se s ochránkyní práv, dětským ombudsmanem i studenty iDNES.cz
+22. **„Myslím, že ta změna nastala kvůli tlaku rodičů,“ hodnotí vládní ústupky vedoucí školní jídelny v Boršicích ve Zlínském kraji - Deník N** — Deník N [cs]
+   https://denikn.cz/minuta/2273739/?ref=n3_sticker
+   „Myslím, že ta změna nastala kvůli tlaku rodičů,“ hodnotí vládní ústupky vedoucí školní jídelny v Boršicích ve Zlínském kraji Deník N
 
-8. **Ruské údery si vyžádaly čtyři oběti. Kyjev zasáhl podnik v Toljatti - ČT24** — ČT24 [cs]
-   https://ct24.ceskatelevize.cz/clanek/svet/na-ukrajine-po-ruskych-utocich-zemreli-dva-lide-uderum-udajne-celil-podnik-v-toljatti-380050
-   Ruské údery si vyžádaly čtyři oběti. Kyjev zasáhl podnik v Toljatti ČT24
+23. **Svobodní: Chceme školství bez ideologie - ParlamentniListy.cz** — ParlamentniListy.cz [cs]
+   https://www.parlamentnilisty.cz/politika/politici-volicum/Svobodni-Chceme-skolstvi-bez-ideologie-800220
+   Svobodní: Chceme školství bez ideologie ParlamentniListy.cz
 
-9. **Stoupněte si někdy na nádraží, řekla Schillerová Jurečkovi. V Partii se přeli o rozpočet i plošné slevy** — https://www.forum24.cz/feed/ [cs]
-   https://www.forum24.cz/stoupnete-si-nekdy-na-nadrazi-rekla-schillerova-jureckovi-v-partii-se-preli-o-rozpocet-i-plosne-slevy
-   Státní rozpočet se schodkem 386 miliard korun, konsolidace veřejných financí, možné další sektorové daně, plánované slevy na jízdném, povodňová pomoc, financování sociálních služeb i fungování takzvan
+24. **Dětský ombudsman se obává oslabení kontrol nelegální dětské práce - Advokátní deník** — Advokátní deník [cs]
+   https://advokatnidenik.cz/2026/11/30/detsky-ombudsman-se-obava-oslabeni-kontrol-nelegalni-detske-prace/
+   Dětský ombudsman se obává oslabení kontrol nelegální dětské práce Advokátní deník
 
-10. **Báli se ubytovny, po osmi letech je nádražní budova obce: Místo tu najdou spolky** — https://www.blesk.cz/rss [cs]
-   https://www.blesk.cz/clanek/regiony-plzen/853323/bali-se-ubytovny-po-osmi-letech-je-nadrazni-budova-obce-misto-tu-najdou-spolky.html
-   Lužany na jihu Plzeňska získaly od státu patrovou budovu nádraží. Přestaví ji na komunitní centrum s klubovnami pro spolky a vzniknout by tu měl i nouzový byt.
+25. **Prezident v Brně: návštěvu začal u výzkumníků a pochválil práci úřadu ombudsmana - Brněnský deník** — Brněnský deník [cs]
+   https://brnensky.denik.cz/zpravy-region/brno-prezident-petr-pavel-navsteva-ombudsman-honeywell/
+   Prezident v Brně: návštěvu začal u výzkumníků a pochválil práci úřadu ombudsmana Brněnský deník
 
-11. **Kuchařky versus excelové tabulky. Jak to dopadne, když experti ignorují hlas lidu - Lidovky.cz** — Lidovky.cz [cs]
-   https://www.lidovky.cz/orientace/reforma-skola-jidelna-obed-jidlo-kucharka-expert-vlada-penize.A261127_190433_ln-orientace_lval
-   Kuchařky versus excelové tabulky. Jak to dopadne, když experti ignorují hlas lidu Lidovky.cz
+26. **Pavel navštíví Brno. Setká se s ochránkyní práv, dětským ombudsmanem i studenty - Rádio Impuls** — Rádio Impuls [cs]
+   https://www.impuls.cz/zpravy/regiony/jihomoravsky-kraj/prezident-petr-pavel-listopad-2026-navsteva-brno-ombudsmanka-masarykova-univerzita/
+   Pavel navštíví Brno. Setká se s ochránkyní práv, dětským ombudsmanem i studenty Rádio Impuls
 
-12. **Williamsové v Málaze čelili rasismu. Co teď čeká viníka? - FotbalPortal.cz** — FotbalPortal.cz [cs]
-   https://www.fotbalportal.cz/spanelsko/primera-division/82169-williamsove-v-malaze-celili-rasismu-co-ceka-vinika/
-   Williamsové v Málaze čelili rasismu. Co teď čeká viníka? FotbalPortal.cz
+27. **Strach, nátlak a šikana. Z Masarykovy univerzity podle akademiků odcházejí lidé ve velkém - Novinky** — Novinky [cs]
+   https://www.novinky.cz/clanek/veda-skoly-strach-natlak-a-sikana-z-masarykovy-univerzity-podle-akademiku-odchazeji-lide-ve-velkem-40609437
+   Strach, nátlak a šikana. Z Masarykovy univerzity podle akademiků odcházejí lidé ve velkém Novinky
 
-13. **Žena kentaur. Fotograf stvořil černou bohyni, feministky ho vinily z rasismu - iDNES.cz** — iDNES.cz [cs]
-   https://www.idnes.cz/zpravy/zahranicni/grace-jonesova-goude-gender-fotografie-umeni-queer-nicitel-conan.A261126_091720_zahranicni_jhr
-   Žena kentaur. Fotograf stvořil černou bohyni, feministky ho vinily z rasismu iDNES.cz
+28. **Dětský ombudsman upozornil na nedostatek péče, která odpovídá potřebám dětí - Centrum.cz** — Centrum.cz [cs]
+   https://www.centrum.cz/clanek/detsky-ombudsman-upozornil-na-nedostatek-pece-ktera-odpovida-potrebam-deti-354582
+   Dětský ombudsman upozornil na nedostatek péče, která odpovídá potřebám dětí Centrum.cz
 
-14. **Krajní pravice v koalici poprvé od smrti diktátora Franca? Španělé hlasují v předčasných volbách - iROZHLAS** — iROZHLAS [cs]
-   https://www.irozhlas.cz/zpravy-svet/krajni-pravice-v-koalici-poprve-od-smrti-diktatora-franca-spanele-hlasuji-v_2611291530_aha
-   Krajní pravice v koalici poprvé od smrti diktátora Franca? Španělé hlasují v předčasných volbách iROZHLAS
+29. **Levný plyn je vyšel pěkně draho: Senioři naletěli »lákavé« nabídce dealerů! Co radí Ombudsman Blesku? - Blesk.cz** — Blesk.cz [cs]
+   https://www.blesk.cz/galerie/radce-pravni-poradna/1057260/levny-plyn-je-vysel-pekne-draho-seniori-naleteli-lakave-nabidce-dealeru-co-radi-ombudsman-blesku?foto=0
+   Levný plyn je vyšel pěkně draho: Senioři naletěli »lákavé« nabídce dealerů! Co radí Ombudsman Blesku? Blesk.cz
 
-15. **Španělé volí. Poprvé od konce diktatury může být ve vládě krajní pravice - iDNES.tv** — iDNES.tv [cs]
-   https://tv.idnes.cz/zahranicni/spanelsko-volby-veolbni-mistnost-rozhodovani-pravice.V261129_095011_tv-zahranicni_pech
-   Španělé volí. Poprvé od konce diktatury může být ve vládě krajní pravice iDNES.tv
-
-16. **Lidovci vyhráli španělské volby, s krajní pravicí mají většinu. Sánchez uznal porážku - Aktuálně.cz** — Aktuálně.cz [cs]
-   https://zpravy.aktualne.cz/zahranici/ve-spanelsku-skoncily-predcasne-volby-podle-pruzkumu-vyhrala-opozicni-lidova-strana/r~aaa296c7ba1f16e3e99c967a39e5a7e9/
-   Lidovci vyhráli španělské volby, s krajní pravicí mají většinu. Sánchez uznal porážku Aktuálně.cz
-
-17. **Krajní pravice míří ve Španělsku do vlády. Vítězem jsou lidovci, Sánchez uznal porážku - CNN Prima NEWS** — CNN Prima NEWS [cs]
-   https://cnn.iprima.cz/pruzkumy-vesti-uspech-krajni-pravice-mohla-by-se-dostat-do-vlady-528464
-   Krajní pravice míří ve Španělsku do vlády. Vítězem jsou lidovci, Sánchez uznal porážku CNN Prima NEWS
-
-18. **Chtěl posílit svou vládu, vyhlásil předčasné volby. Sánchezův risk prověří nedělní hlasování - E15.cz** — E15.cz [cs]
-   https://www.e15.cz/zahranicni/geopolitika/chtel-posilit-svou-vladu-vyhlasil-predcasne-volby-sanchezuv-risk-proveri-nedelni-hlasovani-1437591
-   Chtěl posílit svou vládu, vyhlásil předčasné volby. Sánchezův risk prověří nedělní hlasování E15.cz
-
-19. **Petr Jedlička: Španělské volby jsou nevyzpytatelné. Do výsledku promluví i regiony - Deník Referendum** — Deník Referendum [cs]
-   https://denikreferendum.cz/clanek/239650-spanelske-volby-jsou-nevyzpytatelne-do-vysledku-promluvi-i-regiony
-   Petr Jedlička: Španělské volby jsou nevyzpytatelné. Do výsledku promluví i regiony Deník Referendum
-
-20. **Španělské volby podle většiny odhadů vyhrála Lidová strana - ČT24** — ČT24 [cs]
-   https://ct24.ceskatelevize.cz/clanek/svet/spanele-si-zvoli-novy-parlament-premierovi-socialiste-ztraceji-380045
-   Španělské volby podle většiny odhadů vyhrála Lidová strana ČT24
-
-21. **Průběžné výsledky potvrzují vítězství pravice ve španělských volbách. Jsou sečteny dvě třetiny hlasů - iROZHLAS** — iROZHLAS [cs]
-   https://www.irozhlas.cz/zpravy-svet/podle-pruzkumu-ve-spanelskych-volbach-vyhrali-lidovci-porazili-socialisty_2611292058_aha
-   Průběžné výsledky potvrzují vítězství pravice ve španělských volbách. Jsou sečteny dvě třetiny hlasů iROZHLAS
-
-22. **Nápad za miliardy? Volejte Dejvice! - RESPEKT** — RESPEKT [cs]
-   https://www.respekt.cz/tydenik/2026/49/napad-za-miliardy-volejte-dejvice
-   Nápad za miliardy? Volejte Dejvice! RESPEKT
-
-23. **Osm a půl roku u moci může skončit. Španělští socialisté podle průzkumů prohráli volby - E15.cz** — E15.cz [cs]
-   https://www.e15.cz/zahranicni/osm-a-pul-roku-u-moci-muze-skoncit-spanelsti-socialiste-podle-pruzkumu-prohrali-volby-1437679
-   Osm a půl roku u moci může skončit. Španělští socialisté podle průzkumů prohráli volby E15.cz
-
-24. **Schillerová hájila rozpočet. Jste zoufalá, berete nejchudším, řekl jí Jurečka - iDNES.cz** — iDNES.cz [cs]
-   https://www.idnes.cz/zpravy/domaci/jurecka-schillerova-statni-dluh-investice-socialni-politika.A261129_103333_domaci_jira
-   Schillerová hájila rozpočet. Jste zoufalá, berete nejchudším, řekl jí Jurečka iDNES.cz
-
-25. **Nová "Matiční" v Břeclavi: Lidé chtějí zeď, která je oddělí od nájemníků ubytovny - Blesk.cz** — Blesk.cz [cs]
-   https://www.blesk.cz/galerie/regiony-brno/855446/nova-maticni-v-breclavi-lide-chteji-zed-ktera-je-oddeli-od-najemniku-ubytovny?foto=2
-   Nová "Matiční" v Břeclavi: Lidé chtějí zeď, která je oddělí od nájemníků ubytovny Blesk.cz
-
-26. **„Ubytujte lidi bez domova!“ vyzývají pražské politiky neziskovky. Magistrát proto otevře dvě nové ubytovny - Blesk.cz** — Blesk.cz [cs]
-   https://www.blesk.cz/galerie/regiony-praha/1147834/ubytujte-lidi-bez-domova-vyzyvaji-prazske-politiky-neziskovky-magistrat-proto-otevre-dve-nove-ubytovny?foto=5
-   „Ubytujte lidi bez domova!“ vyzývají pražské politiky neziskovky. Magistrát proto otevře dvě nové ubytovny Blesk.cz
-
-27. **Nestačí říct, že to nejde. Neslyšící narážejí na odmítnutí běžně, může to být diskriminace - Deník N** — Deník N [cs]
-   https://denikn.cz/2256054/nestaci-rict-ze-to-nejde-neslysici-narazeji-na-odmitnuti-bezne-muze-to-byt-diskriminace/
-   Nestačí říct, že to nejde. Neslyšící narážejí na odmítnutí běžně, může to být diskriminace Deník N
-
-28. **Izrael chce poprvé uplatnit zákon žádající trest smrti pro odsouzené Palestince - Seznam Zprávy** — Seznam Zprávy [cs]
-   https://www.seznamzpravy.cz/clanek/zahranicni-izrael-chce-poprve-uplatnit-zakon-zadajici-trest-smrti-pro-odsouzene-palestince-321795
-   Izrael chce poprvé uplatnit zákon žádající trest smrti pro odsouzené Palestince Seznam Zprávy
-
-29. **Ohrožené děti často končí tam, kde je volná postel, říká dětský ombudsman - České noviny** — České noviny [cs]
-   https://www.ceskenoviny.cz/zpravy/2907912
-   Ohrožené děti často končí tam, kde je volná postel, říká dětský ombudsman České noviny
-
-30. **Přístavba bezohledného souseda uvěznila důchodyni. Z okna vidí jen holou zeď! - Blesk.cz** — Blesk.cz [cs]
-   https://www.blesk.cz/galerie/radce-ombudsman-blesku/358268/ombudsman-blesku-pristavba-bezohledneho-souseda-uveznila-duchodyni-z-okna-vidi-jen-holou-zed?foto=5
-   Přístavba bezohledného souseda uvěznila důchodyni. Z okna vidí jen holou zeď! Blesk.cz
-
-31. **Roubenku rozsáhlý požár zcela zlikvidoval - Krimi Plzeň** — Krimi Plzeň [cs]
-   https://krimi-plzen.cz/a/pozar-2026-11-26-190247/
-   Roubenku rozsáhlý požár zcela zlikvidoval Krimi Plzeň
-
-32. **Jílka: Počet dětí ve školských pobytových zařízeních lze snížit podporou rodin - České noviny** — České noviny [cs]
-   https://www.ceskenoviny.cz/zpravy/2907913
-   Jílka: Počet dětí ve školských pobytových zařízeních lze snížit podporou rodin České noviny
-
-33. **Dětský ombudsman upozornil na nedostatek péče, která odpovídá potřebám dětí - TrendySvet.cz** — TrendySvet.cz [cs]
-   https://www.trendysvet.cz/clanek/detsky-ombudsman-upozornil-na-nedostatek-pece-ktera-odpovida-potrebam-deti
-   Dětský ombudsman upozornil na nedostatek péče, která odpovídá potřebám dětí TrendySvet.cz
+30. **Hokejový agent Tomáš (41) se zlobí: Parní trouba mi zničila luxusní kuchyň! Výrobce škodu platit nechce - Blesk.cz** — Blesk.cz [cs]
+   https://www.blesk.cz/galerie/radce-ombudsman-blesku/1408250/hokejovy-agent-tomas-41-se-zlobi-parni-trouba-mi-znicila-luxusni-kuchyn-vyrobce-skodu-platit-nechce
+   Hokejový agent Tomáš (41) se zlobí: Parní trouba mi zničila luxusní kuchyň! Výrobce škodu platit nechce Blesk.cz
