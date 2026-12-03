@@ -1,29 +1,236 @@
 {
-  "generated_utc": "2026-12-02T22:43:45+00:00",
-  "count": 91,
+  "generated_utc": "2026-12-03T07:46:20+00:00",
+  "count": 114,
   "sources": {
     "profile": "world",
-    "google_news": 189,
+    "google_news": 176,
     "google_news_status": "ok",
-    "gdelt": 61,
-    "gdelt_status": "ok",
-    "gdelt_note": "",
+    "gdelt": 0,
+    "gdelt_status": "rate_limited",
+    "gdelt_note": "HTTP 429 (rate-limit)",
     "feeds": 38,
     "news_feeds": 0,
-    "watch": 3,
-    "before_dedup": 282,
-    "total": 252,
-    "skipped_seen": 161,
-    "gn_resolved": 75,
-    "gn_resolve_tried": 75,
+    "watch": 2,
+    "before_dedup": 210,
+    "total": 186,
+    "skipped_seen": 163,
+    "gn_resolved": 23,
+    "gn_resolve_tried": 23,
     "dropped_after_resolve": 0,
-    "new": 91,
-    "carried_over": 0,
+    "new": 23,
+    "carried_over": 91,
     "window_start": "2026-12-02T07:44:30+00:00",
-    "publish_run": false,
+    "publish_run": true,
     "vps_trigger": "ok"
   },
   "candidates": [
+    {
+      "title": "Lula likely to keep Vieira as Brazil’s foreign minister, sources say - The Mighty 790 KFGO",
+      "url": "https://kfgo.com/2026/12/02/lula-likely-to-keep-vieira-as-brazils-foreign-minister-sources-say/",
+      "source": "The Mighty 790 KFGO",
+      "snippet": "Lula likely to keep Vieira as Brazil’s foreign minister, sources say The Mighty 790 KFGO",
+      "published": "Wed, 02 Dec 2026 23:05:53 GMT",
+      "lang": "en",
+      "collected_utc": "2026-12-03T07:46:20+00:00"
+    },
+    {
+      "title": "Vicc: Két orosz nászutas pár egyszerre érkezik egy szállodába… - Bikuci.hu",
+      "url": "https://www.bikuci.hu/vicc-ket-orosz-naszutas-par-egyszerre-erkezik-egy-szallodaba-2/",
+      "source": "Bikuci.hu",
+      "snippet": "Vicc: Két orosz nászutas pár egyszerre érkezik egy szállodába… Bikuci.hu",
+      "published": "Thu, 03 Dec 2026 06:31:57 GMT",
+      "lang": "hu",
+      "collected_utc": "2026-12-03T07:46:20+00:00"
+    },
+    {
+      "title": "Natalia Ghilașcu, despre Holocaustul romilor și prejudecățile care persistă în Republica Moldova - DW.com",
+      "url": "https://www.dw.com/ro/natalia-ghila%C8%99cu-societatea-nu-prea-cunoa%C8%99te-tragediile-romilor/a-80116546",
+      "source": "DW.com",
+      "snippet": "Natalia Ghilașcu, despre Holocaustul romilor și prejudecățile care persistă în Republica Moldova DW.com",
+      "published": "Wed, 02 Dec 2026 23:50:45 GMT",
+      "lang": "ro",
+      "collected_utc": "2026-12-03T07:46:20+00:00"
+    },
+    {
+      "title": "Lazio și Roma rescriu istoria în Serie A! Record european pentru rivalele din capitala Italiei - Eurosport",
+      "url": "https://www.eurosport.ro/fotbal/serie-a-enilive/2026-2027/lazio-si-roma-rescriu-istoria-in-serie-a-record-european-pentru-rivalele-din-capitala-italiei_sto23361053/story.shtml",
+      "source": "Eurosport",
+      "snippet": "Lazio și Roma rescriu istoria în Serie A! Record european pentru rivalele din capitala Italiei Eurosport",
+      "published": "Thu, 03 Dec 2026 06:57:00 GMT",
+      "lang": "ro",
+      "collected_utc": "2026-12-03T07:46:20+00:00"
+    },
+    {
+      "title": "Judecătorii care nu se conformau erau blestemați. Vraja gravată pe o tăbliță din Roma Antică - Stirile ProTV",
+      "url": "https://stirileprotv.ro/cultura/judecatorii-care-nu-se-conformau-erau-blestemati-vraja-gravata-pe-o-tablita-din-roma-antica.html",
+      "source": "Stirile ProTV",
+      "snippet": "Judecătorii care nu se conformau erau blestemați. Vraja gravată pe o tăbliță din Roma Antică Stirile ProTV",
+      "published": "Wed, 02 Dec 2026 20:49:44 GMT",
+      "lang": "ro",
+      "collected_utc": "2026-12-03T07:46:20+00:00"
+    },
+    {
+      "title": "Arhiva video - Pagina 10807 - Stirile ProTV",
+      "url": "https://stirileprotv.ro/video/arhiva/?page=10807",
+      "source": "Stirile ProTV",
+      "snippet": "Arhiva video - Pagina 10807 Stirile ProTV",
+      "published": "Wed, 02 Dec 2026 12:22:12 GMT",
+      "lang": "ro",
+      "collected_utc": "2026-12-03T07:46:20+00:00"
+    },
+    {
+      "title": "« On est obligés de rester ici » : précarité, débrouille… Dans le quotidien des Roms du bidonville oublié de Corbeil-Essonnes - Le Parisien",
+      "url": "https://www.leparisien.fr/essonne-91/on-est-obliges-de-rester-ici-precarite-debrouille-dans-le-quotidien-des-roms-du-bidonville-oublie-de-corbeil-essonnes-03-12-2026-GPL4UYU4ARD5JBFPVIM4HIJWSE.php",
+      "source": "Le Parisien",
+      "snippet": "« On est obligés de rester ici » : précarité, débrouille… Dans le quotidien des Roms du bidonville oublié de Corbeil-Essonnes Le Parisien",
+      "published": "Thu, 03 Dec 2026 03:30:00 GMT",
+      "lang": "fr",
+      "collected_utc": "2026-12-03T07:46:20+00:00"
+    },
+    {
+      "title": "Quatre personnes jugées pour une quarantaine de vols autour de la Picardie - EVASION",
+      "url": "https://www.evasionfm.com/quatre-personnes-jugees-pour-une-quarantaine-de-vols-autour-de-la-picardie",
+      "source": "EVASION",
+      "snippet": "Quatre personnes jugées pour une quarantaine de vols autour de la Picardie EVASION",
+      "published": "Wed, 02 Dec 2026 16:41:00 GMT",
+      "lang": "fr",
+      "collected_utc": "2026-12-03T07:46:20+00:00"
+    },
+    {
+      "title": "Vezin-le-Coquet. Une cérémonie d’hommage aux victimes de l’attentat de Trappes - Ouest-France",
+      "url": "https://www.ouest-france.fr/bretagne/vezin-le-coquet-35132/vezin-le-coquet-une-ceremonie-dhommage-aux-victimes-de-lattentat-de-trappes-534c9ace-7ca4-4fbd-8a5a-70d0f6c69841",
+      "source": "Ouest-France",
+      "snippet": "Vezin-le-Coquet. Une cérémonie d’hommage aux victimes de l’attentat de Trappes Ouest-France",
+      "published": "Thu, 03 Dec 2026 05:29:46 GMT",
+      "lang": "fr",
+      "collected_utc": "2026-12-03T07:46:20+00:00"
+    },
+    {
+      "title": "Traffico di droga, blitz in Calabria: 27 arresti (NOMI) - Zoom24",
+      "url": "https://www.zoom24.it/news/133500407302/traffico-droga-blitz-calabria-27-arresti-nomi",
+      "source": "Zoom24",
+      "snippet": "Traffico di droga, blitz in Calabria: 27 arresti (NOMI) Zoom24",
+      "published": "Wed, 02 Dec 2026 08:56:09 GMT",
+      "lang": "it",
+      "collected_utc": "2026-12-03T07:46:20+00:00"
+    },
+    {
+      "title": "Феноменът \"Деца раждат деца\" - България има какво да научи от Сърбия - WebCafe",
+      "url": "https://webcafe.bg/obshtestvo/fenomenat-detsa-razhdat-detsa-balgariya-ima-kakvo-da-nauchi-ot-sarbiya.html",
+      "source": "WebCafe",
+      "snippet": "Феноменът \"Деца раждат деца\" - България има какво да научи от Сърбия WebCafe",
+      "published": "Thu, 03 Dec 2026 05:00:00 GMT",
+      "lang": "bg",
+      "collected_utc": "2026-12-03T07:46:20+00:00"
+    },
+    {
+      "title": "Лудост! Жена с колело се хвърли върху кола до Пловдив, наказаха баща ѝ ВИДЕО - marica.bg",
+      "url": "https://www.marica.bg/plovdiv/krimi/ludost-jena-s-kolelo-se-hvarli-varhu-kola-do-plovdiv-nakazaha-bashta-video",
+      "source": "marica.bg",
+      "snippet": "Лудост! Жена с колело се хвърли върху кола до Пловдив, наказаха баща ѝ ВИДЕО marica.bg",
+      "published": "Tue, 01 Dec 2026 11:05:00 GMT",
+      "lang": "bg",
+      "collected_utc": "2026-12-03T07:46:20+00:00"
+    },
+    {
+      "title": "Προσωρινά κρατούμενος κρίθηκε 15χρονος Ρομά μετά την απολογία του για την κλοπή καλωδίου από εγκαταστάσεις αποχέτευσης - Δημοκρατική της Ρόδου",
+      "url": "https://www.dimokratiki.gr/03-12-2026/prosorina-kratoumenos-krithike-15chronos-roma-meta-tin-apologia-tou-gia-tin-klopi-kalodiou-apo-egkatastasis-apochetefsis/",
+      "source": "Δημοκρατική της Ρόδου",
+      "snippet": "Προσωρινά κρατούμενος κρίθηκε 15χρονος Ρομά μετά την απολογία του για την κλοπή καλωδίου από εγκαταστάσεις αποχέτευσης Δημοκρατική της Ρόδου",
+      "published": "Thu, 03 Dec 2026 06:10:13 GMT",
+      "lang": "el",
+      "collected_utc": "2026-12-03T07:46:20+00:00"
+    },
+    {
+      "title": "Μαθήματα για καλή υγεία και διατροφή από τους Γιατρούς του Κόσμου στο 25ο Νηπιαγωγείο Καβάλας - KAVALAPOST",
+      "url": "https://www.kavalapost.gr/kinonia/355535/mathimata-gia-kali-ygeia-kai-diatrofi-apo-toys-giatroys-toy-kosmoy-sto-25o-nipiagogeio-kavalas/",
+      "source": "KAVALAPOST",
+      "snippet": "Μαθήματα για καλή υγεία και διατροφή από τους Γιατρούς του Κόσμου στο 25ο Νηπιαγωγείο Καβάλας KAVALAPOST",
+      "published": "Wed, 02 Dec 2026 15:50:33 GMT",
+      "lang": "el",
+      "collected_utc": "2026-12-03T07:46:20+00:00"
+    },
+    {
+      "title": "Ηράκλειο: Συμμορία ανήλικων Ρομά έστησε παγίδα σε οδηγό για να της αρπάξει την τσάντα - Lawandorder.gr",
+      "url": "https://lawandorder.gr/irakleio-symmoria-anilikon-roma-estisan-pagida-se-odigo-gia-na-tis-arpaxoun-tin-tsanta/",
+      "source": "Lawandorder.gr",
+      "snippet": "Ηράκλειο: Συμμορία ανήλικων Ρομά έστησε παγίδα σε οδηγό για να της αρπάξει την τσάντα Lawandorder.gr",
+      "published": "Thu, 03 Dec 2026 06:50:16 GMT",
+      "lang": "el",
+      "collected_utc": "2026-12-03T07:46:20+00:00"
+    },
+    {
+      "title": "Πάτρα: Διακεκριμένος αστυνομικός συνελήφθη για εκβιασμούς! - newsfire.gr",
+      "url": "https://newsfire.gr/koinonia/patra-diakekrimenos-astynomikos-synelifthi-gia-ekviasmous/",
+      "source": "newsfire.gr",
+      "snippet": "Πάτρα: Διακεκριμένος αστυνομικός συνελήφθη για εκβιασμούς! newsfire.gr",
+      "published": "Thu, 03 Dec 2026 07:00:24 GMT",
+      "lang": "el",
+      "collected_utc": "2026-12-03T07:46:20+00:00"
+    },
+    {
+      "title": "Μεσσηνία: Επτά συλλήψεις Ρομά για ρευματοκλοπή σε Αριοχώρι και Αγία Τριάδα - Lawandorder.gr",
+      "url": "https://lawandorder.gr/1-12-messinia-epta-syllipseis-roma-revmatoklopi-ariochori-agia-triada/",
+      "source": "Lawandorder.gr",
+      "snippet": "Μεσσηνία: Επτά συλλήψεις Ρομά για ρευματοκλοπή σε Αριοχώρι και Αγία Τριάδα Lawandorder.gr",
+      "published": "Tue, 01 Dec 2026 16:48:25 GMT",
+      "lang": "el",
+      "collected_utc": "2026-12-03T07:46:20+00:00"
+    },
+    {
+      "title": "Wystawa romska w Auschwitz: apel do minister i stanowcza reakcja muzeum - Radio Kraków",
+      "url": "https://www.radiokrakow.pl/wiadomosci/oswiecim/wystawa-romska-w-auschwitz-apel-do-minister-i-stanowcza-reakcja-muzeum/188475",
+      "source": "Radio Kraków",
+      "snippet": "Wystawa romska w Auschwitz: apel do minister i stanowcza reakcja muzeum Radio Kraków",
+      "published": "Wed, 02 Dec 2026 13:34:46 GMT",
+      "lang": "pl",
+      "collected_utc": "2026-12-03T07:46:20+00:00"
+    },
+    {
+      "title": "IPN ekshumuje szczątki Romki i partyzanta z KWP - radomszczanska.pl",
+      "url": "https://radomszczanska.pl/artykul/ipn-ekshumuje-szczatki-n2595513",
+      "source": "radomszczanska.pl",
+      "snippet": "IPN ekshumuje szczątki Romki i partyzanta z KWP radomszczanska.pl",
+      "published": "Wed, 02 Dec 2026 19:00:48 GMT",
+      "lang": "pl",
+      "collected_utc": "2026-12-03T07:46:20+00:00"
+    },
+    {
+      "title": "Cena pakietu MS Office 2024 Pro spada do 21,27 EUR w ofercie Godeal24 na Czarny Piątek - xiaomi-miui.gr",
+      "url": "https://pl.xiaomi-miui.gr/%CF%84%CE%BF-ms-office-2024-pro-%CF%80%CE%AD%CF%86%CF%84%CE%B5%CE%B9-%CF%83%CF%84%CE%B1-2127e-%CF%83%CF%84%CE%B7%CE%BD-%CF%80%CF%81%CE%BF%CF%83%CF%86%CE%BF%CF%81%CE%AC-black-friday-%CF%84%CE%BF%CF%85/",
+      "source": "xiaomi-miui.gr",
+      "snippet": "Cena pakietu MS Office 2024 Pro spada do 21,27 EUR w ofercie Godeal24 na Czarny Piątek xiaomi-miui.gr",
+      "published": "Wed, 02 Dec 2026 18:50:01 GMT",
+      "lang": "pl",
+      "collected_utc": "2026-12-03T07:46:20+00:00"
+    },
+    {
+      "title": "Don Vasyl z zespołem - Koncert Jubileuszowy 55-lecie w Łomiankach Górnych - Łomianki Nasze Miasto",
+      "url": "https://lomianki.naszemiasto.pl/don-vasyl-z-zespolem-koncert-jubileuszowy-55-lecie/kw/c13-3351929",
+      "source": "Łomianki Nasze Miasto",
+      "snippet": "Don Vasyl z zespołem - Koncert Jubileuszowy 55-lecie w Łomiankach Górnych Łomianki Nasze Miasto",
+      "published": "Thu, 03 Dec 2026 00:11:28 GMT",
+      "lang": "pl",
+      "collected_utc": "2026-12-03T07:46:20+00:00"
+    },
+    {
+      "title": "Rosana Reis vence o 3º Torneio Leiteiro do Arapuá com 51,8 kg de leite produzidos pela vaca Cigana - ArapuaNews",
+      "url": "https://arapuanews.com.br/rosana-reis-vence-o-3o-torneio-leiteiro-do-arapua-com-518-kg-de-leite-produzidos-pela-vaca-cigana/",
+      "source": "ArapuaNews",
+      "snippet": "Rosana Reis vence o 3º Torneio Leiteiro do Arapuá com 51,8 kg de leite produzidos pela vaca Cigana ArapuaNews",
+      "published": "Thu, 03 Dec 2026 02:26:00 GMT",
+      "lang": "pt",
+      "collected_utc": "2026-12-03T07:46:20+00:00"
+    },
+    {
+      "title": "Stea-avustukset vetävät salolaisyhdistykset vakaviksi – \"Parin työntekijän voimin ajetaan toiminta alas\" - SSS.fi",
+      "url": "https://www.sss.fi/2026/12/stea-avustukset-vetavat-salolaisyhdistykset-vakaviksi-parin-tyontekijan-voimin-ajetaan-lopputoiminta-alas/",
+      "source": "SSS.fi",
+      "snippet": "Stea-avustukset vetävät salolaisyhdistykset vakaviksi – \"Parin työntekijän voimin ajetaan toiminta alas\" SSS.fi",
+      "published": "Thu, 03 Dec 2026 03:01:00 GMT",
+      "lang": "fi",
+      "collected_utc": "2026-12-03T07:46:20+00:00"
+    },
     {
       "title": "Racist Attack",
       "url": "https://rroma.org/36772-2/?utm_source=rss&utm_medium=rss&utm_campaign=36772-2",
