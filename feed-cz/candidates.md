@@ -1,227 +1,167 @@
-# Kandidáti — 2026-12-03T07:47:18+00:00 (56 položek)
+# Kandidáti — 2026-12-03T21:14:54+00:00 (41 položek)
 
-_Zdroje: Google News 180 · GDELT 0 (disabled) · feedy 7 · watch 2_
+_Zdroje: Google News 193 · GDELT 0 (disabled) · feedy 3 · watch 1_
 
-1. **Jak se žije Romům v Česku? Zkušenost s diskriminací přibližuje hra V mojí kůži - Refresher.cz** — Refresher.cz [cs]
-   https://refresher.cz/214921-Jak-se-zije-Romum-v-Cesku-Zkusenost-s-diskriminaci-priblizuje-hra-V-moji-kuzi/gallery/1?return=image-1
-   Jak se žije Romům v Česku? Zkušenost s diskriminací přibližuje hra V mojí kůži Refresher.cz
+1. **Superdávka se dočká dalších změn** — https://www.novinky.cz/rss [cs]
+   https://www.novinky.cz/clanek/ekonomika-superdavka-se-docka-dalsich-zmen-40611947
+   Ministerstvo práce a sociálních věcí chystá další úpravu superdávky. Mimo jiné se bude týkat zálohového výživného, které vyplácí stát dětem, na něž jeden z rodičů neplatí alimenty. Novela má napravit 
 
-2. **Papež Lev odsoudil útoky na palestinské kostely na Západním břehu jako „rasistické“ - Britské listy** — Britské listy [cs]
-   https://blisty.cz/art/137886-papez-lev-odsoudil-utoky-na-palestinske-kostely-na-zapadnim-brehu-jako-rasisticke
-   Papež Lev odsoudil útoky na palestinské kostely na Západním břehu jako „rasistické“ Britské listy
+2. **Juchelka jednal s Pavlem o potížích se superdávkou. Systém je teď férovější, řekl** — https://servis.idnes.cz/rss.aspx?c=zpravodaj [cs]
+   https://www.idnes.cz/zpravy/domaci/prezident-petr-pavel-jednani-ministr-ales-juchelka-duchody-superdavka-svarcsystem.A261203_100826_domaci_jira#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main
+   Prezident Petr Pavel se v odpoledních hodinách setkal na Pražském Hradě s ministrem práce a sociálních věcí Alešem Juchelkou (ANO). Jednání se zaměřilo na důchodový systém, téma vyloučených lokalit a 
 
-3. **Anglie v šoku. Osmiletý rasista a krvavá doh­ra, fotbalisté skončili pořezaní - Deník.cz** — Deník.cz [cs]
-   https://www.denik.cz/ostatni-fotbal/grimsby-colchester-rvacka-fanousci-rasismus-urazky-napadeni-skandal-anglie/
-   Anglie v šoku. Osmiletý rasista a krvavá doh­ra, fotbalisté skončili pořezaní Deník.cz
+3. **Ministerstvo připraví technickou novelu k superdávce a najme nového šéfa IT** — https://www.seznamzpravy.cz/rss [cs]
+   https://www.seznamzpravy.cz/clanek/domaci-politika-ministerstvo-pripravi-technickou-novelu-k-superdavce-a-najme-noveho-sefa-it-322152
+   Problémy s průběžným vyplácením superdávky by podle ministra práce a sociálních věcí Aleše Juchelky měla vyřešit připravovaná technická novela zákona. Kritici už dlouhodobě poukazují na nefunkčnost za
 
-4. **Slavia předčila konkurenci z TOP lig. Do Edenu přichází finský mládežnický reprezentant - Eurofotbal** — Eurofotbal [cs]
-   https://www.eurofotbal.cz/clanky/slavia-predcila-konkurenci-z-top-lig-do-edenu-prichazi-finsky-mladeznicky-reprezentant-855371/
-   Slavia předčila konkurenci z TOP lig. Do Edenu přichází finský mládežnický reprezentant Eurofotbal
+4. **Velká oběť obchodu s chudobou v Broumově? „Neviditelné“ děti** — https://denikn.cz/feed/ [cs]
+   https://denikn.cz/2274106/velka-obet-obchodu-s-chudobou-v-broumove-neviditelne-deti/
+   Přestěhovat se a přihlásit dítě do nové školy či školky. Pro většinu rodičů naprostá samozřejmost, pro některé záležitost, která nespěchá. Na Broumovsku jsme zjišťovali, jak sociální situace rodin a o
 
-5. **Na ministerstvu končí ředitelé zodpovědní za přípravu superdávky - Seznam Zprávy** — Seznam Zprávy [cs]
-   https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-na-ministerstvu-konci-reditele-zodpovedni-za-pripravu-superdavky-322051
-   Na ministerstvu končí ředitelé zodpovědní za přípravu superdávky Seznam Zprávy
+5. **MPSV připraví technickou novelu k superdávce a vypíše výběrové řízení na šéfa IT** — https://www.ceskenoviny.cz/sluzby/rss/cr.php [cs]
+   https://www.ceskenoviny.cz/zpravy/mpsv-pripravi-technickou-novelu-k-superdavce-a-vypise-vyberove-rizeni-na-sefa-it/2910334?utm_source=rss&utm_medium=feed
+   Praha - Ministerstvo práce a sociálních věcí řeší problémy s vyplácením superdávky, v dalších měsících připraví technickou novelu zákona pro jednání vlády a vypíše výběrové řízení na místo ředitele se
 
-6. **Sněmovna schválila rozpočet na příští rok se schodkem 386 miliard | Kvůli superdávce zasáhl Babiš, na MPSV končí vlivní úředníci | Ruské útoky včera zabily 24 ukrajinských civilistů - Deník N** — Deník N [cs]
-   https://denikn.cz/newsletter/2277286/snemovna-schvalila-rozpocet-na-pristi-rok-se-schodkem-386-miliard-kvuli-superdavce-zasahl-babis-na-mpsv-konci-vlivni-urednici-ruske-utoky-vcera-zabily-24-ukrajinskych-civilistu/?ref=n3_sticker
-   Sněmovna schválila rozpočet na příští rok se schodkem 386 miliard | Kvůli superdávce zasáhl Babiš, na MPSV končí vlivní úředníci | Ruské útoky včera zabily 24 ukrajinských civilistů Deník N
+6. **Pod vlivem extremismu. Nezletilý Polák chtěl útočit na postižené, uvedla policie** — https://www.denik.cz/rss/zpravy.html [cs]
+   https://www.denik.cz/evropa/polsko-policie-nezletily-podezrely-terorismus/?utm_source=rss&utm_medium=feed-vse&utm_campaign=www.denik.cz&utm_content=evropa
+   Polské úřady zadržely 14letého chlapce kvůli podezření, že připravoval teroristický útok na středisko péče o postižené v Čenstochové na jihu země. Chlapce podle vyšetřovatelů ovlivnila extremistická i
 
-7. **ČR. Samoživitelky omezují v důsledku superdávky koupi potravin... - Britské listy** — Britské listy [cs]
-   https://blisty.cz/art/137887-cr-samozivitelky-omezuji-v-dusledku-superdavky-koupi-potravin.html
-   ČR. Samoživitelky omezují v důsledku superdávky koupi potravin... Britské listy
+7. **Romy z vyhořelé osady na východě Slovenska přestěhují, hrozí sesuv půdy - iDNES.tv** — iDNES.tv [cs]
+   https://tv.idnes.cz/zahranicni/rom-vyhoret-osada-vychod-slovensko-prestehovat-sesunout-puda.V261203_100819_tv-zahranicni_anka
+   Romy z vyhořelé osady na východě Slovenska přestěhují, hrozí sesuv půdy iDNES.tv
 
-8. **Psychiatr Petr Winkler: „Starejte se o duševní zdraví jako o své zuby,“ radil lidem na filmovém festivalu - Blesk.cz** — Blesk.cz [cs]
-   https://www.blesk.cz/galerie/regiony-praha/758602/psychiatr-petr-winkler-starejte-se-o-dusevni-zdravi-jako-o-sve-zuby-radil-lidem-na-filmovem-festivalu?foto=13
-   Psychiatr Petr Winkler: „Starejte se o duševní zdraví jako o své zuby,“ radil lidem na filmovém festivalu Blesk.cz
+8. **„Kolik Romů máte ve třídách?“ Ředitelé škol opět počítají, řídit se mají vzhledem - Blesk.cz** — Blesk.cz [cs]
+   https://www.blesk.cz/galerie/zpravy-domaci/806086/kolik-romu-mate-ve-tridach-reditele-skol-opet-pocitaji-ridit-se-maji-vzhledem?foto=1
+   „Kolik Romů máte ve třídách?“ Ředitelé škol opět počítají, řídit se mají vzhledem Blesk.cz
 
-9. **Příspěvek na auto nemá být jen pro autisty s projevy agrese, rozhodl Ústavní soud - iDNES.cz** — iDNES.cz [cs]
-   https://www.idnes.cz/zpravy/domaci/prispevek-na-auto-nema-byt-jen-pro-autisty-s-projevy-agrese-rozhodl-ustavni-soud.A261202_094445_domaci_jira
-   Příspěvek na auto nemá být jen pro autisty s projevy agrese, rozhodl Ústavní soud iDNES.cz
+9. **Romská komunita v Havířově spojila fotbal s vírou, hudbou i tancem - POLAR televize** — POLAR televize [cs]
+   https://polar.cz/zpravy/karvinsko/havirov/11000058140/romska-komunita-v-havirove-spojila-fotbal-s-virou-hudbou-i-tancem
+   Romská komunita v Havířově spojila fotbal s vírou, hudbou i tancem POLAR televize
 
-10. **Už i Norové odmítli ruské sportovce. Zacharovová se opět vzteká: Jste neonacisté - iDNES.cz** — iDNES.cz [cs]
-   https://www.idnes.cz/sport/ostatni/navrat-rusu-do-sportu-norsko.A261130_185215_sporty_kazdt?zdroj=sport_hp
-   Už i Norové odmítli ruské sportovce. Zacharovová se opět vzteká: Jste neonacisté iDNES.cz
+10. **Z rozdrceného skla tvořil unikátní obrazy. Výstava v Brně přibližuje tvorbu Rudolfa Dzurka - Brněnská Drbna** — Brněnská Drbna [cs]
+   https://brnenska.drbna.cz/kultura/907001-z-ulomku-skla-vypravi-pribeh-muzeum-romske-kultury-predstavilo-vystavu-del-rudolfa-dzurka.html
+   Z rozdrceného skla tvořil unikátní obrazy. Výstava v Brně přibližuje tvorbu Rudolfa Dzurka Brněnská Drbna
 
-11. **Škrty v zahraniční pomoci připravují lidi o životně důležitou zdravotní péči** — https://amnesty.cz/feed/ [cs]
-   https://amnesty.cz/17575-2/
-   Organizace po celém světě kvůli škrtům v zahraniční pomoci omezují testování a léčbu HIV, péči v oblasti sexuálního a reprodukčního zdraví i pomoc lidem, kteří zažili sexuální nebo genderově podmíněné
+11. **Po požáru další hrozba. Z romské osady na Slovensku stěhují 550 lidí - Deník.cz** — Deník.cz [cs]
+   https://www.denik.cz/evropa/slovensko-romska-osada-sesuv-pudy-stehovani/
+   Po požáru další hrozba. Z romské osady na Slovensku stěhují 550 lidí Deník.cz
 
-12. **Aby moje děti měly na výběr. Anastázia Bikárová o společném vzdělávání** — https://iqrs.cz/feed/ [cs]
-   https://iqrs.cz/aby-moje-deti-mely-na-vyber-anastazia-bikarova-o-spolecnem-vzdelavani/
-   Když se Anastázii Bikárové narodil syn, už přemýšlela, do jaké školy jednou půjde. Spádovou měli za rohem. Byla to ale segregovaná škola, kde se vzdělávaly převážně romské děti. Anastázia chtěla, aby 
+12. **"Měl jsem se líp učit," měli napsáno na tričkách romští kopáči, kteří pracovali na Václavském náměstí v Praze - Blesk.cz** — Blesk.cz [cs]
+   https://www.blesk.cz/galerie/zpravy-domaci/128269/delnici-se-stali-reklamou-na-vzdelani?foto=2
+   "Měl jsem se líp učit," měli napsáno na tričkách romští kopáči, kteří pracovali na Václavském náměstí v Praze Blesk.cz
 
-13. **Na ministerstvu práce skončil Trpkoš zodpovědný za digitalizaci** — https://ct24.ceskatelevize.cz/rss/hlavni-zpravy [cs]
-   https://ct24.ceskatelevize.cz/clanek/domaci/na-ministerstvu-prace-skoncil-trpkos-zodpovedny-za-digitalizaci-380156
-   Na ministerstvu práce a sociálních věcí (MPSV) skončil vrchní ředitel sekce IT Karel Trpkoš, který měl na starosti digitalizaci, odešla i ředitelka odboru nepojistných dávek Kateřina Jirková, uvedl ve
+13. **Papež odsoudil útoky izraelských osadníků na kostely na Západním břehu - Christnet.eu** — Christnet.eu [cs]
+   https://www.christnet.eu/zpravy/33531/papez-odsoudil-utoky-izraelskych-osadniku-na-kostely-na-zapadnim-brehu.url
+   Papež odsoudil útoky izraelských osadníků na kostely na Západním břehu Christnet.eu
 
-14. **Protiprávně sterilizované ženy mají poslední měsíc na žádost o odškodnění** — https://ct24.ceskatelevize.cz/rss/hlavni-zpravy [cs]
-   https://ct24.ceskatelevize.cz/clanek/domaci/protipravne-sterilizovane-zeny-maji-posledni-mesic-na-zadost-o-odskodneni-380144
-   Ženy, které v letech 1966 až 2012 nedobrovolně podstoupily sterilizaci, mají poslední měsíc na podání žádosti o odškodnění ve výši 300 tisíc korun. Lhůta vyprší 4. ledna 2027. Ministerstvo zdravotnict
+14. **Mrazivá svědectví o antisemitismu v Česku. Část lidí své židovství radši skrývá - Rádio Impuls** — Rádio Impuls [cs]
+   https://www.impuls.cz/zpravy/domaci/zide-nenavist-hamas-palestina-izrael-cesko-papousek/
+   Mrazivá svědectví o antisemitismu v Česku. Část lidí své židovství radši skrývá Rádio Impuls
 
-15. **Ředitel sekce IT končí na ministerstvu práce. Podle Juchelky se na odchodu dohodli** — https://www.irozhlas.cz/rss/irozhlas [cs]
-   https://www.irozhlas.cz/zpravy-domov/reditel-sekce-it-konci-na-ministerstvu-prace-podle-juchelky-se-na-odchodu_2612021831_adn
-   Na ministerstvu práce a sociálních věcí (MPSV) skončil vrchní ředitel sekce IT Karel Trpkoš, který měl na starosti digitalizaci. Odešla i ředitelka odboru nepojistných dávek Kateřina Jirková, napsal v
+15. **Šije uniformy ruským vojákům. Fotbalistka prosí o záchranu z vězení - iSport.cz** — iSport.cz [cs]
+   https://isport.blesk.cz/clanek/fotbal/482794/jsme-otrokyne-brazilska-fotbalistka-popsala-peklo-v-ruskem-vezeni.html
+   Šije uniformy ruským vojákům. Fotbalistka prosí o záchranu z vězení iSport.cz
 
-16. **Kalifornie už nebude mít Letiště Johna Waynea. Kvůli starým rasistickým komentářům** — https://www.novinky.cz/rss [cs]
-   https://www.novinky.cz/clanek/zahranicni-amerika-kalifornie-uz-nebude-mit-letiste-johna-waynea-kvuli-starym-rasistickym-komentarum-40611764
-   Vedení kalifornského okresu Orange rozhodlo o odstranění jména oscarového herce Johna Waynea z názvu místního letiště. Jako důvod uvedlo rasistické výroky na adresu původních obyvatel a lidí tmavé ple
+16. **Triumf krajní pravice ve Španělsku je mýtus - Seznam Zprávy** — Seznam Zprávy [cs]
+   https://www.seznamzpravy.cz/clanek/zahranicni-triumf-krajni-pravice-ve-spanelsku-je-mytus-322037
+   Triumf krajní pravice ve Španělsku je mýtus Seznam Zprávy
 
-17. **Náboženská válka na Západním břehu. Proč izraelští extremisté vypalují kostely** — https://servis.idnes.cz/rss.aspx?c=zpravodaj [cs]
-   https://www.idnes.cz/zpravy/zahranicni/izrael-zapadni-breh-osadnici-kostely-paleni-krestane.A261202_105512_zahranicni_rtn#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main
-   Násilí na okupovaném Západním břehu bývá bojem o půdu, žhářské útoky na kostely ale provázely vzkazy o náboženské válce. „Jsou to lidé, kteří pohrdají státem i jeho zákony,“ říká izraelský biblista Ar
+17. **Chudoba ve Francii dosáhla nejvyšší úrovně za posledních dvacet let - VOXPOT** — VOXPOT [cs]
+   https://www.voxpot.cz/live-feed/36980/chudoba-ve-francii-dosahla-nejvyssi-urovne-za-poslednich-dvacet-let
+   Chudoba ve Francii dosáhla nejvyšší úrovně za posledních dvacet let VOXPOT
 
-18. **Kalifornské letiště už neponese jméno oscarového herce. Kvůli starému rozhovoru** — https://servis.idnes.cz/rss.aspx?c=zpravodaj [cs]
-   https://www.idnes.cz/ekonomika/zahranicni/kalifornske-letiste-uz-nebude-nest-jmeno-johna-waynea-rozhodli-predstavitele.A261202_130239_eko-zahranicni_jadv#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main
-   Činitelé v kalifornském okrese Orange v úterý rozhodli o odstranění jména zesnulého herce Johna Waynea z názvu místního letiště. Důvodem jsou jeho přes padesát let staré rasistické výroky z rozhovoru 
+18. **Náboženská válka na Západním břehu. Proč izraelští extremisté vypalují kostely - iDNES.cz** — iDNES.cz [cs]
+   https://www.idnes.cz/zpravy/zahranicni/izrael-zapadni-breh-osadnici-kostely-paleni-krestane.A261202_105512_zahranicni_rtn
+   Náboženská válka na Západním břehu. Proč izraelští extremisté vypalují kostely iDNES.cz
 
-19. **Kalifornské letiště už nebude nést jméno oscarového herce Waynea** — https://www.seznamzpravy.cz/rss [cs]
-   https://www.seznamzpravy.cz/clanek/zahranicni-kalifornske-letiste-uz-nebude-nest-jmeno-oscaroveho-herce-waynea-322041
-   Letiště v okrese Orange se po více než čtyřech dekádách vrací ke svému původnímu názvu. Jméno oscarového herce Johna Waynea zmizí kvůli jeho rasistickým výrokům ze 70. let.
+19. **AfD slibuje před volbami „deportační ofenzivu“ či omezení výuky o Hitlerovi - ČT24** — ČT24 [cs]
+   https://ct24.ceskatelevize.cz/clanek/svet/afd-muze-mit-po-volbach-v-sasku-anhaltsku-prvniho-zemskeho-premiera-377197
+   AfD slibuje před volbami „deportační ofenzivu“ či omezení výuky o Hitlerovi ČT24
 
-20. **Na rezortu práce končí vlivní úředníci. Kvůli superdávce zasáhl Babiš** — https://denikn.cz/feed/ [cs]
-   https://denikn.cz/2276920/na-rezortu-prace-skoncil-konci-vlivni-urednici-kvuli-superdavce-zasahl-babis/
-   Na ministerstvu práce a sociálních věcí skončil úředník Karel Trpkoš odpovědný za digitalizaci superdávky. Premiér Andrej Babiš výsledky digitalizace označil za „totálně zpackané“.
+20. **Francie kvůli riziku dluhů nemůže posílat Ukrajině miliardy, řekla Le Penová - České noviny** — České noviny [cs]
+   https://www.ceskenoviny.cz/zpravy/2910513
+   Francie kvůli riziku dluhů nemůže posílat Ukrajině miliardy, řekla Le Penová České noviny
 
-21. **Po požáru další hrozba. Z romské osady na Slovensku stěhují 550 lidí** — https://www.denik.cz/rss/zpravy.html [cs]
-   https://www.denik.cz/evropa/slovensko-romska-osada-sesuv-pudy-stehovani/?utm_source=rss&utm_medium=feed-vse&utm_campaign=www.denik.cz&utm_content=evropa
-   Slovenské úřady připravují dočasné náhradní ubytování pro asi 550 lidí z romské části vesnice Kolačkov na východě země, kde při požáru provizorních příbytků zemřely minulý týden tři děti. Důvodem stěh
+21. **KEMEL: Co by si bez migrantů některé obory počaly - Novinky** — Novinky [cs]
+   https://www.novinky.cz/clanek/vtipy-kemel-co-by-si-bez-migrantu-nektere-obory-pocaly-40611609
+   KEMEL: Co by si bez migrantů některé obory počaly Novinky
 
-22. **Změny na ministerstvu práce. Končí ředitelé spojení se superdávkou** — https://www.forum24.cz/feed/ [cs]
-   https://www.forum24.cz/zmeny-na-ministerstvu-prace-konci-reditele-spojeni-se-superdavkou
-   Na ministerstvu práce a sociálních věcí skončil vrchní ředitel sekce IT Karel Trpkoš, který měl na starosti digitalizaci. Odešla i ředitelka odboru nepojistných dávek Kateřina Jirková, napsal ve střed
+22. **Zbraně z 3D tiskáren děsí německou policii. Oblíbili si je pravicoví extremisté - Newstream** — Newstream [cs]
+   https://www.newstream.cz/zpravy-z-firem/zbrane-z-3d-tiskaren-desi-nemeckou-policii-oblibili-si-je-pravicovi-extremiste
+   Zbraně z 3D tiskáren děsí německou policii. Oblíbili si je pravicoví extremisté Newstream
 
-23. **Při požáru v Kolačkově uhořely tři děti: Evakuace kvůli nové hrozbě** — https://www.blesk.cz/rss [cs]
-   https://www.blesk.cz/clanek/zpravy-krimi/854064/pri-pozaru-v-kolackove-uhorely-tri-deti-evakuace-kvuli-nove-hrozbe.html
-   Slovenské úřady připravují dočasné náhradní ubytování pro asi 550 lidí z romské části vesnice Kolačkov na východě země, kde při požáru provizorních příbytků zemřely minulý týden tři děti. Důvodem stěh
+23. **Jemenští povstalci Húthíové tvrdí, že podnikli sérii útoků na Saúdskou Arábii - Deník N** — Deník N [cs]
+   https://denikn.cz/minuta/2278623/?ref=mwat
+   Jemenští povstalci Húthíové tvrdí, že podnikli sérii útoků na Saúdskou Arábii Deník N
 
-24. **Útok na právo na ochranu zdroje: Policie zabavila novinářům z Alarmu telefony** — https://www.info.cz/rss [cs]
-   https://www.info.cz/zpravodajstvi-a-komentare/policie-zabavila-mobily-novinarum-alarmu-ochrana-zdroju
-   Národní centrála proti terorismu, extremismu a kybernetické kriminalitě (NCTEKK) zabavila podle informací Info.cz dvěma novinářům Deníku Alarm jejich mobilní telefony. Stalo se tak v souvislosti s vyš
+24. **Část superdávky rovnou na nájem. O peníze napřímo může žádat i pronajímatel - Penize.cz** — Penize.cz [cs]
+   https://www.penize.cz/davka-statni-socialni-pomoci-superdavka/500933-cast-superdavky-rovnou-na-najem-o-penize-naprimo-muze-zadat-i-pronajimatel
+   Část superdávky rovnou na nájem. O peníze napřímo může žádat i pronajímatel Penize.cz
 
-25. **Na východě Slovenska přestěhují romskou osadu, kde uhořely tři děti - Novinky** — Novinky [cs]
-   https://www.novinky.cz/clanek/zahranicni-evropa-na-vychode-slovenska-prestehuji-romskou-osadu-kde-uhorely-tri-deti-40611647
-   Na východě Slovenska přestěhují romskou osadu, kde uhořely tři děti Novinky
+25. **Petice za úplné zrušení dávky státní sociální pomoci (superdávky) a návrat k původnímu systému dávek - e-petice.cz** — e-petice.cz [cs]
+   https://e-petice.cz/fr/petitions/petice-za-uplne-zruseni-davky-statni-socialni-pomoci-superdavky-a-navrat-k-puvodnimu-systemu-davek.html
+   Petice za úplné zrušení dávky státní sociální pomoci (superdávky) a návrat k původnímu systému dávek e-petice.cz
 
-26. **Romské spisovatelky zvítězily v zahraničí. Otevřely téma protiprávně sterilizovaných romských žen - Seznam** — Seznam [cs]
-   https://medium.seznam.cz/clanek/rem-obcanska-tiskova-agentura-romske-spisovatelky-zvitezily-v-zahranici-otevrely-tema-protipravne-sterilizovanych-romskych-zen-354394
-   Romské spisovatelky zvítězily v zahraničí. Otevřely téma protiprávně sterilizovaných romských žen Seznam
+26. **Zemětřesení na ministerstvu práce: Vyhazov šéfa IT má zakrýt chaos a Juchelkův pád u Babiše - Hospodářské noviny** — Hospodářské noviny [cs]
+   https://archiv.hn.cz/c1-67968470-zemetreseni-na-ministerstvu-prace-vyhazov-sefa-it-ma-zakryt-juchelkuv-pad-u-babise-i-chaos-kolem-superdavky
+   Zemětřesení na ministerstvu práce: Vyhazov šéfa IT má zakrýt chaos a Juchelkův pád u Babiše Hospodářské noviny
 
-27. **Bezpečnost v Mladé Boleslavi řeší politik odsouzený za protiromský text - Boleslavský deník** — Boleslavský deník [cs]
-   https://boleslavsky.denik.cz/zpravy-region/jiri-gaudin-spd-podminka-studie-romove-bezpecnostni-komise-vedeni/
-   Bezpečnost v Mladé Boleslavi řeší politik odsouzený za protiromský text Boleslavský deník
+27. **Jurečka viní z potíží u superdávky Juchelku. Zmínil i jeho odvolání - zdravezpravy.cz** — zdravezpravy.cz [cs]
+   https://www.zdravezpravy.cz/2026/12/03/jurecka-vini-z-chaosu-kolem-superdavky-juchelku-i-zminil-jeho-odvolani/
+   Jurečka viní z potíží u superdávky Juchelku. Zmínil i jeho odvolání zdravezpravy.cz
 
-28. **Člověk-obojživelník. Vědci popsali, že mořští nomádi jsou geneticky adaptovaní na život pod vodou - ČT24** — ČT24 [cs]
-   https://ct24.ceskatelevize.cz/clanek/veda/clovek-obojzivelnik-vedci-popsali-ze-morsti-nomadi-jsou-geneticky-adaptovani-na-zivot-pod-vodou-80207
-   Člověk-obojživelník. Vědci popsali, že mořští nomádi jsou geneticky adaptovaní na život pod vodou ČT24
+28. **Průměrná výše superdávky je pod 6000 korun. Chudé rodiny budou mít problémy, varují experti - Novinky** — Novinky [cs]
+   https://www.novinky.cz/clanek/ekonomika-prumerna-vyse-superdavky-je-pod-6000-korun-chude-rodiny-budou-mit-problemy-varuji-experti-40572135
+   Průměrná výše superdávky je pod 6000 korun. Chudé rodiny budou mít problémy, varují experti Novinky
 
-29. **Požár v Kolačkově zabil tři děti. Teď hrozí sesuv půdy - ProSvět.cz** — ProSvět.cz [cs]
-   https://prosvet.cz/pozar-v-kolackove-zabil-tri-deti-ted-hrozi-sesuv-pudy/
-   Požár v Kolačkově zabil tři děti. Teď hrozí sesuv půdy ProSvět.cz
+29. **Pavel přijme Juchelku. Řešit budou problémy se superdávkou i švarcsystém - Rádio Impuls** — Rádio Impuls [cs]
+   https://www.impuls.cz/zpravy/domaci/prezident-petr-pavel-jednani-ministr-ales-juchelka-duchody-superdavka-svarcsystem/
+   Pavel přijme Juchelku. Řešit budou problémy se superdávkou i švarcsystém Rádio Impuls
 
-30. **Mrazivá svědectví o antisemitismu v Česku. Část lidí své židovství radši skrývá - iDNES.cz** — iDNES.cz [cs]
-   https://www.idnes.cz/zpravy/domaci/zide-nenavist-hamas-palestina-izrael-cesko-papousek.A261201_182002_domaci_sahu
-   Mrazivá svědectví o antisemitismu v Česku. Část lidí své židovství radši skrývá iDNES.cz
+30. **Dostupné bydlení jako klíč k budoucnosti regionů. Kraj chce podpořit přestavby prázdných budov i rozvoj sítí v ohrožených oblastech - Orlický.net** — Orlický.net [cs]
+   https://www.orlicky.net/clanek.php?id_zpravy=12683784531796283294
+   Dostupné bydlení jako klíč k budoucnosti regionů. Kraj chce podpořit přestavby prázdných budov i rozvoj sítí v ohrožených oblastech Orlický.net
 
-31. **Ben Cristovao: Bojím se reakcí na „černého Slavíka“. I po 17 letech mě komentáře dokážou zničit - Reflex.cz** — Reflex.cz [cs]
-   https://www.reflex.cz/diskuse/1381651/1
-   Ben Cristovao: Bojím se reakcí na „černého Slavíka“. I po 17 letech mě komentáře dokážou zničit Reflex.cz
+31. **Požár vyhnal z ubytovny Lorec 49 lidí, 22 z nich jsou děti. Kutná Hora teď řeší, kde je ubytovat - Metro.cz** — Metro.cz [cs]
+   https://www.metro.cz/kraje/stredocesky-kraj/pozar-vyhnal-z-ubytovny-lorec-49-lidi-22-z-nich-jsou-deti-kutna-hora-ted-resi-kde-je-ubytovat.A261203_133038_metro-praha-zpravy_air
+   Požár vyhnal z ubytovny Lorec 49 lidí, 22 z nich jsou děti. Kutná Hora teď řeší, kde je ubytovat Metro.cz
 
-32. **Papež odsoudil útoky izraelských osadníků na kostely na Západním břehu - Křesťan dnes** — Křesťan dnes [cs]
-   https://www.krestandnes.cz/papez-odsoudil-utoky-izraelskych-osadniku-na-kostely-na-zapadnim-brehu/
-   Papež odsoudil útoky izraelských osadníků na kostely na Západním břehu Křesťan dnes
+32. **Požár zasáhl i kulturní program. Lorec jede dál, metalová zábava mění místo - Kutnohorský deník** — Kutnohorský deník [cs]
+   https://kutnohorsky.denik.cz/zpravy-region/kutna-hora-pozar-ubytovna-kulturni-dum-lorec-sokolovna-malin-program/
+   Požár zasáhl i kulturní program. Lorec jede dál, metalová zábava mění místo Kutnohorský deník
 
-33. **Tomáš Trněný: Španělsko se zbarvilo do modrozelena. Zásadní slovo má nyní krajní pravice - Deník Referendum** — Deník Referendum [cs]
-   https://denikreferendum.cz/clanek/239661-spanelsko-se-zbarvilo-do-modrozelena-zasadni-slovo-ma-nyni-krajni-pravice
-   Tomáš Trněný: Španělsko se zbarvilo do modrozelena. Zásadní slovo má nyní krajní pravice Deník Referendum
+33. **Mohlo za to autíčko? Oheň v Lorci připravil desítky lidí o střechu nad hlavou - Kutnohorský deník** — Kutnohorský deník [cs]
+   https://kutnohorsky.denik.cz/nehody/kutna-hora-pozar-ubytovna-lorec-evakuace-krizove-centrum-sokolovna-malin/
+   Mohlo za to autíčko? Oheň v Lorci připravil desítky lidí o střechu nad hlavou Kutnohorský deník
 
-34. **Izraelští extremisté na Západním břehu poničili křesťanský kostel a hřbitov. Knězovi zapálili auto - Deník N** — Deník N [cs]
-   https://denikn.cz/minuta/2275483/?ref=mwat
-   Izraelští extremisté na Západním břehu poničili křesťanský kostel a hřbitov. Knězovi zapálili auto Deník N
+34. **Co je to inkluze: Zmapovali jsme, kolika dětí se týká, i s čím pomáhá. Co se má změnit? - CNN Prima NEWS** — CNN Prima NEWS [cs]
+   https://cnn.iprima.cz/co-je-to-inkluze-zmapovali-jsme-kolika-deti-se-tyka-i-s-cim-pomaha-co-se-ma-zmenit-528763
+   Co je to inkluze: Zmapovali jsme, kolika dětí se týká, i s čím pomáhá. Co se má změnit? CNN Prima NEWS
 
-35. **Superdávka začíná být tragickým příběhem - RESPEKT** — RESPEKT [cs]
-   https://www.respekt.cz/newsletter-clanky/superdavka-zacina-byt-tragickym-pribehem
-   Superdávka začíná být tragickým příběhem RESPEKT
+35. **Mezinárodní den lidí se zdravotním postižením: Slavní s handicapem navzdory svým omezením stále pomáhají i druhým - Lifee.cz** — Lifee.cz [cs]
+   https://www.lifee.cz/mezinarodni-den-lidi-se-zdravotnim-postizenim-martin-zach-jiri-jezek-fabb9
+   Mezinárodní den lidí se zdravotním postižením: Slavní s handicapem navzdory svým omezením stále pomáhají i druhým Lifee.cz
 
-36. **Kvůli potížím s vyplácením dávek hrozí lidem ulice. Sociální systém po superdávce kolabuje - TN.cz** — TN.cz [cs]
-   https://tn.nova.cz/zpravodajstvi/clanek/662765-kvuli-potizim-s-vyplacenim-davek-hrozi-lidem-ulice-socialni-system-po-superdavce-kolabuje
-   Kvůli potížím s vyplácením dávek hrozí lidem ulice. Sociální systém po superdávce kolabuje TN.cz
+36. **Praha chce koupit budovu pošty v Krči. Podmínky nákupu ale považuje za diskriminační. Je prý ve špatném stavu - Blesk.cz** — Blesk.cz [cs]
+   https://www.blesk.cz/galerie/regiony-praha/1268263/praha-chce-koupit-budovu-posty-v-krci-podminky-nakupu-ale-povazuje-za-diskriminacni-je-pry-ve-spatnem-stavu?foto=6
+   Praha chce koupit budovu pošty v Krči. Podmínky nákupu ale považuje za diskriminační. Je prý ve špatném stavu Blesk.cz
 
-37. **Ančincová k problémům se superdávkou: Ančincová k superdávce: Pokud platí stejný metr jako u Bartoše, měl by Juchelka skončit - Pirátská strana** — Pirátská strana [cs]
-   https://www.pirati.cz/jak-pirati-pracuji/ancincova-k-problemum-se-superdavkou-ancincova-k-superdavce-pokud-plati-stejny-metr-jako-u-bartose-mel-by-juchelka-skoncit/
-   Ančincová k problémům se superdávkou: Ančincová k superdávce: Pokud platí stejný metr jako u Bartoše, měl by Juchelka skončit Pirátská strana
+37. **Ageismus na trhu práce. Pokud nebudou padat vysoké sankce, nic se nezmění - Seznam** — Seznam [cs]
+   https://medium.seznam.cz/clanek/michaela-kocicka-ageismus-na-pracovnim-trhu-by-mohl-byt-posuzovan-jako-trestny-cin-354623
+   Ageismus na trhu práce. Pokud nebudou padat vysoké sankce, nic se nezmění Seznam
 
-38. **Pětka SZ: Nová strategie proti Rusku a kvůli superdávce padají hlavy - Seznam Zprávy** — Seznam Zprávy [cs]
-   https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-petka-sz-nova-strategie-proti-rusku-a-kvuli-superdavce-padaji-hlavy-322021
-   Pětka SZ: Nová strategie proti Rusku a kvůli superdávce padají hlavy Seznam Zprávy
+38. **Text příručky pro lékaře: Prevence a řešení sexuálního obtěžování a genderově nevhodného chování na pracovišti - Naše zdravotnictví** — Naše zdravotnictví [cs]
+   https://nasezdravotnictvi.cz/aktualita/text-prirucky-pro-lekare
+   Text příručky pro lékaře: Prevence a řešení sexuálního obtěžování a genderově nevhodného chování na pracovišti Naše zdravotnictví
 
-39. **„Nejde o výpověď.“ Na MPSV končí Trpkoš a Jirková zodpovědní za přípravu superdávky - Echo24** — Echo24 [cs]
-   https://www.echo24.cz/a/HJ6Mh/zpravy-domov-konci-reditele-sekci-zodpovedni-za-superdavku
-   „Nejde o výpověď.“ Na MPSV končí Trpkoš a Jirková zodpovědní za přípravu superdávky Echo24
+39. **Dětský ombudsman: Vyhláška o školním stravování se mění na úkor dětí - Advokátní deník** — Advokátní deník [cs]
+   https://advokatnidenik.cz/2026/12/03/detsky-ombudsman-vyhlaska-o-skolnim-stravovani-se-meni-na-ukor-deti/
+   Dětský ombudsman: Vyhláška o školním stravování se mění na úkor dětí Advokátní deník
 
-40. **Glosa: Superdávka aneb Když stát potřebuje sociální pomoc - Seznam** — Seznam [cs]
-   https://medium.seznam.cz/clanek/jiri-riki-rehacek-glosa-superdavka-aneb-kdyz-stat-potrebuje-socialni-pomoc-354632
-   Glosa: Superdávka aneb Když stát potřebuje sociální pomoc Seznam
+40. **Svlékání do naha, dřepování, toaleťák jen na požádání: Ombudsmanka Šabatová kritizuje policejní cely - Blesk.cz** — Blesk.cz [cs]
+   https://www.blesk.cz/galerie/regiony-brno/679376/svlekani-do-naha-drepovani-toaletak-jen-na-pozadani-ombudsmanka-sabatova-kritizuje-policejni-cely?foto=3
+   Svlékání do naha, dřepování, toaleťák jen na požádání: Ombudsmanka Šabatová kritizuje policejní cely Blesk.cz
 
-41. **Kdo zavinil průšvih se superdávkou? Babiš zuří a kritizuje Jurečku, ten se hájí - Seznam Zprávy** — Seznam Zprávy [cs]
-   https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-kdo-zavinil-prusvih-se-superdavkou-babis-zuri-a-kritizuje-jurecku-ten-se-haji-322027
-   Kdo zavinil průšvih se superdávkou? Babiš zuří a kritizuje Jurečku, ten se hájí Seznam Zprávy
-
-42. **Náhlý konec vlivného ředitele na MPSV: vaz mu zlomila superdávka - CNN Prima NEWS** — CNN Prima NEWS [cs]
-   https://cnn.iprima.cz/nahly-konec-vlivneho-reditele-na-ministerstvu-vaz-mu-zlomila-superdavka-528766
-   Náhlý konec vlivného ředitele na MPSV: vaz mu zlomila superdávka CNN Prima NEWS
-
-43. **Šance na dostupné bydlení v Polance nad Odrou. Obec buduje vlastní byty, celkem jich bude 14 - iROZHLAS** — iROZHLAS [cs]
-   https://www.irozhlas.cz/zpravy-domov/sance-na-dostupne-bydleni-v-polance-nad-odrou-obec-buduje-vlastni-byty-celkem_2612020905_aln
-   Šance na dostupné bydlení v Polance nad Odrou. Obec buduje vlastní byty, celkem jich bude 14 iROZHLAS
-
-44. **Rozsáhlý požár ubytovny. Hasiči zachraňovali obyvatele ze zakouřené budovy - hasici.cz** — hasici.cz [cs]
-   https://www.hasici.cz/zhave-aktuality/Z-regionu/Stredocesky-kraj/Rozsahly-pozar-ubytovny-Hasici-zachranovali-obyvat
-   Rozsáhlý požár ubytovny. Hasiči zachraňovali obyvatele ze zakouřené budovy hasici.cz
-
-45. **Svah nad silnicí Na Vyhlídce v Karlových Varech se dal do pohybu. Město za 7 milionů připravuje zpevnění - Metro.cz** — Metro.cz [cs]
-   https://www.metro.cz/kraje/karlovarsky-kraj/svah-nad-silnici-na-vyhlidce-v-karlovych-varech-se-dal-do-pohybu-mesto-za-7-milionu-pripravuje-zpevn.A261201_140039_metro-vary-zpravy_air
-   Svah nad silnicí Na Vyhlídce v Karlových Varech se dal do pohybu. Město za 7 milionů připravuje zpevnění Metro.cz
-
-46. **Ubytovnu v kutnohorském Lorci zachvátil požár. V ohrožení bylo třicet lidí - Kutnohorský deník** — Kutnohorský deník [cs]
-   https://kutnohorsky.denik.cz/nehody/kutna-hora-pozar-ubytovna-lorec-hasici-evakuace/
-   Ubytovnu v kutnohorském Lorci zachvátil požár. V ohrožení bylo třicet lidí Kutnohorský deník
-
-47. **„Ubytujte lidi bez domova!“ vyzývají pražské politiky neziskovky. Magistrát proto otevře dvě nové ubytovny - Blesk.cz** — Blesk.cz [cs]
-   https://www.blesk.cz/galerie/regiony-praha/1147834/ubytujte-lidi-bez-domova-vyzyvaji-prazske-politiky-neziskovky-magistrat-proto-otevre-dve-nove-ubytovny?foto=1
-   „Ubytujte lidi bez domova!“ vyzývají pražské politiky neziskovky. Magistrát proto otevře dvě nové ubytovny Blesk.cz
-
-48. **Město privatizovalo víc bytů, než postavilo. Napravíme to, říká lídr Pirátů Adam Zemek – fotogalerie - Brněnská Drbna** — Brněnská Drbna [cs]
-   https://brnenska.drbna.cz/galerie/clanek/901430-mesto-privatizovalo-vic-bytu-nez-postavilo-napravime-to-rika-lidr-piratu-adam-zemek.html
-   Město privatizovalo víc bytů, než postavilo. Napravíme to, říká lídr Pirátů Adam Zemek – fotogalerie Brněnská Drbna
-
-49. **Sněmovna schválila změny v systému asistentů pedagoga. Upraví financování i jejich podporu - Hospodářské noviny** — Hospodářské noviny [cs]
-   https://domaci.hn.cz/c1-67967590-snemovna-schvalila-zmeny-v-systemu-asistentu-pedagoga-upravi-financovani-i-jejich-podporu
-   Sněmovna schválila změny v systému asistentů pedagoga. Upraví financování i jejich podporu Hospodářské noviny
-
-50. **ÚS zrušil podmínky příspěvku na vůz pro autisty, dal politikům čas na změnu - ČT24** — ČT24 [cs]
-   https://ct24.ceskatelevize.cz/clanek/domaci/us-zrusil-podminky-prispevku-na-vuz-pro-autisty-dal-vsak-politikum-cas-na-zmenu-380138
-   ÚS zrušil podmínky příspěvku na vůz pro autisty, dal politikům čas na změnu ČT24
-
-51. **Diskuze: Ben Cristovao o sestře Biance: Varoval jsem ji před Českým lvem. České fuj je specifické - Reflex.cz** — Reflex.cz [cs]
-   https://www.reflex.cz/diskuse/1381656/1
-   Diskuze: Ben Cristovao o sestře Biance: Varoval jsem ji před Českým lvem. České fuj je specifické Reflex.cz
-
-52. **Překotná změna na úkor dětí. Ombudsman tepe vyhlášku o školním stravování - iDNES.cz** — iDNES.cz [cs]
-   https://www.idnes.cz/zpravy/domaci/vyhlaska-o-skolnim-stravovani-se-podle-detskeho-ombudsmana-meni-na-ukor-deti.A261202_115501_domaci_aoc
-   Překotná změna na úkor dětí. Ombudsman tepe vyhlášku o školním stravování iDNES.cz
-
-53. **Nejnovější triky „šmejdů“: Vydávají se za kurýry, kteří nemohou rozluštit adresu na balíku - Český rozhlas Pardubice** — Český rozhlas Pardubice [cs]
-   https://pardubice.rozhlas.cz/nejnovejsi-triky-smejdu-vydavaji-se-za-kuryry-kteri-nemohou-rozlustit-adresu-na-9660607
-   Nejnovější triky „šmejdů“: Vydávají se za kurýry, kteří nemohou rozluštit adresu na balíku Český rozhlas Pardubice
-
-54. **Nová pravidla školních obědů se dotknou 1,6 milionu dětí - Frekvence 1** — Frekvence 1 [cs]
-   https://www.frekvence1.cz/clanky/zpravy-ctk/skolni-jidelny-maji-prijit-o-spotrebni-kos-ombudsman-mluvi-o-experimentu.shtml
-   Nová pravidla školních obědů se dotknou 1,6 milionu dětí Frekvence 1
-
-55. **Máte na domě starý eternit? Od letoška platí nová pravidla. Za jednu chybu hrozí pokuta - Náš REGION** — Náš REGION [cs]
-   https://nasregion.cz/mate-na-dome-stary-eternit-od-letoska-plati-nova-pravidla-za-jednu-chybu-hrozi-pokuta-474217/
-   Máte na domě starý eternit? Od letoška platí nová pravidla. Za jednu chybu hrozí pokuta Náš REGION
-
-56. **ZAVÁDĚJÍCÍ: Polsko neodebírá Ukrajincům ochranu automaticky po dovolené - Manipulátoři.cz** — Manipulátoři.cz [cs]
-   https://manipulatori.cz/zavadejici-polsko-neodebira-ukrajincum-ochranu-automaticky-po-dovolene/
-   ZAVÁDĚJÍCÍ: Polsko neodebírá Ukrajincům ochranu automaticky po dovolené Manipulátoři.cz
+41. **Organizace se obávají změn pravidel ve školních jídelnách. Ministři kroky hájí - ČT24** — ČT24 [cs]
+   https://ct24.ceskatelevize.cz/clanek/domaci/organizace-se-obavaji-zmen-pravidel-ve-skolnich-jidelnach-plaga-i-stastny-kroky-haji-379518
+   Organizace se obávají změn pravidel ve školních jídelnách. Ministři kroky hájí ČT24
