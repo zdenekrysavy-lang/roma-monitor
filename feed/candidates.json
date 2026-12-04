@@ -1,29 +1,740 @@
 {
-  "generated_utc": "2026-12-03T21:14:11+00:00",
-  "count": 89,
+  "generated_utc": "2026-12-04T07:43:22+00:00",
+  "count": 167,
   "sources": {
     "profile": "world",
-    "google_news": 171,
+    "google_news": 185,
     "google_news_status": "ok",
-    "gdelt": 0,
-    "gdelt_status": "rate_limited",
-    "gdelt_note": "HTTP 429 (rate-limit)",
+    "gdelt": 58,
+    "gdelt_status": "ok",
+    "gdelt_note": "",
     "feeds": 36,
     "news_feeds": 0,
     "watch": 4,
-    "before_dedup": 208,
-    "total": 184,
-    "skipped_seen": 95,
-    "gn_resolved": 82,
-    "gn_resolve_tried": 82,
+    "before_dedup": 277,
+    "total": 252,
+    "skipped_seen": 173,
+    "gn_resolved": 55,
+    "gn_resolve_tried": 57,
     "dropped_after_resolve": 0,
-    "new": 89,
-    "carried_over": 0,
+    "new": 79,
+    "carried_over": 88,
     "window_start": "2026-12-03T07:46:20+00:00",
-    "publish_run": false,
+    "publish_run": true,
     "vps_trigger": "ok"
   },
   "candidates": [
+    {
+      "title": "Simona z Krompách zbiera ocenenia. Jej sny však siahajú ďalej - Roma Television",
+      "url": "https://romatv.sk/zaujimavosti/simona-z-kromp%C3%A1ch-zbiera-ocenenia-jej-sny-v%C5%A1ak-siahaj%C3%BA-%C4%8Falej/1401253",
+      "source": "Roma Television",
+      "snippet": "Simona z Krompách zbiera ocenenia. Jej sny však siahajú ďalej Roma Television",
+      "published": "Thu, 03 Dec 2026 05:10:00 GMT",
+      "lang": "sk",
+      "collected_utc": "2026-12-04T07:43:22+00:00"
+    },
+    {
+      "title": "Česko vypláca odškodné za sterilizácie. Slovensko stále zaostáva - Roma Television",
+      "url": "https://romatv.sk/zahrani%C4%8Die/%C4%8Desko-vypl%C3%A1ca-od%C5%A1kodn%C3%A9-za-steriliz%C3%A1cie-slovensko-st%C3%A1le-zaost%C3%A1va/1401255",
+      "source": "Roma Television",
+      "snippet": "Česko vypláca odškodné za sterilizácie. Slovensko stále zaostáva Roma Television",
+      "published": "Thu, 03 Dec 2026 18:52:56 GMT",
+      "lang": "sk",
+      "collected_utc": "2026-12-04T07:43:22+00:00"
+    },
+    {
+      "title": "Trvalé riešenie neexistuje Kolačkov to asi dá na Letanovce - Postoj",
+      "url": "https://www.postoj.sk/204151/kolackov-to-asi-da-na-letanovce",
+      "source": "Postoj",
+      "snippet": "Trvalé riešenie neexistuje Kolačkov to asi dá na Letanovce Postoj",
+      "published": "Thu, 03 Dec 2026 19:08:23 GMT",
+      "lang": "sk",
+      "collected_utc": "2026-12-04T07:43:22+00:00"
+    },
+    {
+      "title": "Nesprávne diagnózy posielajú deti do špeciálnych škôl, štát to stojí milióny, no ministerstvo o vyvodzovaní zodpovednosti mlčí - ICJK - Investigatívne Centrum Jána Kuciaka",
+      "url": "https://www.icjk.sk/502/Nespravne-diagnozy-posielaju-deti-do-specialnych-skol-stat-to-stoji-miliony-no-ministerstvo-o-vyvodzovani-zodpovednosti-mlci",
+      "source": "Investigatívne Centrum Jána Kuciaka",
+      "snippet": "Nesprávne diagnózy posielajú deti do špeciálnych škôl, štát to stojí milióny, no ministerstvo o vyvodzovaní zodpovednosti mlčí - ICJK Investigatívne Centrum Jána Kuciaka",
+      "published": "Thu, 03 Dec 2026 10:04:14 GMT",
+      "lang": "sk",
+      "collected_utc": "2026-12-04T07:43:22+00:00"
+    },
+    {
+      "title": "Eva vyrastala ako svedkyňa Jehovova: „Je to nebezpečný kult. Rozširujú sa aj v rómskych osadách a zneužívajú ľudí“ (Rozhovor) - Refresher",
+      "url": "https://refresher.sk/205826-Eva-vyrastala-ako-svedkyna-Jehovova-Je-to-nebezpecny-kult-Rozsiruju-sa-aj-v-romskych-osadach-a-zneuzivaju-ludi-Rozhovor/gallery/16?return=image-16",
+      "source": "Refresher",
+      "snippet": "Eva vyrastala ako svedkyňa Jehovova: „Je to nebezpečný kult. Rozširujú sa aj v rómskych osadách a zneužívajú ľudí“ (Rozhovor) Refresher",
+      "published": "Wed, 02 Dec 2026 09:24:45 GMT",
+      "lang": "sk",
+      "collected_utc": "2026-12-04T07:43:22+00:00"
+    },
+    {
+      "title": "Žiadna miliarda na Rómov neexistuje, tvrdí splnomocnenec Daško. Jeho úrad dostáva od štátu 800-tisíc eur ročne - No Comment...",
+      "url": "https://nocomment.sk/2026/12/04/ziadna-miliarda-na-romov-neexistuje-tvrdi-splnomocnenec-dasko-jeho-urad-dostava-od-statu-800-tisic-eur-rocne/",
+      "source": "No Comment...",
+      "snippet": "Žiadna miliarda na Rómov neexistuje, tvrdí splnomocnenec Daško. Jeho úrad dostáva od štátu 800-tisíc eur ročne No Comment...",
+      "published": "Fri, 04 Dec 2026 01:12:42 GMT",
+      "lang": "sk",
+      "collected_utc": "2026-12-04T07:43:22+00:00"
+    },
+    {
+      "title": "MSU hockey loses lead late, pulls out 4-3 overtime win at Ohio State - Bradenton Herald",
+      "url": "https://www.bradenton.com/sports/article318390000.html",
+      "source": "Bradenton Herald",
+      "snippet": "MSU hockey loses lead late, pulls out 4-3 overtime win at Ohio State Bradenton Herald",
+      "published": "Fri, 04 Dec 2026 04:27:00 GMT",
+      "lang": "en",
+      "collected_utc": "2026-12-04T07:43:22+00:00"
+    },
+    {
+      "title": "Michigan State takes down Ohio State in OT thriller to open series - Tri-City Herald",
+      "url": "https://www.tri-cityherald.com/sports/article318390008.html",
+      "source": "Tri-City Herald",
+      "snippet": "Michigan State takes down Ohio State in OT thriller to open series Tri-City Herald",
+      "published": "Fri, 04 Dec 2026 03:56:00 GMT",
+      "lang": "en",
+      "collected_utc": "2026-12-04T07:43:22+00:00"
+    },
+    {
+      "title": "Brazil unveils airline aid package with up to $540 million in financing - WTVB",
+      "url": "https://wtvbam.com/2026/12/03/brazil-unveils-airline-aid-package-with-up-to-540-million-in-financing/",
+      "source": "WTVB",
+      "snippet": "Brazil unveils airline aid package with up to $540 million in financing WTVB",
+      "published": "Thu, 03 Dec 2026 23:23:42 GMT",
+      "lang": "en",
+      "collected_utc": "2026-12-04T07:43:22+00:00"
+    },
+    {
+      "title": "Michigan State closes first half with powerful jam from Coen Carr - ESPN",
+      "url": "http://www.espn.com/video/clip/_/id/50669206/michigan-state-closes-first-half-powerful-jam-coen-carr",
+      "source": "ESPN",
+      "snippet": "Michigan State closes first half with powerful jam from Coen Carr ESPN",
+      "published": "Thu, 03 Dec 2026 00:26:13 GMT",
+      "lang": "en",
+      "collected_utc": "2026-12-04T07:43:22+00:00"
+    },
+    {
+      "title": "Lula likely to keep Vieira as Brazil’s foreign minister, sources say - Internazionale",
+      "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/02/lula-likely-to-keep-vieira-as-brazil-s-foreign-minister-sources-say",
+      "source": "Internazionale",
+      "snippet": "Lula likely to keep Vieira as Brazil’s foreign minister, sources say Internazionale",
+      "published": "Wed, 02 Dec 2026 22:38:03 GMT",
+      "lang": "en",
+      "collected_utc": "2026-12-04T07:43:22+00:00"
+    },
+    {
+      "title": "Lula likely to keep Vieira as Brazil's foreign minister, sources say - Charlotte Observer",
+      "url": "https://www.charlotteobserver.com/news/nation-world/world/article318366575.html",
+      "source": "Charlotte Observer",
+      "snippet": "Lula likely to keep Vieira as Brazil's foreign minister, sources say Charlotte Observer",
+      "published": "Wed, 02 Dec 2026 23:00:15 GMT",
+      "lang": "en",
+      "collected_utc": "2026-12-04T07:43:22+00:00"
+    },
+    {
+      "title": "The Walt Disney Family Museum to Host Screenings of 'The Hunchback of Notre Dame' Throughout December - Daps Magic",
+      "url": "https://dapsmagic.com/2026/12/the-walt-disney-family-museum-to-host-screenings-of-the-hunchback-of-notre-dame-throughout-december/",
+      "source": "Daps Magic",
+      "snippet": "The Walt Disney Family Museum to Host Screenings of 'The Hunchback of Notre Dame' Throughout December Daps Magic",
+      "published": "Thu, 03 Dec 2026 19:16:17 GMT",
+      "lang": "en",
+      "collected_utc": "2026-12-04T07:43:22+00:00"
+    },
+    {
+      "title": "Ez a szociális állam nem tud mit kezdeni a romákkal. Igazából talán nem is akar - Paraméter",
+      "url": "https://parameter.sk/1410638/ez-a-szocialis-allam-nem-tud-mit-kezdeni-a-romakkal-igazabol-talan-nem-is-akar/",
+      "source": "Paraméter",
+      "snippet": "Ez a szociális állam nem tud mit kezdeni a romákkal. Igazából talán nem is akar Paraméter",
+      "published": "Thu, 03 Dec 2026 05:34:00 GMT",
+      "lang": "hu",
+      "collected_utc": "2026-12-04T07:43:22+00:00"
+    },
+    {
+      "title": "Vicc: Két cigány megy egy biciklivel, egy zsákot szorongatva – - Bikuci.hu",
+      "url": "https://www.bikuci.hu/vicc-ket-cigany-megy-egy-biciklivel-egy-zsakot-szorongatva-3/",
+      "source": "Bikuci.hu",
+      "snippet": "Vicc: Két cigány megy egy biciklivel, egy zsákot szorongatva – Bikuci.hu",
+      "published": "Fri, 04 Dec 2026 05:14:11 GMT",
+      "lang": "hu",
+      "collected_utc": "2026-12-04T07:43:22+00:00"
+    },
+    {
+      "title": "Legfőbb ügyészség: újraindul a nyomozás az Elios Zrt. és a Híd a munka világába program ügyében - Hírklikk",
+      "url": "https://hirklikk.hu/kozelet/legfobb-ugyeszseg-ujraindul-a-nyomozas-az-elios-zrt-es-a-hid-a-munka-vilagaba-program-ugyeben/460194",
+      "source": "Hírklikk",
+      "snippet": "Legfőbb ügyészség: újraindul a nyomozás az Elios Zrt. és a Híd a munka világába program ügyében Hírklikk",
+      "published": "Thu, 03 Dec 2026 08:53:37 GMT",
+      "lang": "hu",
+      "collected_utc": "2026-12-04T07:43:22+00:00"
+    },
+    {
+      "title": "Un mister vechi de două milenii: inscripția dispărută, care ascunde istoria Colosseumului din Roma - Historia",
+      "url": "https://historia.ro/sectiune/actualitate/un-mister-vechi-de-doua-milenii-inscriptia-2576436.html",
+      "source": "Historia",
+      "snippet": "Un mister vechi de două milenii: inscripția dispărută, care ascunde istoria Colosseumului din Roma Historia",
+      "published": "Fri, 04 Dec 2026 05:32:41 GMT",
+      "lang": "ro",
+      "collected_utc": "2026-12-04T07:43:22+00:00"
+    },
+    {
+      "title": "Italia, pregătită să reexamineze majorările de taxe aplicate băncilor, în urma criticilor BCE - afaceri.news",
+      "url": "https://www.afaceri.news/italia-pregatita-sa-reexamineze-majorarile-de-taxe-aplicate-bancilor-in-urma-criticilor-bce/",
+      "source": "afaceri.news",
+      "snippet": "Italia, pregătită să reexamineze majorările de taxe aplicate băncilor, în urma criticilor BCE afaceri.news",
+      "published": "Thu, 03 Dec 2026 22:38:01 GMT",
+      "lang": "ro",
+      "collected_utc": "2026-12-04T07:43:22+00:00"
+    },
+    {
+      "title": "Muzee gratuite, luminițe de Crăciun și „Mai multe cărți, mai mult gratuit”: evenimente de weekend la Roma. - Agenzia Nova",
+      "url": "https://www.agenzianova.com/ro/news/Muzee-gratuite--lumini%C8%9Be-de-Cr%C4%83ciun-%C8%99i-mai-multe-c%C4%83r%C8%9Bi-%C3%AEnseamn%C4%83-mai-multe-evenimente-gratuite-de-weekend-la-Roma./",
+      "source": "Agenzia Nova",
+      "snippet": "Muzee gratuite, luminițe de Crăciun și „Mai multe cărți, mai mult gratuit”: evenimente de weekend la Roma. Agenzia Nova",
+      "published": "Thu, 03 Dec 2026 18:00:18 GMT",
+      "lang": "ro",
+      "collected_utc": "2026-12-04T07:43:22+00:00"
+    },
+    {
+      "title": "Micii roboticieni din Hunedoara au câștigat două premii la Olimpiada Internațională de la Roma - Gazeta de dimineata",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNaEpTTVRHNF9HWURSWkxLNS1GMHJaN3BSWTZRWDRBRGM4RGRzMi1UWmpUZTUyYmNzek9qLWF6eGdDbFFNa1R6eUdyRWdWTW45WFdlWl9mNEd0b1lBMkhUYTZsa0haMFBudFI3YmZEX2pCQWg5NzlNTHNLN1dmbkVKc1FaS29VMWoyMXV0eEVqNEJwUkw5X0xkM3B0eG5nMUZGek1ZM2NNUVNDVmZDdzhHVmlwZHNGSURFOWNKekVRRW04bVk?oc=5",
+      "source": "Gazeta de dimineata",
+      "snippet": "Micii roboticieni din Hunedoara au câștigat două premii la Olimpiada Internațională de la Roma Gazeta de dimineata",
+      "published": "Thu, 03 Dec 2026 09:41:01 GMT",
+      "lang": "ro",
+      "collected_utc": "2026-12-04T07:43:22+00:00"
+    },
+    {
+      "title": "Dronele vor transporta sânge și organe între spitale: primul zbor nocturn la Roma - Agenzia Nova",
+      "url": "https://www.agenzianova.com/ro/news/Dronele-vor-transporta-s%C3%A2nge-%C8%99i-organe-%C3%AEntre-spitalele-din-Roma%3A-primul-zbor-nocturn/",
+      "source": "Agenzia Nova",
+      "snippet": "Dronele vor transporta sânge și organe între spitale: primul zbor nocturn la Roma Agenzia Nova",
+      "published": "Thu, 03 Dec 2026 18:30:30 GMT",
+      "lang": "ro",
+      "collected_utc": "2026-12-04T07:43:22+00:00"
+    },
+    {
+      "title": "Planul Berlinului de a limita libera circulaţie a persoanelor fără adăpost o cedare în faţa radicalilor de dreapta? - RFI",
+      "url": "https://www.rfi.fr/ro/europa/20261204-planul-berlinului-de-a-limita-libera-circula%C5%A3ie-a-persoanelor-f%C4%83r%C4%83-ad%C4%83post-o-cedare-%C3%AEn-fa%C5%A3a-radicalilor-de-dreapta",
+      "source": "RFI",
+      "snippet": "Planul Berlinului de a limita libera circulaţie a persoanelor fără adăpost o cedare în faţa radicalilor de dreapta? RFI",
+      "published": "Fri, 04 Dec 2026 04:48:07 GMT",
+      "lang": "ro",
+      "collected_utc": "2026-12-04T07:43:22+00:00"
+    },
+    {
+      "title": "Români implicați într-o fraudă de 5 milioane de euro cu ajutoare sociale, în Italia - romania-actualitati.ro",
+      "url": "https://www.romania-actualitati.ro/stiri/romania/romani-implicati-intr-o-frauda-de-5-milioane-de-euro-cu-ajutoare-sociale-in-italia-id238497.html",
+      "source": "romania-actualitati.ro",
+      "snippet": "Români implicați într-o fraudă de 5 milioane de euro cu ajutoare sociale, în Italia romania-actualitati.ro",
+      "published": "Thu, 03 Dec 2026 13:45:22 GMT",
+      "lang": "ro",
+      "collected_utc": "2026-12-04T07:43:22+00:00"
+    },
+    {
+      "title": "Monica Bellucci, despre rolul revoluționar pe care l-a primit la 50 de ani. Cum a sfidat standardele de la Hollywood - www.filmnow.ro",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQLXV3cFR4ZXBVN2xUT1RkaWVkRlllMEItVnJIS19WMk9SWDMtbVd2a3gtSzZzMW9teFNnZEE5OVltV3ZaeGJQc0pEb01CVHJobGh5ZmNzcGc5SzR3ZExDTVZaUzlZWEgtZnJFZWRGa0owYjVzUlR4eG15djJBQVJTdXl6VzEwV2c4WjRsVFdsVUR6YUtMN0x0Snc2VnVCdUloQWZyeU5ONEhxMldSeUF6cHQzTk00VjBlM0RNakJrM002QUF3SkV4REdfcHZObUhJSlJncjRJeHlWcEtkdjlMQWVBWE50dlRlVHRaMkVnVlZOOGM2Z0lxaA?oc=5",
+      "source": "www.filmnow.ro",
+      "snippet": "Monica Bellucci, despre rolul revoluționar pe care l-a primit la 50 de ani. Cum a sfidat standardele de la Hollywood www.filmnow.ro",
+      "published": "Thu, 03 Dec 2026 16:36:59 GMT",
+      "lang": "ro",
+      "collected_utc": "2026-12-04T07:43:22+00:00"
+    },
+    {
+      "title": "Afro Gitano en Zagreb: ritmos africanos, jazz y hip-hop - KarloBag.eu",
+      "url": "https://karlobag.eu/es/musica/afro-gitano-debuta-en-zagreb-toni-kitanovski-baba-sissoko-y-dj-goce-fusionan-rit-zmwrm/",
+      "source": "KarloBag.eu",
+      "snippet": "Afro Gitano en Zagreb: ritmos africanos, jazz y hip-hop KarloBag.eu",
+      "published": "Thu, 03 Dec 2026 19:00:46 GMT",
+      "lang": "es",
+      "collected_utc": "2026-12-04T07:43:22+00:00"
+    },
+    {
+      "title": "Laura Jurado: \"En los años 60, una de las ideas al construir Son Banya fue que tuviera uso turístico\" - Cadena SER",
+      "url": "https://cadenaser.com/baleares/2026/12/03/laura-jurado-en-los-anos-60-una-de-las-ideas-al-construir-son-banya-fue-que-tuviera-uso-turistico-radio-mallorca/?outputType=amp",
+      "source": "Cadena SER",
+      "snippet": "Laura Jurado: \"En los años 60, una de las ideas al construir Son Banya fue que tuviera uso turístico\" Cadena SER",
+      "published": "Thu, 03 Dec 2026 13:25:10 GMT",
+      "lang": "es",
+      "collected_utc": "2026-12-04T07:43:22+00:00"
+    },
+    {
+      "title": "Presencia de gitanos y culebreros en los pueblos del Quindío: relatos de Fernando Ángel - El Quindiano",
+      "url": "https://elquindiano.com/noticia/283671/presencia-de-gitanos-y-culebreros-en-los-pueblos-del-quindio-relatos-de-fernando-angel/",
+      "source": "El Quindiano",
+      "snippet": "Presencia de gitanos y culebreros en los pueblos del Quindío: relatos de Fernando Ángel El Quindiano",
+      "published": "Fri, 04 Dec 2026 03:39:58 GMT",
+      "lang": "es",
+      "collected_utc": "2026-12-04T07:43:22+00:00"
+    },
+    {
+      "title": "Une parcelle occupée illégalement par des gens du voyage évacuée par les gendarmes à Randan - La Montagne",
+      "url": "https://www.lamontagne.fr/randan-63310/actualites/une-parcelle-occupee-illegalement-par-des-gens-du-voyage-evacuee-par-les-gendarmes-a-randan_15099202/",
+      "source": "La Montagne",
+      "snippet": "Une parcelle occupée illégalement par des gens du voyage évacuée par les gendarmes à Randan La Montagne",
+      "published": "Thu, 03 Dec 2026 12:44:00 GMT",
+      "lang": "fr",
+      "collected_utc": "2026-12-04T07:43:22+00:00"
+    },
+    {
+      "title": "Puy-de-Dôme : une opération d'évacuation ce jeudi matin à Randan, suite à l'occupation illégale d'un terrain - ici.fr",
+      "url": "https://www.ici.fr/auvergne-rhone-alpes/puy-de-dome-63/randan/puy-de-dome-une-operation-d-evacuation-ce-jeudi-matin-a-randan-suite-a-l-occupation-illegale-d-un-terrain-5359910",
+      "source": "ici.fr",
+      "snippet": "Puy-de-Dôme : une opération d'évacuation ce jeudi matin à Randan, suite à l'occupation illégale d'un terrain ici.fr",
+      "published": "Thu, 03 Dec 2026 11:12:59 GMT",
+      "lang": "fr",
+      "collected_utc": "2026-12-04T07:43:22+00:00"
+    },
+    {
+      "title": "Une tranchée creusée à Esneux contre les gens du voyage crée l’hécatombe chez les batraciens: « Ils sont pris au piège » - Sudinfo",
+      "url": "https://www.sudinfo.be/videos/regions/une-tranchee-creusee-a-esneux-contre-les-gens-du-voyage-cree-lhecatombe-chez-les-batraciens-ils-sont-pris-au-piege?page=298&param01=qv5p5fu&param02=01515498&param03=54",
+      "source": "Sudinfo",
+      "snippet": "Une tranchée creusée à Esneux contre les gens du voyage crée l’hécatombe chez les batraciens: « Ils sont pris au piège » Sudinfo",
+      "published": "Fri, 04 Dec 2026 00:23:17 GMT",
+      "lang": "fr",
+      "collected_utc": "2026-12-04T07:43:22+00:00"
+    },
+    {
+      "title": "Sinto Christian Pfeil: «Aufgeben war nie eine Option» - WELT",
+      "url": "https://www.welt.de/regionales/rheinland-pfalz-saarland/article6b122dcad08af517bfabcb29/sinto-christian-pfeil-aufgeben-war-nie-eine-option.html",
+      "source": "WELT",
+      "snippet": "Sinto Christian Pfeil: «Aufgeben war nie eine Option» WELT",
+      "published": "Fri, 04 Dec 2026 03:07:12 GMT",
+      "lang": "de",
+      "collected_utc": "2026-12-04T07:43:22+00:00"
+    },
+    {
+      "title": "И в България има огнище на хантавирус - Clinica.bg",
+      "url": "https://clinica.bg/37830-i-v-bylgariq-ima-ognishte-na-hantavirus",
+      "source": "Clinica.bg",
+      "snippet": "И в България има огнище на хантавирус Clinica.bg",
+      "published": "Thu, 03 Dec 2026 15:48:05 GMT",
+      "lang": "bg",
+      "collected_utc": "2026-12-04T07:43:22+00:00"
+    },
+    {
+      "title": "Булка беглец разпали война между сватове в Петрич, масов бой с ножове и дървета, има ранени и арестувани - вестник Струма",
+      "url": "https://www.struma.com/obshtestvo/bulka-beglec-razpali-voina-mejdu-svatove-v-petrich-masov-boi_252624/",
+      "source": "вестник Струма",
+      "snippet": "Булка беглец разпали война между сватове в Петрич, масов бой с ножове и дървета, има ранени и арестувани вестник Струма",
+      "published": "Fri, 04 Dec 2026 05:25:00 GMT",
+      "lang": "bg",
+      "collected_utc": "2026-12-04T07:43:22+00:00"
+    },
+    {
+      "title": "Унгария възобновява делото за компанията на зетя на Орбан - Fakti.bg",
+      "url": "https://fakti.bg/amp/razsledvania/1107322-ungaria-vazobnovava-deloto-za-kompaniata-na-zeta-na-orban",
+      "source": "Fakti.bg",
+      "snippet": "Унгария възобновява делото за компанията на зетя на Орбан Fakti.bg",
+      "published": "Thu, 03 Dec 2026 10:49:00 GMT",
+      "lang": "bg",
+      "collected_utc": "2026-12-04T07:43:22+00:00"
+    },
+    {
+      "title": "Στην ανακρίτρια 14χρονος Ρομά που φέρεται να έχει εμπλακεί σε τουλάχιστον 112 κλοπές από τον Μάιο του - Δημοκρατική της Ρόδου",
+      "url": "https://www.dimokratiki.gr/04-12-2026/stin-anakritria-14chronos-roma-pou-ferete-na-echi-eblaki-se-toulachiston-112-klopes-apo-ton-maio-tou-2024/",
+      "source": "Δημοκρατική της Ρόδου",
+      "snippet": "Στην ανακρίτρια 14χρονος Ρομά που φέρεται να έχει εμπλακεί σε τουλάχιστον 112 κλοπές από τον Μάιο του Δημοκρατική της Ρόδου",
+      "published": "Fri, 04 Dec 2026 06:17:50 GMT",
+      "lang": "el",
+      "collected_utc": "2026-12-04T07:43:22+00:00"
+    },
+    {
+      "title": "Εξαρθρώθηκε σπείρα που εξαπατούσε ηλικιωμένους με λεία 5,5 εκατ. ευρώ – 15 συλλήψεις - MEGA TV",
+      "url": "https://www.megatv.com/2026/12/03/eksarthrothike-speira-pou-eksapatouse-ilikiomenous-me-leia-55-ekat-eyro-15-syllipseis/",
+      "source": "MEGA TV",
+      "snippet": "Εξαρθρώθηκε σπείρα που εξαπατούσε ηλικιωμένους με λεία 5,5 εκατ. ευρώ – 15 συλλήψεις MEGA TV",
+      "published": "Thu, 03 Dec 2026 12:57:20 GMT",
+      "lang": "el",
+      "collected_utc": "2026-12-04T07:43:22+00:00"
+    },
+    {
+      "title": "Απάτες σε βάρος ηλικιωμένων: Βίντεο ντοκουμέντο από τη δράση της σπείρας που παρίστανε τους υπαλλήλους του ΔΕΔΔΗΕ - Flash.gr",
+      "url": "https://www.flash.gr/apates-se-varos-ilikiomenon-vinteo-ntokoumento-apo-ti-drasi-tis-speiras-pou-paristane-tous-ypallilous-tou-deddie-1651136",
+      "source": "Flash.gr",
+      "snippet": "Απάτες σε βάρος ηλικιωμένων: Βίντεο ντοκουμέντο από τη δράση της σπείρας που παρίστανε τους υπαλλήλους του ΔΕΔΔΗΕ Flash.gr",
+      "published": "Thu, 03 Dec 2026 10:07:26 GMT",
+      "lang": "el",
+      "collected_utc": "2026-12-04T07:43:22+00:00"
+    },
+    {
+      "title": "Μιχάλης Καλογεράκης, “Γκόλφω” | Καλημέρα – 958fm | 03 Δεκεμβρίου 2026 - ERT εcho",
+      "url": "https://www.ertecho.gr/radio/958fm/show/kalimera/podcast/1458846/mixalis-kalogerakis-gkolfo-kalimera-958fm-03-dekemvriou-2026/amp/",
+      "source": "ERT εcho",
+      "snippet": "Μιχάλης Καλογεράκης, “Γκόλφω” | Καλημέρα – 958fm | 03 Δεκεμβρίου 2026 ERT εcho",
+      "published": "Thu, 03 Dec 2026 11:26:00 GMT",
+      "lang": "el",
+      "collected_utc": "2026-12-04T07:43:22+00:00"
+    },
+    {
+      "title": "Οι πρωταγωνιστές της ημέρας σε ρόλο δημοσιογράφου στην πόλη - ΔΗΜΟΣ ΝΑΥΠΑΚΤΙΑΣ",
+      "url": "https://www.nafpaktos.gr/el/blog/%CE%BF%CE%B9-%CF%80%CF%81%CF%89%CF%84%CE%B1%CE%B3%CF%89%CE%BD%CE%B9%CF%83%CF%84%CE%AD%CF%82-%CF%84%CE%B7%CF%82-%CE%B7%CE%BC%CE%AD%CF%81%CE%B1%CF%82-%CF%83%CE%B5-%CF%81%CF%8C%CE%BB%CE%BF-%CE%B4%CE%B7%CE%BC%CE%BF%CF%83%CE%B9%CE%BF%CE%B3%CF%81%CE%AC%CF%86%CE%BF%CF%85-%CF%83%CF%84%CE%B7%CE%BD-%CF%80%CF%8C%CE%BB%CE%B7",
+      "source": "ΔΗΜΟΣ ΝΑΥΠΑΚΤΙΑΣ",
+      "snippet": "Οι πρωταγωνιστές της ημέρας σε ρόλο δημοσιογράφου στην πόλη ΔΗΜΟΣ ΝΑΥΠΑΚΤΙΑΣ",
+      "published": "Wed, 02 Dec 2026 22:52:48 GMT",
+      "lang": "el",
+      "collected_utc": "2026-12-04T07:43:22+00:00"
+    },
+    {
+      "title": "Θρασύτατοι οι \"μαϊμού\" τεχνικοί του ΔΕΔΔΗΕ: Απειλούσαν όσους καταλάβαιναν την απάτη - Λεία άνω των 5 εκατ. ευρώ - The TOC",
+      "url": "https://www.thetoc.gr/koinwnia/article/thrasutatoi-oi-maimou-texnikoi-tou-deddie-apeilousan-osous-katalabainan-tin-apati---leia-ano-ton-5-ekat-euro/?amp=true",
+      "source": "The TOC",
+      "snippet": "Θρασύτατοι οι \"μαϊμού\" τεχνικοί του ΔΕΔΔΗΕ: Απειλούσαν όσους καταλάβαιναν την απάτη - Λεία άνω των 5 εκατ. ευρώ The TOC",
+      "published": "Fri, 04 Dec 2026 05:41:23 GMT",
+      "lang": "el",
+      "collected_utc": "2026-12-04T07:43:22+00:00"
+    },
+    {
+      "title": "Σχολεία στην «κατάψυξη»: Μάθημα με μπουφάν και κουβέρτες λόγω έλλειψης θέρμανσης - MeaCulpa.gr - Howl.Link",
+      "url": "https://t.co/8GTb14aC8i",
+      "source": "Howl.Link",
+      "snippet": "Σχολεία στην «κατάψυξη»: Μάθημα με μπουφάν και κουβέρτες λόγω έλλειψης θέρμανσης - MeaCulpa.gr Howl.Link",
+      "published": "Thu, 03 Dec 2026 17:40:21 GMT",
+      "lang": "el",
+      "collected_utc": "2026-12-04T07:43:22+00:00"
+    },
+    {
+      "title": "«Πόσα άτομα μένετε στην οικία;» – Οι διάλογοι της σπείρας Ρομά που παρίστανε τους… τεχνικούς της ΔΕΗ - Η Βραδυνή",
+      "url": "https://www.vradini.gr/ellada/posa-atoma-menete-stin-oikia-oi-dialogoi-tis-speiras-roma-poy-paristane-toys-texnikoys-tis-dei/1800993/",
+      "source": "Η Βραδυνή",
+      "snippet": "«Πόσα άτομα μένετε στην οικία;» – Οι διάλογοι της σπείρας Ρομά που παρίστανε τους… τεχνικούς της ΔΕΗ Η Βραδυνή",
+      "published": "Thu, 03 Dec 2026 16:18:49 GMT",
+      "lang": "el",
+      "collected_utc": "2026-12-04T07:43:22+00:00"
+    },
+    {
+      "title": "Don Vasyl z zespołem - Koncert Jubileuszowy 55-lecie \"Od Czardasza do Przeboju\" w Głogowie - Głogów Nasze Miasto",
+      "url": "https://glogow.naszemiasto.pl/don-vasyl-z-zespolem-koncert-jubileuszowy-55-lecie-od-czardasza-do-przeboju/kw/c13-3496077",
+      "source": "Głogów Nasze Miasto",
+      "snippet": "Don Vasyl z zespołem - Koncert Jubileuszowy 55-lecie \"Od Czardasza do Przeboju\" w Głogowie Głogów Nasze Miasto",
+      "published": "Fri, 04 Dec 2026 02:59:30 GMT",
+      "lang": "pl",
+      "collected_utc": "2026-12-04T07:43:22+00:00"
+    },
+    {
+      "title": "Złoto, kryształy i cygańska dusza. Tak wygląda luksusowa rezydencja Dona Vasyla 03.12.2026 - GP24",
+      "url": "https://gp24.pl/zloto-krysztaly-i-cyganska-dusza-tak-wyglada-luksusowa-rezydencja-dona-vasyla-03-12-2026/gh/c9p2-29417133/2",
+      "source": "GP24",
+      "snippet": "Złoto, kryształy i cygańska dusza. Tak wygląda luksusowa rezydencja Dona Vasyla 03.12.2026 GP24",
+      "published": "Thu, 03 Dec 2026 19:36:10 GMT",
+      "lang": "pl",
+      "collected_utc": "2026-12-04T07:43:22+00:00"
+    },
+    {
+      "title": "Tak luksusowo mieszka Don Vasyl. Zobacz bogate wnętrza domu artysty! - GP24",
+      "url": "https://gp24.pl/zloto-krysztaly-i-cyganska-dusza-tak-wyglada-luksusowa-rezydencja-dona-vasyla-03-12-2026/ar/c9p2-29417133",
+      "source": "GP24",
+      "snippet": "Tak luksusowo mieszka Don Vasyl. Zobacz bogate wnętrza domu artysty! GP24",
+      "published": "Thu, 03 Dec 2026 06:53:37 GMT",
+      "lang": "pl",
+      "collected_utc": "2026-12-04T07:43:22+00:00"
+    },
+    {
+      "title": "Każdy może zatrzymać deszcz w swoim ogrodzie - Radio Kraków",
+      "url": "https://radiokrakow.pl/podcasty/ekospotkania/kazdy-moze-zatrzymac-deszcz-w-swoim-ogrodzie/188524",
+      "source": "Radio Kraków",
+      "snippet": "Każdy może zatrzymać deszcz w swoim ogrodzie Radio Kraków",
+      "published": "Thu, 03 Dec 2026 13:09:00 GMT",
+      "lang": "pl",
+      "collected_utc": "2026-12-04T07:43:22+00:00"
+    },
+    {
+      "title": "Kolejne awarie wodociągów w Krakowie. Mieszkańcy trzech rejonów bez wody - Radio Kraków",
+      "url": "https://radiokrakow.pl/wiadomosci/krakow/kolejne-awarie-wodociagow-w-krakowie-mieszkancy-trzech-rejonow-bez-wody/188506",
+      "source": "Radio Kraków",
+      "snippet": "Kolejne awarie wodociągów w Krakowie. Mieszkańcy trzech rejonów bez wody Radio Kraków",
+      "published": "Thu, 03 Dec 2026 08:53:00 GMT",
+      "lang": "pl",
+      "collected_utc": "2026-12-04T07:43:22+00:00"
+    },
+    {
+      "title": "259 szopek krakowskich w konkursie - Radio Kraków",
+      "url": "https://radiokrakow.pl/galerie/259-szopek-krakowskich-w-konkursie/188529",
+      "source": "Radio Kraków",
+      "snippet": "259 szopek krakowskich w konkursie Radio Kraków",
+      "published": "Thu, 03 Dec 2026 13:59:50 GMT",
+      "lang": "pl",
+      "collected_utc": "2026-12-04T07:43:22+00:00"
+    },
+    {
+      "title": "Małopolanie w czołówce rankingu. Tylko jeden region wypadł lepiej - Radio Kraków",
+      "url": "https://radiokrakow.pl/wiadomosci/malopolska/malopolanie-w-czolowce-rankingu-tylko-jeden-region-wypadl-lepiej/188547",
+      "source": "Radio Kraków",
+      "snippet": "Małopolanie w czołówce rankingu. Tylko jeden region wypadł lepiej Radio Kraków",
+      "published": "Fri, 04 Dec 2026 05:38:00 GMT",
+      "lang": "pl",
+      "collected_utc": "2026-12-04T07:43:22+00:00"
+    },
+    {
+      "title": "Śmiertelne potrącenie w Rudawie. Utrudnienia na kolei - Radio Kraków",
+      "url": "https://radiokrakow.pl/wiadomosci/krakow/smiertelne-potracenie-w-rudawie-wstrzymano-ruch-pociagow/188532",
+      "source": "Radio Kraków",
+      "snippet": "Śmiertelne potrącenie w Rudawie. Utrudnienia na kolei Radio Kraków",
+      "published": "Thu, 03 Dec 2026 14:39:00 GMT",
+      "lang": "pl",
+      "collected_utc": "2026-12-04T07:43:22+00:00"
+    },
+    {
+      "title": "“São Paulo em Hi-Fi”: 10 Anos Depois - Sesc São Paulo",
+      "url": "https://www.sescsp.org.br/programacao/sao-paulo-em-hi-fi-10-anos-depois/",
+      "source": "Sesc São Paulo",
+      "snippet": "“São Paulo em Hi-Fi”: 10 Anos Depois Sesc São Paulo",
+      "published": "Thu, 03 Dec 2026 04:10:47 GMT",
+      "lang": "pt",
+      "collected_utc": "2026-12-04T07:43:22+00:00"
+    },
+    {
+      "title": "MUNICÍPIO DIVULGA CANDIDATURAS AO PROGRAMA ROMA EDUCA - CM Marinha Grande",
+      "url": "https://www.cm-mgrande.pt/rss-noticias/noticia/municipio-divulga-candidaturas-ao-programa-roma-educa",
+      "source": "CM Marinha Grande",
+      "snippet": "MUNICÍPIO DIVULGA CANDIDATURAS AO PROGRAMA ROMA EDUCA CM Marinha Grande",
+      "published": "Wed, 02 Dec 2026 14:31:00 GMT",
+      "lang": "pt",
+      "collected_utc": "2026-12-04T07:43:22+00:00"
+    },
+    {
+      "title": "Previsões para dezembro: tarólogo revela o futuro dos signos - Terra",
+      "url": "https://www.terra.com.br/vida-e-estilo/previsoes-para-dezembro-tarologo-revela-o-futuro-dos-signos,ff3a3bd586c71a242e30b9da09950fabih4fzw4g.html",
+      "source": "Terra",
+      "snippet": "Previsões para dezembro: tarólogo revela o futuro dos signos Terra",
+      "published": "Wed, 02 Dec 2026 10:01:00 GMT",
+      "lang": "pt",
+      "collected_utc": "2026-12-04T07:43:22+00:00"
+    },
+    {
+      "title": "Mulheres rurais da Bahia constroem carta com propostas para ampliar direitos e fortalecer políticas públicas - Bahia Comenta",
+      "url": "https://bahiacomenta.com.br/noticia/57158/mulheres-rurais-da-bahia-constroem-carta-com-propostas-para-ampliar-direitos-e-fortalecer-politicas-publicas/amp",
+      "source": "Bahia Comenta",
+      "snippet": "Mulheres rurais da Bahia constroem carta com propostas para ampliar direitos e fortalecer políticas públicas Bahia Comenta",
+      "published": "Thu, 03 Dec 2026 20:46:00 GMT",
+      "lang": "pt",
+      "collected_utc": "2026-12-04T07:43:22+00:00"
+    },
+    {
+      "title": "Turismo de natureza cresce no Conde - A TARDE",
+      "url": "https://atarde.com.br/municipios/turismo-de-natureza-cresce-no-conde-1411546",
+      "source": "A TARDE",
+      "snippet": "Turismo de natureza cresce no Conde A TARDE",
+      "published": "Thu, 03 Dec 2026 20:20:00 GMT",
+      "lang": "pt",
+      "collected_utc": "2026-12-04T07:43:22+00:00"
+    },
+    {
+      "title": "Bailarinas de Botucatu buscam apoio para disputar Mundial de Dança na Argentina - Agência 14News",
+      "url": "https://14news.com.br/cultura/bailarinas-de-botucatu-buscam-apoio-para-disputar-mundial-de-danca-na-argentina/",
+      "source": "Agência 14News",
+      "snippet": "Bailarinas de Botucatu buscam apoio para disputar Mundial de Dança na Argentina Agência 14News",
+      "published": "Wed, 02 Dec 2026 09:59:11 GMT",
+      "lang": "pt",
+      "collected_utc": "2026-12-04T07:43:22+00:00"
+    },
+    {
+      "title": "Devinho Novaes anima Festa da Padroeira de Bela Vista com show em 13/12 - 93 Notícias",
+      "url": "https://93noticias.com.br/devinho-novaes-anima-festa-da-padroeira-de-bela-vista/",
+      "source": "93 Notícias",
+      "snippet": "Devinho Novaes anima Festa da Padroeira de Bela Vista com show em 13/12 93 Notícias",
+      "published": "Thu, 03 Dec 2026 19:49:28 GMT",
+      "lang": "pt",
+      "collected_utc": "2026-12-04T07:43:22+00:00"
+    },
+    {
+      "title": " « Ювентус » обыграл « Сассуоло » и вышел в четвертьфинал Кубка Италии",
+      "url": "https://lenta.ru/news/2026/12/04/yuventus-obygral-sassuolo-i-vyshel-v-chetvertfinal-kubka-italii/",
+      "source": "lenta.ru",
+      "snippet": "",
+      "published": "20261204T063000Z",
+      "lang": "Russian",
+      "collected_utc": "2026-12-04T07:43:22+00:00"
+    },
+    {
+      "title": "Drones ferry blood between hospitals in Rome at night , in a first for",
+      "url": "https://www.wantedinrome.com/news/italy-drones-ferry-blood-between-rome-hospitals.html",
+      "source": "wantedinrome.com",
+      "snippet": "",
+      "published": "20261204T063000Z",
+      "lang": "English",
+      "collected_utc": "2026-12-04T07:43:22+00:00"
+    },
+    {
+      "title": "Rome offers free shuttle buses for Christmas shopping in city centre",
+      "url": "https://www.wantedinrome.com/news/rome-unveils-free-shuttle-buses-for-christmas-shopping.html",
+      "source": "wantedinrome.com",
+      "snippet": "",
+      "published": "20261204T063000Z",
+      "lang": "English",
+      "collected_utc": "2026-12-04T07:43:22+00:00"
+    },
+    {
+      "title": "1 . 030 de zile în captivitate . Provocările întoarcerii acasă și mărturiile unui fost prizonier de război ucrainean : „ Copleșitor  ",
+      "url": "https://www.digi24.ro/stiri/externe/ue/1-030-de-zile-in-captivitate-provocarile-intoarcerii-acasa-si-marturiile-unui-fost-prizonier-de-razboi-ucrainean-coplesitor-4063375",
+      "source": "digi24.ro",
+      "snippet": "",
+      "published": "20261204T061500Z",
+      "lang": "Romanian",
+      "collected_utc": "2026-12-04T07:43:22+00:00"
+    },
+    {
+      "title": "Lituania cere interzicerea vacanțelor în Europa pentru ruși , cât timp Putin continuă războiul",
+      "url": "https://www.cotidianul.ro/lituania-cere-interzicerea-vacantelor-in-europa-pentru-rusi-cat-timp-putin-continua-razboiul/",
+      "source": "cotidianul.ro",
+      "snippet": "",
+      "published": "20261204T061500Z",
+      "lang": "Romanian",
+      "collected_utc": "2026-12-04T07:43:22+00:00"
+    },
+    {
+      "title": "Wawasan Rakyat sukar bantu BN kembali bertapak di Sarawak , kata penganalisis",
+      "url": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/04/wawasan-rakyat-sukar-bantu-bn-kembali-bertapak-di-sarawak-kata-penganalisis",
+      "source": "freemalaysiatoday.com",
+      "snippet": "",
+      "published": "20261204T043000Z",
+      "lang": "Malay",
+      "collected_utc": "2026-12-04T07:43:22+00:00"
+    },
+    {
+      "title": "Холодец среди овец . Сколько будет стоить новогодний стол и как сэкономить ? ",
+      "url": "https://aif.ru/money/market/holodec-sredi-ovec-skolko-budet-stoit-novogodniy-stol-i-kak-sekonomit",
+      "source": "aif.ru",
+      "snippet": "",
+      "published": "20261204T033000Z",
+      "lang": "Russian",
+      "collected_utc": "2026-12-04T07:43:22+00:00"
+    },
+    {
+      "title": "Einer der letzten Zeitzeugen - Sinto Christian Pfeil : „ Aufgeben war nie eine Option  - Panorama",
+      "url": "https://www.sueddeutsche.de/panorama/einer-der-letzten-zeitzeugen-sinto-christian-pfeil-aufgeben-war-nie-eine-option-dpa.urn-newsml-dpa-com-20090101-261204-930-93919",
+      "source": "sueddeutsche.de",
+      "snippet": "",
+      "published": "20261204T033000Z",
+      "lang": "German",
+      "collected_utc": "2026-12-04T07:43:22+00:00"
+    },
+    {
+      "title": "กาแฟดำใส่มะนาวมีประโยชน์ไหม ? 5 ข้อดี ดื่มแล้วช่วยลดน้ำหนักจริงหรือ ? ",
+      "url": "https://www.sanook.com/women/272837/",
+      "source": "sanook.com",
+      "snippet": "",
+      "published": "20261204T023000Z",
+      "lang": "Thai",
+      "collected_utc": "2026-12-04T07:43:22+00:00"
+    },
+    {
+      "title": "Rusia acusa sin pruebas a Europa de planear una  guerra nuclear  y de querer tomar Kaliningrado | Internacional",
+      "url": "https://elpais.com/internacional/2026-12-03/rusia-acusa-sin-pruebas-a-europa-de-planear-una-guerra-nuclear-y-de-querer-tomar-kaliningrado.html",
+      "source": "elpais.com",
+      "snippet": "",
+      "published": "20261204T013000Z",
+      "lang": "Spanish",
+      "collected_utc": "2026-12-04T07:43:22+00:00"
+    },
+    {
+      "title": "Δανιέλα Χατζή : « Στο σχολείο μου είχαν σπάσει τη μύτη » - Το μπούλινγκ που βίωσε και η γυναίκα που επέλεξε για μητέρα της",
+      "url": "https://www.inewsgr.com/184/daniela-chatzi-sto-scholeio-mou-eichan-spasei-ti-myti--to-boulingk-pou-viose-kai-i-gynaika-pou-epelexe-gia-mitera-tis.htm",
+      "source": "inewsgr.com",
+      "snippet": "",
+      "published": "20261203T233000Z",
+      "lang": "Greek",
+      "collected_utc": "2026-12-04T07:43:22+00:00"
+    },
+    {
+      "title": "Жора Крыжовников : « Мой самый главный судья – это я сам » ",
+      "url": "https://www.vedomosti.ru/lifestyle/characters/2026/12/04/1417881-moi-samii-glavnii-sudya",
+      "source": "vedomosti.ru",
+      "snippet": "",
+      "published": "20261203T223000Z",
+      "lang": "Russian",
+      "collected_utc": "2026-12-04T07:43:22+00:00"
+    },
+    {
+      "title": "Tentato omicidio a Bolzano dopo un agguato di fuoco tra famiglie Sinti rivali arrestato un 23enne",
+      "url": "https://www.zazoom.it/2026-12-03/tentato-omicidio-a-bolzano-dopo-un-agguato-di-fuoco-tra-famiglie-sinti-rivali-arrestato-un-23enne/20011696/",
+      "source": "zazoom.it",
+      "snippet": "",
+      "published": "20261203T223000Z",
+      "lang": "Italian",
+      "collected_utc": "2026-12-04T07:43:22+00:00"
+    },
+    {
+      "title": "Com um quê de trupe",
+      "url": "https://www.cartacapital.com.br/cultura/com-um-que-de-trupe/",
+      "source": "cartacapital.com.br",
+      "snippet": "",
+      "published": "20261203T213000Z",
+      "lang": "Portuguese",
+      "collected_utc": "2026-12-04T07:43:22+00:00"
+    },
+    {
+      "title": "英欧再  握手 ， 心结  能解吗 ？（ 环球热点 ） -- 国际 -- 人民网",
+      "url": "http://world.people.com.cn/n1/2026/1203/c1002-40844658.html",
+      "source": "world.people.com.cn",
+      "snippet": "",
+      "published": "20261203T023000Z",
+      "lang": "Chinese",
+      "collected_utc": "2026-12-04T07:43:22+00:00"
+    },
+    {
+      "title": "英欧再  握手 ， 心结  能解吗 ？ ",
+      "url": "https://baijiahao.baidu.com/s?id=1883517933924767514",
+      "source": "baijiahao.baidu.com",
+      "snippet": "",
+      "published": "20261203T023000Z",
+      "lang": "Chinese",
+      "collected_utc": "2026-12-04T07:43:22+00:00"
+    },
+    {
+      "title": "Punching Above Their Weight : What the Region and World Can Learn from the Republic of China ( Taiwan ) ",
+      "url": "https://zizonline.com/punching-above-their-weight-what-the-region-and-world-can-learn-from-the-republic-of-china-taiwan/",
+      "source": "zizonline.com",
+      "snippet": "",
+      "published": "20261203T013000Z",
+      "lang": "English",
+      "collected_utc": "2026-12-04T07:43:22+00:00"
+    },
+    {
+      "title": "Labour shakes up Nobel Committee | Norway News in English www . newsinenglish . no",
+      "url": "https://www.newsinenglish.no/2026/12/02/labour-shakes-up-nobel-committee/",
+      "source": "newsinenglish.no",
+      "snippet": "",
+      "published": "20261203T013000Z",
+      "lang": "English",
+      "collected_utc": "2026-12-04T07:43:22+00:00"
+    },
+    {
+      "title": "Cao Thiên Trang : Được chẩn đoán tiền ung thư , tuổi 33 viên mãn bên chồng",
+      "url": "https://vietgiaitri.com/cao-thien-trang-duoc-chan-doan-tien-ung-thu-tuoi-33-vien-man-ben-chong-20261203i7826788/",
+      "source": "vietgiaitri.com",
+      "snippet": "",
+      "published": "20261203T003000Z",
+      "lang": "Vietnamese",
+      "collected_utc": "2026-12-04T07:43:22+00:00"
+    },
+    {
+      "title": "Tragedija u Slovačkoj : Evakuacija naselja nakon požara u kojem je poginulo troje dece",
+      "url": "https://www.telegraf.rs/vesti/svet/4444272-tragedija-u-slovackoj-evakuacija-naselja-nakon-pozara-u-kojem-je-poginulo-troje-dece",
+      "source": "telegraf.rs",
+      "snippet": "",
+      "published": "20261203T003000Z",
+      "lang": "Serbian",
+      "collected_utc": "2026-12-04T07:43:22+00:00"
+    },
+    {
+      "title": "EE . UU . alerta ante posible extensión de la guerra de Ucrania a Europa mientras países fronterizos con Rusia blindan fronteras",
+      "url": "https://www.latercera.com/mundo/noticia/eeuu-alerta-ante-posible-extension-de-la-guerra-de-ucrania-a-europa-mientras-paises-fronterizos-con-rusia-blindan-fronteras/",
+      "source": "latercera.com",
+      "snippet": "",
+      "published": "20261203T003000Z",
+      "lang": "Spanish",
+      "collected_utc": "2026-12-04T07:43:22+00:00"
+    },
+    {
+      "title": "Los líderes bálticos se comprometen a impulsar el proceso de adhesión de Ucrania a la UE",
+      "url": "https://confirmado.com.ve/los-lideres-balticos-se-comprometen-a-impulsar-el-proceso-de-adhesion-de-ucrania-a-la-ue/",
+      "source": "confirmado.com.ve",
+      "snippet": "",
+      "published": "20261202T233000Z",
+      "lang": "Spanish",
+      "collected_utc": "2026-12-04T07:43:22+00:00"
+    },
     {
       "title": "Representation",
       "url": "https://rroma.org/representation-5/?utm_source=rss&utm_medium=rss&utm_campaign=representation-5",
@@ -417,15 +1128,6 @@
       "source": "La Razón",
       "snippet": "Carlos de Jacoba & Ciutat: gitanos somos todos en este disco La Razón",
       "published": "Thu, 03 Dec 2026 08:26:21 GMT",
-      "lang": "es",
-      "collected_utc": "2026-12-03T21:14:11+00:00"
-    },
-    {
-      "title": "Laura Jurado: \"En los años 60, una de las ideas al construir Son Banya fue que tuviera uso turístico\" - Cadena SER",
-      "url": "https://cadenaser.com/baleares/2026/12/03/laura-jurado-en-los-anos-60-una-de-las-ideas-al-construir-son-banya-fue-que-tuviera-uso-turistico-radio-mallorca/",
-      "source": "Cadena SER",
-      "snippet": "Laura Jurado: \"En los años 60, una de las ideas al construir Son Banya fue que tuviera uso turístico\" Cadena SER",
-      "published": "Thu, 03 Dec 2026 13:25:10 GMT",
       "lang": "es",
       "collected_utc": "2026-12-03T21:14:11+00:00"
     },
