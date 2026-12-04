@@ -1,46 +1,145 @@
 {
-  "generated_utc": "2026-12-03T21:14:54+00:00",
-  "count": 41,
+  "generated_utc": "2026-12-04T07:47:40+00:00",
+  "count": 51,
   "sources": {
     "profile": "cz",
-    "google_news": 193,
+    "google_news": 187,
     "google_news_status": "ok",
     "gdelt": 0,
     "gdelt_status": "disabled",
     "gdelt_note": "GDELT je v tomto profilu vypnutý",
     "feeds": 3,
-    "news_feeds": 11,
+    "news_feeds": 10,
     "watch": 1,
-    "before_dedup": 119,
-    "total": 105,
-    "skipped_seen": 61,
-    "gn_resolved": 38,
-    "gn_resolve_tried": 38,
-    "dropped_after_resolve": 3,
-    "new": 41,
-    "carried_over": 0,
+    "before_dedup": 106,
+    "total": 97,
+    "skipped_seen": 83,
+    "gn_resolved": 11,
+    "gn_resolve_tried": 11,
+    "dropped_after_resolve": 1,
+    "new": 13,
+    "carried_over": 38,
     "window_start": "2026-12-03T07:47:18+00:00",
-    "publish_run": false,
+    "publish_run": true,
     "vps_trigger": "ok"
   },
   "candidates": [
     {
-      "title": "Superdávka se dočká dalších změn",
-      "url": "https://www.novinky.cz/clanek/ekonomika-superdavka-se-docka-dalsich-zmen-40611947",
-      "source": "https://www.novinky.cz/rss",
-      "snippet": "Ministerstvo práce a sociálních věcí chystá další úpravu superdávky. Mimo jiné se bude týkat zálohového výživného, které vyplácí stát dětem, na něž jeden z rodičů neplatí alimenty. Novela má napravit i potíže, které v posledních měsících provázejí přepočet a výpočet této sociální dávky. Po jednání s",
-      "published": "Thu, 03 Dec 2026 15:25:41 +0100",
+      "title": "Juchelka byl na odstřel. Nechtěně ho zachránili Macinka s Okamurou",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-juchelka-byl-na-odstrel-nechtene-ho-zachranili-macinka-s-okamurou-322129",
+      "source": "https://www.seznamzpravy.cz/rss",
+      "snippet": "V případě zákonů týkajících se švarcsystému a podpory v nezaměstnanosti ještě Aleše Juchelku přinutili k otočce a změně názoru. Za chaos kolem superdávky musel odvolat dva vysoké úředníky. To vše, aby sám přežil.",
+      "published": "Fri, 04 Dec 2026 06:20:00 +0100",
       "lang": "cs",
-      "collected_utc": "2026-12-03T21:14:54+00:00"
+      "collected_utc": "2026-12-04T07:47:40+00:00"
     },
     {
-      "title": "Juchelka jednal s Pavlem o potížích se superdávkou. Systém je teď férovější, řekl",
-      "url": "https://www.idnes.cz/zpravy/domaci/prezident-petr-pavel-jednani-ministr-ales-juchelka-duchody-superdavka-svarcsystem.A261203_100826_domaci_jira#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
-      "source": "https://servis.idnes.cz/rss.aspx?c=zpravodaj",
-      "snippet": "Prezident Petr Pavel se v odpoledních hodinách setkal na Pražském Hradě s ministrem práce a sociálních věcí Alešem Juchelkou (ANO). Jednání se zaměřilo na důchodový systém, téma vyloučených lokalit a především na superdávku. Její problematičnost z části připouští i Juchelka, podle něj však ministers",
-      "published": "Thu, 03 Dec 2026 15:22:00 GMT",
+      "title": "Superdávka dál mate Čechy. Netuší, že každé tři měsíce musejí splnit povinnost",
+      "url": "https://www.denik.cz/ekonomika/superdavka-se-prehodnoceuje-kazde-tri-mesice-doklad-prijmu-chyba-vyzivne/?utm_source=rss&utm_medium=feed-vse&utm_campaign=www.denik.cz&utm_content=ekonomika",
+      "source": "https://www.denik.cz/rss/zpravy.html",
+      "snippet": "Mnozí klienti nevědí, že superdávka se přehodnocuje každé tři měsíce, a proto je třeba pravidelně dokládat příjmy, náklady na bydlení i změny v rodinné situaci. Změnila se také pravidla pro dokládání výživného či energií. Deník.cz přináší deset důležitých informací a doporučení Úřadu práce, které vá",
+      "published": "Fri, 04 Dec 2026 08:17:46 +0100",
       "lang": "cs",
-      "collected_utc": "2026-12-03T21:14:54+00:00"
+      "collected_utc": "2026-12-04T07:47:40+00:00"
+    },
+    {
+      "title": "„Odchodem úředníků to nekončí.“ Piráti udeřili na Juchelku kvůli superdávce, ženou ho k odpovědnosti",
+      "url": "https://www.forum24.cz/odchodem-uredniku-to-nekonci-pirati-uderili-na-juchelku-kvuli-superdavce-zenou-ho-k-odpovednosti",
+      "source": "https://www.forum24.cz/feed/",
+      "snippet": "Na ministerstvu práce a sociálních věcí (MPSV) končí dva vysocí úředníci, jejichž odchod souvisí s problémy při zavádění superdávky. Svou funkci opustil vrchní ředitel sekce informačních technologií Karel Trpkoš, který měl digitalizaci na starosti, i ředitelka odboru nepojistných sociálních dávek Ka",
+      "published": "Fri, 04 Dec 2026 05:00:00 +0100",
+      "lang": "cs",
+      "collected_utc": "2026-12-04T07:47:40+00:00"
+    },
+    {
+      "title": "„Kolik Romů máte ve třídách?“ Ředitelé škol opět počítají, řídit se mají vzhledem - Blesk.cz",
+      "url": "https://www.blesk.cz/galerie/zpravy-domaci/806086/kolik-romu-mate-ve-tridach-reditele-skol-opet-pocitaji-ridit-se-maji-vzhledem?foto=8",
+      "source": "Blesk.cz",
+      "snippet": "„Kolik Romů máte ve třídách?“ Ředitelé škol opět počítají, řídit se mají vzhledem Blesk.cz",
+      "published": "Fri, 04 Dec 2026 05:39:59 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-04T07:47:40+00:00"
+    },
+    {
+      "title": "Papež Lev odsoudil útoky na palestinské kostely na Západním břehu jako „rasistické“ - Britské listy",
+      "url": "https://blisty.cz/art/137886-papez-lev-odsoudil-utoky-na-palestinske-kostely-na-zapadnim-brehu-jako-rasisticke.html",
+      "source": "Britské listy",
+      "snippet": "Papež Lev odsoudil útoky na palestinské kostely na Západním břehu jako „rasistické“ Britské listy",
+      "published": "Wed, 02 Dec 2026 23:47:04 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-04T07:47:40+00:00"
+    },
+    {
+      "title": "Juchelka jednal s Pavlem o potížích se superdávkou. Systém je teď férovější, řekl - iDNES.cz",
+      "url": "https://www.idnes.cz/zpravy/domaci/prezident-petr-pavel-jednani-ministr-ales-juchelka-duchody-superdavka-svarcsystem.A261203_100826_domaci_jira",
+      "source": "iDNES.cz",
+      "snippet": "Juchelka jednal s Pavlem o potížích se superdávkou. Systém je teď férovější, řekl iDNES.cz",
+      "published": "Thu, 03 Dec 2026 10:31:00 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-04T07:47:40+00:00"
+    },
+    {
+      "title": "Superdávka se dočká dalších změn - Novinky",
+      "url": "https://www.novinky.cz/clanek/ekonomika-superdavka-se-docka-dalsich-zmen-40611947",
+      "source": "Novinky",
+      "snippet": "Superdávka se dočká dalších změn Novinky",
+      "published": "Thu, 03 Dec 2026 14:25:41 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-04T07:47:40+00:00"
+    },
+    {
+      "title": "Petice za úplné zrušení dávky státní sociální pomoci (superdávky) a návrat k původnímu systému dávek - e-petice.cz",
+      "url": "https://e-petice.cz/pl/petitions/petice-za-uplne-zruseni-davky-statni-socialni-pomoci-superdavky-a-navrat-k-puvodnimu-systemu-davek.html",
+      "source": "e-petice.cz",
+      "snippet": "Petice za úplné zrušení dávky státní sociální pomoci (superdávky) a návrat k původnímu systému dávek e-petice.cz",
+      "published": "Fri, 04 Dec 2026 00:32:19 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-04T07:47:40+00:00"
+    },
+    {
+      "title": "Potíže při výplatě superdávky - 3. prosince - Události - Česká televize",
+      "url": "https://www.ceskatelevize.cz/porady/1097181328-udalosti/226411000101203/cast/1223913/",
+      "source": "Česká televize",
+      "snippet": "Potíže při výplatě superdávky - 3. prosince - Události Česká televize",
+      "published": "Thu, 03 Dec 2026 21:34:15 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-04T07:47:40+00:00"
+    },
+    {
+      "title": "Bartoš skončil kvůli digitalizaci stavebního řízení. Kde je rezignace Juchelky kvůli zpackané superdávce? - Deník Alarm",
+      "url": "https://denikalarm.cz/2026/12/bartos-skoncil-kvuli-digitalizaci-stavebniho-rizeni-kde-je-rezignace-juchelky-kvuli-zpackane-superdavce/",
+      "source": "Deník Alarm",
+      "snippet": "Bartoš skončil kvůli digitalizaci stavebního řízení. Kde je rezignace Juchelky kvůli zpackané superdávce? Deník Alarm",
+      "published": "Fri, 04 Dec 2026 05:10:00 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-04T07:47:40+00:00"
+    },
+    {
+      "title": "Na rezortu práce končí vlivní úředníci. Kvůli superdávce zasáhl Babiš - Deník N",
+      "url": "https://denikn.cz/2276920/na-rezortu-prace-skoncil-konci-vlivni-urednici-kvuli-superdavce-zasahl-babis/",
+      "source": "Deník N",
+      "snippet": "Na rezortu práce končí vlivní úředníci. Kvůli superdávce zasáhl Babiš Deník N",
+      "published": "Wed, 02 Dec 2026 16:56:09 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-04T07:47:40+00:00"
+    },
+    {
+      "title": "Mladí lidé vyšli do ulic. Kritizovali Fica i opozici a požadovali dostupné bydlení a lepší školství - Centrum.cz",
+      "url": "https://www.centrum.cz/clanek/mladi-lide-vysli-do-ulic-kritizovali-fica-i-opozici-a-pozadovali-dostupne-bydleni-a-lepsi-skolstvi-357696",
+      "source": "Centrum.cz",
+      "snippet": "Mladí lidé vyšli do ulic. Kritizovali Fica i opozici a požadovali dostupné bydlení a lepší školství Centrum.cz",
+      "published": "Thu, 03 Dec 2026 12:02:00 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-04T07:47:40+00:00"
+    },
+    {
+      "title": "Z rozdrceného skla tvořil unikátní obrazy. Výstava v Brně přibližuje tvorbu Rudolfa Dzurka – fotogalerie - Brněnská Drbna",
+      "url": "https://brnenska.drbna.cz/galerie/clanek/907001-z-rozdrceneho-skla-tvoril-unikatni-obrazy-vystava-v-brne-priblizuje-tvorbu-rudolfa-dzurka.html?zpet=%2Fkultura%2F907001-z-ulomku-skla-vypravi-pribeh-muzeum-romske-kultury-predstavilo-vystavu-del-rudolfa-dzurka.html",
+      "source": "Brněnská Drbna",
+      "snippet": "Z rozdrceného skla tvořil unikátní obrazy. Výstava v Brně přibližuje tvorbu Rudolfa Dzurka – fotogalerie Brněnská Drbna",
+      "published": "Thu, 03 Dec 2026 21:53:02 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-04T07:47:40+00:00"
     },
     {
       "title": "Ministerstvo připraví technickou novelu k superdávce a najme nového šéfa IT",
@@ -84,15 +183,6 @@
       "source": "iDNES.tv",
       "snippet": "Romy z vyhořelé osady na východě Slovenska přestěhují, hrozí sesuv půdy iDNES.tv",
       "published": "Thu, 03 Dec 2026 09:12:00 GMT",
-      "lang": "cs",
-      "collected_utc": "2026-12-03T21:14:54+00:00"
-    },
-    {
-      "title": "„Kolik Romů máte ve třídách?“ Ředitelé škol opět počítají, řídit se mají vzhledem - Blesk.cz",
-      "url": "https://www.blesk.cz/galerie/zpravy-domaci/806086/kolik-romu-mate-ve-tridach-reditele-skol-opet-pocitaji-ridit-se-maji-vzhledem?foto=1",
-      "source": "Blesk.cz",
-      "snippet": "„Kolik Romů máte ve třídách?“ Ředitelé škol opět počítají, řídit se mají vzhledem Blesk.cz",
-      "published": "Thu, 03 Dec 2026 11:00:17 GMT",
       "lang": "cs",
       "collected_utc": "2026-12-03T21:14:54+00:00"
     },
