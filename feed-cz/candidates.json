@@ -1,29 +1,110 @@
 {
-  "generated_utc": "2026-12-05T03:10:47+00:00",
-  "count": 29,
+  "generated_utc": "2026-12-05T07:47:52+00:00",
+  "count": 36,
   "sources": {
     "profile": "cz",
-    "google_news": 208,
+    "google_news": 214,
     "google_news_status": "ok",
     "gdelt": 0,
     "gdelt_status": "disabled",
     "gdelt_note": "GDELT je v tomto profilu vypnutý",
     "feeds": 2,
-    "news_feeds": 5,
+    "news_feeds": 4,
     "watch": 0,
-    "before_dedup": 91,
-    "total": 83,
-    "skipped_seen": 53,
-    "gn_resolved": 28,
-    "gn_resolve_tried": 28,
-    "dropped_after_resolve": 1,
-    "new": 29,
-    "carried_over": 0,
+    "before_dedup": 89,
+    "total": 82,
+    "skipped_seen": 73,
+    "gn_resolved": 8,
+    "gn_resolve_tried": 8,
+    "dropped_after_resolve": 0,
+    "new": 9,
+    "carried_over": 27,
     "window_start": "2026-12-04T07:47:40+00:00",
-    "publish_run": false,
+    "publish_run": true,
     "vps_trigger": "ok"
   },
   "candidates": [
+    {
+      "title": "Trump reaguje na spory kolem letiště. Les v Kalifornii pojmenoval po Johnu Waynovi",
+      "url": "https://zpravy.aktualne.cz/zahranici/trump-reaguje-na-spory-kolem-letiste-les-v-kalifornii-pojmenoval-po-johnu-waynovi/r~aaa2963656ea51f259b233bb30f9661f/",
+      "source": "https://www.aktualne.cz/rss/",
+      "snippet": "Americký prezident Donald Trump v pátek podepsal exekutivní příkaz, kterým pojmenoval les v Kalifornii po herci Johnu Waynovi. Učinil tak poté, co podrobil kritice rozhodnutí kalifornského okresu Orange odstranit hercovo jméno z názvu místního letiště kvůli jeho někdejším rasistickým výrokům. Inform",
+      "published": "Sat, 05 Dec 2026 07:17:00 +0100",
+      "lang": "cs",
+      "collected_utc": "2026-12-05T07:47:52+00:00"
+    },
+    {
+      "title": "Apu ze Simpsonových asi padáka nedostane. Tvůrce se ohradil proti řečem, že Ind zmizí kvůli rasismu - Blesk.cz",
+      "url": "https://www.blesk.cz/galerie/celebrity-serialy-filmy-kino-a-tv/810019/apu-ze-simpsonovych-asi-padaka-nedostane-tvurce-se-ohradil-proti-recem-ze-ind-zmizi-kvuli-rasismu?foto=22",
+      "source": "Blesk.cz",
+      "snippet": "Apu ze Simpsonových asi padáka nedostane. Tvůrce se ohradil proti řečem, že Ind zmizí kvůli rasismu Blesk.cz",
+      "published": "Fri, 04 Dec 2026 10:32:45 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-05T07:47:52+00:00"
+    },
+    {
+      "title": "„Ku*vy, táhněte!“ Neonacisté číhali na pochod Prague Pride s nadávkami a vejci - Blesk.cz",
+      "url": "https://www.blesk.cz/galerie/regiony-praha/674095/ku-vy-tahnete-neonaciste-cihali-na-pochod-prague-pride-s-nadavkami-a-vejci?foto=94",
+      "source": "Blesk.cz",
+      "snippet": "„Ku*vy, táhněte!“ Neonacisté číhali na pochod Prague Pride s nadávkami a vejci Blesk.cz",
+      "published": "Sat, 05 Dec 2026 00:33:35 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-05T07:47:52+00:00"
+    },
+    {
+      "title": "I když Jendu spravíte, superdávka bude špatně - Penize.cz",
+      "url": "https://www.penize.cz/davka-statni-socialni-pomoci-superdavka/501053-tata-a-mama-jsou-pryc-monstrum-superdavka-je-samo-s-poruchovym-jendou",
+      "source": "Penize.cz",
+      "snippet": "I když Jendu spravíte, superdávka bude špatně Penize.cz",
+      "published": "Sat, 05 Dec 2026 06:00:00 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-05T07:47:52+00:00"
+    },
+    {
+      "title": "Od prosince se mění pravidla pro příspěvek na bydlení. Úřad práce přišel s nečekanou novinkou - Tiscali.cz",
+      "url": "https://www.tiscali.cz/od-prosince-se-meni-pravidla-pro-prispevek-na-bydleni-urad-prace-prisel-s-necekanou-novinkou-821107",
+      "source": "Tiscali.cz",
+      "snippet": "Od prosince se mění pravidla pro příspěvek na bydlení. Úřad práce přišel s nečekanou novinkou Tiscali.cz",
+      "published": "Sat, 05 Dec 2026 05:40:00 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-05T07:47:52+00:00"
+    },
+    {
+      "title": "Exteriéry ubytovny Sandra na Jižním Městě se zatím opravovat nebudou. Radnici chybí 100 milionů - Blesk.cz",
+      "url": "https://www.blesk.cz/galerie/regiony-praha/1075008/exteriery-ubytovny-sandra-na-jiznim-meste-se-zatim-opravovat-nebudou-radnici-chybi-100-milionu?foto=10",
+      "source": "Blesk.cz",
+      "snippet": "Exteriéry ubytovny Sandra na Jižním Městě se zatím opravovat nebudou. Radnici chybí 100 milionů Blesk.cz",
+      "published": "Fri, 04 Dec 2026 17:06:12 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-05T07:47:52+00:00"
+    },
+    {
+      "title": "Vlastník bytu žaloval SVJ za diskriminaci. Podle soudu tím chtěl sousedy obejít - Česká justice",
+      "url": "https://www.ceska-justice.cz/2026/12/vlastnik-bytu-zaloval-svj-diskriminace/",
+      "source": "Česká justice",
+      "snippet": "Vlastník bytu žaloval SVJ za diskriminaci. Podle soudu tím chtěl sousedy obejít Česká justice",
+      "published": "Sat, 05 Dec 2026 05:41:20 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-05T07:47:52+00:00"
+    },
+    {
+      "title": "Praha chce koupit budovu pošty v Krči. Podmínky nákupu ale považuje za diskriminační. Je prý ve špatném stavu - Blesk.cz",
+      "url": "https://www.blesk.cz/galerie/regiony-praha/1268263/praha-chce-koupit-budovu-posty-v-krci-podminky-nakupu-ale-povazuje-za-diskriminacni-je-pry-ve-spatnem-stavu?foto=7",
+      "source": "Blesk.cz",
+      "snippet": "Praha chce koupit budovu pošty v Krči. Podmínky nákupu ale považuje za diskriminační. Je prý ve špatném stavu Blesk.cz",
+      "published": "Fri, 04 Dec 2026 23:32:29 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-05T07:47:52+00:00"
+    },
+    {
+      "title": "„Je to diskriminace,“ hřímají bezdomovci. Naděje u Hlaváku nebere staré - Blesk.cz",
+      "url": "https://www.blesk.cz/galerie/zpravy-domaci/486837/je-to-diskriminace-hrimaji-bezdomovci-nadeje-u-hlavaku-nebere-stare?foto=6",
+      "source": "Blesk.cz",
+      "snippet": "„Je to diskriminace,“ hřímají bezdomovci. Naděje u Hlaváku nebere staré Blesk.cz",
+      "published": "Fri, 04 Dec 2026 09:46:53 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-05T07:47:52+00:00"
+    },
     {
       "title": "Kalhousová: Netanjahu neuměl odejít. I pro Česko bude lepší, když v Izraeli nepovládnou extremisté",
       "url": "https://www.irozhlas.cz/zpravy-svet/kalhousova-netanjahu-neumel-odejit-i-pro-cesko-bude-lepsi-kdyz-v-izraeli_2612042345_bod",
@@ -124,15 +205,6 @@
       "collected_utc": "2026-12-05T03:10:47+00:00"
     },
     {
-      "title": "„Ku*vy, táhněte!“ Neonacisté číhali na pochod Prague Pride s nadávkami a vejci - Blesk.cz",
-      "url": "https://www.blesk.cz/galerie/regiony-praha/674095/ku-vy-tahnete-neonaciste-cihali-na-pochod-prague-pride-s-nadavkami-a-vejci?foto=28",
-      "source": "Blesk.cz",
-      "snippet": "„Ku*vy, táhněte!“ Neonacisté číhali na pochod Prague Pride s nadávkami a vejci Blesk.cz",
-      "published": "Fri, 04 Dec 2026 23:08:43 GMT",
-      "lang": "cs",
-      "collected_utc": "2026-12-05T03:10:47+00:00"
-    },
-    {
       "title": "Francouzská prezidentská kandidátka krajní pravice Marine Le... | iROZHLAS - spolehlivé zprávy - iROZHLAS",
       "url": "https://www.irozhlas.cz/fotogalerie/9660973?fid=12167640",
       "source": "iROZHLAS",
@@ -210,15 +282,6 @@
       "source": "Náš REGION",
       "snippet": "Kutná Hora žádá kraj o pomoc po požáru ubytovny. Bez střechy zůstalo 49 lidí včetně 22 dětí Náš REGION",
       "published": "Fri, 04 Dec 2026 08:44:34 GMT",
-      "lang": "cs",
-      "collected_utc": "2026-12-05T03:10:47+00:00"
-    },
-    {
-      "title": "Exteriéry ubytovny Sandra na Jižním Městě se zatím opravovat nebudou. Radnici chybí 100 milionů - Blesk.cz",
-      "url": "https://www.blesk.cz/galerie/regiony-praha/1075008/exteriery-ubytovny-sandra-na-jiznim-meste-se-zatim-opravovat-nebudou-radnici-chybi-100-milionu?foto=11",
-      "source": "Blesk.cz",
-      "snippet": "Exteriéry ubytovny Sandra na Jižním Městě se zatím opravovat nebudou. Radnici chybí 100 milionů Blesk.cz",
-      "published": "Fri, 04 Dec 2026 19:51:02 GMT",
       "lang": "cs",
       "collected_utc": "2026-12-05T03:10:47+00:00"
     },
