@@ -1,29 +1,245 @@
 {
-  "generated_utc": "2026-12-05T03:04:48+00:00",
-  "count": 112,
+  "generated_utc": "2026-12-05T07:42:50+00:00",
+  "count": 136,
   "sources": {
     "profile": "world",
-    "google_news": 210,
+    "google_news": 204,
     "google_news_status": "ok",
-    "gdelt": 43,
+    "gdelt": 33,
     "gdelt_status": "ok",
     "gdelt_note": "",
     "feeds": 35,
     "news_feeds": 0,
     "watch": 5,
-    "before_dedup": 283,
-    "total": 250,
-    "skipped_seen": 138,
-    "gn_resolved": 96,
-    "gn_resolve_tried": 96,
+    "before_dedup": 268,
+    "total": 234,
+    "skipped_seen": 210,
+    "gn_resolved": 24,
+    "gn_resolve_tried": 24,
     "dropped_after_resolve": 0,
-    "new": 112,
-    "carried_over": 0,
+    "new": 24,
+    "carried_over": 112,
     "window_start": "2026-12-04T07:43:22+00:00",
-    "publish_run": false,
+    "publish_run": true,
     "vps_trigger": "ok"
   },
   "candidates": [
+    {
+      "title": "Nerómski obyvatelia Kolačkova odmietajú unimobunky pri svojich domoch - Roma Television",
+      "url": "https://romatv.sk/slovensko/ner%C3%B3mski-obyvatelia-kola%C4%8Dkova-odmietaj%C3%BA-unimobunky-pri-svojich-domoch/1401257",
+      "source": "Roma Television",
+      "snippet": "Nerómski obyvatelia Kolačkova odmietajú unimobunky pri svojich domoch Roma Television",
+      "published": "Fri, 04 Dec 2026 15:12:00 GMT",
+      "lang": "sk",
+      "collected_utc": "2026-12-05T07:42:50+00:00"
+    },
+    {
+      "title": "Otázka nie je, či bude opäť horieť, ale kedy. Za rok zomrelo na Slovensku v plameňoch 10 detí - Aktuality",
+      "url": "https://www.aktuality.sk/clanok/og68WCL/desat-deti-prislo-o-zivot-na-problem-ktory-stoji-v-pozadi-tragedii-upozornuju-roky/",
+      "source": "Aktuality",
+      "snippet": "Otázka nie je, či bude opäť horieť, ale kedy. Za rok zomrelo na Slovensku v plameňoch 10 detí Aktuality",
+      "published": "Sat, 05 Dec 2026 05:30:00 GMT",
+      "lang": "sk",
+      "collected_utc": "2026-12-05T07:42:50+00:00"
+    },
+    {
+      "title": "MSU hockey tops Ohio State in overtime for second straight night - Sacramento Bee",
+      "url": "https://www.sacbee.com/sports/article318408352.html",
+      "source": "Sacramento Bee",
+      "snippet": "MSU hockey tops Ohio State in overtime for second straight night Sacramento Bee",
+      "published": "Sat, 05 Dec 2026 03:57:00 GMT",
+      "lang": "en",
+      "collected_utc": "2026-12-05T07:42:50+00:00"
+    },
+    {
+      "title": "Michigan State hockey sweeps Ohio State behind second OT victory - Fort Worth Star-Telegram",
+      "url": "https://www.star-telegram.com/sports/article318407719.html",
+      "source": "Fort Worth Star-Telegram",
+      "snippet": "Michigan State hockey sweeps Ohio State behind second OT victory Fort Worth Star-Telegram",
+      "published": "Sat, 05 Dec 2026 02:38:00 GMT",
+      "lang": "en",
+      "collected_utc": "2026-12-05T07:42:50+00:00"
+    },
+    {
+      "title": "Hungary reopens probe into €3.5 million Roma jobs scandal from Orbán era - EUalive",
+      "url": "https://eualive.net/hungary-reopens-probe-into-e3-5-million-roma-jobs-scandal-from-orban-era/",
+      "source": "EUalive",
+      "snippet": "Hungary reopens probe into €3.5 million Roma jobs scandal from Orbán era EUalive",
+      "published": "Sat, 05 Dec 2026 05:04:14 GMT",
+      "lang": "en",
+      "collected_utc": "2026-12-05T07:42:50+00:00"
+    },
+    {
+      "title": "Shane Vansaghi scores goal - ESPN",
+      "url": "https://www.espn.com/video/clip/_/id/50688156/shane-vansaghi-scores-goal",
+      "source": "ESPN",
+      "snippet": "Shane Vansaghi scores goal ESPN",
+      "published": "Sat, 05 Dec 2026 01:13:30 GMT",
+      "lang": "en",
+      "collected_utc": "2026-12-05T07:42:50+00:00"
+    },
+    {
+      "title": "Húsz vagyon elleni bűncselekmény elkövetésével gyanúsítják a 15 éves nyírbátori fiút - Hírstart",
+      "url": "https://www.hirstart.hu/hk/20261204_husz_buncselekmenyt_ismert_be_eddig_egy_15_eves_nyirbatori_cigany",
+      "source": "Hírstart",
+      "snippet": "Húsz vagyon elleni bűncselekmény elkövetésével gyanúsítják a 15 éves nyírbátori fiút Hírstart",
+      "published": "Fri, 04 Dec 2026 02:20:25 GMT",
+      "lang": "hu",
+      "collected_utc": "2026-12-05T07:42:50+00:00"
+    },
+    {
+      "title": "A roma önkormányzat szerint nincs magyarázat Göröghné Bocskai Éva maugli-hasonlatára - 10perc.hu",
+      "url": "https://www.10perc.hu/hir/belfold/2026/12/04/a-roma-onkormanyzat-szerint-nincs-magyarazat-goroghne-bocskai-eva-maugli-hasonlatara",
+      "source": "10perc.hu",
+      "snippet": "A roma önkormányzat szerint nincs magyarázat Göröghné Bocskai Éva maugli-hasonlatára 10perc.hu",
+      "published": "Fri, 04 Dec 2026 06:05:00 GMT",
+      "lang": "hu",
+      "collected_utc": "2026-12-05T07:42:50+00:00"
+    },
+    {
+      "title": "Comoara pierdută a romilor - VOYO",
+      "url": "https://voyo.protv.ro/i/036105774-comoara-pierduta-a-romilor",
+      "source": "VOYO",
+      "snippet": "Comoara pierdută a romilor VOYO",
+      "published": "Sat, 05 Dec 2026 04:49:48 GMT",
+      "lang": "ro",
+      "collected_utc": "2026-12-05T07:42:50+00:00"
+    },
+    {
+      "title": "Adio, Camilla. Fetița care a intrat pe teren de mână cu Sinner la Roma a… - Mediafax",
+      "url": "https://www.mediafax.ro/it/adio-camilla-fetita-care-a-intrat-pe-teren-de-mana-cu-sinner-la-roma-a-murit-de-cancer-la-14-ani-6611",
+      "source": "Mediafax",
+      "snippet": "Adio, Camilla. Fetița care a intrat pe teren de mână cu Sinner la Roma a… Mediafax",
+      "published": "Sat, 05 Dec 2026 06:28:42 GMT",
+      "lang": "ro",
+      "collected_utc": "2026-12-05T07:42:50+00:00"
+    },
+    {
+      "title": "Derby-ul Romei se „dispută” mai întâi în fața Papei! » Cu cine ține Leon XIV - GSP",
+      "url": "https://www.gsp.ro/international/campionate/lazio-roma-audienta-papa-leon-xiv-1005950.html",
+      "source": "GSP",
+      "snippet": "Derby-ul Romei se „dispută” mai întâi în fața Papei! » Cu cine ține Leon XIV GSP",
+      "published": "Fri, 04 Dec 2026 10:13:59 GMT",
+      "lang": "ro",
+      "collected_utc": "2026-12-05T07:42:50+00:00"
+    },
+    {
+      "title": "O Dikhipen: muestra de cine gitano en la Filmoteca Española - RTVE.es",
+      "url": "https://www.rtve.es/a/17344557/",
+      "source": "RTVE.es",
+      "snippet": "O Dikhipen: muestra de cine gitano en la Filmoteca Española RTVE.es",
+      "published": "Sat, 05 Dec 2026 05:00:43 GMT",
+      "lang": "es",
+      "collected_utc": "2026-12-05T07:42:50+00:00"
+    },
+    {
+      "title": "Salobreña acoge las X Jornadas Formativas dedicadas a la lucha contra la violencia que sufren las mujeres gitanas - Info Costa Tropical",
+      "url": "https://www.infocostatropical.com/noticia.asp?id_noticia=12256459",
+      "source": "Info Costa Tropical",
+      "snippet": "Salobreña acoge las X Jornadas Formativas dedicadas a la lucha contra la violencia que sufren las mujeres gitanas Info Costa Tropical",
+      "published": "Fri, 04 Dec 2026 16:52:26 GMT",
+      "lang": "es",
+      "collected_utc": "2026-12-05T07:42:50+00:00"
+    },
+    {
+      "title": "La fiebre por 'La bola negra' llega a las subastas: cinco piezas de Lorca salen a la venta - Eldía",
+      "url": "https://www.eldia.es/cultura/2026/12/05/duran-lotes-subasta-lorca-literatura-137207120.html",
+      "source": "Eldía",
+      "snippet": "La fiebre por 'La bola negra' llega a las subastas: cinco piezas de Lorca salen a la venta Eldía",
+      "published": "Sat, 05 Dec 2026 05:00:31 GMT",
+      "lang": "es",
+      "collected_utc": "2026-12-05T07:42:50+00:00"
+    },
+    {
+      "title": "\"Tenemos que estar continuamente presentes\": cultura y deporte ponen voz a la lucha por la igualdad en 'Hora 25' - Cadena SER",
+      "url": "https://cadenaser.com/video/nacional/2026/12/03/tenemos-que-estar-continuamente-presentes-cultura-y-deporte-ponen-voz-a-la-lucha-por-la-igualdad-en-hora-25-cadena-ser/",
+      "source": "Cadena SER",
+      "snippet": "\"Tenemos que estar continuamente presentes\": cultura y deporte ponen voz a la lucha por la igualdad en 'Hora 25' Cadena SER",
+      "published": "Thu, 03 Dec 2026 19:04:55 GMT",
+      "lang": "es",
+      "collected_utc": "2026-12-05T07:42:50+00:00"
+    },
+    {
+      "title": "\"Les fumées ne se sont jamais arrêtées\" : les riverains de l'aire des gens du voyage dénoncent 25 ans de nuisances et d'abandon - France 3 Régions",
+      "url": "https://france3-regions.franceinfo.fr/occitanie/haute-garonne/toulouse/les-fumees-ne-se-sont-jamais-arretees-les-riverains-de-l-aire-des-gens-du-voyage-denoncent-25-ans-de-nuisances-et-d-abandon-3460748.html",
+      "source": "France 3 Régions",
+      "snippet": "\"Les fumées ne se sont jamais arrêtées\" : les riverains de l'aire des gens du voyage dénoncent 25 ans de nuisances et d'abandon France 3 Régions",
+      "published": "Fri, 04 Dec 2026 11:33:02 GMT",
+      "lang": "fr",
+      "collected_utc": "2026-12-05T07:42:50+00:00"
+    },
+    {
+      "title": "“Il nous faut trois jours” de froid : la station de ski du Lioran, dans le Cantal, ouvrira le 19 décembre - La Montagne",
+      "url": "https://www.lamontagne.fr/france-monde/sports/il-nous-faut-trois-jours-de-froid-la-station-de-ski-du-lioran-dans-le-cantal-ouvrira-le-19-decembre_15100374/",
+      "source": "La Montagne",
+      "snippet": "“Il nous faut trois jours” de froid : la station de ski du Lioran, dans le Cantal, ouvrira le 19 décembre La Montagne",
+      "published": "Fri, 04 Dec 2026 16:30:00 GMT",
+      "lang": "fr",
+      "collected_utc": "2026-12-05T07:42:50+00:00"
+    },
+    {
+      "title": "Песен и видеоклип на младежи от Сливен ще бъдат представени в Гьоте-институт - БТА",
+      "url": "https://www.bta.bg/bg/news/lik/1261412-pesen-i-videoklip-na-mladezhi-ot-sliven-shte-badat-predstaveni-v-gyote-institut",
+      "source": "БТА",
+      "snippet": "Песен и видеоклип на младежи от Сливен ще бъдат представени в Гьоте-институт БТА",
+      "published": "Sat, 05 Dec 2026 07:00:00 GMT",
+      "lang": "bg",
+      "collected_utc": "2026-12-05T07:42:50+00:00"
+    },
+    {
+      "title": "Песен и видеоклип, създадени в рамките на проекта Mahala Beats: - https://novini247.com/",
+      "url": "https://novini247.com/novini/pesen-i-videoklip-sazdadeni-v-ramkite-na-proekta-mahala-beats_11456263.html",
+      "source": "https://novini247.com/",
+      "snippet": "Песен и видеоклип, създадени в рамките на проекта Mahala Beats: https://novini247.com/",
+      "published": "Sat, 05 Dec 2026 07:02:11 GMT",
+      "lang": "bg",
+      "collected_utc": "2026-12-05T07:42:50+00:00"
+    },
+    {
+      "title": "Ρόδος: Ελεύθερος ο 14χρονος Ρομά που φέρεται να εμπλέκεται σε τουλάχιστον 112 κλοπές - Lawandorder.gr",
+      "url": "https://lawandorder.gr/rodos-eleftheros-o-14chronos-roma-klopes-5-12/",
+      "source": "Lawandorder.gr",
+      "snippet": "Ρόδος: Ελεύθερος ο 14χρονος Ρομά που φέρεται να εμπλέκεται σε τουλάχιστον 112 κλοπές Lawandorder.gr",
+      "published": "Sat, 05 Dec 2026 07:07:07 GMT",
+      "lang": "el",
+      "collected_utc": "2026-12-05T07:42:50+00:00"
+    },
+    {
+      "title": "Tak luksusowo mieszka Don Vasyl. Zobacz bogate wnętrza domu artysty! - GP24",
+      "url": "https://gp24.pl/zloto-krysztaly-i-cyganska-dusza-tak-wyglada-luksusowa-rezydencja-dona-vasyla-5-12-2026/ar/c9p2-29417133",
+      "source": "GP24",
+      "snippet": "Tak luksusowo mieszka Don Vasyl. Zobacz bogate wnętrza domu artysty! GP24",
+      "published": "Sat, 05 Dec 2026 06:00:23 GMT",
+      "lang": "pl",
+      "collected_utc": "2026-12-05T07:42:50+00:00"
+    },
+    {
+      "title": "Emerytury 2026 - tabela netto. Tyle na konto przeleje ZUS - wyliczenia - Gazeta Pomorska",
+      "url": "https://pomorska.pl/kto-dostanie-dwie-emerytury-w-grudniu-2026-oto-wyliczenia-netto-i-terminy-wyplat/gh/c1p2-29533161/3",
+      "source": "Gazeta Pomorska",
+      "snippet": "Emerytury 2026 - tabela netto. Tyle na konto przeleje ZUS - wyliczenia Gazeta Pomorska",
+      "published": "Fri, 04 Dec 2026 21:33:14 GMT",
+      "lang": "pl",
+      "collected_utc": "2026-12-05T07:42:50+00:00"
+    },
+    {
+      "title": "Program tv dla Czarne stokrotki , odc. 3 - Pilot WP",
+      "url": "https://pilot.wp.pl/program-tv/serial/czarne-stokrotki-ad7ee8cef5b9390149bc1fccee5f0467",
+      "source": "Pilot WP",
+      "snippet": "Program tv dla Czarne stokrotki , odc. 3 Pilot WP",
+      "published": "Sat, 05 Dec 2026 04:41:49 GMT",
+      "lang": "pl",
+      "collected_utc": "2026-12-05T07:42:50+00:00"
+    },
+    {
+      "title": "Mulheres rurais da Bahia constroem carta com propostas para ampliar direitos e fortalecer políticas públicas - REDE BRASIL DE TELEVISÃO",
+      "url": "https://rbtv.com.br/noticia/38974/mulheres-rurais-da-bahia-constroem-carta-com-propostas-para-ampliar-direitos-e-fortalecer-politicas-publicas/amp",
+      "source": "REDE BRASIL DE TELEVISÃO",
+      "snippet": "Mulheres rurais da Bahia constroem carta com propostas para ampliar direitos e fortalecer políticas públicas REDE BRASIL DE TELEVISÃO",
+      "published": "Fri, 04 Dec 2026 01:29:00 GMT",
+      "lang": "pt",
+      "collected_utc": "2026-12-05T07:42:50+00:00"
+    },
     {
       "title": "Switzerland and Travellers",
       "url": "https://rroma.org/switzerland-and-travellers-33/?utm_source=rss&utm_medium=rss&utm_campaign=switzerland-and-travellers-33",
