@@ -1,9 +1,9 @@
 {
-  "generated_utc": "2026-12-06T02:50:30+00:00",
-  "count": 21,
+  "generated_utc": "2026-12-06T07:47:27+00:00",
+  "count": 25,
   "sources": {
     "profile": "cz",
-    "google_news": 208,
+    "google_news": 211,
     "google_news_status": "ok",
     "gdelt": 0,
     "gdelt_status": "disabled",
@@ -11,19 +11,73 @@
     "feeds": 0,
     "news_feeds": 1,
     "watch": 0,
-    "before_dedup": 70,
-    "total": 65,
-    "skipped_seen": 43,
-    "gn_resolved": 22,
-    "gn_resolve_tried": 22,
-    "dropped_after_resolve": 1,
-    "new": 21,
-    "carried_over": 0,
+    "before_dedup": 67,
+    "total": 63,
+    "skipped_seen": 57,
+    "gn_resolved": 6,
+    "gn_resolve_tried": 6,
+    "dropped_after_resolve": 0,
+    "new": 6,
+    "carried_over": 19,
     "window_start": "2026-12-05T07:47:52+00:00",
-    "publish_run": false,
+    "publish_run": true,
     "vps_trigger": "ok"
   },
   "candidates": [
+    {
+      "title": "O rvačce vodáků s Romy rozhodne 5 soudců ve Štrasburku. Řeší i smrt na pervitinu - Česká justice",
+      "url": "https://www.ceska-justice.cz/2026/12/rvacka-vodaku-romove-strasburk-smrt-pervitinu/",
+      "source": "Česká justice",
+      "snippet": "O rvačce vodáků s Romy rozhodne 5 soudců ve Štrasburku. Řeší i smrt na pervitinu Česká justice",
+      "published": "Sun, 06 Dec 2026 05:41:27 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-06T07:47:27+00:00"
+    },
+    {
+      "title": "„Ku*vy, táhněte!“ Neonacisté číhali na pochod Prague Pride s nadávkami a vejci - Blesk.cz",
+      "url": "https://www.blesk.cz/galerie/regiony-praha/674095/ku-vy-tahnete-neonaciste-cihali-na-pochod-prague-pride-s-nadavkami-a-vejci?foto=47",
+      "source": "Blesk.cz",
+      "snippet": "„Ku*vy, táhněte!“ Neonacisté číhali na pochod Prague Pride s nadávkami a vejci Blesk.cz",
+      "published": "Sat, 05 Dec 2026 11:32:07 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-06T07:47:27+00:00"
+    },
+    {
+      "title": "„Odchodem úředníků to nekončí.“ Piráti udeřili na Juchelku kvůli superdávce, ženou ho k odpovědnosti - forum 24",
+      "url": "https://www.forum24.cz/odchodem-uredniku-to-nekonci-pirati-uderili-na-juchelku-kvuli-superdavce-zenou-ho-k-odpovednosti/diskuze",
+      "source": "forum 24",
+      "snippet": "„Odchodem úředníků to nekončí.“ Piráti udeřili na Juchelku kvůli superdávce, ženou ho k odpovědnosti forum 24",
+      "published": "Fri, 04 Dec 2026 04:06:40 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-06T07:47:27+00:00"
+    },
+    {
+      "title": "Dluh za nájem a hrozí výpověď? Superdávka může od prosince 2026 na váš podnět chodit rovnou pronajímateli - Centrum.cz",
+      "url": "https://www.centrum.cz/clanek/dluh-za-najem-a-hrozi-vypoved-superdavka-muze-od-prosince-2026-na-vas-podnet-chodit-rovnou-pronajimateli-358020",
+      "source": "Centrum.cz",
+      "snippet": "Dluh za nájem a hrozí výpověď? Superdávka může od prosince 2026 na váš podnět chodit rovnou pronajímateli Centrum.cz",
+      "published": "Thu, 03 Dec 2026 19:46:00 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-06T07:47:27+00:00"
+    },
+    {
+      "title": "Ombudsman není úřad na okrasu. Občané ho platí za ochranu svých práv - ParlamentniListy.cz",
+      "url": "https://www.parlamentnilisty.cz/profily/clanek.aspx?id=148406",
+      "source": "ParlamentniListy.cz",
+      "snippet": "Ombudsman není úřad na okrasu. Občané ho platí za ochranu svých práv ParlamentniListy.cz",
+      "published": "Sat, 05 Dec 2026 17:59:09 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-06T07:47:27+00:00"
+    },
+    {
+      "title": "„Židovská hvězda“ Neočkovaný ji stála židli: Liberecká ombudsmanka musela skončit - Blesk.cz",
+      "url": "https://www.blesk.cz/galerie/zpravy-domaci/1015052/zidovska-hvezda-neockovany-ji-stala-zidli-liberecka-ombudsmanka-musela-skoncit?foto=2",
+      "source": "Blesk.cz",
+      "snippet": "„Židovská hvězda“ Neočkovaný ji stála židli: Liberecká ombudsmanka musela skončit Blesk.cz",
+      "published": "Fri, 04 Dec 2026 21:20:44 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-06T07:47:27+00:00"
+    },
     {
       "title": "„Nenáviděl jsem se, že jsem jiný,“ říká David. Jako Rom otevřeně přiznal, že je gay - Blesk.cz",
       "url": "https://www.blesk.cz/galerie/regiony-praha/858565/nenavidel-jsem-se-ze-jsem-jiny-rika-david-jako-rom-otevrene-priznal-ze-je-gay?foto=2",
@@ -93,15 +147,6 @@
       "source": "iROZHLAS",
       "snippet": "Kalhousová: Netanjahu neuměl odejít. I pro Česko bude lepší, když v Izraeli nepovládnou extremisté iROZHLAS",
       "published": "Fri, 04 Dec 2026 22:45:00 GMT",
-      "lang": "cs",
-      "collected_utc": "2026-12-06T02:50:30+00:00"
-    },
-    {
-      "title": "„Ku*vy, táhněte!“ Neonacisté číhali na pochod Prague Pride s nadávkami a vejci - Blesk.cz",
-      "url": "https://www.blesk.cz/galerie/regiony-praha/674095/ku-vy-tahnete-neonaciste-cihali-na-pochod-prague-pride-s-nadavkami-a-vejci?foto=89",
-      "source": "Blesk.cz",
-      "snippet": "„Ku*vy, táhněte!“ Neonacisté číhali na pochod Prague Pride s nadávkami a vejci Blesk.cz",
-      "published": "Sat, 05 Dec 2026 10:44:49 GMT",
       "lang": "cs",
       "collected_utc": "2026-12-06T02:50:30+00:00"
     },
@@ -192,15 +237,6 @@
       "source": "Blesk.cz",
       "snippet": "Praha chce koupit budovu pošty v Krči. Podmínky nákupu ale považuje za diskriminační. Je prý ve špatném stavu Blesk.cz",
       "published": "Sat, 05 Dec 2026 09:50:31 GMT",
-      "lang": "cs",
-      "collected_utc": "2026-12-06T02:50:30+00:00"
-    },
-    {
-      "title": "„Židovská hvězda“ Neočkovaný ji stála židli: Liberecká ombudsmanka musela skončit - Blesk.cz",
-      "url": "https://www.blesk.cz/galerie/zpravy-domaci/1015052/zidovska-hvezda-neockovany-ji-stala-zidli-liberecka-ombudsmanka-musela-skoncit?foto=7",
-      "source": "Blesk.cz",
-      "snippet": "„Židovská hvězda“ Neočkovaný ji stála židli: Liberecká ombudsmanka musela skončit Blesk.cz",
-      "published": "Sat, 05 Dec 2026 12:00:22 GMT",
       "lang": "cs",
       "collected_utc": "2026-12-06T02:50:30+00:00"
     },
