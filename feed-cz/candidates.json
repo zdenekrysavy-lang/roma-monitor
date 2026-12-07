@@ -1,29 +1,110 @@
 {
-  "generated_utc": "2026-12-07T02:56:13+00:00",
-  "count": 12,
+  "generated_utc": "2026-12-07T07:47:38+00:00",
+  "count": 21,
   "sources": {
     "profile": "cz",
-    "google_news": 199,
+    "google_news": 187,
     "google_news_status": "ok",
     "gdelt": 0,
     "gdelt_status": "disabled",
     "gdelt_note": "GDELT je v tomto profilu vypnutý",
     "feeds": 0,
-    "news_feeds": 0,
+    "news_feeds": 1,
     "watch": 0,
-    "before_dedup": 54,
+    "before_dedup": 55,
     "total": 49,
-    "skipped_seen": 35,
-    "gn_resolved": 14,
-    "gn_resolve_tried": 14,
-    "dropped_after_resolve": 2,
-    "new": 12,
-    "carried_over": 0,
+    "skipped_seen": 40,
+    "gn_resolved": 7,
+    "gn_resolve_tried": 8,
+    "dropped_after_resolve": 0,
+    "new": 9,
+    "carried_over": 12,
     "window_start": "2026-12-06T07:47:27+00:00",
-    "publish_run": false,
+    "publish_run": true,
     "vps_trigger": "ok"
   },
   "candidates": [
+    {
+      "title": "Superdávka měla usnadnit životy statisícům lidí. Proč dělá pravý opak?",
+      "url": "https://www.seznamzpravy.cz/clanek/audio-podcast-5-59-problem-se-superdavkou-muze-za-to-jurecka-juchelka-nebo-oba-dva-322201",
+      "source": "https://www.seznamzpravy.cz/rss",
+      "snippet": "Superdávka měla být milníkem v dějinách českého sociálního státu. Cílem bylo zjednodušit nepřehledný systém vyplácení sociálních dávek a ulehčit život žadatelům. Výsledkem je v řadě případů pravý opak. Proč? A kdo za to může?",
+      "published": "Mon, 07 Dec 2026 05:59:00 +0100",
+      "lang": "cs",
+      "collected_utc": "2026-12-07T07:47:38+00:00"
+    },
+    {
+      "title": "Po úderu do těla zkolaboval. Polský bojovník zemřel při boxu bez rukavic - nastartu.cz",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPOFFGSTZTSU82dnVHaUJFNzJkZk03MnN0bWh1aEp4NlY2UEFvV29fSzhqOWVRcEJXcm5RQTdfZWtYXzJkWWxFYlZVNDluSFRPT3E2cVBkZlkwam9GaEJ5bTdad24yZzJfOVhNWkM2UEM5WUdXc19pQUQycXN4bS0tZWF5THJZMUhqVTAwZ0FZcnVnR1pPUGxKOXpRNA?oc=5",
+      "source": "nastartu.cz",
+      "snippet": "Po úderu do těla zkolaboval. Polský bojovník zemřel při boxu bez rukavic nastartu.cz",
+      "published": "Sun, 06 Dec 2026 10:56:00 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-07T07:47:38+00:00"
+    },
+    {
+      "title": "„Jak máte legálně fungovat, když vás stát dostane na kolena?“ Kvůli superdávce se samoživitelka s dcerou bojí o bydlení - Heroine.cz",
+      "url": "https://www.heroine.cz/spolecnost/jak-mate-legalne-fungovat-kdyz-vas-stat-dostane-na-kolena-kvuli-superdavce-se-samozivitelka-boji-o-bydleni",
+      "source": "Heroine.cz",
+      "snippet": "„Jak máte legálně fungovat, když vás stát dostane na kolena?“ Kvůli superdávce se samoživitelka s dcerou bojí o bydlení Heroine.cz",
+      "published": "Mon, 07 Dec 2026 05:14:00 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-07T07:47:38+00:00"
+    },
+    {
+      "title": "Za samotu platí důchodci až o 40 % víc: Superdávka jim může přispět na bydlení, většina oprávněných o ni ale nežádá - Tiscali.cz",
+      "url": "https://www.tiscali.cz/za-samotu-plati-duchodci-az-o-40-vic-superdavka-jim-muze-prispet-na-bydleni-vetsina-opravnenych-o-ni-ale-nezada-821684",
+      "source": "Tiscali.cz",
+      "snippet": "Za samotu platí důchodci až o 40 % víc: Superdávka jim může přispět na bydlení, většina oprávněných o ni ale nežádá Tiscali.cz",
+      "published": "Mon, 07 Dec 2026 06:13:09 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-07T07:47:38+00:00"
+    },
+    {
+      "title": "Superdávka není super. Politickým ambicím chybí odborný podklad, výsledkem je chaos a vysoké náklady - Hospodářské noviny",
+      "url": "https://nazory.hn.cz/c1-67969040-superdavka-neni-super-politickym-ambicim-chybi-odborny-podklad-vysledkem-je-chaos-a-vysoke-naklady",
+      "source": "Hospodářské noviny",
+      "snippet": "Superdávka není super. Politickým ambicím chybí odborný podklad, výsledkem je chaos a vysoké náklady Hospodářské noviny",
+      "published": "Fri, 04 Dec 2026 18:24:00 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-07T07:47:38+00:00"
+    },
+    {
+      "title": "Nevím, jak z toho ven, říká samoživitelka o problémech se superdávkou. Dceři by chtěla dopřát lepší dětství, ne jen přežívání - Heroine.cz",
+      "url": "https://www.heroine.cz/spolecnost/nevim-jak-z-toho-ven-rika-samozivitelka-o-problemech-se-superdavkou-podle-odbornika-neodpovida-potrebam-lidi",
+      "source": "Heroine.cz",
+      "snippet": "Nevím, jak z toho ven, říká samoživitelka o problémech se superdávkou. Dceři by chtěla dopřát lepší dětství, ne jen přežívání Heroine.cz",
+      "published": "Mon, 07 Dec 2026 05:00:00 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-07T07:47:38+00:00"
+    },
+    {
+      "title": "Superdávka selhala: lidem přibylo papírování místo slíbené pomoci! Kdo za ten chaos může – Jurečka, nebo Juchelka? - ProSvět.cz",
+      "url": "https://prosvet.cz/superdavka-selhala-chaos-jurecka-juchelka/",
+      "source": "ProSvět.cz",
+      "snippet": "Superdávka selhala: lidem přibylo papírování místo slíbené pomoci! Kdo za ten chaos může – Jurečka, nebo Juchelka? ProSvět.cz",
+      "published": "Mon, 07 Dec 2026 05:37:37 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-07T07:47:38+00:00"
+    },
+    {
+      "title": "Pivoňka Vaňková (STAN): Jaký je další plán na MPSV? - ParlamentniListy.cz",
+      "url": "https://www.parlamentnilisty.cz/politika/politici-volicum/Pivonka-Vankova-STAN-Jaky-je-dalsi-plan-na-MPSV-800424",
+      "source": "ParlamentniListy.cz",
+      "snippet": "Pivoňka Vaňková (STAN): Jaký je další plán na MPSV? ParlamentniListy.cz",
+      "published": "Fri, 04 Dec 2026 13:07:00 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-07T07:47:38+00:00"
+    },
+    {
+      "title": "Feriho kauza: soud řeší znásilnění mladistvé - ProSvět.cz",
+      "url": "https://prosvet.cz/znasilneni-mladistve-soud-otevrel-druhou-vetev-feriho-kauzy/",
+      "source": "ProSvět.cz",
+      "snippet": "Feriho kauza: soud řeší znásilnění mladistvé ProSvět.cz",
+      "published": "Mon, 07 Dec 2026 05:37:33 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-07T07:47:38+00:00"
+    },
     {
       "title": "G MMA neplatí? Alex Cverna apeluje na Romy - Fights.cz",
       "url": "https://www.fights.cz/ceska-scena/g-mma-neplati-alex-cverna-apeluje-na-romy-822136",
