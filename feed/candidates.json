@@ -1,29 +1,254 @@
 {
-  "generated_utc": "2026-12-07T02:54:54+00:00",
-  "count": 93,
+  "generated_utc": "2026-12-07T07:44:37+00:00",
+  "count": 118,
   "sources": {
     "profile": "world",
-    "google_news": 177,
+    "google_news": 175,
     "google_news_status": "ok",
-    "gdelt": 26,
+    "gdelt": 17,
     "gdelt_status": "ok",
     "gdelt_note": "",
     "feeds": 27,
     "news_feeds": 0,
-    "watch": 2,
-    "before_dedup": 222,
-    "total": 194,
-    "skipped_seen": 100,
-    "gn_resolved": 86,
-    "gn_resolve_tried": 86,
-    "dropped_after_resolve": 1,
-    "new": 93,
-    "carried_over": 0,
+    "watch": 3,
+    "before_dedup": 212,
+    "total": 186,
+    "skipped_seen": 161,
+    "gn_resolved": 25,
+    "gn_resolve_tried": 25,
+    "dropped_after_resolve": 0,
+    "new": 25,
+    "carried_over": 93,
     "window_start": "2026-12-06T07:47:13+00:00",
-    "publish_run": false,
+    "publish_run": true,
     "vps_trigger": "ok"
   },
   "candidates": [
+    {
+      "title": "Razia v rómskej osade v Neapole: 37 ľudí podozrivých z krádeže prúdu - Roma Television",
+      "url": "https://romatv.sk/zahrani%C4%8Die/razia-v-r%C3%B3mskej-osade-v-neapole-37-%C4%BEud%C3%AD-podozriv%C3%BDch-z-kr%C3%A1de%C5%BEe-pr%C3%BAdu/1401261",
+      "source": "Roma Television",
+      "snippet": "Razia v rómskej osade v Neapole: 37 ľudí podozrivých z krádeže prúdu Roma Television",
+      "published": "Sun, 06 Dec 2026 17:58:00 GMT",
+      "lang": "sk",
+      "collected_utc": "2026-12-07T07:44:37+00:00"
+    },
+    {
+      "title": "22 évre visszamenőleg, összesen 1351 milliárd forintnyi uniós forrás felhasználását vizsgálná a parlamenti vizsgálóbizottság tiszás elnöke - Telex",
+      "url": "https://telex.hu/belfold/2026/12/06/felzarkoztatasi-program-roma-eselyegyenloseg-hid-a-munka-vilagaba-parlamenti-bizottsag-gyongyosi-istvan-tisza",
+      "source": "Telex",
+      "snippet": "22 évre visszamenőleg, összesen 1351 milliárd forintnyi uniós forrás felhasználását vizsgálná a parlamenti vizsgálóbizottság tiszás elnöke Telex",
+      "published": "Mon, 07 Dec 2026 06:10:19 GMT",
+      "lang": "hu",
+      "collected_utc": "2026-12-07T07:44:37+00:00"
+    },
+    {
+      "title": "Gyöngyösi: 1351 milliárd forintnyi felzárkóztatási pénz felhasználását vizsgálná az új parlamenti bizottság 22 évre visszamenőleg - Klubrádió",
+      "url": "https://www.klubradio.hu/hirek/gyongyosi-1351-milliard-forintnyi-felzarkoztatasi-penz-felhasznalasat-vizsgalna-az-uj-parlamenti-bizottsag-22-evre-visszamenoleg-166171",
+      "source": "Klubrádió",
+      "snippet": "Gyöngyösi: 1351 milliárd forintnyi felzárkóztatási pénz felhasználását vizsgálná az új parlamenti bizottság 22 évre visszamenőleg Klubrádió",
+      "published": "Mon, 07 Dec 2026 06:41:10 GMT",
+      "lang": "hu",
+      "collected_utc": "2026-12-07T07:44:37+00:00"
+    },
+    {
+      "title": "Imaginea romilor într-un secol de artă românească, la MNAR - Curatorial",
+      "url": "https://curatorial.ro/arta/imaginea-romilor-intr-un-secol-de-arta-romaneasca-la-mnar/",
+      "source": "Curatorial",
+      "snippet": "Imaginea romilor într-un secol de artă românească, la MNAR Curatorial",
+      "published": "Mon, 07 Dec 2026 05:45:18 GMT",
+      "lang": "ro",
+      "collected_utc": "2026-12-07T07:44:37+00:00"
+    },
+    {
+      "title": "Abandonul școlar, prevenit printr-un proiect de trei ani destinat copiilor romi - noi.md",
+      "url": "https://noi.md/md/societate/abandonul-scolar-prevenit-printr-un-proiect-de-trei-ani-destinat-copiilor-romi?prev=1%3Fcache_renew_now%3D1&utm_source=chatgpt.com",
+      "source": "noi.md",
+      "snippet": "Abandonul școlar, prevenit printr-un proiect de trei ani destinat copiilor romi noi.md",
+      "published": "Sun, 06 Dec 2026 04:08:26 GMT",
+      "lang": "ro",
+      "collected_utc": "2026-12-07T07:44:37+00:00"
+    },
+    {
+      "title": "Italia. Protest pentru sistemul public de sănătate - Evenimentul Zilei",
+      "url": "https://evz.ro/protest-de-amploare-la-roma-pentru-salvarea-sistemului-public-de-sanatate-aproape-sase-milioane-de-italieni-renunta-sa-mearga-la-medic.html",
+      "source": "Evenimentul Zilei",
+      "snippet": "Italia. Protest pentru sistemul public de sănătate Evenimentul Zilei",
+      "published": "Sat, 05 Dec 2026 19:24:48 GMT",
+      "lang": "ro",
+      "collected_utc": "2026-12-07T07:44:37+00:00"
+    },
+    {
+      "title": "El Ayuntamiento destina 50.000 euros a 14 programas de entidades para el fomento de la igualdad de género - Portal Ayuntamiento Santander",
+      "url": "https://www.santander.es/contenido/noticia/ayuntamiento-destina-50-000-euros-14-programas-entidades-fomento-igualdad-genero",
+      "source": "Portal Ayuntamiento Santander",
+      "snippet": "El Ayuntamiento destina 50.000 euros a 14 programas de entidades para el fomento de la igualdad de género Portal Ayuntamiento Santander",
+      "published": "Sun, 06 Dec 2026 08:27:57 GMT",
+      "lang": "es",
+      "collected_utc": "2026-12-07T07:44:37+00:00"
+    },
+    {
+      "title": "García Lorca, desde dentro: cinco lorquianos celebran al poeta en su año estelar - EL PAÍS",
+      "url": "https://elpais.com/expres/2026-12-06/garcia-lorca-desde-dentro-cinco-lorquianos-celebran-al-poeta-en-su-ano-estelar.html",
+      "source": "EL PAÍS",
+      "snippet": "García Lorca, desde dentro: cinco lorquianos celebran al poeta en su año estelar EL PAÍS",
+      "published": "Sun, 06 Dec 2026 05:55:00 GMT",
+      "lang": "es",
+      "collected_utc": "2026-12-07T07:44:37+00:00"
+    },
+    {
+      "title": "Muere Domingo Rubichi en plena Navidad flamenca de Jerez - Revista DeFlamenco.com",
+      "url": "https://www.deflamenco.com/revista/noticias/muere-domingo-rubichi-en-plena-navidad-flamenca-de-jerez.html",
+      "source": "Revista DeFlamenco.com",
+      "snippet": "Muere Domingo Rubichi en plena Navidad flamenca de Jerez Revista DeFlamenco.com",
+      "published": "Sat, 05 Dec 2026 10:24:51 GMT",
+      "lang": "es",
+      "collected_utc": "2026-12-07T07:44:37+00:00"
+    },
+    {
+      "title": "Baleares inicia en Malta la defensa de su candidatura como región europea de la gastronomía 2030 - Economía de Mallorca",
+      "url": "https://www.economiademallorca.com/sectores-productivos/gastronomia/baleares-defiende-candidatura-evento-gastronomico-regiones-europeas-malta/20261206182859126566.html",
+      "source": "Economía de Mallorca",
+      "snippet": "Baleares inicia en Malta la defensa de su candidatura como región europea de la gastronomía 2030 Economía de Mallorca",
+      "published": "Sun, 06 Dec 2026 17:28:59 GMT",
+      "lang": "es",
+      "collected_utc": "2026-12-07T07:44:37+00:00"
+    },
+    {
+      "title": "Siete personas y entidades de Córdoba reciben los XXI Premios Plaza de la Constitución - ABC",
+      "url": "https://www.abc.es/espana/andalucia/cordoba/siete-personas-entidades-cordoba-reciben-xxi-premios-20261206162713-nts_amp.html",
+      "source": "ABC",
+      "snippet": "Siete personas y entidades de Córdoba reciben los XXI Premios Plaza de la Constitución ABC",
+      "published": "Sun, 06 Dec 2026 15:27:13 GMT",
+      "lang": "es",
+      "collected_utc": "2026-12-07T07:44:37+00:00"
+    },
+    {
+      "title": "Le corps d'un homme retrouvé dans l'incendie d'une caravane dans un camp de gens du voyage à Darnétal - Actu.fr",
+      "url": "https://actu.fr/normandie/darnetal_76212/l-e-corps-d-un-homme-retrouve-dans-l-incendie-d-une-caravane-dans-un-camp-de-gens-du-voyage-a-darnetal_65145676.html",
+      "source": "Actu.fr",
+      "snippet": "Le corps d'un homme retrouvé dans l'incendie d'une caravane dans un camp de gens du voyage à Darnétal Actu.fr",
+      "published": "Mon, 07 Dec 2026 05:50:05 GMT",
+      "lang": "fr",
+      "collected_utc": "2026-12-07T07:44:37+00:00"
+    },
+    {
+      "title": "Un corps découvert après l'incendie d'une caravane dans un camp de gens du voyage à Darnétal - ici.fr",
+      "url": "https://www.ici.fr/normandie/seine-maritime-76/darnetal/un-corps-decouvert-apres-l-incendie-d-une-caravane-dans-un-camp-de-gens-du-voyage-a-darnetal-9176631",
+      "source": "ici.fr",
+      "snippet": "Un corps découvert après l'incendie d'une caravane dans un camp de gens du voyage à Darnétal ici.fr",
+      "published": "Mon, 07 Dec 2026 02:49:02 GMT",
+      "lang": "fr",
+      "collected_utc": "2026-12-07T07:44:37+00:00"
+    },
+    {
+      "title": "Décès à Auzances : les avis d'obsèques du samedi 5 décembre - La Montagne",
+      "url": "https://www.lamontagne.fr/auzances-23700/actualites/deces-a-auzances-les-avis-d-obseques-du-samedi-5-decembre_15101087/",
+      "source": "La Montagne",
+      "snippet": "Décès à Auzances : les avis d'obsèques du samedi 5 décembre La Montagne",
+      "published": "Sat, 05 Dec 2026 07:49:00 GMT",
+      "lang": "fr",
+      "collected_utc": "2026-12-07T07:44:37+00:00"
+    },
+    {
+      "title": "Décès à Saint-Loup : les avis d'obsèques du samedi 5 décembre - La Montagne",
+      "url": "https://www.lamontagne.fr/saint-loup-03150/actualites/deces-a-saint-loup-les-avis-d-obseques-du-samedi-5-decembre_15101035/",
+      "source": "La Montagne",
+      "snippet": "Décès à Saint-Loup : les avis d'obsèques du samedi 5 décembre La Montagne",
+      "published": "Sat, 05 Dec 2026 07:58:00 GMT",
+      "lang": "fr",
+      "collected_utc": "2026-12-07T07:44:37+00:00"
+    },
+    {
+      "title": "Всички деца и ученици в община Брезник посещават детската градина и училищата, едва 4 са съставените актове за голям брой отсъствия - Zapadno.com",
+      "url": "https://zapadno.com/2026/12/07/%D0%B2%D1%81%D0%B8%D1%87%D0%BA%D0%B8-%D0%B4%D0%B5%D1%86%D0%B0-%D0%B8-%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D1%86%D0%B8-%D0%B2-%D0%BE%D0%B1%D1%89%D0%B8%D0%BD%D0%B0-%D0%B1%D1%80%D0%B5%D0%B7%D0%BD%D0%B8%D0%BA/",
+      "source": "Zapadno.com",
+      "snippet": "Всички деца и ученици в община Брезник посещават детската градина и училищата, едва 4 са съставените актове за голям брой отсъствия Zapadno.com",
+      "published": "Mon, 07 Dec 2026 07:06:01 GMT",
+      "lang": "bg",
+      "collected_utc": "2026-12-07T07:44:37+00:00"
+    },
+    {
+      "title": "Κομοτηνή: Τριήμερη δράση δωρεάν εξετάσεων για HIV και ΣΜΝ από Δήμο Κομοτηνής, Π.Ε. Ροδόπης και ΕΟΔΥ (7–9 Δεκεμβρίου 2026) - Rodopi Press",
+      "url": "https://rodopipress.gr/komotini-triimeri-drasi-dorean-exetaseon-gia-hiv-kai-smn-apo-dimo-komotinis-pe-rodopis-kai-eody-7-9-dekemvriou/",
+      "source": "Rodopi Press",
+      "snippet": "Κομοτηνή: Τριήμερη δράση δωρεάν εξετάσεων για HIV και ΣΜΝ από Δήμο Κομοτηνής, Π.Ε. Ροδόπης και ΕΟΔΥ (7–9 Δεκεμβρίου 2026) Rodopi Press",
+      "published": "Mon, 07 Dec 2026 06:20:38 GMT",
+      "lang": "el",
+      "collected_utc": "2026-12-07T07:44:37+00:00"
+    },
+    {
+      "title": "Πάτρα: Σκηνές και αυτοσχέδιοι καταυλισμοί Ρομά στο Νότιο Πάρκο – Αντιδράσεις για την εικόνα της περιοχής - Lawandorder.gr",
+      "url": "https://lawandorder.gr/patra-skines-kai-aftoschedioi-katavlismoi-roma-sto-notio-parko-antidraseis-gia-tin-eikona-tis-periochis/",
+      "source": "Lawandorder.gr",
+      "snippet": "Πάτρα: Σκηνές και αυτοσχέδιοι καταυλισμοί Ρομά στο Νότιο Πάρκο – Αντιδράσεις για την εικόνα της περιοχής Lawandorder.gr",
+      "published": "Mon, 07 Dec 2026 07:22:25 GMT",
+      "lang": "el",
+      "collected_utc": "2026-12-07T07:44:37+00:00"
+    },
+    {
+      "title": "Ρόδος: Λεωφορείο της ΡΟΔΑ ανέβηκε στη νησίδα του κυκλικού κόμβου στο Μόντε Σμιθ - προοδος δωδεκανησου",
+      "url": "https://proodos.com.gr/rodos-news/rodos-leoforeio-tis-roda-anevike-sti-nisida-tou-kyklikou-komvou-sto-monte-smith/",
+      "source": "προοδος δωδεκανησου",
+      "snippet": "Ρόδος: Λεωφορείο της ΡΟΔΑ ανέβηκε στη νησίδα του κυκλικού κόμβου στο Μόντε Σμιθ προοδος δωδεκανησου",
+      "published": "Mon, 07 Dec 2026 07:32:40 GMT",
+      "lang": "el",
+      "collected_utc": "2026-12-07T07:44:37+00:00"
+    },
+    {
+      "title": "Δυναμική παρουσία των παραγωγών του Νοτίου Αιγαίου στο 17ο Φεστιβάλ Ελληνικού Μελιού στο Περιστέρι - προοδος δωδεκανησου",
+      "url": "https://proodos.com.gr/rodos-news/dynamiki-parousia-ton-paragogon-tou-notiou-aigaiou-sto-17o-festival-ellinikou-meliou-sto-peristeri/",
+      "source": "προοδος δωδεκανησου",
+      "snippet": "Δυναμική παρουσία των παραγωγών του Νοτίου Αιγαίου στο 17ο Φεστιβάλ Ελληνικού Μελιού στο Περιστέρι προοδος δωδεκανησου",
+      "published": "Sun, 06 Dec 2026 09:40:53 GMT",
+      "lang": "el",
+      "collected_utc": "2026-12-07T07:44:37+00:00"
+    },
+    {
+      "title": "Χάρτινο δίπλωμα οδήγησης: Ποιοι και γιατί πρέπει να το αλλάξουν - προοδος δωδεκανησου",
+      "url": "https://proodos.com.gr/greece-news/chartino-diploma-odigisis-poioi-kai-giati-prepei-na-to-allaxoun/",
+      "source": "προοδος δωδεκανησου",
+      "snippet": "Χάρτινο δίπλωμα οδήγησης: Ποιοι και γιατί πρέπει να το αλλάξουν προοδος δωδεκανησου",
+      "published": "Sun, 06 Dec 2026 16:46:57 GMT",
+      "lang": "el",
+      "collected_utc": "2026-12-07T07:44:37+00:00"
+    },
+    {
+      "title": "Ιδρύει κόμμα ο Θανάσης Αυγερινός με αποχωρήσαντες από το κόμμα Καρυστιανού - προοδος δωδεκανησου",
+      "url": "https://proodos.com.gr/politics-news/idryei-komma-o-thanasis-avgerinos-me-apochorisantes-apo-to-komma-karystianou/",
+      "source": "προοδος δωδεκανησου",
+      "snippet": "Ιδρύει κόμμα ο Θανάσης Αυγερινός με αποχωρήσαντες από το κόμμα Καρυστιανού προοδος δωδεκανησου",
+      "published": "Sun, 06 Dec 2026 09:58:28 GMT",
+      "lang": "el",
+      "collected_utc": "2026-12-07T07:44:37+00:00"
+    },
+    {
+      "title": "Wielkie wesela amerykańskich Romów - Pilot WP",
+      "url": "https://pilot.wp.pl/program-tv/serial/wielkie-wesela-amerykanskich-romow-2d62758ff127d36fade947f96388110e",
+      "source": "Pilot WP",
+      "snippet": "Wielkie wesela amerykańskich Romów Pilot WP",
+      "published": "Mon, 07 Dec 2026 04:08:20 GMT",
+      "lang": "pl",
+      "collected_utc": "2026-12-07T07:44:37+00:00"
+    },
+    {
+      "title": "Charlie Chaplin: duch włóczęgi - Pilot WP",
+      "url": "https://pilot.wp.pl/program-tv/film/charlie-chaplin-duch-wloczegi-e791f24c7baf4c664af2d7813c148443",
+      "source": "Pilot WP",
+      "snippet": "Charlie Chaplin: duch włóczęgi Pilot WP",
+      "published": "Mon, 07 Dec 2026 02:42:01 GMT",
+      "lang": "pl",
+      "collected_utc": "2026-12-07T07:44:37+00:00"
+    },
+    {
+      "title": "Kilka godzin i po wszystkim. Bedoes podbił Narodowy - WP Kultura",
+      "url": "https://kultura.wp.pl/kilka-godzin-i-po-wszystkim-bedoes-podbil-narodowy-7358978517719424a",
+      "source": "WP Kultura",
+      "snippet": "Kilka godzin i po wszystkim. Bedoes podbił Narodowy WP Kultura",
+      "published": "Mon, 07 Dec 2026 06:53:12 GMT",
+      "lang": "pl",
+      "collected_utc": "2026-12-07T07:44:37+00:00"
+    },
     {
       "title": "Segregation",
       "url": "https://rroma.org/segregation-2/?utm_source=rss&utm_medium=rss&utm_campaign=segregation-2",
