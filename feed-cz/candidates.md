@@ -1,87 +1,143 @@
-# Kandidáti — 2026-12-07T07:47:38+00:00 (21 položek)
+# Kandidáti — 2026-12-08T07:20:36+00:00 (35 položek)
 
-_Zdroje: Google News 187 · GDELT 0 (disabled) · feedy 0 · watch 0_
+_Zdroje: Google News 154 · GDELT 0 (disabled) · feedy 0 · watch 0_
 
-1. **Superdávka měla usnadnit životy statisícům lidí. Proč dělá pravý opak?** — https://www.seznamzpravy.cz/rss [cs]
+1. **Tři hlasy od moci. AfD může poprvé získat zemského premiéra** — https://www.seznamzpravy.cz/rss [cs]
+   https://www.seznamzpravy.cz/clanek/zahranicni-stredni-evropa-tri-hlasy-od-moci-afd-muze-poprve-ziskat-zemskeho-premiera-322387
+   Ulrich Siegmund už s šéfkou AfD Alicí Weidelovou probíral složení vlády Saska-Anhaltska. Na jeho možné zvolení se chystají i německé tajné služby. Řeší, jak ochránit lidi, kteří v utajení pronikli mez
+
+2. **Soud zamítl žádost vlády o nové projednání smrti Tomáše a útoku na Romy** — https://www.seznamzpravy.cz/rss [cs]
+   https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-soud-zamitl-zadost-vlady-o-nove-projednani-smrti-tomase-a-utoku-na-romy-322407
+   Červencové rozsudky Evropského soudu pro lidská práva, které českým úřadům vytýkaly, že se ve dvou případech dostatečně nezabývaly rasovým motivem činů, jsou konečné. Vláda se svou žádostí neuspěla.
+
+3. **Ideální zaměstnanec sedí potichu na ubytovně a integruje se s rýžovarem** — https://a2larm.cz/feed/ [cs]
+   https://denikalarm.cz/2026/12/idealni-zamestnanec-sedi-potichu-na-ubytovne-a-integruje-se-s-ryzovarem/
+   Personalistka jedné agentury v rozhovoru pro DVTV bezděky odhalila, jak vypadá nevolnický ráj.
+
+4. **USA je označily za teroristy, Británie jejich stoupencům dala azyl. Evropa si koleduje o průšvih** — https://www.info.cz/rss [cs]
+   https://www.info.cz/zpravodajstvi-a-komentare/britanie-azyl-muslimske-bratrstvo-islamiste
+   GLOSA LADISLAVA NAGYE | Británie poskytla ochranu osmi Egypťanům spojovaným s Muslimským bratrstvem. Jeho egyptskou větev přitom Spojené státy označují za teroristickou a britská vláda sama upozornila
+
+5. **Česko neuspělo ve Štrasburku ve dvou případech týkajících se práv Romů - ČT24** — ČT24 [cs]
+   https://ct24.ceskatelevize.cz/clanek/domaci/soud-ve-strasburku-zamitl-zadost-ceska-o-nove-projednani-smrti-stanislava-tomase-a-utoku-na-romy-380290
+   Česko neuspělo ve Štrasburku ve dvou případech týkajících se práv Romů ČT24
+
+6. **Dnes je Mezinárodní den Romů. Na jihlavské radnici proto vlaje romská vlajka, a to už třetí rok po sobě – fotogalerie - Jihlavská Drbna** — Jihlavská Drbna [cs]
+   https://jihlavska.drbna.cz/galerie/clanek/735928-dnes-je-mezinarodni-den-romu-na-jihlavske-radnici-proto-vlaje-romska-vlajka-a-to-uz-treti-rok-po-sobe.html?zpet=%2Fjihlavsko%2F17107-dnes-je-mezinarodni-den-romu-na-jihlavske-radnici-proto-vlaje-romska-vlajka-a-to-uz-treti-rok-po-sobe.html
+   Dnes je Mezinárodní den Romů. Na jihlavské radnici proto vlaje romská vlajka, a to už třetí rok po sobě – fotogalerie Jihlavská Drbna
+
+7. **,Uzavírá se klíčová etapa boje za práva Romů.‘ Soud zamítl žádost o nové projednání smrti Stanislava T. - iROZHLAS** — iROZHLAS [cs]
+   https://www.irozhlas.cz/zpravy-svet/uzavira-se-klicova-etapa-boje-za-prava-romu-soud-zamitl-zadost-o-nove-projednani_2612072241_aru
+   ,Uzavírá se klíčová etapa boje za práva Romů.‘ Soud zamítl žádost o nové projednání smrti Stanislava T. iROZHLAS
+
+8. **„Nenáviděl jsem se, že jsem jiný,“ říká David. Jako Rom otevřeně přiznal, že je gay - Blesk.cz** — Blesk.cz [cs]
+   https://www.blesk.cz/galerie/regiony-praha/858565/nenavidel-jsem-se-ze-jsem-jiny-rika-david-jako-rom-otevrene-priznal-ze-je-gay?foto=9
+   „Nenáviděl jsem se, že jsem jiný,“ říká David. Jako Rom otevřeně přiznal, že je gay Blesk.cz
+
+9. **Co mají společného Michael Kocáb, buditel P. J. Šafařík a romská kapela Hazafele? - Český rozhlas Brno** — Český rozhlas Brno [cs]
+   https://brno.rozhlas.cz/co-maji-spolecneho-michael-kocab-buditel-p-j-safarik-a-romska-kapela-hazafele-9660964
+   Co mají společného Michael Kocáb, buditel P. J. Šafařík a romská kapela Hazafele? Český rozhlas Brno
+
+10. **O Roma vakeren s Renou Horvátovou - Český rozhlas Sever** — Český rozhlas Sever [cs]
+   https://sever.rozhlas.cz/o-roma-vakeren-s-renou-horvatovou-9661345
+   O Roma vakeren s Renou Horvátovou Český rozhlas Sever
+
+11. **Rasismus v duelu mladších dorostenců. Letňany se obracejí na disciplinárku - Sport.cz** — Sport.cz [cs]
+   https://www.sport.cz/clanek/hokej-rasismus-v-duelu-mladsich-dorostencu-letnany-se-obraceji-na-disciplinarku-5593457
+   Rasismus v duelu mladších dorostenců. Letňany se obracejí na disciplinárku Sport.cz
+
+12. **Ty hovado černý, zaznělo v duelu dorostu. S rasismem se neztotožňujeme, hlásí Most - iDNES.cz** — iDNES.cz [cs]
+   https://www.idnes.cz/hokej/extraliga/dorost-most-letnany-rasisticke-urazky.A261207_094245_hokej_drev
+   Ty hovado černý, zaznělo v duelu dorostu. S rasismem se neztotožňujeme, hlásí Most iDNES.cz
+
+13. **Vandal vyryl na policejní vůz hákový kříž. Policisté žádají veřejnost o pomoc - Náš REGION** — Náš REGION [cs]
+   https://nasregion.cz/vandal-vyryl-na-policejni-vuz-hakovy-kriz-policiste-zadaji-verejnost-o-pomoc-475255/
+   Vandal vyryl na policejní vůz hákový kříž. Policisté žádají veřejnost o pomoc Náš REGION
+
+14. **Už 40 procent. Rakouská krajní pravice sílí a boří průzkumy - Deník N** — Deník N [cs]
+   https://denikn.cz/2281437/uz-40-procent-rakouska-krajni-pravice-sili-a-bori-pruzkumy/
+   Už 40 procent. Rakouská krajní pravice sílí a boří průzkumy Deník N
+
+15. **Španělské pravicové strany pochybují o volbách, které vyhrály - Seznam Zprávy** — Seznam Zprávy [cs]
+   https://www.seznamzpravy.cz/clanek/zahranicni-spanelske-pravicove-strany-pochybuji-o-volbach-ktere-vyhraly-322404
+   Španělské pravicové strany pochybují o volbách, které vyhrály Seznam Zprávy
+
+16. **Je Evropa opravdu německá? - iROZHLAS** — iROZHLAS [cs]
+   https://www.irozhlas.cz/komentare/je-evropa-opravdu-nemecka_2612051630_jkd
+   Je Evropa opravdu německá? iROZHLAS
+
+17. **Jan-Werner Müller: Je s křesťanskou demokracií amen? - Deník Referendum** — Deník Referendum [cs]
+   https://denikreferendum.cz/clanek/239680-je-s-krestanskou-demokracii-amen
+   Jan-Werner Müller: Je s křesťanskou demokracií amen? Deník Referendum
+
+18. **Zemský lídr AfD Siegmund si dělá naděje na předsednické křeslo. Oporou mu má být strana Merze - iDNES.cz** — iDNES.cz [cs]
+   https://www.idnes.cz/zpravy/zahranicni/afd-ulrich-siegmund-snaha-stat-se-predsedou-spolkove-zeme-obavy-ma-kancler-merz.A261207_111502_zahranicni_jira
+   Zemský lídr AfD Siegmund si dělá naděje na předsednické křeslo. Oporou mu má být strana Merze iDNES.cz
+
+19. **Pár hodin před vypršením lhůty Eisenkot sestavil vládní kabinet. Informoval o tom prezidenta - iROZHLAS** — iROZHLAS [cs]
+   https://www.irozhlas.cz/zpravy-svet/par-hodin-pred-vyprsenim-lhuty-eisenkot-sestavil-vladni-kabinet-informoval-o-tom_2612062031_tez
+   Pár hodin před vypršením lhůty Eisenkot sestavil vládní kabinet. Informoval o tom prezidenta iROZHLAS
+
+20. **Pokud nyní prohraju, už na prezidentku kandidovat nebudu, řekla Le Penová - iDNES.cz** — iDNES.cz [cs]
+   https://www.idnes.cz/zpravy/zahranicni/le-penova-narodni-sdruzeni-francie-macron-meloni-lci.A261206_090455_zahranicni_onbu
+   Pokud nyní prohraju, už na prezidentku kandidovat nebudu, řekla Le Penová iDNES.cz
+
+21. **Dvě vlivné ženy evropské pravice zakopaly válečnou sekeru. Co chystají pro Evropu? - iDNES.cz** — iDNES.cz [cs]
+   https://www.idnes.cz/zpravy/zahranicni/le-penova-s-meloniovou-odlozily-spory-chystaji-se-prepsat-evropskou-politiku.A261207_174836_zahranicni_bury?zdroj=sph_hp
+   Dvě vlivné ženy evropské pravice zakopaly válečnou sekeru. Co chystají pro Evropu? iDNES.cz
+
+22. **Policie pátrá po muži, který vyryl svastiku do policejního auta. Škoda je téměř 30 tisíc - 158.zone** — 158.zone [cs]
+   https://www.158.zone/policie-patra-po-muzi-ktery-vyryl-svastiku-do-policejniho-auta-skoda-je-temer-30-tisic
+   Policie pátrá po muži, který vyryl svastiku do policejního auta. Škoda je téměř 30 tisíc 158.zone
+
+23. **Sítě šílí z Harryho Pottera. Zamiluje se do Draca Malfoye v dívčí podobě - Deník.cz** — Deník.cz [cs]
+   https://www.denik.cz/kultura/harry-potter-se-zamiluje-do-draca-malfoye-socialni-site-ai/
+   Sítě šílí z Harryho Pottera. Zamiluje se do Draca Malfoye v dívčí podobě Deník.cz
+
+24. **„Tmaví Asiaté, zřejmě Filipínci.“ Politik SPD počítal cizince v obchodě - Seznam Zprávy** — Seznam Zprávy [cs]
+   https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-tmavi-asiate-zrejme-filipinci-politik-spd-pocital-cizince-v-obchode-322378
+   „Tmaví Asiaté, zřejmě Filipínci.“ Politik SPD počítal cizince v obchodě Seznam Zprávy
+
+25. **„Sídliště pro ty, které jinde nechtějí.“ Dočká se šluknovská Slunečnice radikální proměny? - Deník N** — Deník N [cs]
+   https://denikn.cz/minuta/2282238/
+   „Sídliště pro ty, které jinde nechtějí.“ Dočká se šluknovská Slunečnice radikální proměny? Deník N
+
+26. **Superdávka měla usnadnit životy statisícům lidí. Proč dělá pravý opak? - Seznam Zprávy** — Seznam Zprávy [cs]
    https://www.seznamzpravy.cz/clanek/audio-podcast-5-59-problem-se-superdavkou-muze-za-to-jurecka-juchelka-nebo-oba-dva-322201
-   Superdávka měla být milníkem v dějinách českého sociálního státu. Cílem bylo zjednodušit nepřehledný systém vyplácení sociálních dávek a ulehčit život žadatelům. Výsledkem je v řadě případů pravý opak
+   Superdávka měla usnadnit životy statisícům lidí. Proč dělá pravý opak? Seznam Zprávy
 
-2. **Po úderu do těla zkolaboval. Polský bojovník zemřel při boxu bez rukavic - nastartu.cz** — nastartu.cz [cs]
-   https://news.google.com/rss/articles/CBMimwFBVV95cUxPOFFGSTZTSU82dnVHaUJFNzJkZk03MnN0bWh1aEp4NlY2UEFvV29fSzhqOWVRcEJXcm5RQTdfZWtYXzJkWWxFYlZVNDluSFRPT3E2cVBkZlkwam9GaEJ5bTdad24yZzJfOVhNWkM2UEM5WUdXc19pQUQycXN4bS0tZWF5THJZMUhqVTAwZ0FZcnVnR1pPUGxKOXpRNA?oc=5
-   Po úderu do těla zkolaboval. Polský bojovník zemřel při boxu bez rukavic nastartu.cz
-
-3. **„Jak máte legálně fungovat, když vás stát dostane na kolena?“ Kvůli superdávce se samoživitelka s dcerou bojí o bydlení - Heroine.cz** — Heroine.cz [cs]
-   https://www.heroine.cz/spolecnost/jak-mate-legalne-fungovat-kdyz-vas-stat-dostane-na-kolena-kvuli-superdavce-se-samozivitelka-boji-o-bydleni
-   „Jak máte legálně fungovat, když vás stát dostane na kolena?“ Kvůli superdávce se samoživitelka s dcerou bojí o bydlení Heroine.cz
-
-4. **Za samotu platí důchodci až o 40 % víc: Superdávka jim může přispět na bydlení, většina oprávněných o ni ale nežádá - Tiscali.cz** — Tiscali.cz [cs]
-   https://www.tiscali.cz/za-samotu-plati-duchodci-az-o-40-vic-superdavka-jim-muze-prispet-na-bydleni-vetsina-opravnenych-o-ni-ale-nezada-821684
-   Za samotu platí důchodci až o 40 % víc: Superdávka jim může přispět na bydlení, většina oprávněných o ni ale nežádá Tiscali.cz
-
-5. **Superdávka není super. Politickým ambicím chybí odborný podklad, výsledkem je chaos a vysoké náklady - Hospodářské noviny** — Hospodářské noviny [cs]
-   https://nazory.hn.cz/c1-67969040-superdavka-neni-super-politickym-ambicim-chybi-odborny-podklad-vysledkem-je-chaos-a-vysoke-naklady
+27. **Superdávka není super. Politickým ambicím chybí odborný podklad, výsledkem je chaos a vysoké náklady - Hospodářské noviny** — Hospodářské noviny [cs]
+   https://archiv.hn.cz/c1-67969040-superdavka-neni-super-politickym-ambicim-chybi-odborny-podklad-vysledkem-je-chaos-a-vysoke-naklady
    Superdávka není super. Politickým ambicím chybí odborný podklad, výsledkem je chaos a vysoké náklady Hospodářské noviny
 
-6. **Nevím, jak z toho ven, říká samoživitelka o problémech se superdávkou. Dceři by chtěla dopřát lepší dětství, ne jen přežívání - Heroine.cz** — Heroine.cz [cs]
-   https://www.heroine.cz/spolecnost/nevim-jak-z-toho-ven-rika-samozivitelka-o-problemech-se-superdavkou-podle-odbornika-neodpovida-potrebam-lidi
-   Nevím, jak z toho ven, říká samoživitelka o problémech se superdávkou. Dceři by chtěla dopřát lepší dětství, ne jen přežívání Heroine.cz
+28. **Chaos se superdávkou: peníze chodí pozdě, samoživitelky berou méně a část přestala pracovat - Echo24** — Echo24 [cs]
+   https://www.echo24.cz/a/HgpzA/zpravy-ekonomika-system-superdavky-kolabuje-pro-socialni-system-je-to-zasadni-problem-vlada-to-resi
+   Chaos se superdávkou: peníze chodí pozdě, samoživitelky berou méně a část přestala pracovat Echo24
 
-7. **Superdávka selhala: lidem přibylo papírování místo slíbené pomoci! Kdo za ten chaos může – Jurečka, nebo Juchelka? - ProSvět.cz** — ProSvět.cz [cs]
-   https://prosvet.cz/superdavka-selhala-chaos-jurecka-juchelka/
-   Superdávka selhala: lidem přibylo papírování místo slíbené pomoci! Kdo za ten chaos může – Jurečka, nebo Juchelka? ProSvět.cz
+29. **Česko čelí nákladům a chaosu po zavedení superdávky - Traders Union** — Traders Union [cs]
+   https://tradersunion.com/cs/news/economic-data/show/4587257-cesko-superdavka-chaos-naklady/
+   Česko čelí nákladům a chaosu po zavedení superdávky Traders Union
 
-8. **Pivoňka Vaňková (STAN): Jaký je další plán na MPSV? - ParlamentniListy.cz** — ParlamentniListy.cz [cs]
-   https://www.parlamentnilisty.cz/politika/politici-volicum/Pivonka-Vankova-STAN-Jaky-je-dalsi-plan-na-MPSV-800424
-   Pivoňka Vaňková (STAN): Jaký je další plán na MPSV? ParlamentniListy.cz
+30. **Rusové posilují armádu u hranic s Finskem. Vznikají nová cvičiště i sklady - Deník.cz** — Deník.cz [cs]
+   https://www.denik.cz/svet/rusove-posiluji-armadu-u-hranic-s-finskem-vznikaji-nova-cviciste-i-sklady/
+   Rusové posilují armádu u hranic s Finskem. Vznikají nová cvičiště i sklady Deník.cz
 
-9. **Feriho kauza: soud řeší znásilnění mladistvé - ProSvět.cz** — ProSvět.cz [cs]
-   https://prosvet.cz/znasilneni-mladistve-soud-otevrel-druhou-vetev-feriho-kauzy/
-   Feriho kauza: soud řeší znásilnění mladistvé ProSvět.cz
+31. **Nejde o návrat k memorování, ale děti musí mít na čem stavět, popisuje obrat v pedagogice světová expertka na výuku - Hospodářské noviny** — Hospodářské noviny [cs]
+   https://archiv.hn.cz/c1-67966930-nejde-o-navrat-k-memorovani-ale-deti-musi-mit-na-cem-stavet-popisuje-obrat-v-pedagogice-svetova-expertka-na-vyuku
+   Nejde o návrat k memorování, ale děti musí mít na čem stavět, popisuje obrat v pedagogice světová expertka na výuku Hospodářské noviny
 
-10. **G MMA neplatí? Alex Cverna apeluje na Romy - Fights.cz** — Fights.cz [cs]
-   https://www.fights.cz/ceska-scena/g-mma-neplati-alex-cverna-apeluje-na-romy-822136
-   G MMA neplatí? Alex Cverna apeluje na Romy Fights.cz
+32. **Místo přístroje přišla prázdná krabice. Peníze jsou zpět - Blesk.cz** — Blesk.cz [cs]
+   https://www.blesk.cz/clanek/radce-ombudsman-blesku/854316/ombudsman-blesku-opet-pomohl-tezky-astmatik-dostal-penize-od-smejdu-zpet.html
+   Místo přístroje přišla prázdná krabice. Peníze jsou zpět Blesk.cz
 
-11. **Odkud přišli Romové? Jejich jazyk ukrývá stopy tisíciletého putování - Seznam** — Seznam [cs]
-   https://medium.seznam.cz/clanek/arrabona-odkud-prisli-romove-jejich-jazyk-ukryva-stopy-tisicileteho-putovani-355866
-   Odkud přišli Romové? Jejich jazyk ukrývá stopy tisíciletého putování Seznam
+33. **David Ondráčka: Kariérní popravy v rukavičkách. Jak se v českých institucích likvidují nepohodlní lidé - Newstream** — Newstream [cs]
+   https://www.newstream.cz/nazory/david-ondracka-karierni-popravy-v-rukavickach-jak-se-v-ceskych-institucich-likviduji-nepohodlni-lide
+   David Ondráčka: Kariérní popravy v rukavičkách. Jak se v českých institucích likvidují nepohodlní lidé Newstream
 
-12. **Muzeum romské kultury odhaluje poklad Romů – fotogalerie - Brněnská Drbna** — Brněnská Drbna [cs]
-   https://brnenska.drbna.cz/galerie/clanek/562968-muzeum-romske-kultury-odhaluje-poklad-romu.html
-   Muzeum romské kultury odhaluje poklad Romů – fotogalerie Brněnská Drbna
+34. **Pravidla pro školní stravování se od září 2027 změní, vyhláška vyšla ve sbírce - Učitelské noviny** — Učitelské noviny [cs]
+   https://www.ucitelskenoviny.cz/pravidla-pro-skolni-stravovani-se-od-zari-2027-zmeni-vyhlaska-vysla-ve-sbirce
+   Pravidla pro školní stravování se od září 2027 změní, vyhláška vyšla ve sbírce Učitelské noviny
 
-13. **Jedinečné umělecké dílo pod stromeček? Vydražte dílo předních umělců a podpoříte romské studenty! - Seznam** — Seznam [cs]
-   https://medium.seznam.cz/clanek/rem-obcanska-tiskova-agentura-jedinecne-umelecke-dilo-pod-stromecek-je-tu-aukce-del-prednich-umelcu-na-podporu-romskych-studentu-356047
-   Jedinečné umělecké dílo pod stromeček? Vydražte dílo předních umělců a podpoříte romské studenty! Seznam
-
-14. **Socialismus jako nadávka. Opozice se hádala, populisté a extremisté se bavili | 5. 12. 2026 | Petr Waniek Horváth - Britské listy** — Britské listy [cs]
-   https://www.blisty.cz/art/137928-socialismus-jako-nadavka-opozice-se-hadala-populiste-a-extremiste-se-bavili.html
-   Socialismus jako nadávka. Opozice se hádala, populisté a extremisté se bavili | 5. 12. 2026 | Petr Waniek Horváth Britské listy
-
-15. **Za samotu platí důchodci až o 40 % víc: Superdávka jim může přispět na bydlení, většina oprávněných o ni ale nežádá - Centrum.cz** — Centrum.cz [cs]
-   https://www.centrum.cz/clanek/za-samotu-plati-duchodci-az-o-40-vic-superdavka-jim-muze-prispet-na-bydleni-vetsina-opravnenych-o-ni-ale-nezada-359263
-   Za samotu platí důchodci až o 40 % víc: Superdávka jim může přispět na bydlení, většina oprávněných o ni ale nežádá Centrum.cz
-
-16. **Nová podpora, podobně enormní výdaje. Stát počítá s desítkami miliard i příští rok - Echo24** — Echo24 [cs]
-   https://www.echo24.cz/a/HcewR/zpravy-domaci-enormni-vydaje-popularni-socialni-davky-boom-pokracuje-30-miliard-rocne-statni-rozpocet-superdavka
-   Nová podpora, podobně enormní výdaje. Stát počítá s desítkami miliard i příští rok Echo24
-
-17. **Tisíce domácností mohou dostat na bydlení o 2 216 Kč měsíčně víc. Rozhodují nová pravidla státní podpory - Tiscali.cz** — Tiscali.cz [cs]
-   https://www.tiscali.cz/tisice-domacnosti-mohou-dostat-na-bydleni-o-2-216-kc-mesicne-vic-rozhoduji-nova-pravidla-statni-podpory-822160
-   Tisíce domácností mohou dostat na bydlení o 2 216 Kč měsíčně víc. Rozhodují nová pravidla státní podpory Tiscali.cz
-
-18. **Kvůli dluhu za nájem můžete přijít o byt. Pracák od prosince 2026 nabízí tuhle záchranu - Spotrebitelov.cz** — Spotrebitelov.cz [cs]
-   https://www.spotrebitelov.cz/clanky/dluh-za-najem-a-hrozi-vypoved-superdavka-muze-od-prosince-2026-na-vas-podnet-chodit-rovnou-pronajimateli/
-   Kvůli dluhu za nájem můžete přijít o byt. Pracák od prosince 2026 nabízí tuhle záchranu Spotrebitelov.cz
-
-19. **Zákupy jednají o odkoupení ubytovny, radnice si na to bude muset půjčit - Centrum.cz** — Centrum.cz [cs]
-   https://www.centrum.cz/clanek/zakupy-jednaji-o-odkoupeni-ubytovny-radnice-si-na-to-bude-muset-pujcit-359163
-   Zákupy jednají o odkoupení ubytovny, radnice si na to bude muset půjčit Centrum.cz
-
-20. **Zákupy jednají o odkoupení ubytovny, radnice si na to bude muset půjčit – fotogalerie - Liberecká Drbna** — Liberecká Drbna [cs]
-   https://liberecka.drbna.cz/galerie/clanek/907419-zakupy-jednaji-o-odkoupeni-ubytovny-radnice-si-na-to-bude-muset-pujcit.html?zpet=%2Fspolecnost%2F907419-zakupy-jednaji-o-odkoupeni-ubytovny-radnice-si-na-to-bude-muset-pujcit.html
-   Zákupy jednají o odkoupení ubytovny, radnice si na to bude muset půjčit – fotogalerie Liberecká Drbna
-
-21. **Ombudsman není úřad na okrasu. Občané ho platí za ochranu svých práv - ParlamentniListy.cz** — ParlamentniListy.cz [cs]
-   https://www.parlamentnilisty.cz/profily/Rostislav-Kotrc-108332/clanek/Ombudsman-neni-urad-na-okrasu-Obcane-ho-plati-za-ochranu-svych-prav-148406?disablemobile=1
-   Ombudsman není úřad na okrasu. Občané ho platí za ochranu svých práv ParlamentniListy.cz
+35. **„Jste málo postižený,“ stopl úřad peníze Antonínovi. Nemá ruku, prsty a trpí artrózou - Blesk.cz** — Blesk.cz [cs]
+   https://www.blesk.cz/galerie/zpravy-domaci/729565/jste-malo-postizeny-stopl-urad-penize-antoninovi-nema-ruku-prsty-a-trpi-artrozou?foto=2
+   „Jste málo postižený,“ stopl úřad peníze Antonínovi. Nemá ruku, prsty a trpí artrózou Blesk.cz
