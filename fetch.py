@@ -5,6 +5,8 @@ import html
 import time
 import random
 import urllib.parse
+from datetime import datetime, timezone
+from email.utils import format_datetime
 
 import requests
 import feedparser
@@ -511,6 +513,80 @@ def fetch_watch_sites() -> list:
     return items
 
 
+_DATE_PUB_RE = re.compile(r'"datePublished"\s*:\s*"([^"]+)"')
+
+
+def _meta(page: str, name: str) -> str:
+    """Obsah <meta property|name="…" content="…"> ze stránky, nebo ""."""
+    m = re.search(r'<meta[^>]+(?:property|name)="' + re.escape(name)
+                  + r'"[^>]*\scontent="([^"]*)"', page, re.I)
+    return html.unescape(m.group(1)).strip() if m else ""
+
+
+def fetch_section_pages() -> list:
+    """Rubriky bez feedu, které Google News indexuje děravě (SECTION_PAGES).
+
+    Přečte výpis rubriky, vytáhne z něj adresy článků a z každého článku
+    vezme og:title, og:description a datePublished z JSON-LD. Datum na výpisu
+    není, proto se musí otevřít každý článek – u ORF Roma je to ~10 požadavků
+    na běh, s krátkou pauzou mezi nimi.
+
+    Selhání výpisu nebo jednoho článku běh neshodí, jen se zaloguje.
+    """
+    items = []
+    for listing, link_rx, lang, name in getattr(config, "SECTION_PAGES", []):
+        try:
+            r = requests.get(listing, headers=GN_UA, timeout=(5, 15))
+            r.raise_for_status()
+        except Exception as ex:
+            print(f"  Rubrika se nenačetla ({listing}): {ex}")
+            continue
+        # dict.fromkeys = unikátní adresy v pořadí výpisu (nejnovější nahoře);
+        # každý článek je na výpisu odkázaný dvakrát (obrázek + titulek).
+        links = list(dict.fromkeys(re.findall(link_rx, r.text)))
+        if not links:
+            # Tichá nula by vypadala jako „nic nevyšlo" – přitom nejspíš web
+            # změnil strukturu a regex přestal sedět.
+            print(f"  Rubrika bez odkazů – změnil se web? ({listing})")
+            continue
+        strop = getattr(config, "MAX_PER_SECTION", 15)
+        for url in links[:strop]:
+            time.sleep(0.5)
+            try:
+                a = requests.get(url, headers=GN_UA, timeout=(5, 15))
+                a.raise_for_status()
+            except Exception as ex:
+                print(f"  Článek se nenačetl ({url}): {ex}")
+                continue
+            page = a.text
+            title = _meta(page, "og:title")
+            if not title:
+                continue
+            published, parsed = "", None
+            m = _DATE_PUB_RE.search(page)
+            if m:
+                try:
+                    dt = datetime.fromisoformat(m.group(1).replace("Z", "+00:00"))
+                    if dt.tzinfo is None:
+                        dt = dt.replace(tzinfo=timezone.utc)
+                    # Stejný tvar data, jaký dávají RSS feedy.
+                    published = format_datetime(dt.astimezone(timezone.utc))
+                    parsed = dt.astimezone().timetuple()   # místní čas pro mktime
+                except ValueError:
+                    pass
+            if not _within_window(parsed, config.FEED_LOOKBACK_HOURS):
+                continue
+            items.append({
+                "title":     title,
+                "url":       url,
+                "source":    name,
+                "snippet":   _clean_snippet(_meta(page, "og:description")),
+                "published": published,
+                "lang":      lang,
+            })
+    return items
+
+
 # Statistiky posledního běhu collect() – aby je gather.py mohl vložit do feedu
 # a ChatGPT agent věděl, co se načetlo (hlavně zda naběhl globální GDELT).
 LAST_STATS = {}
@@ -527,7 +603,8 @@ def collect() -> list:
     feed_items = []
     for f, flang in config.RSS_FEEDS:
         feed_items += fetch_feed(f, flang)
-    news = fetch_news_feeds()        # obecna media + filtr klicovymi slovy
+    sections = fetch_section_pages()  # rubriky bez feedu, ctene primo z webu
+    news = fetch_news_feeds()       # obecna media + filtr klicovymi slovy
     watch = fetch_watch_sites()
 
     # Pořadí rozhoduje: dedup nechává PRVNÍ výskyt a ořez na MAX_CANDIDATES
@@ -538,7 +615,9 @@ def collect() -> list:
     # „news“ hned za vlastními feedy: jsou to přímé odkazy od vydavatele
     # (ne wrappery Google News) a filtr je pustil jen při shodě klíčového
     # slova, takže mají vyšší signál než výsledky GN.
-    merged = drop_excluded(feed_items + news + watch + gn + gd)
+    # „sections“ jsou přímé odkazy od vydavatele stejně jako feedy, proto stojí
+    # hned za nimi.
+    merged = drop_excluded(feed_items + sections + news + watch + gn + gd)
     items = dedupe(merged)[:config.MAX_CANDIDATES]
 
     if _GN["failures"] == 0:
@@ -557,6 +636,7 @@ def collect() -> list:
         "gdelt_status": gd_status,         # "ok" | "rate_limited" | "error"
         "gdelt_note": gd_note,             # diagnostika: co GDELT reálně vrátil
         "feeds": len(feed_items),
+        "sections": len(sections),         # rubriky čtené přímo z webu
         "news_feeds": len(news),
         "watch": len(watch),
         "before_dedup": len(merged),

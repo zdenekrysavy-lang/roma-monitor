@@ -195,6 +195,10 @@ GDELT_BACKOFF  = int(os.getenv("GDELT_BACKOFF", "8"))   # základ prodlevy v s (
 #    a pipeline si sama vytvoří dotaz přes Google News omezený na tu doménu.
 #    Pohodlné, ale závisí na tom, co Google z webu indexuje.
 #
+# 3) SECTION_PAGES – web feed nemá A Google News ho indexuje děravě. Pipeline
+#    si přečte výpis rubriky a jednotlivé články přímo. Nejpracnější varianta,
+#    sahej po ní, až když změříš, že 1) ani 2) nestačí.
+#
 # Když si nejsi jistý, dej web do WATCH_SITES – vždycky to nějak zabere.
 
 # Formát: (URL feedu, jazyk obsahu) – jazyk putuje do feedu, ať ChatGPT agent
@@ -223,6 +227,12 @@ RSS_FEEDS = [
     ("https://romanoforum.dennikn.sk/feed/",                     "sk"),  # Romano fórum (Denník N) – aktivní, kvalitní
     ("https://romana.tv/feed/",                                  "sk"),  # Romana TV (video/podcast)
     ("https://www.tvroma.sk/feed/",                              "sk"),  # TV Roma – pozn. obsah nyní starší
+    # — Rakousko —
+    # ORF Volksgruppen, redakce Roma. Feed nese JEN romsky psanou část webu
+    # („Aktujeli a Romani", burgenlandská romština, ~2 položky týdně, hlavně
+    # upoutávky na pořady) – proto jazyk „rom", i když se feed hlásí jako „de".
+    # Německé zprávy feed nemají, viz SECTION_PAGES níže.
+    ("https://rss.orf.at/roma.xml",                              "rom"),
 ]
 
 WATCH_SITES = [
@@ -248,6 +258,22 @@ WATCH_SITES = [
 # Profil „world" je nepotřebuje (samé romské organizace, každý článek je na téma),
 # profil „cz" ano (úřady publikují všechno možné, tam bez filtru utoneš).
 WATCH_SITE_TERMS = ""
+
+# Rubriky čtené přímo z webu (fetch.fetch_section_pages): výpis rubriky →
+# odkazy na články → z každého článku og:title, og:description a datePublished.
+# Formát: (adresa výpisu, regex adresy článku, jazyk, název zdroje).
+#
+# ORF Roma – německá rubrika „Aktuell": RSS nemá (feed webu pokrývá jen
+# romskou část) a Google News znal 12/2026 jen 2 z 9 článků na výpisu –
+# chyběl třeba „Roma-Beirat fordert gleichberechtigte Teilhabe…". Proto
+# WATCH_SITES nestačí. Výpis drží 9 článků, vychází jich ~4–5 týdně.
+SECTION_PAGES = [
+    ("https://volksgruppen.orf.at/roma/meldungen/",
+     r"https://volksgruppen\.orf\.at/roma/meldungen/stories/\d+/",
+     "de", "ORF Volksgruppen – Roma"),
+]
+# Strop článků z jednoho výpisu = strop požadavků na jeden web za běh.
+MAX_PER_SECTION = int(os.getenv("MAX_PER_SECTION", "15"))
 
 # GDELT má smysl jen u světového profilu (globální translingual).
 GDELT_ENABLED = True
@@ -413,7 +439,8 @@ if MONITOR_PROFILE == "cz":
     FEED_TERMS          = CZ_FEED_TERMS
     WATCH_SITES         = CZ_WATCH_SITES
     WATCH_SITE_TERMS    = CZ_WATCH_SITE_TERMS
-    GDELT_ENABLED       = False   # u domácího zpravodajství nepřidá nic navíc
+    SECTION_PAGES       = []      # zahraniční rubriky do domácího profilu nepatří
+    GDELT_ENABLED       = False  # u domácího zpravodajství nepřidá nic navíc
     # Strop 14 uřezával relevantní zprávy, jakmile se dotazy rozšířily
     # o pádové tvary: u „extremismus…" padaly pod stůl 4 položky a mezi nimi
     # zpráva ČT24 o střelbě v Krakově. 20 dá prostor i dotazům, kde se vedle

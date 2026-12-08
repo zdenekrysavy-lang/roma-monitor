@@ -22,7 +22,8 @@ hotový přehled e-mailem.
 ```
 Google News RSS (15 jazyků)     ┐
 GDELT (globální, vícejazyčný)    ├─► dedup ─► seen.json ─► feed (B) / Claude+e-mail (A)
-13 romských RSS feedů            │
+15 romských RSS feedů            │
+rubriky čtené přímo z webu       │
 10 webů bez feedu (GN site:)     ┘
 ```
 

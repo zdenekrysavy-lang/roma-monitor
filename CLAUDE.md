@@ -75,10 +75,20 @@ Veřejný agregátor (cs + en) ze zpráv, které rutina vybrala do e-mailu
 ```
 Google News RSS (15 jazyků, pádové tvary, strop 20/dotaz) ┐
 GDELT (globální translingual, okno 72h)                   │
-RSS_FEEDS (13 romských feedů, okno 72h)                   ├─► dedup ─► seen.json ─► feed
+RSS_FEEDS (15 romských feedů, okno 72h)                   ├─► dedup ─► seen.json ─► feed
+SECTION_PAGES (rubriky čtené přímo z webu, jen world)     │
 NEWS_FEEDS (16 českých médií + filtr kmenů slov, jen cz)  │
 WATCH_SITES (10 webů bez feedu, přes GN site:)            ┘
 ```
+- **SECTION_PAGES** (`fetch_section_pages`, od 12/2026): pro weby, které
+  feed nemají A Google News je indexuje děravě. Přečte výpis rubriky a každý
+  článek zvlášť (og:title, og:description, datePublished z JSON-LD).
+  Zatím jediný zdroj: **ORF Volksgruppen – Roma**. Jeho RSS
+  (`rss.orf.at/roma.xml`, v RSS_FEEDS s jazykem `rom`) nese jen romsky
+  psanou část webu; německé zprávy z `/roma/meldungen/` feed nemají
+  a Google News z nich znal 2 z 9. Když výpis nevrátí žádný odkaz, zaloguje
+  se „Rubrika bez odkazů“ – nejspíš se změnila struktura webu a je potřeba
+  upravit regex v configu.
 - **Google News:** dotazy jen pro jazyky s JEDNOZNAČNÝM termínem pro Romy
   (Ρομά, Romowie, ciganos, romer…). Jazyky, kde se kořen „rom/Roman" sráží
   s AS Roma / městem Řím / Rom-Com (ru, nl, tr, sr, hr, sq, uk) se NEřeší
@@ -109,7 +119,8 @@ WATCH_SITES (10 webů bez feedu, přes GN site:)            ┘
 
 ## Soubory
 - `config.py`  — nastavení + zdroje („TVOJE ZDROJE": `RSS_FEEDS` jako
-  (url, jazyk), `WATCH_SITES` jako (doména, hl, gl))
+  (url, jazyk), `WATCH_SITES` jako (doména, hl, gl), `SECTION_PAGES` jako
+  (výpis rubriky, regex článku, jazyk, název zdroje))
 - `fetch.py`   — sběr + dedup + LAST_STATS (statistika běhu → feed `sources`);
   `fetch_news_feeds()` čte obecná česká média a filtruje je `FEED_TERMS`
 - `gather.py`  — režim B: feed + seen.json (JSON i lidsky čitelný MD)
