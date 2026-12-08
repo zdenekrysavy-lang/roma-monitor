@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-08T07:20:36+00:00",
-  "count": 35,
+  "generated_utc": "2026-12-08T07:48:06+00:00",
+  "count": 37,
   "sources": {
     "profile": "cz",
     "google_news": 154,
@@ -12,18 +12,36 @@
     "news_feeds": 4,
     "watch": 0,
     "before_dedup": 71,
-    "total": 57,
-    "skipped_seen": 19,
-    "gn_resolved": 34,
-    "gn_resolve_tried": 34,
-    "dropped_after_resolve": 3,
-    "new": 35,
-    "carried_over": 0,
+    "total": 58,
+    "skipped_seen": 56,
+    "gn_resolved": 2,
+    "gn_resolve_tried": 2,
+    "dropped_after_resolve": 0,
+    "new": 2,
+    "carried_over": 35,
     "window_start": "2026-12-07T07:47:38+00:00",
-    "publish_run": false,
+    "publish_run": true,
     "vps_trigger": "ok"
   },
   "candidates": [
+    {
+      "title": "Politico: Převzetí moci a ponížení Merze. Německá krajní pravice plánuje historický politický otřes - EuroZprávy.cz",
+      "url": "https://eurozpravy.cz/zahranicni/politico-prevzeti-moci-a-ponizeni-merze-nemecka-krajni-pravice-planuje-historicky-politicky-otres.z5wtqgef",
+      "source": "EuroZprávy.cz",
+      "snippet": "Politico: Převzetí moci a ponížení Merze. Německá krajní pravice plánuje historický politický otřes EuroZprávy.cz",
+      "published": "Tue, 08 Dec 2026 07:22:00 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-08T07:48:06+00:00"
+    },
+    {
+      "title": "Vary přidělovaly první byty. V první vlně neprošla sítem většina uchazečů - Karlovarský deník",
+      "url": "https://karlovarsky.denik.cz/zpravy-region/karlovy-vary-byty-prvni-vlna-uchazeci/",
+      "source": "Karlovarský deník",
+      "snippet": "Vary přidělovaly první byty. V první vlně neprošla sítem většina uchazečů Karlovarský deník",
+      "published": "Mon, 07 Dec 2026 03:38:35 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-08T07:48:06+00:00"
+    },
     {
       "title": "Tři hlasy od moci. AfD může poprvé získat zemského premiéra",
       "url": "https://www.seznamzpravy.cz/clanek/zahranicni-stredni-evropa-tri-hlasy-od-moci-afd-muze-poprve-ziskat-zemskeho-premiera-322387",
