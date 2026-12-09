@@ -1,151 +1,195 @@
-# Kandidáti — 2026-12-08T07:48:06+00:00 (37 položek)
+# Kandidáti — 2026-12-09T06:15:45+00:00 (48 položek)
 
-_Zdroje: Google News 154 · GDELT 0 (disabled) · feedy 0 · watch 0_
+_Zdroje: Google News 144 · GDELT 0 (disabled) · feedy 0 · watch 0_
 
-1. **Politico: Převzetí moci a ponížení Merze. Německá krajní pravice plánuje historický politický otřes - EuroZprávy.cz** — EuroZprávy.cz [cs]
-   https://eurozpravy.cz/zahranicni/politico-prevzeti-moci-a-ponizeni-merze-nemecka-krajni-pravice-planuje-historicky-politicky-otres.z5wtqgef
-   Politico: Převzetí moci a ponížení Merze. Německá krajní pravice plánuje historický politický otřes EuroZprávy.cz
+1. **Kritika superdávky? Ministerstvo neudělalo potřebné úpravy parametrů, tvrdí Jurečka** — https://www.irozhlas.cz/rss/irozhlas [cs]
+   https://www.irozhlas.cz/zpravy-domov/kritika-superdavky-ministerstvo-neudelalo-potrebne-upravy-parametru-tvrdi_2612090010_elv
+   Superdávka čelí kritice. Mnozí žadatelé dostávají méně než dříve, některým navíc peníze chodí pozdě. A stížnosti míří také na systém Jenda, přes který se o podporu žádá. Kdo za problémy může? „Když js
 
-2. **Vary přidělovaly první byty. V první vlně neprošla sítem většina uchazečů - Karlovarský deník** — Karlovarský deník [cs]
-   https://karlovarsky.denik.cz/zpravy-region/karlovy-vary-byty-prvni-vlna-uchazeci/
-   Vary přidělovaly první byty. V první vlně neprošla sítem většina uchazečů Karlovarský deník
+2. **Slovenský extrémista Bombic byl pravomocně odsouzen. Nejvyšší soud potvrdil tříletou podmínku** — https://www.novinky.cz/rss [cs]
+   https://www.novinky.cz/clanek/zahranicni-evropa-slovensky-extremista-bombic-byl-pravomocne-odsouzen-nejvyssi-soud-potvrdil-triletou-podminku-40612456
+   Daniel Bombic je pravomocně odsouzen za extremistické trestné činy. Nejvyšší soud SR v pondělí zamítl odvolání prokurátora i obžalovaného a potvrdil březnový rozsudek Specializovaného trestního soudu.
 
-3. **Tři hlasy od moci. AfD může poprvé získat zemského premiéra** — https://www.seznamzpravy.cz/rss [cs]
-   https://www.seznamzpravy.cz/clanek/zahranicni-stredni-evropa-tri-hlasy-od-moci-afd-muze-poprve-ziskat-zemskeho-premiera-322387
-   Ulrich Siegmund už s šéfkou AfD Alicí Weidelovou probíral složení vlády Saska-Anhaltska. Na jeho možné zvolení se chystají i německé tajné služby. Řeší, jak ochránit lidi, kteří v utajení pronikli mez
+3. **Metnar zrušil zprávy o extremismu. Hrozilo, že v nich budou koaliční strany** — https://www.seznamzpravy.cz/rss [cs]
+   https://www.seznamzpravy.cz/clanek/domaci-kauzy-metnar-zrusil-zpravy-o-extremismu-hrozilo-ze-v-nich-budou-koalicni-strany-322338
+   Ministerstvo vnitra nejprve vypustilo z pravidelné zprávy o extremismu koaliční SPD. Nyní už tento dokument přestalo po téměř 30 letech vydávat úplně. Rozhodlo to v tichosti, ministr Lubomír Metnar př
 
-4. **Soud zamítl žádost vlády o nové projednání smrti Tomáše a útoku na Romy** — https://www.seznamzpravy.cz/rss [cs]
-   https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-soud-zamitl-zadost-vlady-o-nove-projednani-smrti-tomase-a-utoku-na-romy-322407
-   Červencové rozsudky Evropského soudu pro lidská práva, které českým úřadům vytýkaly, že se ve dvou případech dostatečně nezabývaly rasovým motivem činů, jsou konečné. Vláda se svou žádostí neuspěla.
+4. **AfD má premiéra. Evropa zbytečný strach, ale i marné iluze** — https://www.seznamzpravy.cz/rss [cs]
+   https://www.seznamzpravy.cz/clanek/zahranicni-afd-ma-premiera-evropa-zbytecny-strach-ale-i-marne-iluze-322472
+   Lidé, oficiálně označení za pravicové extremisty, poprvé od roku 1945 přebírají moc v Německu - byť „jen“ v jedné ze spolkových zemí. Demokracie přežije, ale bude krvácet.
 
-5. **Ideální zaměstnanec sedí potichu na ubytovně a integruje se s rýžovarem** — https://a2larm.cz/feed/ [cs]
-   https://denikalarm.cz/2026/12/idealni-zamestnanec-sedi-potichu-na-ubytovne-a-integruje-se-s-ryzovarem/
-   Personalistka jedné agentury v rozhovoru pro DVTV bezděky odhalila, jak vypadá nevolnický ráj.
+5. **Tabu padlo. První premiér z AfD si vzal do úřadu někdejšího neonacistu** — https://www.seznamzpravy.cz/rss [cs]
+   https://www.seznamzpravy.cz/clanek/zahranicni-stredni-evropa-tabu-padlo-prvni-premier-z-afd-si-bere-do-uradu-nekdejsiho-neonacistu-322467
+   Ulrichu Siegmundovi v úterý pomohlo do čela Saska-Anhaltska nejméně pět poslanců jiných stran. Prezident Steinmeier mu v dopise připomněl, že německá ústava vznikla jako odpověď na nacistickou hrůzovl
 
-6. **USA je označily za teroristy, Británie jejich stoupencům dala azyl. Evropa si koleduje o průšvih** — https://www.info.cz/rss [cs]
-   https://www.info.cz/zpravodajstvi-a-komentare/britanie-azyl-muslimske-bratrstvo-islamiste
-   GLOSA LADISLAVA NAGYE | Británie poskytla ochranu osmi Egypťanům spojovaným s Muslimským bratrstvem. Jeho egyptskou větev přitom Spojené státy označují za teroristickou a britská vláda sama upozornila
+6. **Na Slovensku uhořelo za dva roky 14 dětí. Nemuselo to tak být** — https://denikn.cz/feed/ [cs]
+   https://denikn.cz/2282673/na-slovensku-uhorelo-za-dva-roky-14-deti-nemuselo-to-tak-byt/
+   Komentář: Není větší důkaz toho, jak moc jsme Romy na Slovensku dehumanizovali, než fakt, že ani opakovaná smrt nejbezbrannějších z nich nedokáže společností pohnout natolik, abychom se pro jejich och
 
-7. **Česko neuspělo ve Štrasburku ve dvou případech týkajících se práv Romů - ČT24** — ČT24 [cs]
-   https://ct24.ceskatelevize.cz/clanek/domaci/soud-ve-strasburku-zamitl-zadost-ceska-o-nove-projednani-smrti-stanislava-tomase-a-utoku-na-romy-380290
-   Česko neuspělo ve Štrasburku ve dvou případech týkajících se práv Romů ČT24
+7. **AfD má prvního zemského premiéra, slíbil zásadní obrat. Ozval se kancléř i prezident** — https://www.e15.cz/rss [cs]
+   https://www.e15.cz/zahranicni/afd-ma-prvniho-zemskeho-premiera-slibil-zasadni-obrat-ozval-se-kancler-i-prezident-1437919
+   Strana označená tajnou službou za extremistickou se ujala vlády v Sasku-Anhaltsku. V nové zemské vládě je osm mužů, žádná žena. Někteří ministři mají kontroverzní minulost. Kancléř Merz občany ubezpeč
 
-8. **Dnes je Mezinárodní den Romů. Na jihlavské radnici proto vlaje romská vlajka, a to už třetí rok po sobě – fotogalerie - Jihlavská Drbna** — Jihlavská Drbna [cs]
-   https://jihlavska.drbna.cz/galerie/clanek/735928-dnes-je-mezinarodni-den-romu-na-jihlavske-radnici-proto-vlaje-romska-vlajka-a-to-uz-treti-rok-po-sobe.html?zpet=%2Fjihlavsko%2F17107-dnes-je-mezinarodni-den-romu-na-jihlavske-radnici-proto-vlaje-romska-vlajka-a-to-uz-treti-rok-po-sobe.html
-   Dnes je Mezinárodní den Romů. Na jihlavské radnici proto vlaje romská vlajka, a to už třetí rok po sobě – fotogalerie Jihlavská Drbna
+8. **Bradáčová k „chirurgům z dovozu“:  Poukazování na palčivé problémy není trestný čin, ale forma být může** — https://www.info.cz/rss [cs]
+   https://www.info.cz/zpravodajstvi-a-komentare/lenka-bradacova-dovolani-spd-plakaty-chirurgove-z-dovozu
+   Hnutí SPD Tomia Okamury se podle nejvyšší státní zástupkyně Lenky Bradáčové dopustilo přečinu podněcování k nenávisti vůči skupině osob, když v kampani zveřejnilo dva plakáty zobrazující černocha se s
 
-9. **,Uzavírá se klíčová etapa boje za práva Romů.‘ Soud zamítl žádost o nové projednání smrti Stanislava T. - iROZHLAS** — iROZHLAS [cs]
-   https://www.irozhlas.cz/zpravy-svet/uzavira-se-klicova-etapa-boje-za-prava-romu-soud-zamitl-zadost-o-nove-projednani_2612072241_aru
-   ,Uzavírá se klíčová etapa boje za práva Romů.‘ Soud zamítl žádost o nové projednání smrti Stanislava T. iROZHLAS
+9. **Česko zaplatí za nevyšetření rasismu. Štrasburk rozhodl o bitce vodáků s Romy i smrti na pervitinu - Česká justice** — Česká justice [cs]
+   https://www.ceska-justice.cz/2026/12/cesko-zaplati-nevysetreni-rasismu-romove/
+   Česko zaplatí za nevyšetření rasismu. Štrasburk rozhodl o bitce vodáků s Romy i smrti na pervitinu Česká justice
 
-10. **„Nenáviděl jsem se, že jsem jiný,“ říká David. Jako Rom otevřeně přiznal, že je gay - Blesk.cz** — Blesk.cz [cs]
-   https://www.blesk.cz/galerie/regiony-praha/858565/nenavidel-jsem-se-ze-jsem-jiny-rika-david-jako-rom-otevrene-priznal-ze-je-gay?foto=9
-   „Nenáviděl jsem se, že jsem jiný,“ říká David. Jako Rom otevřeně přiznal, že je gay Blesk.cz
+10. **Soud potvrdil rozhodnutí v kauze smrti „romského Floyda“ i fotbalových chuligánů - Deník N** — Deník N [cs]
+   https://denikn.cz/minuta/2282939/
+   Soud potvrdil rozhodnutí v kauze smrti „romského Floyda“ i fotbalových chuligánů Deník N
 
-11. **Co mají společného Michael Kocáb, buditel P. J. Šafařík a romská kapela Hazafele? - Český rozhlas Brno** — Český rozhlas Brno [cs]
-   https://brno.rozhlas.cz/co-maji-spolecneho-michael-kocab-buditel-p-j-safarik-a-romska-kapela-hazafele-9660964
-   Co mají společného Michael Kocáb, buditel P. J. Šafařík a romská kapela Hazafele? Český rozhlas Brno
+11. **Lisa Kudrow z Přátel má dnes mikádo a přirozené vrásky. Fanoušci ji na ulici stále oslovují jako Phoebe - Centrum.cz** — Centrum.cz [cs]
+   https://www.centrum.cz/clanek/lisa-kudrow-z-pratel-ma-dnes-mikado-a-prirozene-vrasky-fanousci-ji-na-ulici-stale-oslovuji-jako-phoebe-360313
+   Lisa Kudrow z Přátel má dnes mikádo a přirozené vrásky. Fanoušci ji na ulici stále oslovují jako Phoebe Centrum.cz
 
-12. **O Roma vakeren s Renou Horvátovou - Český rozhlas Sever** — Český rozhlas Sever [cs]
-   https://sever.rozhlas.cz/o-roma-vakeren-s-renou-horvatovou-9661345
-   O Roma vakeren s Renou Horvátovou Český rozhlas Sever
+12. **Mikulášská nadílka v Romském spolku v Bílině se povedla - Teplický deník** — Teplický deník [cs]
+   https://teplicky.denik.cz/volny-cas/mikulasska-nadilka-v-romskem-spolku-v-biline-se-povedla/
+   Mikulášská nadílka v Romském spolku v Bílině se povedla Teplický deník
 
-13. **Rasismus v duelu mladších dorostenců. Letňany se obracejí na disciplinárku - Sport.cz** — Sport.cz [cs]
-   https://www.sport.cz/clanek/hokej-rasismus-v-duelu-mladsich-dorostencu-letnany-se-obraceji-na-disciplinarku-5593457
-   Rasismus v duelu mladších dorostenců. Letňany se obracejí na disciplinárku Sport.cz
+13. **Američanka, která vyměnila USA za Michalovce: Překvapilo mě, že je tu život už stejně drahý jako u nás - Dotyk** — Dotyk [cs]
+   https://www.dotyk.cz/svet/americanka-michalovce-drahy-zivot/
+   Američanka, která vyměnila USA za Michalovce: Překvapilo mě, že je tu život už stejně drahý jako u nás Dotyk
 
-14. **Ty hovado černý, zaznělo v duelu dorostu. S rasismem se neztotožňujeme, hlásí Most - iDNES.cz** — iDNES.cz [cs]
-   https://www.idnes.cz/hokej/extraliga/dorost-most-letnany-rasisticke-urazky.A261207_094245_hokej_drev
-   Ty hovado černý, zaznělo v duelu dorostu. S rasismem se neztotožňujeme, hlásí Most iDNES.cz
+14. **Folklor je na vzestupu. Roste chuť v tanci i designu, říká propagátorka lidových tanců - iDNES.cz** — iDNES.cz [cs]
+   https://www.idnes.cz/brno/zpravy/lidove-tance-lenka-fucikova-jamu-folk-it-kurz-lekce-brno.A261203_991175_brno-zpravy_zubr
+   Folklor je na vzestupu. Roste chuť v tanci i designu, říká propagátorka lidových tanců iDNES.cz
 
-15. **Vandal vyryl na policejní vůz hákový kříž. Policisté žádají veřejnost o pomoc - Náš REGION** — Náš REGION [cs]
-   https://nasregion.cz/vandal-vyryl-na-policejni-vuz-hakovy-kriz-policiste-zadaji-verejnost-o-pomoc-475255/
-   Vandal vyryl na policejní vůz hákový kříž. Policisté žádají veřejnost o pomoc Náš REGION
+15. **Cverna vytáhl proti G MMA lékaře. Za práci mu prý nezaplatili - Top-Fight.cz** — Top-Fight.cz [cs]
+   https://www.top-fight.cz/cverna-g-mma-lekar-nezaplaceno/
+   Cverna vytáhl proti G MMA lékaře. Za práci mu prý nezaplatili Top-Fight.cz
 
-16. **Už 40 procent. Rakouská krajní pravice sílí a boří průzkumy - Deník N** — Deník N [cs]
-   https://denikn.cz/2281437/uz-40-procent-rakouska-krajni-pravice-sili-a-bori-pruzkumy/
-   Už 40 procent. Rakouská krajní pravice sílí a boří průzkumy Deník N
+16. **Rasismus na mládeži v Mostě. Nepřijatelné, vzkázali Letci a obrátili se na disciplinárku - Hokej.cz** — Hokej.cz [cs]
+   https://www.hokej.cz/rasismus-na-mladezi-v-moste-neprijatelne-vzkazali-letci-a-obratili-se-na-disciplinarku/5099850
+   Rasismus na mládeži v Mostě. Nepřijatelné, vzkázali Letci a obrátili se na disciplinárku Hokej.cz
 
-17. **Španělské pravicové strany pochybují o volbách, které vyhrály - Seznam Zprávy** — Seznam Zprávy [cs]
-   https://www.seznamzpravy.cz/clanek/zahranicni-spanelske-pravicove-strany-pochybuji-o-volbach-ktere-vyhraly-322404
-   Španělské pravicové strany pochybují o volbách, které vyhrály Seznam Zprávy
+17. **Drž hubu, ty hovado černý, pořvával divák na hokejistu. Tomu je 15 let - iSport.cz** — iSport.cz [cs]
+   https://isport.blesk.cz/clanek/hokej/483027/drz-hubu-ty-hovado-rval-divak-na-dite-letnany-resi-ostry-rasismus-v-mladezi.html
+   Drž hubu, ty hovado černý, pořvával divák na hokejistu. Tomu je 15 let iSport.cz
 
-18. **Je Evropa opravdu německá? - iROZHLAS** — iROZHLAS [cs]
-   https://www.irozhlas.cz/komentare/je-evropa-opravdu-nemecka_2612051630_jkd
-   Je Evropa opravdu německá? iROZHLAS
+18. **Ty hovado černý, křičelo se na hráče Letňan. Rasismus odsuzujeme, zní z Mostu - Mostecký deník** — Mostecký deník [cs]
+   https://mostecky.denik.cz/hokej/ty-hovado-cerny-kricelo-se-na-hrace-letnan-rasismus-odsuzujeme-zni-z-mostu/
+   Ty hovado černý, křičelo se na hráče Letňan. Rasismus odsuzujeme, zní z Mostu Mostecký deník
 
-19. **Jan-Werner Müller: Je s křesťanskou demokracií amen? - Deník Referendum** — Deník Referendum [cs]
-   https://denikreferendum.cz/clanek/239680-je-s-krestanskou-demokracii-amen
-   Jan-Werner Müller: Je s křesťanskou demokracií amen? Deník Referendum
+19. **Ostrý rasismus v Česku na hokeji. Hrozné, co si vyslechl 15letý mladík - CNN Prima NEWS** — CNN Prima NEWS [cs]
+   https://cnn.iprima.cz/sport/ostry-rasismus-v-cesku-na-hokeji-hrozne-co-si-vyslechl-15lety-mladik-529310
+   Ostrý rasismus v Česku na hokeji. Hrozné, co si vyslechl 15letý mladík CNN Prima NEWS
 
-20. **Zemský lídr AfD Siegmund si dělá naděje na předsednické křeslo. Oporou mu má být strana Merze - iDNES.cz** — iDNES.cz [cs]
-   https://www.idnes.cz/zpravy/zahranicni/afd-ulrich-siegmund-snaha-stat-se-predsedou-spolkove-zeme-obavy-ma-kancler-merz.A261207_111502_zahranicni_jira
-   Zemský lídr AfD Siegmund si dělá naděje na předsednické křeslo. Oporou mu má být strana Merze iDNES.cz
+20. **Rasistický skandál v mládežnickém hokeji: Divák v Mostě odporně urážel teprve patnáctiletého hráče - Extra.cz** — Extra.cz [cs]
+   https://www.extra.cz/zpravy-rasisticky-skandal-v-mladeznickem-hokeji-divak-v-moste-odporne-urazel-teprve-patnactileteho-hrace-313d4
+   Rasistický skandál v mládežnickém hokeji: Divák v Mostě odporně urážel teprve patnáctiletého hráče Extra.cz
 
-21. **Pár hodin před vypršením lhůty Eisenkot sestavil vládní kabinet. Informoval o tom prezidenta - iROZHLAS** — iROZHLAS [cs]
-   https://www.irozhlas.cz/zpravy-svet/par-hodin-pred-vyprsenim-lhuty-eisenkot-sestavil-vladni-kabinet-informoval-o-tom_2612062031_tez
-   Pár hodin před vypršením lhůty Eisenkot sestavil vládní kabinet. Informoval o tom prezidenta iROZHLAS
+21. **Výkřiky z tribun pokazily výhru mosteckého dorostu. Letňany podaly kvůli rasismu disciplinární podnět - e-Mostecko.cz** — e-Mostecko.cz [cs]
+   https://www.e-mostecko.cz/zpravy/most/173337-vykriky-z-tribun-pokazily-vyhru-mosteckeho-dorostu-letnany-podaly-kvuli-rasismu-disciplinarni-podnet
+   Výkřiky z tribun pokazily výhru mosteckého dorostu. Letňany podaly kvůli rasismu disciplinární podnět e-Mostecko.cz
 
-22. **Pokud nyní prohraju, už na prezidentku kandidovat nebudu, řekla Le Penová - iDNES.cz** — iDNES.cz [cs]
-   https://www.idnes.cz/zpravy/zahranicni/le-penova-narodni-sdruzeni-francie-macron-meloni-lci.A261206_090455_zahranicni_onbu
-   Pokud nyní prohraju, už na prezidentku kandidovat nebudu, řekla Le Penová iDNES.cz
+22. **Masala kari na večeři. Proč tato poznámka zasáhla šachový svět - iSport.cz** — iSport.cz [cs]
+   https://isport.blesk.cz/clanek/ostatni/483044/masala-kari-na-veceri-komentator-zpusobil-poprask-v-sachovem-svete-a-narkli-ho-z-rasismu.html
+   Masala kari na večeři. Proč tato poznámka zasáhla šachový svět iSport.cz
 
-23. **Dvě vlivné ženy evropské pravice zakopaly válečnou sekeru. Co chystají pro Evropu? - iDNES.cz** — iDNES.cz [cs]
-   https://www.idnes.cz/zpravy/zahranicni/le-penova-s-meloniovou-odlozily-spory-chystaji-se-prepsat-evropskou-politiku.A261207_174836_zahranicni_bury?zdroj=sph_hp
-   Dvě vlivné ženy evropské pravice zakopaly válečnou sekeru. Co chystají pro Evropu? iDNES.cz
+23. **Klíčová zastávka na cestě k moci? Německá krajní pravice má prvního zemského premiéra od války - RESPEKT** — RESPEKT [cs]
+   https://www.respekt.cz/komentare/klicova-zastavka-na-ceste-k-moci-nemecka-krajni-pravice-ma-prvniho-premiera-od-valky
+   Klíčová zastávka na cestě k moci? Německá krajní pravice má prvního zemského premiéra od války RESPEKT
 
-24. **Policie pátrá po muži, který vyryl svastiku do policejního auta. Škoda je téměř 30 tisíc - 158.zone** — 158.zone [cs]
-   https://www.158.zone/policie-patra-po-muzi-ktery-vyryl-svastiku-do-policejniho-auta-skoda-je-temer-30-tisic
-   Policie pátrá po muži, který vyryl svastiku do policejního auta. Škoda je téměř 30 tisíc 158.zone
+24. **Německá krajní pravice má prvního zemského premiéra od roku 1945. Sasko-Anhaltsko povede Ulrich Siegmund z AfD - Hospodářské noviny** — Hospodářské noviny [cs]
+   https://archiv.hn.cz/c1-67970360-nemecka-krajni-pravice-ma-prvniho-zemskeho-premiera-od-roku-1945-sasko-anhaltsko-povede-ulrich-siegmund-z-afd
+   Německá krajní pravice má prvního zemského premiéra od roku 1945. Sasko-Anhaltsko povede Ulrich Siegmund z AfD Hospodářské noviny
 
-25. **Sítě šílí z Harryho Pottera. Zamiluje se do Draca Malfoye v dívčí podobě - Deník.cz** — Deník.cz [cs]
-   https://www.denik.cz/kultura/harry-potter-se-zamiluje-do-draca-malfoye-socialni-site-ai/
-   Sítě šílí z Harryho Pottera. Zamiluje se do Draca Malfoye v dívčí podobě Deník.cz
+25. **Krajní pravice se poprvé od druhé světové dostala do čela spolkové země - EuroZprávy.cz** — EuroZprávy.cz [cs]
+   https://eurozpravy.cz/zahranicni/krajni-pravice-se-poprve-od-druhe-svetove-dostala-do-cela-spolkove-zeme.fcz0wil3
+   Krajní pravice se poprvé od druhé světové dostala do čela spolkové země EuroZprávy.cz
 
-26. **„Tmaví Asiaté, zřejmě Filipínci.“ Politik SPD počítal cizince v obchodě - Seznam Zprávy** — Seznam Zprávy [cs]
-   https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-tmavi-asiate-zrejme-filipinci-politik-spd-pocital-cizince-v-obchode-322378
-   „Tmaví Asiaté, zřejmě Filipínci.“ Politik SPD počítal cizince v obchodě Seznam Zprávy
+26. **Krajní pravice se poprvé od druhé světové války dostává k moci v německé spolkové zemi, Merz varuje před „zásadním zlomem“ - Britské listy** — Britské listy [cs]
+   https://blisty.cz/art/137999-krajni-pravice-se-poprve-od-druhe-svetove-valky-dostava-k-moci-v-nemecke-spolkove-zemi-merz-varuje-pred-zasadnim-zlomem
+   Krajní pravice se poprvé od druhé světové války dostává k moci v německé spolkové zemi, Merz varuje před „zásadním zlomem“ Britské listy
 
-27. **„Sídliště pro ty, které jinde nechtějí.“ Dočká se šluknovská Slunečnice radikální proměny? - Deník N** — Deník N [cs]
-   https://denikn.cz/minuta/2282238/
-   „Sídliště pro ty, které jinde nechtějí.“ Dočká se šluknovská Slunečnice radikální proměny? Deník N
+27. **Německá AfD se stala první krajně pravicovou stranou v čele spolkové země od druhé světové války - VOXPOT** — VOXPOT [cs]
+   https://www.voxpot.cz/live-feed/36994/nemecka-afd-se-stala-prvni-krajne-pravicovou-stranou-v-cele-spolkove-zeme-od-druhe-svetove-valky
+   Německá AfD se stala první krajně pravicovou stranou v čele spolkové země od druhé světové války VOXPOT
 
-28. **Superdávka měla usnadnit životy statisícům lidí. Proč dělá pravý opak? - Seznam Zprávy** — Seznam Zprávy [cs]
-   https://www.seznamzpravy.cz/clanek/audio-podcast-5-59-problem-se-superdavkou-muze-za-to-jurecka-juchelka-nebo-oba-dva-322201
-   Superdávka měla usnadnit životy statisícům lidí. Proč dělá pravý opak? Seznam Zprávy
+28. **AfD má poprvé zemského premiéra. Povede Sasko-Anhaltsko - TN.cz** — TN.cz [cs]
+   https://tn.nova.cz/zpravodajstvi/clanek/663205-afd-ma-poprve-zemskeho-premiera-povede-sasko-anhaltsko
+   AfD má poprvé zemského premiéra. Povede Sasko-Anhaltsko TN.cz
 
-29. **Superdávka není super. Politickým ambicím chybí odborný podklad, výsledkem je chaos a vysoké náklady - Hospodářské noviny** — Hospodářské noviny [cs]
-   https://archiv.hn.cz/c1-67969040-superdavka-neni-super-politickym-ambicim-chybi-odborny-podklad-vysledkem-je-chaos-a-vysoke-naklady
-   Superdávka není super. Politickým ambicím chybí odborný podklad, výsledkem je chaos a vysoké náklady Hospodářské noviny
+29. **Vláda po měsících protestů ustupuje studentům. Nejvíc však může z krize vytěžit Marine Le Pen - RESPEKT** — RESPEKT [cs]
+   https://www.respekt.cz/zahranici/vlada-po-mesicich-protestu-ustupuje-studentum-nejvic-vsak-muze-z-krize-vytezit-marine-le-pen
+   Vláda po měsících protestů ustupuje studentům. Nejvíc však může z krize vytěžit Marine Le Pen RESPEKT
 
-30. **Chaos se superdávkou: peníze chodí pozdě, samoživitelky berou méně a část přestala pracovat - Echo24** — Echo24 [cs]
-   https://www.echo24.cz/a/HgpzA/zpravy-ekonomika-system-superdavky-kolabuje-pro-socialni-system-je-to-zasadni-problem-vlada-to-resi
-   Chaos se superdávkou: peníze chodí pozdě, samoživitelky berou méně a část přestala pracovat Echo24
+30. **Galerie | Krajní pravice se poprvé od druhé světové dostala do čela spolkové země - EuroZprávy.cz** — EuroZprávy.cz [cs]
+   https://eurozpravy.cz/galerie/zahranicni/krajni-pravice-se-poprve-od-druhe-svetove-dostala-do-cela-spolkove-zeme.fcz0wil3
+   Galerie | Krajní pravice se poprvé od druhé světové dostala do čela spolkové země EuroZprávy.cz
 
-31. **Česko čelí nákladům a chaosu po zavedení superdávky - Traders Union** — Traders Union [cs]
-   https://tradersunion.com/cs/news/economic-data/show/4587257-cesko-superdavka-chaos-naklady/
-   Česko čelí nákladům a chaosu po zavedení superdávky Traders Union
+31. **Průzkum: Starosta Cannes by v druhém kole francouzských prezidentských voleb porazil Le Pen - RESPEKT** — RESPEKT [cs]
+   https://www.respekt.cz/informacni-servis/pruzkum-starosta-cannes-by-v-druhem-kole-francouzskych-prezidentskych-voleb-porazil-le-pen-2026-12-08-11-40
+   Průzkum: Starosta Cannes by v druhém kole francouzských prezidentských voleb porazil Le Pen RESPEKT
 
-32. **Rusové posilují armádu u hranic s Finskem. Vznikají nová cvičiště i sklady - Deník.cz** — Deník.cz [cs]
-   https://www.denik.cz/svet/rusove-posiluji-armadu-u-hranic-s-finskem-vznikaji-nova-cviciste-i-sklady/
-   Rusové posilují armádu u hranic s Finskem. Vznikají nová cvičiště i sklady Deník.cz
+32. **Galerie | Politico: Převzetí moci a ponížení Merze. Německá krajní pravice plánuje historický politický otřes - EuroZprávy.cz** — EuroZprávy.cz [cs]
+   https://eurozpravy.cz/galerie/zahranicni/politico-prevzeti-moci-a-ponizeni-merze-nemecka-krajni-pravice-planuje-historicky-politicky-otres.z5wtqgef
+   Galerie | Politico: Převzetí moci a ponížení Merze. Německá krajní pravice plánuje historický politický otřes EuroZprávy.cz
 
-33. **Nejde o návrat k memorování, ale děti musí mít na čem stavět, popisuje obrat v pedagogice světová expertka na výuku - Hospodářské noviny** — Hospodářské noviny [cs]
-   https://archiv.hn.cz/c1-67966930-nejde-o-navrat-k-memorovani-ale-deti-musi-mit-na-cem-stavet-popisuje-obrat-v-pedagogice-svetova-expertka-na-vyuku
-   Nejde o návrat k memorování, ale děti musí mít na čem stavět, popisuje obrat v pedagogice světová expertka na výuku Hospodářské noviny
+33. **Historický zlom v Německu. AfD má prvního premiéra, Merz uklidňuje veřejnost - Newstream** — Newstream [cs]
+   https://www.newstream.cz/politika/historicky-zlom-v-nemecku-afd-ma-prvniho-premiera-merz-uklidnuje-verejnost
+   Historický zlom v Německu. AfD má prvního premiéra, Merz uklidňuje veřejnost Newstream
 
-34. **Místo přístroje přišla prázdná krabice. Peníze jsou zpět - Blesk.cz** — Blesk.cz [cs]
-   https://www.blesk.cz/clanek/radce-ombudsman-blesku/854316/ombudsman-blesku-opet-pomohl-tezky-astmatik-dostal-penize-od-smejdu-zpet.html
-   Místo přístroje přišla prázdná krabice. Peníze jsou zpět Blesk.cz
+34. **Až třetina žáků v Bílině loni chodila za školu. Pomohlo umístění dětí do příbuzných rodin i tresty pro rodiče - iROZHLAS** — iROZHLAS [cs]
+   https://www.irozhlas.cz/zivotni-styl/spolecnost/az-tretina-zaku-v-biline-loni-chodila-za-skolu-pomohlo-vetsi-socialni-zapojeni-i_2612090700_dci
+   Až třetina žáků v Bílině loni chodila za školu. Pomohlo umístění dětí do příbuzných rodin i tresty pro rodiče iROZHLAS
 
-35. **David Ondráčka: Kariérní popravy v rukavičkách. Jak se v českých institucích likvidují nepohodlní lidé - Newstream** — Newstream [cs]
-   https://www.newstream.cz/nazory/david-ondracka-karierni-popravy-v-rukavickach-jak-se-v-ceskych-institucich-likviduji-nepohodlni-lide
-   David Ondráčka: Kariérní popravy v rukavičkách. Jak se v českých institucích likvidují nepohodlní lidé Newstream
+35. **Povinná položka dějin národa. Filmová Anežka je zase jedna feministka, hlásí Mirka Spáčilová - iDNES.cz** — iDNES.cz [cs]
+   https://www.idnes.cz/kultura/film-televize/recenze-povinna-polozka-dejin-naroda-anezka-zase-jedna-feministka.A261205_211148_filmvideo_spm
+   Povinná položka dějin národa. Filmová Anežka je zase jedna feministka, hlásí Mirka Spáčilová iDNES.cz
 
-36. **Pravidla pro školní stravování se od září 2027 změní, vyhláška vyšla ve sbírce - Učitelské noviny** — Učitelské noviny [cs]
-   https://www.ucitelskenoviny.cz/pravidla-pro-skolni-stravovani-se-od-zari-2027-zmeni-vyhlaska-vysla-ve-sbirce
-   Pravidla pro školní stravování se od září 2027 změní, vyhláška vyšla ve sbírce Učitelské noviny
+36. **Případová studie o úpadku žurnalistiky - Konzervativní noviny** — Konzervativní noviny [cs]
+   https://www.konzervativninoviny.cz/pripadova-studie-o-upadku-zurnalistiky/
+   Případová studie o úpadku žurnalistiky Konzervativní noviny
 
-37. **„Jste málo postižený,“ stopl úřad peníze Antonínovi. Nemá ruku, prsty a trpí artrózou - Blesk.cz** — Blesk.cz [cs]
-   https://www.blesk.cz/galerie/zpravy-domaci/729565/jste-malo-postizeny-stopl-urad-penize-antoninovi-nema-ruku-prsty-a-trpi-artrozou?foto=2
-   „Jste málo postižený,“ stopl úřad peníze Antonínovi. Nemá ruku, prsty a trpí artrózou Blesk.cz
+37. **Jsem psychicky na dně. Kvůli problémům se superdávkou hrozí ženě v invalidním důchodu vystěhování z bytu - Heroine.cz** — Heroine.cz [cs]
+   https://www.heroine.cz/spolecnost/superdavka-komplikace-zene-v-invalidnim-dochudu-hrozi-vystehovani-problemy-s-prechodem-na-novy-system
+   Jsem psychicky na dně. Kvůli problémům se superdávkou hrozí ženě v invalidním důchodu vystěhování z bytu Heroine.cz
+
+38. **O superdávce a Jendovi toho prý ministerstvo moc neví. A za to, co ví, nám účtuje 50 tisíc - Heroine.cz** — Heroine.cz [cs]
+   https://www.heroine.cz/spolecnost/o-superdavce-a-jendovi-toho-pry-ministerstvo-moc-nevi-a-za-to-co-vi-nam-uctuje-50-tisic
+   O superdávce a Jendovi toho prý ministerstvo moc neví. A za to, co ví, nám účtuje 50 tisíc Heroine.cz
+
+39. **Vdovský důchod pobírá 609 tisíc lidí. Ekonomové radí ho už dalším lidem nepřiznávat - Tiscali.cz** — Tiscali.cz [cs]
+   https://zpravy.tiscali.cz/vdovsky-duchod-pobira-609-tisic-lidi-ekonomove-radi-ho-uz-dalsim-lidem-nepriznavat-823505
+   Vdovský důchod pobírá 609 tisíc lidí. Ekonomové radí ho už dalším lidem nepřiznávat Tiscali.cz
+
+40. **Kam šly miliony pro lidi v bytové nouzi? Neziskovka Platforma pro sociální bydlení školila a dělala PR - iDNES.cz** — iDNES.cz [cs]
+   https://www.idnes.cz/zpravy/domaci/kam-sly-miliony-evropsky-zalobce-setri-dotace-pro-platformu-pro-socialni-bydleni.A261123_134211_domaci_rts
+   Kam šly miliony pro lidi v bytové nouzi? Neziskovka Platforma pro sociální bydlení školila a dělala PR iDNES.cz
+
+41. **70 milionů si půjčila turnovská radnice na dostavbu bytového domu. Splácet je bude 30 let - iROZHLAS** — iROZHLAS [cs]
+   https://www.irozhlas.cz/zpravy-domov/70-milionu-si-pujcila-turnovska-radnice-na-dostavbu-bytoveho-domu-splacet-je_2612082037_dci
+   70 milionů si půjčila turnovská radnice na dostavbu bytového domu. Splácet je bude 30 let iROZHLAS
+
+42. **Frýdek-Místek vybuduje na ulici Míru nové sociální bydlení - Stavby v Moravskoslezském kraji** — Stavby v Moravskoslezském kraji [cs]
+   https://www.msstavby.cz/frydek-mistek-vybuduje-na-ulici-miru-nove-socialni-bydleni-08-12-2026/
+   Frýdek-Místek vybuduje na ulici Míru nové sociální bydlení Stavby v Moravskoslezském kraji
+
+43. **Ústecký kraj diskutoval o podpoře bydlení. Konference představila nový zákon i zkušenosti z praxe - Deník veřejné správy** — Deník veřejné správy [cs]
+   https://www.dvs.cz/clanek.asp?id=7141566
+   Ústecký kraj diskutoval o podpoře bydlení. Konference představila nový zákon i zkušenosti z praxe Deník veřejné správy
+
+44. **Rozpočet na rok 2027 má Královéhradecký kraj připravený. Investovat chce hlavně do zdravotnictví - iROZHLAS** — iROZHLAS [cs]
+   https://www.irozhlas.cz/zpravy-domov/rozpocet-na-rok-2027-ma-kralovehradecky-kraj-pripraveny-investovat-chce-hlavne_2612081435_tez
+   Rozpočet na rok 2027 má Královéhradecký kraj připravený. Investovat chce hlavně do zdravotnictví iROZHLAS
+
+45. **„Počkejte chvilku… je to diskriminace?“ – workshop 10. prosince v Severní Mitrovici - KoSSev** — KoSSev [cs]
+   https://kossev.info/cs/cekaj-malo-da-li-je-to-diskriminacija-radionica-10-decembra-u-severnoj-mitrovici/
+   „Počkejte chvilku… je to diskriminace?“ – workshop 10. prosince v Severní Mitrovici KoSSev
+
+46. **Zpěvačka a ombudsmanka popsala domácí násilí, kterým prošla: Má diagnostikovanou posttraumatickou stresovou poruchu - Super.cz** — Super.cz [cs]
+   https://www.super.cz/clanek/celebrity-zpevacka-a-ombudsmanka-popsala-domaci-nasili-kterym-prosla-ma-diagnostikovanou-posttraumatickou-stresovou-poruchu-1527881
+   Zpěvačka a ombudsmanka popsala domácí násilí, kterým prošla: Má diagnostikovanou posttraumatickou stresovou poruchu Super.cz
+
+47. **Obec povolila kompostárnu bez účasti sousedů. Zápach a potkany musela řešit ombudsmanka - Dřevostavitel** — Dřevostavitel [cs]
+   https://www.drevostavitel.cz/clanek/obec-povolila-kompostarnu-bez-ucasti-sousedu
+   Obec povolila kompostárnu bez účasti sousedů. Zápach a potkany musela řešit ombudsmanka Dřevostavitel
+
+48. **Tři roky vězení a obří pokuta: Expartner Noskové Jindřich Čanda už zná svůj trest. Zpěvačka se u soudu rozplakala - Super.cz** — Super.cz [cs]
+   https://www.super.cz/clanek/celebrity-tri-roky-vezeni-a-obri-pokuta-expartner-noskove-jindrich-canda-uz-zna-svuj-trest-zpevacka-se-u-soudu-rozplakala-1530408
+   Tři roky vězení a obří pokuta: Expartner Noskové Jindřich Čanda už zná svůj trest. Zpěvačka se u soudu rozplakala Super.cz
