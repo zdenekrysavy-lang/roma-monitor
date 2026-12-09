@@ -1,30 +1,147 @@
 {
-  "generated_utc": "2026-12-09T06:08:12+00:00",
-  "count": 108,
+  "generated_utc": "2026-12-09T07:45:44+00:00",
+  "count": 121,
   "sources": {
     "profile": "world",
     "google_news": 173,
     "google_news_status": "ok",
-    "gdelt": 8,
-    "gdelt_status": "ok",
-    "gdelt_note": "",
+    "gdelt": 0,
+    "gdelt_status": "rate_limited",
+    "gdelt_note": "HTTP 429 (rate-limit)",
     "feeds": 32,
     "sections": 0,
     "news_feeds": 0,
     "watch": 2,
-    "before_dedup": 205,
-    "total": 179,
-    "skipped_seen": 71,
-    "gn_resolved": 90,
-    "gn_resolve_tried": 92,
+    "before_dedup": 200,
+    "total": 172,
+    "skipped_seen": 159,
+    "gn_resolved": 13,
+    "gn_resolve_tried": 13,
     "dropped_after_resolve": 0,
-    "new": 108,
-    "carried_over": 0,
+    "new": 13,
+    "carried_over": 108,
     "window_start": "2026-12-08T07:41:59+00:00",
-    "publish_run": false,
+    "publish_run": true,
     "vps_trigger": "ok"
   },
   "candidates": [
+    {
+      "title": "Rómske a nerómske deti v jednej triede? Slováci sú v otázke výberu školy pre vlastné dieťa rozdelení takmer na polovicu - Refresher News",
+      "url": "https://news.refresher.sk/217628-Romske-a-neromske-deti-v-jednej-triede-Slovaci-su-v-otazke-vyberu-skoly-pre-vlastne-dieta-rozdeleni-takmer-na-polovicu/gallery/1?return=image-1",
+      "source": "Refresher News",
+      "snippet": "Rómske a nerómske deti v jednej triede? Slováci sú v otázke výberu školy pre vlastné dieťa rozdelení takmer na polovicu Refresher News",
+      "published": "Wed, 09 Dec 2026 05:42:15 GMT",
+      "lang": "sk",
+      "collected_utc": "2026-12-09T07:45:44+00:00"
+    },
+    {
+      "title": "Nápad presťahovať rodiny z Kolačkova rozbúril Revúcu. Primátorka to odmieta - Aktuality",
+      "url": "https://www.aktuality.sk/clanok/nbBlro6/napad-prestahovat-rodiny-z-kolackova-rozburil-revucu-primatorka-to-odmieta/",
+      "source": "Aktuality",
+      "snippet": "Nápad presťahovať rodiny z Kolačkova rozbúril Revúcu. Primátorka to odmieta Aktuality",
+      "published": "Tue, 08 Dec 2026 16:38:39 GMT",
+      "lang": "sk",
+      "collected_utc": "2026-12-09T07:45:44+00:00"
+    },
+    {
+      "title": "Boj o nemocnicu v Gelnici pokračuje. Päťtisíc podpisov a tri trestné oznámenia - Plus JEDEN DEŇ",
+      "url": "https://www1.pluska.sk/gal/spravy/nemocnica-v-gelnici-boj-o-jej-zachranu-nabera-na-obratkach-pripad-je-uz-na-prokurature/1?itm_modul=in_article_single_photo&itm_brand=plus1&itm_template=article&itm_area=current_article_gallery&itm_cb_position=1",
+      "source": "Plus JEDEN DEŇ",
+      "snippet": "Boj o nemocnicu v Gelnici pokračuje. Päťtisíc podpisov a tri trestné oznámenia Plus JEDEN DEŇ",
+      "published": "Mon, 07 Dec 2026 09:55:49 GMT",
+      "lang": "sk",
+      "collected_utc": "2026-12-09T07:45:44+00:00"
+    },
+    {
+      "title": "CIL Blaj, derby complicat la Deva, în ultimul meci al anului! Daniel Tătar, probleme majore de efectiv: „Ne batem pentru podium\" - Ziarul Unirea",
+      "url": "https://ziarulunirea.ro/cil-blaj-derby-complicat-la-deva-in-ultimul-meci-al-anului-daniel-tatar-probleme-majore-de-efectiv-ne-batem-pentru-podium-1023266/",
+      "source": "Ziarul Unirea",
+      "snippet": "CIL Blaj, derby complicat la Deva, în ultimul meci al anului! Daniel Tătar, probleme majore de efectiv: „Ne batem pentru podium\" Ziarul Unirea",
+      "published": "Wed, 09 Dec 2026 06:24:49 GMT",
+      "lang": "ro",
+      "collected_utc": "2026-12-09T07:45:44+00:00"
+    },
+    {
+      "title": "Nota primită de Istvan Kovacs, după AS Roma – Sporting! Italienii s-au convins: ”Eroare” - Digi Sport",
+      "url": "https://www.digisport.ro/fotbal/champions-league/nota-primita-de-istvan-kovacs-dupa-as-roma-sporting-italienii-s-au-convins-eroare-4650289",
+      "source": "Digi Sport",
+      "snippet": "Nota primită de Istvan Kovacs, după AS Roma – Sporting! Italienii s-au convins: ”Eroare” Digi Sport",
+      "published": "Wed, 09 Dec 2026 06:45:00 GMT",
+      "lang": "ro",
+      "collected_utc": "2026-12-09T07:45:44+00:00"
+    },
+    {
+      "title": "Nota primită de Istvan Kovacs, după AS Roma - Sporting! Italienii s-au convins: ”Eroare” - Digi Sport",
+      "url": "https://www.digisport.ro/video/fotbal/champions-league/nota-primita-de-istvan-kovacs-dupa-as-roma-sporting-italienii-s-au-convins-eroare-4650289",
+      "source": "Digi Sport",
+      "snippet": "Nota primită de Istvan Kovacs, după AS Roma - Sporting! Italienii s-au convins: ”Eroare” Digi Sport",
+      "published": "Wed, 09 Dec 2026 06:59:47 GMT",
+      "lang": "ro",
+      "collected_utc": "2026-12-09T07:45:44+00:00"
+    },
+    {
+      "title": "Covasna: Copiii din programul Pedibus l-au întâlnit pe Moș Nicolae în centrul municipiului Sfântu Gheorghe - Agerpres",
+      "url": "https://agerpres.ro/social/2026/12/07/covasna-copiii-din-programul-pedibus-l-au-intalnit-pe-mos-nicolae-in-centrul-municipiului-sfantu-ghe--1620085",
+      "source": "Agerpres",
+      "snippet": "Covasna: Copiii din programul Pedibus l-au întâlnit pe Moș Nicolae în centrul municipiului Sfântu Gheorghe Agerpres",
+      "published": "Mon, 07 Dec 2026 17:09:20 GMT",
+      "lang": "ro",
+      "collected_utc": "2026-12-09T07:45:44+00:00"
+    },
+    {
+      "title": "La viñeta de Miguel Parra | Historia. - lavozdelsur.es",
+      "url": "https://www.lavozdelsur.es/opinion/negro-sobre-negro/historia.html",
+      "source": "lavozdelsur.es",
+      "snippet": "La viñeta de Miguel Parra | Historia. lavozdelsur.es",
+      "published": "Wed, 09 Dec 2026 06:37:59 GMT",
+      "lang": "es",
+      "collected_utc": "2026-12-09T07:45:44+00:00"
+    },
+    {
+      "title": "Après 15 ans d’accompagnement des familles roms, l’association AVEC annonce sa dissolution et transmet ses avoirs, près de Nantes - Ouest-France",
+      "url": "https://www.ouest-france.fr/pays-de-la-loire/carquefou-44470/apres-15-ans-daccompagnement-des-familles-roms-lassociation-avec-annonce-sa-dissolution-et-transmet-ses-avoirs-pres-de-nantes-8ae8a974-f319-11f1-9de7-14f6dada3729",
+      "source": "Ouest-France",
+      "snippet": "Après 15 ans d’accompagnement des familles roms, l’association AVEC annonce sa dissolution et transmet ses avoirs, près de Nantes Ouest-France",
+      "published": "Wed, 09 Dec 2026 06:09:02 GMT",
+      "lang": "fr",
+      "collected_utc": "2026-12-09T07:45:44+00:00"
+    },
+    {
+      "title": "Lamezia, ritorna \"COLMA 2 – sul bordo che straripa\" 26 e 27 dicembre - il Lametino.it",
+      "url": "https://www.lametino.it/eventi/lamzia-ritorna-colma-2-sul-bordo-che-straripa-26-e-27-dicembre.html",
+      "source": "il Lametino.it",
+      "snippet": "Lamezia, ritorna \"COLMA 2 – sul bordo che straripa\" 26 e 27 dicembre il Lametino.it",
+      "published": "Wed, 09 Dec 2026 07:18:28 GMT",
+      "lang": "it",
+      "collected_utc": "2026-12-09T07:45:44+00:00"
+    },
+    {
+      "title": "Ергенката Акира призна: От ромски произход съм! - bgdnes.bg",
+      "url": "https://www.bgdnes.bg/shou/article/24072069",
+      "source": "bgdnes.bg",
+      "snippet": "Ергенката Акира призна: От ромски произход съм! bgdnes.bg",
+      "published": "Wed, 09 Dec 2026 07:02:03 GMT",
+      "lang": "bg",
+      "collected_utc": "2026-12-09T07:45:44+00:00"
+    },
+    {
+      "title": "Πυρκαγιά σε παράγκα στον οικισμό Ρομά στο Κηπάκι Τρικάλων - trikalaenimerosi.gr",
+      "url": "https://trikalaenimerosi.gr/topika/%CF%80%CF%85%CF%81%CE%BA%CE%B1%CE%B3%CE%B9%CE%AC-%CF%83%CE%B5-%CF%80%CE%B1%CF%81%CE%AC%CE%B3%CE%BA%CE%B1-%CF%83%CF%84%CE%BF%CE%BD-%CE%BF%CE%B9%CE%BA%CE%B9%CF%83%CE%BC%CF%8C-%CF%81%CE%BF%CE%BC%CE%AC/",
+      "source": "trikalaenimerosi.gr",
+      "snippet": "Πυρκαγιά σε παράγκα στον οικισμό Ρομά στο Κηπάκι Τρικάλων trikalaenimerosi.gr",
+      "published": "Tue, 08 Dec 2026 12:39:44 GMT",
+      "lang": "el",
+      "collected_utc": "2026-12-09T07:45:44+00:00"
+    },
+    {
+      "title": "Tak luksusowo mieszka Don Vasyl. Zobacz bogate wnętrza domu artysty! - GP24",
+      "url": "https://gp24.pl/zloto-krysztaly-i-cyganska-dusza-tak-wyglada-luksusowa-rezydencja-dona-vasyla-9-12-2026/ar/c9p2-29417133",
+      "source": "GP24",
+      "snippet": "Tak luksusowo mieszka Don Vasyl. Zobacz bogate wnętrza domu artysty! GP24",
+      "published": "Wed, 09 Dec 2026 06:51:12 GMT",
+      "lang": "pl",
+      "collected_utc": "2026-12-09T07:45:44+00:00"
+    },
     {
       "title": "Romano Dikipe",
       "url": "https://rroma.org/romano-dikipe-3/?utm_source=rss&utm_medium=rss&utm_campaign=romano-dikipe-3",
