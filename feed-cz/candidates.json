@@ -1,497 +1,416 @@
 {
-  "generated_utc": "2026-12-09T07:46:56+00:00",
-  "count": 52,
+  "generated_utc": "2026-12-10T07:47:33+00:00",
+  "count": 43,
   "sources": {
     "profile": "cz",
-    "google_news": 145,
+    "google_news": 170,
     "google_news_status": "ok",
     "gdelt": 0,
     "gdelt_status": "disabled",
     "gdelt_note": "GDELT je v tomto profilu vypnutý",
-    "feeds": 0,
+    "feeds": 1,
     "sections": 0,
-    "news_feeds": 9,
+    "news_feeds": 12,
     "watch": 0,
-    "before_dedup": 103,
-    "total": 77,
-    "skipped_seen": 71,
-    "gn_resolved": 4,
-    "gn_resolve_tried": 4,
-    "dropped_after_resolve": 1,
-    "new": 5,
-    "carried_over": 47,
-    "window_start": "2026-12-08T07:48:06+00:00",
+    "before_dedup": 116,
+    "total": 90,
+    "skipped_seen": 45,
+    "gn_resolved": 29,
+    "gn_resolve_tried": 36,
+    "dropped_after_resolve": 2,
+    "new": 43,
+    "carried_over": 0,
+    "window_start": "2026-12-09T07:46:56+00:00",
     "publish_run": true,
     "vps_trigger": "ok"
   },
   "candidates": [
     {
-      "title": "Zpráva o extremismu, kde bývala SPD, nevyjde, rozhodla vláda. Je to poprvé po téměř 30 letech",
-      "url": "https://www.irozhlas.cz/zpravy-domov/zprava-o-extremismu-kde-byvala-spd-nevyjde-rozhodla-vlada-je-poprve-po-temer-30_2612090835_ako",
-      "source": "https://www.irozhlas.cz/rss/irozhlas",
-      "snippet": "Ministerstvo vnitra pod vedením Lubomíra Metnara (ANO) poprvé po téměř 30 letech nevydá zprávu o extremismu. Informoval o tom ve středu web Seznam Zprávy. Sám ministr to nekomentoval. Protiteroristická centrála ale upozorňuje na důležitost dokumentu. Ve zprávách o extremismu se v minulosti objevoval",
-      "published": "Wed, 09 Dec 2026 08:35:00 +0100",
+      "title": "Nejvyšší cenu Amnesty získali obhájci práv Palestinců a Palestinek",
+      "url": "https://amnesty.cz/nejvyssi-cenu-amnesty-ziskali-obhajci-prav-palestincu-a-palestinek/",
+      "source": "https://amnesty.cz/feed/",
+      "snippet": "Amnesty International udělila cenu Velvyslanec svědomí Wesam Hamada, matce pětileté Hind Rajab, kterou v Gaze zabila izraelská armáda, palestinské organizaci Al-Haq, zvláštní zpravodajce OSN Francesce Albanese a herci Javieru Bardemovi. Ocenila jejich odvahu veřejně upozorňovat na izraelské porušová",
+      "published": "Wed, 09 Dec 2026 11:18:56 +0000",
       "lang": "cs",
-      "collected_utc": "2026-12-09T07:46:56+00:00"
+      "collected_utc": "2026-12-10T07:47:33+00:00"
     },
     {
-      "title": "Vnitro po téměř 30 letech ruší zprávy o extremismu. Z poslední vypadlo SPD",
-      "url": "https://www.forum24.cz/vnitro-po-temer-30-letech-rusi-zpravy-o-extremismu-z-posledni-vypadlo-spd",
-      "source": "https://www.forum24.cz/feed/",
-      "snippet": "Ministerstvo vnitra pod vedením Lubomíra Metnara (ANO) přestalo po téměř 30 letech vydávat samostatné zprávy o extremismu a předsudečné nenávisti. Rozhodla o tom již v červenci vláda Andreje Babiše (ANO), a to na stejném jednání, na němž schválila poslední výroční zprávu, ze které ministerstvo odstr",
-      "published": "Wed, 09 Dec 2026 08:01:38 +0100",
+      "title": "Vnitro nevydá zprávu o extremismu, píší Seznam Zprávy",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/vnitro-nevyda-zpravu-o-extremismu-pisi-seznam-zpravy-380328",
+      "source": "https://ct24.ceskatelevize.cz/rss/hlavni-zpravy",
+      "snippet": "Ministerstvo vnitra přestalo vydávat zprávy o extremismu. Informace o předsudečně motivované nenávisti začlení do širších materiálů vnitra, zaměřených komplexně na vnitřní bezpečnost. Rozhodla o tom vláda, sdělila Seznam Zprávám mluvčí resortu Hana Malá. V minulosti se ve zprávě opakovaně objevovalo",
+      "published": "Wed, 09 Dec 2026 10:10:55 GMT",
       "lang": "cs",
-      "collected_utc": "2026-12-09T07:46:56+00:00"
+      "collected_utc": "2026-12-10T07:47:33+00:00"
     },
     {
-      "title": "Ján Markoš: Rasismus vůči Romům se týká nás všech. Mě i vás - RESPEKT",
-      "url": "https://www.respekt.cz/komentare/jan-markos-rasismus-vuci-romum-se-tyka-nas-vsech-me-i-vas",
-      "source": "RESPEKT",
-      "snippet": "Ján Markoš: Rasismus vůči Romům se týká nás všech. Mě i vás RESPEKT",
-      "published": "Wed, 09 Dec 2026 07:03:18 GMT",
-      "lang": "cs",
-      "collected_utc": "2026-12-09T07:46:56+00:00"
-    },
-    {
-      "title": "Kritika superdávky? Ministerstvo neudělalo potřebné úpravy parametrů, tvrdí Jurečka - iROZHLAS",
-      "url": "https://www.irozhlas.cz/zpravy-domov/kritika-superdavky-ministerstvo-neudelalo-potrebne-upravy-parametru-tvrdi_2612090010_elv",
-      "source": "iROZHLAS",
-      "snippet": "Kritika superdávky? Ministerstvo neudělalo potřebné úpravy parametrů, tvrdí Jurečka iROZHLAS",
-      "published": "Tue, 08 Dec 2026 23:10:00 GMT",
-      "lang": "cs",
-      "collected_utc": "2026-12-09T07:46:56+00:00"
-    },
-    {
-      "title": "Bojím se, že skončím zpět na ulici. Ženě v invalidním důchodu hrozí kvůli potížím se superdávkou vystěhování - Heroine.cz",
-      "url": "https://www.heroine.cz/spolecnost/bojim-se-ze-skoncim-zpet-na-ulici-zene-v-invalidnim-duchodu-hrozi-vystehovani-kvuli-potizim-se-superdavkou",
-      "source": "Heroine.cz",
-      "snippet": "Bojím se, že skončím zpět na ulici. Ženě v invalidním důchodu hrozí kvůli potížím se superdávkou vystěhování Heroine.cz",
-      "published": "Wed, 09 Dec 2026 06:10:00 GMT",
-      "lang": "cs",
-      "collected_utc": "2026-12-09T07:46:56+00:00"
-    },
-    {
-      "title": "Slovenský extrémista Bombic byl pravomocně odsouzen. Nejvyšší soud potvrdil tříletou podmínku",
-      "url": "https://www.novinky.cz/clanek/zahranicni-evropa-slovensky-extremista-bombic-byl-pravomocne-odsouzen-nejvyssi-soud-potvrdil-triletou-podminku-40612456",
-      "source": "https://www.novinky.cz/rss",
-      "snippet": "Daniel Bombic je pravomocně odsouzen za extremistické trestné činy. Nejvyšší soud SR v pondělí zamítl odvolání prokurátora i obžalovaného a potvrdil březnový rozsudek Specializovaného trestního soudu. Ten Bombice odsoudil k tříletému trestu odnětí svobody s podmíněným odkladem na čtyři roky.",
-      "published": "Tue, 08 Dec 2026 20:18:23 +0100",
-      "lang": "cs",
-      "collected_utc": "2026-12-09T06:15:45+00:00"
-    },
-    {
-      "title": "Metnar zrušil zprávy o extremismu. Hrozilo, že v nich budou koaliční strany",
-      "url": "https://www.seznamzpravy.cz/clanek/domaci-kauzy-metnar-zrusil-zpravy-o-extremismu-hrozilo-ze-v-nich-budou-koalicni-strany-322338",
+      "title": "Ve věku 101 let zemřela Francouzka Kolinková, přeživší z Osvětimi-Březinky",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-ve-veku-101-let-zemrela-francouzka-kolinkova-prezivsi-z-osvetimi-brezinky-322597",
       "source": "https://www.seznamzpravy.cz/rss",
-      "snippet": "Ministerstvo vnitra nejprve vypustilo z pravidelné zprávy o extremismu koaliční SPD. Nyní už tento dokument přestalo po téměř 30 letech vydávat úplně. Rozhodlo to v tichosti, ministr Lubomír Metnar před dotazy Seznam Zpráv prchal.",
-      "published": "Wed, 09 Dec 2026 05:00:00 +0100",
+      "snippet": "Odešla jedna z posledních pamětnic holokaustu. Ve věku 101 let zemřela Ginette Kolinková, která přežila nacistický vyhlazovací tábor Osvětim-Březinka. O svém osudu vydala svědectví v knize Návrat do Březinky.",
+      "published": "Thu, 10 Dec 2026 06:23:47 +0100",
       "lang": "cs",
-      "collected_utc": "2026-12-09T06:15:45+00:00"
+      "collected_utc": "2026-12-10T07:47:33+00:00"
     },
     {
-      "title": "AfD má premiéra. Evropa zbytečný strach, ale i marné iluze",
-      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-afd-ma-premiera-evropa-zbytecny-strach-ale-i-marne-iluze-322472",
-      "source": "https://www.seznamzpravy.cz/rss",
-      "snippet": "Lidé, oficiálně označení za pravicové extremisty, poprvé od roku 1945 přebírají moc v Německu - byť „jen“ v jedné ze spolkových zemí. Demokracie přežije, ale bude krvácet.",
-      "published": "Tue, 08 Dec 2026 17:15:00 +0100",
-      "lang": "cs",
-      "collected_utc": "2026-12-09T06:15:45+00:00"
-    },
-    {
-      "title": "Tabu padlo. První premiér z AfD si vzal do úřadu někdejšího neonacistu",
-      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-stredni-evropa-tabu-padlo-prvni-premier-z-afd-si-bere-do-uradu-nekdejsiho-neonacistu-322467",
-      "source": "https://www.seznamzpravy.cz/rss",
-      "snippet": "Ulrichu Siegmundovi v úterý pomohlo do čela Saska-Anhaltska nejméně pět poslanců jiných stran. Prezident Steinmeier mu v dopise připomněl, že německá ústava vznikla jako odpověď na nacistickou hrůzovládu.",
-      "published": "Tue, 08 Dec 2026 15:20:00 +0100",
-      "lang": "cs",
-      "collected_utc": "2026-12-09T06:15:45+00:00"
-    },
-    {
-      "title": "Na Slovensku uhořelo za dva roky 14 dětí. Nemuselo to tak být",
-      "url": "https://denikn.cz/2282673/na-slovensku-uhorelo-za-dva-roky-14-deti-nemuselo-to-tak-byt/",
+      "title": "Pointa N: Andrej Babiš vyřešil extremismus v Česku. Stačilo si vzít SPD do vlády",
+      "url": "https://denikn.cz/2284355/pointa-n-andrej-babis-vyresil-extremismus-v-cesku-stacilo-si-vzit-spd-do-vlady/",
       "source": "https://denikn.cz/feed/",
-      "snippet": "Komentář: Není větší důkaz toho, jak moc jsme Romy na Slovensku dehumanizovali, než fakt, že ani opakovaná smrt nejbezbrannějších z nich nedokáže společností pohnout natolik, abychom se pro jejich ochranu pokusili udělat alespoň nezbytné minimum.",
-      "published": "Tue, 08 Dec 2026 09:47:52 +0000",
+      "snippet": "Vláda Andreje Babiše přišla s kreativním řešením problémů kolem extremismu.",
+      "published": "Wed, 09 Dec 2026 17:04:39 +0000",
       "lang": "cs",
-      "collected_utc": "2026-12-09T06:15:45+00:00"
+      "collected_utc": "2026-12-10T07:47:33+00:00"
     },
     {
-      "title": "AfD má prvního zemského premiéra, slíbil zásadní obrat. Ozval se kancléř i prezident",
-      "url": "https://www.e15.cz/zahranicni/afd-ma-prvniho-zemskeho-premiera-slibil-zasadni-obrat-ozval-se-kancler-i-prezident-1437919",
-      "source": "https://www.e15.cz/rss",
-      "snippet": "Strana označená tajnou službou za extremistickou se ujala vlády v Sasku-Anhaltsku. V nové zemské vládě je osm mužů, žádná žena. Někteří ministři mají kontroverzní minulost. Kancléř Merz občany ubezpečil, že německá demokracie a instituce jsou dostatečně silné, aby dokázaly bránit jejich svobody a pr",
-      "published": "Tue, 08 Dec 2026 18:11:00 +0100",
+      "title": "Vnitro nebude vydávat zprávy o extremismu, kritizují to prezident a opozice",
+      "url": "https://www.ceskenoviny.cz/zpravy/vnitro-nebude-vydavat-zpravy-o-extremismu-kritizuji-to-prezident-a-opozice-/2912905?utm_source=rss&utm_medium=feed",
+      "source": "https://www.ceskenoviny.cz/sluzby/rss/cr.php",
+      "snippet": "Praha - Ministerstvo vnitra už nebude samostatně vydávat zprávy o extremismu v Česku, což kritizují prezident Petr Pavel či představitelé sněmovních opozičních stran. Vnitro informace o předsudečně motivované...",
+      "published": "Wed, 09 Dec 2026 18:01:00 +0100",
       "lang": "cs",
-      "collected_utc": "2026-12-09T06:15:45+00:00"
+      "collected_utc": "2026-12-10T07:47:33+00:00"
     },
     {
-      "title": "Bradáčová k „chirurgům z dovozu“:  Poukazování na palčivé problémy není trestný čin, ale forma být může",
-      "url": "https://www.info.cz/zpravodajstvi-a-komentare/lenka-bradacova-dovolani-spd-plakaty-chirurgove-z-dovozu",
-      "source": "https://www.info.cz/rss",
-      "snippet": "Hnutí SPD Tomia Okamury se podle nejvyšší státní zástupkyně Lenky Bradáčové dopustilo přečinu podněcování k nenávisti vůči skupině osob, když v kampani zveřejnilo dva plakáty zobrazující černocha se skalpelem a pokuřující romské chlapce. „Obsah obou plakátů nelze vnímat izolovaně, ale jako součást j",
-      "published": "Tue, 08 Dec 2026 14:45:00 +0100",
+      "title": "Superdávka komplikuje klientům Charity Ostrava bydlení, část skončila na ulici",
+      "url": "https://www.ceskenoviny.cz/zpravy/superdavka-komplikuje-klientum-charity-ostrava-bydleni-cast-skoncila-na-ulici/2913050?utm_source=rss&utm_medium=feed",
+      "source": "https://www.ceskenoviny.cz/sluzby/rss/cr.php",
+      "snippet": "Ostrava - Problémy s vyřizováním a výplatou superdávky komplikují situaci klientům Charity Ostrava, kteří využívají sociální služby. Většině z nich podle zkušeností pracovníků vychází nová dávka nižší...",
+      "published": "Wed, 09 Dec 2026 12:45:00 +0100",
       "lang": "cs",
-      "collected_utc": "2026-12-09T06:15:45+00:00"
+      "collected_utc": "2026-12-10T07:47:33+00:00"
     },
     {
-      "title": "Česko zaplatí za nevyšetření rasismu. Štrasburk rozhodl o bitce vodáků s Romy i smrti na pervitinu - Česká justice",
-      "url": "https://www.ceska-justice.cz/2026/12/cesko-zaplati-nevysetreni-rasismu-romove/",
-      "source": "Česká justice",
-      "snippet": "Česko zaplatí za nevyšetření rasismu. Štrasburk rozhodl o bitce vodáků s Romy i smrti na pervitinu Česká justice",
-      "published": "Tue, 08 Dec 2026 13:48:28 GMT",
+      "title": "Superdávku stvořila nekompetence a víra ve zneužívání dávek",
+      "url": "https://denikalarm.cz/2026/12/superdavku-stvorila-nekompetence-a-vira-ve-zneuzivani-davek/",
+      "source": "https://a2larm.cz/feed/",
+      "snippet": "Superdávka měla zjednodušit systém sociální pomoci. Místo toho přinesla přísnější kontroly a další byrokracii. Její podobu ovlivnila víra politiků ve zneužívání dávek.",
+      "published": "Thu, 10 Dec 2026 05:00:00 +0000",
       "lang": "cs",
-      "collected_utc": "2026-12-09T06:15:45+00:00"
+      "collected_utc": "2026-12-10T07:47:33+00:00"
     },
     {
-      "title": "Soud potvrdil rozhodnutí v kauze smrti „romského Floyda“ i fotbalových chuligánů - Deník N",
-      "url": "https://denikn.cz/minuta/2282939/",
-      "source": "Deník N",
-      "snippet": "Soud potvrdil rozhodnutí v kauze smrti „romského Floyda“ i fotbalových chuligánů Deník N",
-      "published": "Tue, 08 Dec 2026 13:53:00 GMT",
+      "title": "Kancléř bývalý neonacista, stopka Ukrajině, premiér z AfD: Sasko-Anhaltsko má vládu",
+      "url": "https://hlidacipes.org/premier-z-afd-kancler-byvaly-neonacista-konec-pomoci-ukrajine-sasko-anhaltsko-ma-vladu/",
+      "source": "https://hlidacipes.org/feed/",
+      "snippet": "Sasko-Anhaltsko se stalo první zemí v Německu, která si zvolila ministerského předsedu ze strany AfD. A razantní změny v politickém kurzu na sebe zřejmě nenechají dlouho čekat. Nový premiér jmenoval kancléřem bývalého neonacistu a AfD již v říjnu na mimořádné schůzi spolu s BSW prohlasovala návrh na",
+      "published": "Wed, 09 Dec 2026 10:30:40 +0000",
       "lang": "cs",
-      "collected_utc": "2026-12-09T06:15:45+00:00"
+      "collected_utc": "2026-12-10T07:47:33+00:00"
     },
     {
-      "title": "Lisa Kudrow z Přátel má dnes mikádo a přirozené vrásky. Fanoušci ji na ulici stále oslovují jako Phoebe - Centrum.cz",
-      "url": "https://www.centrum.cz/clanek/lisa-kudrow-z-pratel-ma-dnes-mikado-a-prirozene-vrasky-fanousci-ji-na-ulici-stale-oslovuji-jako-phoebe-360313",
-      "source": "Centrum.cz",
-      "snippet": "Lisa Kudrow z Přátel má dnes mikádo a přirozené vrásky. Fanoušci ji na ulici stále oslovují jako Phoebe Centrum.cz",
-      "published": "Mon, 07 Dec 2026 13:14:00 GMT",
+      "title": "Zemřela oceňovaná romská spisovatelka Maria Siváková (†41): Dojemná slova přátel a kolegů",
+      "url": "https://www.blesk.cz/clanek/regiony-praha/854563/zemrela-ocenovana-romska-spisovatelka-maria-sivakova-41-dojemna-slova-pratel-a-kolegu.html",
+      "source": "https://www.blesk.cz/rss",
+      "snippet": "Ve věku 41 let zemřela v úterý romská spisovatelka a publicistka Maria Siváková. Uvedl to dnes server Romea.cz. Siváková přispěla třeba do knihy o nucené sterilizaci romských žen Podphandle mašľičkenca / Podvázané mašličkami. Kniha v listopadu získala na Slovensku ocenění Roma Spirit. Siváková v min",
+      "published": "Wed, 09 Dec 2026 17:32:00 +0100",
       "lang": "cs",
-      "collected_utc": "2026-12-09T06:15:45+00:00"
+      "collected_utc": "2026-12-10T07:47:33+00:00"
     },
     {
-      "title": "Mikulášská nadílka v Romském spolku v Bílině se povedla - Teplický deník",
-      "url": "https://teplicky.denik.cz/volny-cas/mikulasska-nadilka-v-romskem-spolku-v-biline-se-povedla/",
-      "source": "Teplický deník",
-      "snippet": "Mikulášská nadílka v Romském spolku v Bílině se povedla Teplický deník",
-      "published": "Tue, 08 Dec 2026 17:39:51 GMT",
+      "title": "Zemřela romská spisovatelka Maria Siváková. Bylo jí 41 let - Novinky",
+      "url": "https://www.novinky.cz/clanek/kultura-knihy-zemrela-romska-spisovatelka-maria-sivakova-bylo-ji-41-let-40612994",
+      "source": "Novinky",
+      "snippet": "Zemřela romská spisovatelka Maria Siváková. Bylo jí 41 let Novinky",
+      "published": "Wed, 09 Dec 2026 15:38:04 GMT",
       "lang": "cs",
-      "collected_utc": "2026-12-09T06:15:45+00:00"
+      "collected_utc": "2026-12-10T07:47:33+00:00"
     },
     {
-      "title": "Američanka, která vyměnila USA za Michalovce: Překvapilo mě, že je tu život už stejně drahý jako u nás - Dotyk",
-      "url": "https://www.dotyk.cz/svet/americanka-michalovce-drahy-zivot/",
-      "source": "Dotyk",
-      "snippet": "Američanka, která vyměnila USA za Michalovce: Překvapilo mě, že je tu život už stejně drahý jako u nás Dotyk",
-      "published": "Wed, 09 Dec 2026 05:12:32 GMT",
+      "title": "Vzpomínka na spisovatelku Mariu Sivákovou Ferencovou - Radiožurnál",
+      "url": "https://radiozurnal.rozhlas.cz/vzpominka-na-spisovatelku-mariu-sivakovou-ferencovou-9662101",
+      "source": "Radiožurnál",
+      "snippet": "Vzpomínka na spisovatelku Mariu Sivákovou Ferencovou Radiožurnál",
+      "published": "Wed, 09 Dec 2026 15:53:06 GMT",
       "lang": "cs",
-      "collected_utc": "2026-12-09T06:15:45+00:00"
+      "collected_utc": "2026-12-10T07:47:33+00:00"
     },
     {
-      "title": "Folklor je na vzestupu. Roste chuť v tanci i designu, říká propagátorka lidových tanců - iDNES.cz",
-      "url": "https://www.idnes.cz/brno/zpravy/lidove-tance-lenka-fucikova-jamu-folk-it-kurz-lekce-brno.A261203_991175_brno-zpravy_zubr",
-      "source": "iDNES.cz",
-      "snippet": "Folklor je na vzestupu. Roste chuť v tanci i designu, říká propagátorka lidových tanců iDNES.cz",
-      "published": "Sun, 06 Dec 2026 16:00:00 GMT",
+      "title": "Konec zprávy o extremismu bych považoval za chybu. Nejsem ale jediný, kdo s ní měl problém, říká Charvát - iROZHLAS",
+      "url": "https://www.irozhlas.cz/zpravy-domov/konec-zpravy-o-extremismu-bych-povazoval-za-chybu-nejsem-ale-jediny-kdo-s-ni-mel_2612091425_ako",
+      "source": "iROZHLAS",
+      "snippet": "Konec zprávy o extremismu bych považoval za chybu. Nejsem ale jediný, kdo s ní měl problém, říká Charvát iROZHLAS",
+      "published": "Wed, 09 Dec 2026 13:25:00 GMT",
       "lang": "cs",
-      "collected_utc": "2026-12-09T06:15:45+00:00"
+      "collected_utc": "2026-12-10T07:47:33+00:00"
     },
     {
-      "title": "Cverna vytáhl proti G MMA lékaře. Za práci mu prý nezaplatili - Top-Fight.cz",
-      "url": "https://www.top-fight.cz/cverna-g-mma-lekar-nezaplaceno/",
-      "source": "Top-Fight.cz",
-      "snippet": "Cverna vytáhl proti G MMA lékaře. Za práci mu prý nezaplatili Top-Fight.cz",
-      "published": "Mon, 07 Dec 2026 08:12:03 GMT",
-      "lang": "cs",
-      "collected_utc": "2026-12-09T06:15:45+00:00"
-    },
-    {
-      "title": "Rasismus na mládeži v Mostě. Nepřijatelné, vzkázali Letci a obrátili se na disciplinárku - Hokej.cz",
-      "url": "https://www.hokej.cz/rasismus-na-mladezi-v-moste-neprijatelne-vzkazali-letci-a-obratili-se-na-disciplinarku/5099850",
-      "source": "Hokej.cz",
-      "snippet": "Rasismus na mládeži v Mostě. Nepřijatelné, vzkázali Letci a obrátili se na disciplinárku Hokej.cz",
-      "published": "Tue, 08 Dec 2026 14:04:00 GMT",
-      "lang": "cs",
-      "collected_utc": "2026-12-09T06:15:45+00:00"
-    },
-    {
-      "title": "Drž hubu, ty hovado černý, pořvával divák na hokejistu. Tomu je 15 let - iSport.cz",
-      "url": "https://isport.blesk.cz/clanek/hokej/483027/drz-hubu-ty-hovado-rval-divak-na-dite-letnany-resi-ostry-rasismus-v-mladezi.html",
-      "source": "iSport.cz",
-      "snippet": "Drž hubu, ty hovado černý, pořvával divák na hokejistu. Tomu je 15 let iSport.cz",
-      "published": "Tue, 08 Dec 2026 10:20:00 GMT",
-      "lang": "cs",
-      "collected_utc": "2026-12-09T06:15:45+00:00"
-    },
-    {
-      "title": "Ty hovado černý, křičelo se na hráče Letňan. Rasismus odsuzujeme, zní z Mostu - Mostecký deník",
-      "url": "https://mostecky.denik.cz/hokej/ty-hovado-cerny-kricelo-se-na-hrace-letnan-rasismus-odsuzujeme-zni-z-mostu/",
-      "source": "Mostecký deník",
-      "snippet": "Ty hovado černý, křičelo se na hráče Letňan. Rasismus odsuzujeme, zní z Mostu Mostecký deník",
-      "published": "Tue, 08 Dec 2026 09:05:38 GMT",
-      "lang": "cs",
-      "collected_utc": "2026-12-09T06:15:45+00:00"
-    },
-    {
-      "title": "Ostrý rasismus v Česku na hokeji. Hrozné, co si vyslechl 15letý mladík - CNN Prima NEWS",
-      "url": "https://cnn.iprima.cz/sport/ostry-rasismus-v-cesku-na-hokeji-hrozne-co-si-vyslechl-15lety-mladik-529310",
-      "source": "CNN Prima NEWS",
-      "snippet": "Ostrý rasismus v Česku na hokeji. Hrozné, co si vyslechl 15letý mladík CNN Prima NEWS",
-      "published": "Mon, 07 Dec 2026 18:21:55 GMT",
-      "lang": "cs",
-      "collected_utc": "2026-12-09T06:15:45+00:00"
-    },
-    {
-      "title": "Rasistický skandál v mládežnickém hokeji: Divák v Mostě odporně urážel teprve patnáctiletého hráče - Extra.cz",
-      "url": "https://www.extra.cz/zpravy-rasisticky-skandal-v-mladeznickem-hokeji-divak-v-moste-odporne-urazel-teprve-patnactileteho-hrace-313d4",
-      "source": "Extra.cz",
-      "snippet": "Rasistický skandál v mládežnickém hokeji: Divák v Mostě odporně urážel teprve patnáctiletého hráče Extra.cz",
-      "published": "Tue, 08 Dec 2026 14:47:46 GMT",
-      "lang": "cs",
-      "collected_utc": "2026-12-09T06:15:45+00:00"
-    },
-    {
-      "title": "Výkřiky z tribun pokazily výhru mosteckého dorostu. Letňany podaly kvůli rasismu disciplinární podnět - e-Mostecko.cz",
-      "url": "https://www.e-mostecko.cz/zpravy/most/173337-vykriky-z-tribun-pokazily-vyhru-mosteckeho-dorostu-letnany-podaly-kvuli-rasismu-disciplinarni-podnet",
-      "source": "e-Mostecko.cz",
-      "snippet": "Výkřiky z tribun pokazily výhru mosteckého dorostu. Letňany podaly kvůli rasismu disciplinární podnět e-Mostecko.cz",
-      "published": "Tue, 08 Dec 2026 09:36:29 GMT",
-      "lang": "cs",
-      "collected_utc": "2026-12-09T06:15:45+00:00"
-    },
-    {
-      "title": "Masala kari na večeři. Proč tato poznámka zasáhla šachový svět - iSport.cz",
-      "url": "https://isport.blesk.cz/clanek/ostatni/483044/masala-kari-na-veceri-komentator-zpusobil-poprask-v-sachovem-svete-a-narkli-ho-z-rasismu.html",
-      "source": "iSport.cz",
-      "snippet": "Masala kari na večeři. Proč tato poznámka zasáhla šachový svět iSport.cz",
-      "published": "Tue, 08 Dec 2026 16:28:00 GMT",
-      "lang": "cs",
-      "collected_utc": "2026-12-09T06:15:45+00:00"
-    },
-    {
-      "title": "Klíčová zastávka na cestě k moci? Německá krajní pravice má prvního zemského premiéra od války - RESPEKT",
-      "url": "https://www.respekt.cz/komentare/klicova-zastavka-na-ceste-k-moci-nemecka-krajni-pravice-ma-prvniho-premiera-od-valky",
+      "title": "Že uspějeme, nevěří ani někteří členové TOP 09. A to mě štve - RESPEKT",
+      "url": "https://www.respekt.cz/rozhovor/predseda-top-09-budu-menit-zpusob-komunikace-lide-si-me-nespojuji-s-zadnou-emoci",
       "source": "RESPEKT",
-      "snippet": "Klíčová zastávka na cestě k moci? Německá krajní pravice má prvního zemského premiéra od války RESPEKT",
-      "published": "Tue, 08 Dec 2026 12:38:42 GMT",
+      "snippet": "Že uspějeme, nevěří ani někteří členové TOP 09. A to mě štve RESPEKT",
+      "published": "Tue, 08 Dec 2026 14:02:42 GMT",
       "lang": "cs",
-      "collected_utc": "2026-12-09T06:15:45+00:00"
+      "collected_utc": "2026-12-10T07:47:33+00:00"
     },
     {
-      "title": "Německá krajní pravice má prvního zemského premiéra od roku 1945. Sasko-Anhaltsko povede Ulrich Siegmund z AfD - Hospodářské noviny",
-      "url": "https://archiv.hn.cz/c1-67970360-nemecka-krajni-pravice-ma-prvniho-zemskeho-premiera-od-roku-1945-sasko-anhaltsko-povede-ulrich-siegmund-z-afd",
-      "source": "Hospodářské noviny",
-      "snippet": "Německá krajní pravice má prvního zemského premiéra od roku 1945. Sasko-Anhaltsko povede Ulrich Siegmund z AfD Hospodářské noviny",
-      "published": "Tue, 08 Dec 2026 12:06:00 GMT",
+      "title": "Janšovy snahy o orbánovskou proměnu Slovinska narážejí na referenda a odpor voličů - RESPEKT",
+      "url": "https://www.respekt.cz/newsletter-clanky/jansovy-snahy-o-orbanovskou-promenu-slovinska-narazeji-na-odpor-volicu",
+      "source": "RESPEKT",
+      "snippet": "Janšovy snahy o orbánovskou proměnu Slovinska narážejí na referenda a odpor voličů RESPEKT",
+      "published": "Tue, 08 Dec 2026 13:27:06 GMT",
       "lang": "cs",
-      "collected_utc": "2026-12-09T06:15:45+00:00"
+      "collected_utc": "2026-12-10T07:47:33+00:00"
     },
     {
-      "title": "Krajní pravice se poprvé od druhé světové dostala do čela spolkové země - EuroZprávy.cz",
-      "url": "https://eurozpravy.cz/zahranicni/krajni-pravice-se-poprve-od-druhe-svetove-dostala-do-cela-spolkove-zeme.fcz0wil3",
-      "source": "EuroZprávy.cz",
-      "snippet": "Krajní pravice se poprvé od druhé světové dostala do čela spolkové země EuroZprávy.cz",
-      "published": "Tue, 08 Dec 2026 15:57:00 GMT",
+      "title": "Psala také o sterilizaci Romek. Ve věku 41 let zemřela spisovatelka Siváková - Seznam Zprávy",
+      "url": "https://www.seznamzpravy.cz/clanek/kultura-zemrela-marie-sivakova-322585",
+      "source": "Seznam Zprávy",
+      "snippet": "Psala také o sterilizaci Romek. Ve věku 41 let zemřela spisovatelka Siváková Seznam Zprávy",
+      "published": "Wed, 09 Dec 2026 15:54:00 GMT",
       "lang": "cs",
-      "collected_utc": "2026-12-09T06:15:45+00:00"
+      "collected_utc": "2026-12-10T07:47:33+00:00"
     },
     {
-      "title": "Krajní pravice se poprvé od druhé světové války dostává k moci v německé spolkové zemi, Merz varuje před „zásadním zlomem“ - Britské listy",
-      "url": "https://blisty.cz/art/137999-krajni-pravice-se-poprve-od-druhe-svetove-valky-dostava-k-moci-v-nemecke-spolkove-zemi-merz-varuje-pred-zasadnim-zlomem",
-      "source": "Britské listy",
-      "snippet": "Krajní pravice se poprvé od druhé světové války dostává k moci v německé spolkové zemi, Merz varuje před „zásadním zlomem“ Britské listy",
-      "published": "Tue, 08 Dec 2026 15:34:17 GMT",
-      "lang": "cs",
-      "collected_utc": "2026-12-09T06:15:45+00:00"
-    },
-    {
-      "title": "Německá AfD se stala první krajně pravicovou stranou v čele spolkové země od druhé světové války - VOXPOT",
-      "url": "https://www.voxpot.cz/live-feed/36994/nemecka-afd-se-stala-prvni-krajne-pravicovou-stranou-v-cele-spolkove-zeme-od-druhe-svetove-valky",
-      "source": "VOXPOT",
-      "snippet": "Německá AfD se stala první krajně pravicovou stranou v čele spolkové země od druhé světové války VOXPOT",
-      "published": "Tue, 08 Dec 2026 11:30:00 GMT",
-      "lang": "cs",
-      "collected_utc": "2026-12-09T06:15:45+00:00"
-    },
-    {
-      "title": "AfD má poprvé zemského premiéra. Povede Sasko-Anhaltsko - TN.cz",
-      "url": "https://tn.nova.cz/zpravodajstvi/clanek/663205-afd-ma-poprve-zemskeho-premiera-povede-sasko-anhaltsko",
+      "title": "Zemřela úspěšná spisovatelka Siváková. Odešla žena s velkou duší, shodují se známí - TN.cz",
+      "url": "https://tn.nova.cz/zpravodajstvi/clanek/663305-zemrela-uspesna-spisovatelka-sivakova-odesla-zena-s-velkou-dusi-shoduji-se-znami",
       "source": "TN.cz",
-      "snippet": "AfD má poprvé zemského premiéra. Povede Sasko-Anhaltsko TN.cz",
-      "published": "Tue, 08 Dec 2026 13:05:00 GMT",
+      "snippet": "Zemřela úspěšná spisovatelka Siváková. Odešla žena s velkou duší, shodují se známí TN.cz",
+      "published": "Wed, 09 Dec 2026 15:00:00 GMT",
       "lang": "cs",
-      "collected_utc": "2026-12-09T06:15:45+00:00"
+      "collected_utc": "2026-12-10T07:47:33+00:00"
     },
     {
-      "title": "Vláda po měsících protestů ustupuje studentům. Nejvíc však může z krize vytěžit Marine Le Pen - RESPEKT",
-      "url": "https://www.respekt.cz/zahranici/vlada-po-mesicich-protestu-ustupuje-studentum-nejvic-vsak-muze-z-krize-vytezit-marine-le-pen",
-      "source": "RESPEKT",
-      "snippet": "Vláda po měsících protestů ustupuje studentům. Nejvíc však může z krize vytěžit Marine Le Pen RESPEKT",
-      "published": "Tue, 08 Dec 2026 08:01:33 GMT",
+      "title": "Co se v mládí v STB naučíš.. Klempířova personální politika - Milion chvilek",
+      "url": "https://milionchvilek.cz/clanek/co-se-v-mladi-v-stb-naucis-klempirova-personalni-politika",
+      "source": "Milion chvilek",
+      "snippet": "Co se v mládí v STB naučíš.. Klempířova personální politika Milion chvilek",
+      "published": "Wed, 09 Dec 2026 06:25:00 GMT",
       "lang": "cs",
-      "collected_utc": "2026-12-09T06:15:45+00:00"
+      "collected_utc": "2026-12-10T07:47:33+00:00"
     },
     {
-      "title": "Galerie | Krajní pravice se poprvé od druhé světové dostala do čela spolkové země - EuroZprávy.cz",
-      "url": "https://eurozpravy.cz/galerie/zahranicni/krajni-pravice-se-poprve-od-druhe-svetove-dostala-do-cela-spolkove-zeme.fcz0wil3",
-      "source": "EuroZprávy.cz",
-      "snippet": "Galerie | Krajní pravice se poprvé od druhé světové dostala do čela spolkové země EuroZprávy.cz",
-      "published": "Tue, 08 Dec 2026 16:05:50 GMT",
-      "lang": "cs",
-      "collected_utc": "2026-12-09T06:15:45+00:00"
-    },
-    {
-      "title": "Průzkum: Starosta Cannes by v druhém kole francouzských prezidentských voleb porazil Le Pen - RESPEKT",
-      "url": "https://www.respekt.cz/informacni-servis/pruzkum-starosta-cannes-by-v-druhem-kole-francouzskych-prezidentskych-voleb-porazil-le-pen-2026-12-08-11-40",
-      "source": "RESPEKT",
-      "snippet": "Průzkum: Starosta Cannes by v druhém kole francouzských prezidentských voleb porazil Le Pen RESPEKT",
-      "published": "Tue, 08 Dec 2026 10:47:05 GMT",
-      "lang": "cs",
-      "collected_utc": "2026-12-09T06:15:45+00:00"
-    },
-    {
-      "title": "Galerie | Politico: Převzetí moci a ponížení Merze. Německá krajní pravice plánuje historický politický otřes - EuroZprávy.cz",
-      "url": "https://eurozpravy.cz/galerie/zahranicni/politico-prevzeti-moci-a-ponizeni-merze-nemecka-krajni-pravice-planuje-historicky-politicky-otres.z5wtqgef",
-      "source": "EuroZprávy.cz",
-      "snippet": "Galerie | Politico: Převzetí moci a ponížení Merze. Německá krajní pravice plánuje historický politický otřes EuroZprávy.cz",
-      "published": "Tue, 08 Dec 2026 07:52:28 GMT",
-      "lang": "cs",
-      "collected_utc": "2026-12-09T06:15:45+00:00"
-    },
-    {
-      "title": "Historický zlom v Německu. AfD má prvního premiéra, Merz uklidňuje veřejnost - Newstream",
-      "url": "https://www.newstream.cz/politika/historicky-zlom-v-nemecku-afd-ma-prvniho-premiera-merz-uklidnuje-verejnost",
-      "source": "Newstream",
-      "snippet": "Historický zlom v Německu. AfD má prvního premiéra, Merz uklidňuje veřejnost Newstream",
-      "published": "Tue, 08 Dec 2026 14:32:00 GMT",
-      "lang": "cs",
-      "collected_utc": "2026-12-09T06:15:45+00:00"
-    },
-    {
-      "title": "Až třetina žáků v Bílině loni chodila za školu. Pomohlo umístění dětí do příbuzných rodin i tresty pro rodiče - iROZHLAS",
-      "url": "https://www.irozhlas.cz/zivotni-styl/spolecnost/az-tretina-zaku-v-biline-loni-chodila-za-skolu-pomohlo-vetsi-socialni-zapojeni-i_2612090700_dci",
-      "source": "iROZHLAS",
-      "snippet": "Až třetina žáků v Bílině loni chodila za školu. Pomohlo umístění dětí do příbuzných rodin i tresty pro rodiče iROZHLAS",
-      "published": "Wed, 09 Dec 2026 06:00:00 GMT",
-      "lang": "cs",
-      "collected_utc": "2026-12-09T06:15:45+00:00"
-    },
-    {
-      "title": "Povinná položka dějin národa. Filmová Anežka je zase jedna feministka, hlásí Mirka Spáčilová - iDNES.cz",
-      "url": "https://www.idnes.cz/kultura/film-televize/recenze-povinna-polozka-dejin-naroda-anezka-zase-jedna-feministka.A261205_211148_filmvideo_spm",
+      "title": "Podmínečně uzavřené hřiště a pokuta. Most pyká za rasistický výkřik diváka - iDNES.cz",
+      "url": "https://www.idnes.cz/hokej/hokejova-1-liga/most-rasismus-hokej-mladez-kauza.A261209_171927_hokej_hava",
       "source": "iDNES.cz",
-      "snippet": "Povinná položka dějin národa. Filmová Anežka je zase jedna feministka, hlásí Mirka Spáčilová iDNES.cz",
-      "published": "Sun, 06 Dec 2026 20:20:00 GMT",
+      "snippet": "Podmínečně uzavřené hřiště a pokuta. Most pyká za rasistický výkřik diváka iDNES.cz",
+      "published": "Wed, 09 Dec 2026 16:41:00 GMT",
       "lang": "cs",
-      "collected_utc": "2026-12-09T06:15:45+00:00"
+      "collected_utc": "2026-12-10T07:47:33+00:00"
     },
     {
-      "title": "Případová studie o úpadku žurnalistiky - Konzervativní noviny",
-      "url": "https://www.konzervativninoviny.cz/pripadova-studie-o-upadku-zurnalistiky/",
-      "source": "Konzervativní noviny",
-      "snippet": "Případová studie o úpadku žurnalistiky Konzervativní noviny",
-      "published": "Tue, 08 Dec 2026 09:46:57 GMT",
+      "title": "Za rasistické pokřiky diváka dostali Mostečtí Lvi pokutu 10 tisíc a podmínku - Mostecký deník",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbmRId1EtcHVmVVVPcWg4Q2dfTmpva3J1QXpSUXBIWjNGN3p1OFh6T3h1MHVVeDVDQWdUUXFsZHJzUS1xRFMwQ3h4aEFPVXpaMzFTVWNnYXY3Tnllb1F3MzJpcTdPQkJZamh5Rm9SWTlyQUhPTU1sUXZtOE55VzlCZlFaUF9ySFJWQmlLblFFWWxkWjhrWGphbFZDYlYyRDQtZWpqamNBaWlVRHlGdGc?oc=5",
+      "source": "Mostecký deník",
+      "snippet": "Za rasistické pokřiky diváka dostali Mostečtí Lvi pokutu 10 tisíc a podmínku Mostecký deník",
+      "published": "Wed, 09 Dec 2026 12:28:11 GMT",
       "lang": "cs",
-      "collected_utc": "2026-12-09T06:15:45+00:00"
+      "collected_utc": "2026-12-10T07:47:33+00:00"
     },
     {
-      "title": "Jsem psychicky na dně. Kvůli problémům se superdávkou hrozí ženě v invalidním důchodu vystěhování z bytu - Heroine.cz",
-      "url": "https://www.heroine.cz/spolecnost/superdavka-komplikace-zene-v-invalidnim-dochudu-hrozi-vystehovani-problemy-s-prechodem-na-novy-system",
-      "source": "Heroine.cz",
-      "snippet": "Jsem psychicky na dně. Kvůli problémům se superdávkou hrozí ženě v invalidním důchodu vystěhování z bytu Heroine.cz",
-      "published": "Wed, 09 Dec 2026 05:00:00 GMT",
+      "title": "Rozsudky ze Štrasburku jsou konečné. Česko zaplatí za to, že rasový motiv nehledalo - Britské listy",
+      "url": "https://blisty.cz/art/138054-rozsudky-ze-strasburku-jsou-konecne-cesko-zaplati-za-to-ze-rasovy-motiv-nehledalo",
+      "source": "Britské listy",
+      "snippet": "Rozsudky ze Štrasburku jsou konečné. Česko zaplatí za to, že rasový motiv nehledalo Britské listy",
+      "published": "Wed, 09 Dec 2026 23:46:57 GMT",
       "lang": "cs",
-      "collected_utc": "2026-12-09T06:15:45+00:00"
+      "collected_utc": "2026-12-10T07:47:33+00:00"
     },
     {
-      "title": "O superdávce a Jendovi toho prý ministerstvo moc neví. A za to, co ví, nám účtuje 50 tisíc - Heroine.cz",
-      "url": "https://www.heroine.cz/spolecnost/o-superdavce-a-jendovi-toho-pry-ministerstvo-moc-nevi-a-za-to-co-vi-nam-uctuje-50-tisic",
-      "source": "Heroine.cz",
-      "snippet": "O superdávce a Jendovi toho prý ministerstvo moc neví. A za to, co ví, nám účtuje 50 tisíc Heroine.cz",
-      "published": "Tue, 08 Dec 2026 13:39:12 GMT",
+      "title": "Rasistické urážky na hokeji v Mostě řeší i policie. Klub už dostal pokutu 10 tisíc korun a podmínku - e-Mostecko.cz",
+      "url": "https://www.e-mostecko.cz/zpravy/sport/173346-padl-trest-za-rasisticke-urazky-na-hokeji-v-moste-klub-dostal-pokutu-10-tisic-korun-a-podminku",
+      "source": "e-Mostecko.cz",
+      "snippet": "Rasistické urážky na hokeji v Mostě řeší i policie. Klub už dostal pokutu 10 tisíc korun a podmínku e-Mostecko.cz",
+      "published": "Wed, 09 Dec 2026 10:01:48 GMT",
       "lang": "cs",
-      "collected_utc": "2026-12-09T06:15:45+00:00"
+      "collected_utc": "2026-12-10T07:47:33+00:00"
     },
     {
-      "title": "Vdovský důchod pobírá 609 tisíc lidí. Ekonomové radí ho už dalším lidem nepřiznávat - Tiscali.cz",
-      "url": "https://zpravy.tiscali.cz/vdovsky-duchod-pobira-609-tisic-lidi-ekonomove-radi-ho-uz-dalsim-lidem-nepriznavat-823505",
-      "source": "Tiscali.cz",
-      "snippet": "Vdovský důchod pobírá 609 tisíc lidí. Ekonomové radí ho už dalším lidem nepřiznávat Tiscali.cz",
-      "published": "Wed, 09 Dec 2026 06:00:00 GMT",
+      "title": "Španělští praktikující katolíci volili převážně pravici. Krajní pravice míří do vlády - Christnet.eu",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTXh3ZHhwZnJJemxMbnBqbTV3TmM4RkJJdXdKaFNZZzh5ZlpKUkFmWkRGZ0huOVpzMHBaclpGVllzU3FhRjJ5T3lWOUg0RVRmUktyYXlOcnM3ZmNEbnA5eDNJTm5aME9sVmZGR3BnYW9sdkVfNGt5VEVTSXljSEpQTFM1eFEyNGNNb2F3MlIwbjlsZnBXcG43SGhrWFVQSnY2RUw5ODVNeFZvS2tiVTZXcERTQUJWbjBjMG0tOUJDSk1FYkZM?oc=5",
+      "source": "Christnet.eu",
+      "snippet": "Španělští praktikující katolíci volili převážně pravici. Krajní pravice míří do vlády Christnet.eu",
+      "published": "Wed, 09 Dec 2026 21:35:22 GMT",
       "lang": "cs",
-      "collected_utc": "2026-12-09T06:15:45+00:00"
+      "collected_utc": "2026-12-10T07:47:33+00:00"
     },
     {
-      "title": "Kam šly miliony pro lidi v bytové nouzi? Neziskovka Platforma pro sociální bydlení školila a dělala PR - iDNES.cz",
-      "url": "https://www.idnes.cz/zpravy/domaci/kam-sly-miliony-evropsky-zalobce-setri-dotace-pro-platformu-pro-socialni-bydleni.A261123_134211_domaci_rts",
-      "source": "iDNES.cz",
-      "snippet": "Kam šly miliony pro lidi v bytové nouzi? Neziskovka Platforma pro sociální bydlení školila a dělala PR iDNES.cz",
-      "published": "Tue, 08 Dec 2026 09:03:00 GMT",
+      "title": "Zpráva o extremismu. Zpřísnění občanství Rusům zůstává. Slavia porazila Bayern - Radiožurnál",
+      "url": "https://radiozurnal.rozhlas.cz/zprava-o-extremismu-zprisneni-obcanstvi-rusum-zustava-slavia-porazila-bayern-9662043",
+      "source": "Radiožurnál",
+      "snippet": "Zpráva o extremismu. Zpřísnění občanství Rusům zůstává. Slavia porazila Bayern Radiožurnál",
+      "published": "Wed, 09 Dec 2026 19:40:48 GMT",
       "lang": "cs",
-      "collected_utc": "2026-12-09T06:15:45+00:00"
+      "collected_utc": "2026-12-10T07:47:33+00:00"
     },
     {
-      "title": "70 milionů si půjčila turnovská radnice na dostavbu bytového domu. Splácet je bude 30 let - iROZHLAS",
-      "url": "https://www.irozhlas.cz/zpravy-domov/70-milionu-si-pujcila-turnovska-radnice-na-dostavbu-bytoveho-domu-splacet-je_2612082037_dci",
+      "title": "Poprvé od války povládne v Německu krajní pravice - Neovlivní",
+      "url": "https://neovlivni.cz/poprve-od-valky-povladne-v-nemecku-krajni-pravice/",
+      "source": "Neovlivní",
+      "snippet": "Poprvé od války povládne v Německu krajní pravice Neovlivní",
+      "published": "Wed, 09 Dec 2026 08:34:11 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-10T07:47:33+00:00"
+    },
+    {
+      "title": "Vnitro nevydá zprávu o extremismu, píší Seznam Zprávy - ČT24",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNT2pEZVZNTUdqcGpLdGQwb01ubmlCcThBaExyenlTaWpzY3p1NG5JanpWRHk0eFJKU3k3UUZzTHJ0VGxaM2ZtNVpwSEFyTmlLejVPRTJLbXFMcFRjVEVHbTQ2aEFfUC1XT3RTTHd4cEpMMEYtemJLb0Rtek5xVTFZSThES1QtZTJqMTJGRzhPY1lXT3ZMWGEtbGFrd0RpWlNBUUxiZ3Nn?oc=5",
+      "source": "ČT24",
+      "snippet": "Vnitro nevydá zprávu o extremismu, píší Seznam Zprávy ČT24",
+      "published": "Wed, 09 Dec 2026 10:10:55 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-10T07:47:33+00:00"
+    },
+    {
+      "title": "Krajní pravice jde poprvé v Německu vládnout. Znalci tuší, jak to dopadne - Aktuálně.cz",
+      "url": "https://zpravy.aktualne.cz/zahranici/mene-hitlera-vice-bismarcka-co-chce-vitezna-afd-zmenit-a-kde-narazi/r~aaa29a39cb2acd779cb3c1871e31eb09/",
+      "source": "Aktuálně.cz",
+      "snippet": "Krajní pravice jde poprvé v Německu vládnout. Znalci tuší, jak to dopadne Aktuálně.cz",
+      "published": "Wed, 09 Dec 2026 15:34:00 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-10T07:47:33+00:00"
+    },
+    {
+      "title": "Jak evropští lídři středové pravice otevírají dveře extrému při jeho cestě k moci a jakou roli v tom hraje Andrej Babiš - Hospodářské noviny",
+      "url": "https://archiv.hn.cz/c1-67970850-jak-evropsti-lidri-stredove-pravice-oteviraji-dvere-extremu-pri-jeho-ceste-k-moci-a-jakou-roli-v-tom-hraje-andrej-babis",
+      "source": "Hospodářské noviny",
+      "snippet": "Jak evropští lídři středové pravice otevírají dveře extrému při jeho cestě k moci a jakou roli v tom hraje Andrej Babiš Hospodářské noviny",
+      "published": "Wed, 09 Dec 2026 09:30:00 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-10T07:47:33+00:00"
+    },
+    {
+      "title": "Poprvé od druhé světové války povede německou spolkovou zemi krajní pravice. AfD získala moc v Sasku-Anhaltsku - Refresher.cz",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOXNzUXhSajVOYndOQ2I1b0FMSnV1ZklFS2lSSzVkVUFzT3FfaGRESDRzenlFM1RHQWtrZ2dzZ1JqNXRrblpyazJEUlJOUEZDTlJ5VEJyb1pyX2NiQjJINmg1TEd4Q1MyN3kteU1HemFVVnVKV3NNYzRPcl91NmV0bjR1VUlVT2dUM3pkRWFqY0hWbTBaR2NQTWVEcTNoSTREdVVXS2ZRWjB4eWJ4RWxzRTFsdUFTckxyS1FFek5qVnVsb0lFeWN6bmFsUXA1cWVXS2RVSUdVYVlZQQ?oc=5",
+      "source": "Refresher.cz",
+      "snippet": "Poprvé od druhé světové války povede německou spolkovou zemi krajní pravice. AfD získala moc v Sasku-Anhaltsku Refresher.cz",
+      "published": "Wed, 09 Dec 2026 12:15:00 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-10T07:47:33+00:00"
+    },
+    {
+      "title": "Okamura slaví: SPD vyhrálo všechny spory s vnitrem kvůli extremismu. Co se změní? - Česká justice",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1aQ3paV2M1aG5lbXRTVWxxVnZrbXVPMGJ2VGpiMVVPeXVnVnFocm9seHFCQlQzRDQtY0ZMVjFqZjVIMDk2d0gyT2lCblMxdnpZTlpNZHBqcUJuTmljZGJmaGw5cTZiXzdSZkgxRkFKcHBKb2Vaai1lRllmQWEyYkU?oc=5",
+      "source": "Česká justice",
+      "snippet": "Okamura slaví: SPD vyhrálo všechny spory s vnitrem kvůli extremismu. Co se změní? Česká justice",
+      "published": "Wed, 09 Dec 2026 15:19:15 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-10T07:47:33+00:00"
+    },
+    {
+      "title": "Pavel by chtěl od Metnara slyšet argumenty pro nevydávání zpráv o extremismu - Strakonický deník",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObzVCN3VlcGJCSGJGSHk5d3MtSW5vVFp0b0NZUkRyNEExVy1oVVRCZXNCV2ZMVk5qUU1ldmNEbm1jc2d5T1BPSTBNSDRoLVcxbzhhWlhRY2lrRmw1eHFSNGYtSmZkYm84MW5LbmduMWF1UFlTZ0JWdHBmT0piTF9nbXlVTjVwMGZ2TWc0bGJyY2RzT0VnWk5Yb3BXTy05UGppc2Y3UjhrRXNwMW9YZEtZSVBLRQ?oc=5",
+      "source": "Strakonický deník",
+      "snippet": "Pavel by chtěl od Metnara slyšet argumenty pro nevydávání zpráv o extremismu Strakonický deník",
+      "published": "Wed, 09 Dec 2026 15:42:52 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-10T07:47:33+00:00"
+    },
+    {
+      "title": "Vnitro v tichosti zrušilo zprávy o extremismu - Novinky",
+      "url": "https://www.novinky.cz/clanek/domaci-vnitro-v-tichosti-zrusilo-zpravy-o-extremismu-40612819",
+      "source": "Novinky",
+      "snippet": "Vnitro v tichosti zrušilo zprávy o extremismu Novinky",
+      "published": "Wed, 09 Dec 2026 08:21:21 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-10T07:47:33+00:00"
+    },
+    {
+      "title": "Konec vydávání zprávy o extremismu kritizují zástupci opozice - České noviny",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNnFtUnNWSTFVVWMybFQxNDhaWlY2T3N4TThWNkJCR1ZSSURFNXlPS1ViMmhKRzAzU2V6QW1mbno4QkZ3SWZ2T1ZHT1pfT3VGVXB1WjUtZUpmU0dJeDlaYzlReUJOZm9ZNnl0dW9mdW1zRVh4VjlCckVFdF9MY3RtcGU0ajdoUlUtZmJDeEJfRW16dkkyaXFhR0ZvUzFOcWltdzlpY3hB?oc=5",
+      "source": "České noviny",
+      "snippet": "Konec vydávání zprávy o extremismu kritizují zástupci opozice České noviny",
+      "published": "Wed, 09 Dec 2026 06:57:00 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-10T07:47:33+00:00"
+    },
+    {
+      "title": "„Vláda národní hanby.“ Opozice kritizuje konec vydávání zprávy o extremismu - Seznam Zprávy",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-konec-vydavani-zpravy-o-extremismu-kritizuji-zastupci-opozicnich-stran-322538",
+      "source": "Seznam Zprávy",
+      "snippet": "„Vláda národní hanby.“ Opozice kritizuje konec vydávání zprávy o extremismu Seznam Zprávy",
+      "published": "Wed, 09 Dec 2026 11:04:01 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-10T07:47:33+00:00"
+    },
+    {
+      "title": "‚Zmizela SPD, zpráva samotná i ministr.‘ Opozice kritizuje konec vydávání dokumentu o extremismu - iROZHLAS",
+      "url": "https://www.irozhlas.cz/zpravy-domov/zmizela-spd-zprava-samotna-i-ministr-opozice-kritizuje-konec-vydavani-dokumentu_2612091010_ako",
       "source": "iROZHLAS",
-      "snippet": "70 milionů si půjčila turnovská radnice na dostavbu bytového domu. Splácet je bude 30 let iROZHLAS",
-      "published": "Tue, 08 Dec 2026 19:37:00 GMT",
+      "snippet": "‚Zmizela SPD, zpráva samotná i ministr.‘ Opozice kritizuje konec vydávání dokumentu o extremismu iROZHLAS",
+      "published": "Wed, 09 Dec 2026 09:10:00 GMT",
       "lang": "cs",
-      "collected_utc": "2026-12-09T06:15:45+00:00"
+      "collected_utc": "2026-12-10T07:47:33+00:00"
     },
     {
-      "title": "Frýdek-Místek vybuduje na ulici Míru nové sociální bydlení - Stavby v Moravskoslezském kraji",
-      "url": "https://www.msstavby.cz/frydek-mistek-vybuduje-na-ulici-miru-nove-socialni-bydleni-08-12-2026/",
-      "source": "Stavby v Moravskoslezském kraji",
-      "snippet": "Frýdek-Místek vybuduje na ulici Míru nové sociální bydlení Stavby v Moravskoslezském kraji",
-      "published": "Tue, 08 Dec 2026 09:30:00 GMT",
-      "lang": "cs",
-      "collected_utc": "2026-12-09T06:15:45+00:00"
-    },
-    {
-      "title": "Ústecký kraj diskutoval o podpoře bydlení. Konference představila nový zákon i zkušenosti z praxe - Deník veřejné správy",
-      "url": "https://www.dvs.cz/clanek.asp?id=7141566",
-      "source": "Deník veřejné správy",
-      "snippet": "Ústecký kraj diskutoval o podpoře bydlení. Konference představila nový zákon i zkušenosti z praxe Deník veřejné správy",
-      "published": "Tue, 08 Dec 2026 23:20:03 GMT",
-      "lang": "cs",
-      "collected_utc": "2026-12-09T06:15:45+00:00"
-    },
-    {
-      "title": "Rozpočet na rok 2027 má Královéhradecký kraj připravený. Investovat chce hlavně do zdravotnictví - iROZHLAS",
-      "url": "https://www.irozhlas.cz/zpravy-domov/rozpocet-na-rok-2027-ma-kralovehradecky-kraj-pripraveny-investovat-chce-hlavne_2612081435_tez",
+      "title": "Zpráva o extremismu, kde bývala SPD, nevyjde, rozhodla vláda. Je to poprvé po téměř 30 letech - iROZHLAS",
+      "url": "https://www.irozhlas.cz/zpravy-domov/zprava-o-extremismu-kde-byvala-spd-nevyjde-rozhodla-vlada-je-poprve-po-temer-30_2612090835_ako",
       "source": "iROZHLAS",
-      "snippet": "Rozpočet na rok 2027 má Královéhradecký kraj připravený. Investovat chce hlavně do zdravotnictví iROZHLAS",
-      "published": "Tue, 08 Dec 2026 13:35:00 GMT",
+      "snippet": "Zpráva o extremismu, kde bývala SPD, nevyjde, rozhodla vláda. Je to poprvé po téměř 30 letech iROZHLAS",
+      "published": "Wed, 09 Dec 2026 07:35:00 GMT",
       "lang": "cs",
-      "collected_utc": "2026-12-09T06:15:45+00:00"
+      "collected_utc": "2026-12-10T07:47:33+00:00"
     },
     {
-      "title": "„Počkejte chvilku… je to diskriminace?“ – workshop 10. prosince v Severní Mitrovici - KoSSev",
-      "url": "https://kossev.info/cs/cekaj-malo-da-li-je-to-diskriminacija-radionica-10-decembra-u-severnoj-mitrovici/",
-      "source": "KoSSev",
-      "snippet": "„Počkejte chvilku… je to diskriminace?“ – workshop 10. prosince v Severní Mitrovici KoSSev",
-      "published": "Mon, 07 Dec 2026 07:30:08 GMT",
+      "title": "Vnitro přestane vydávat zprávu o extremismu. Pravidelně v ní byla SPD - Hospodářské noviny",
+      "url": "https://archiv.hn.cz/c1-67970790-vnitro-prestane-vydavat-zpravu-o-extremismu-pravidelne-v-ni-byla-spd",
+      "source": "Hospodářské noviny",
+      "snippet": "Vnitro přestane vydávat zprávu o extremismu. Pravidelně v ní byla SPD Hospodářské noviny",
+      "published": "Wed, 09 Dec 2026 08:25:00 GMT",
       "lang": "cs",
-      "collected_utc": "2026-12-09T06:15:45+00:00"
+      "collected_utc": "2026-12-10T07:47:33+00:00"
     },
     {
-      "title": "Zpěvačka a ombudsmanka popsala domácí násilí, kterým prošla: Má diagnostikovanou posttraumatickou stresovou poruchu - Super.cz",
-      "url": "https://www.super.cz/clanek/celebrity-zpevacka-a-ombudsmanka-popsala-domaci-nasili-kterym-prosla-ma-diagnostikovanou-posttraumatickou-stresovou-poruchu-1527881",
-      "source": "Super.cz",
-      "snippet": "Zpěvačka a ombudsmanka popsala domácí násilí, kterým prošla: Má diagnostikovanou posttraumatickou stresovou poruchu Super.cz",
-      "published": "Wed, 09 Dec 2026 05:36:57 GMT",
+      "title": "O jednorázovou sociální pomoc si zažádalo pětkrát více lidí než loni. Stojí za tím i superdávka - Novinky",
+      "url": "https://www.novinky.cz/clanek/ekonomika-o-jednorazovou-socialni-pomoc-si-zazadalo-petkrat-vice-lidi-nez-loni-stoji-za-tim-i-superdavka-40601775",
+      "source": "Novinky",
+      "snippet": "O jednorázovou sociální pomoc si zažádalo pětkrát více lidí než loni. Stojí za tím i superdávka Novinky",
+      "published": "Wed, 09 Dec 2026 20:14:13 GMT",
       "lang": "cs",
-      "collected_utc": "2026-12-09T06:15:45+00:00"
+      "collected_utc": "2026-12-10T07:47:33+00:00"
     },
     {
-      "title": "Obec povolila kompostárnu bez účasti sousedů. Zápach a potkany musela řešit ombudsmanka - Dřevostavitel",
-      "url": "https://www.drevostavitel.cz/clanek/obec-povolila-kompostarnu-bez-ucasti-sousedu",
-      "source": "Dřevostavitel",
-      "snippet": "Obec povolila kompostárnu bez účasti sousedů. Zápach a potkany musela řešit ombudsmanka Dřevostavitel",
-      "published": "Tue, 08 Dec 2026 13:45:00 GMT",
+      "title": "Problémy se superdávkou? Richterová: Nastavení jsme kritizovali. Juchelka: Od října platí nové normativy. - Český rozhlas Plus",
+      "url": "https://plus.rozhlas.cz/problemy-se-superdavkou-richterova-nastaveni-jsme-kritizovali-juchelka-od-rijna-9661977",
+      "source": "Český rozhlas Plus",
+      "snippet": "Problémy se superdávkou? Richterová: Nastavení jsme kritizovali. Juchelka: Od října platí nové normativy. Český rozhlas Plus",
+      "published": "Wed, 09 Dec 2026 14:46:49 GMT",
       "lang": "cs",
-      "collected_utc": "2026-12-09T06:15:45+00:00"
+      "collected_utc": "2026-12-10T07:47:33+00:00"
     },
     {
-      "title": "Tři roky vězení a obří pokuta: Expartner Noskové Jindřich Čanda už zná svůj trest. Zpěvačka se u soudu rozplakala - Super.cz",
-      "url": "https://www.super.cz/clanek/celebrity-tri-roky-vezeni-a-obri-pokuta-expartner-noskove-jindrich-canda-uz-zna-svuj-trest-zpevacka-se-u-soudu-rozplakala-1530408",
-      "source": "Super.cz",
-      "snippet": "Tři roky vězení a obří pokuta: Expartner Noskové Jindřich Čanda už zná svůj trest. Zpěvačka se u soudu rozplakala Super.cz",
-      "published": "Tue, 08 Dec 2026 16:44:56 GMT",
+      "title": "Superdávka dělá klientům Respondea potíže. U některých už kvůli tomu visí na vlásku bydlení - Metro.cz",
+      "url": "https://www.metro.cz/kraje/stredocesky-kraj/superdavka-dela-klientum-respondea-potize-u-nekterych-uz-kvuli-tomu-visi-na-vlasku-bydleni.A261209_111535_metro-praha-zpravy_air",
+      "source": "Metro.cz",
+      "snippet": "Superdávka dělá klientům Respondea potíže. U některých už kvůli tomu visí na vlásku bydlení Metro.cz",
+      "published": "Wed, 09 Dec 2026 08:35:00 GMT",
       "lang": "cs",
-      "collected_utc": "2026-12-09T06:15:45+00:00"
+      "collected_utc": "2026-12-10T07:47:33+00:00"
+    },
+    {
+      "title": "Místo kněžím by sloužila lidem v nouzi. Církev na faře plánuje sociální byty - Litoměřický deník",
+      "url": "https://litomericky.denik.cz/zpravy-region/libochovice-fara-cirkev-promena-plany-socialni-byty-bydleni/",
+      "source": "Litoměřický deník",
+      "snippet": "Místo kněžím by sloužila lidem v nouzi. Církev na faře plánuje sociální byty Litoměřický deník",
+      "published": "Wed, 09 Dec 2026 09:00:00 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-10T07:47:33+00:00"
+    },
+    {
+      "title": "ÚS odmítl zrušit zpřísněné podmínky pro ruské žadatele o občanství - ČT24",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/us-odmitl-zrusit-zprisnene-podminky-pro-ruske-zadatele-o-obcanstvi-380325",
+      "source": "ČT24",
+      "snippet": "ÚS odmítl zrušit zpřísněné podmínky pro ruské žadatele o občanství ČT24",
+      "published": "Wed, 09 Dec 2026 09:21:07 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-10T07:47:33+00:00"
+    },
+    {
+      "title": "ÚS zamítl návrh na zrušení zpřísněných podmínek pro ruské žadatele o občanství - České noviny",
+      "url": "https://www.ceskenoviny.cz/zpravy/2912819",
+      "source": "České noviny",
+      "snippet": "ÚS zamítl návrh na zrušení zpřísněných podmínek pro ruské žadatele o občanství České noviny",
+      "published": "Wed, 09 Dec 2026 09:02:00 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-10T07:47:33+00:00"
+    },
+    {
+      "title": "Propadák IIHF u arbitráže. 110 stran důvodů, proč soudci nařídili návrat Rusů - Rádio Impuls",
+      "url": "https://www.impuls.cz/zpravy/hokej/propadak-iihf-u-arbitraze-110-stran-duvodu-proc-soudci-naridili-navrat-rusu/",
+      "source": "Rádio Impuls",
+      "snippet": "Propadák IIHF u arbitráže. 110 stran důvodů, proč soudci nařídili návrat Rusů Rádio Impuls",
+      "published": "Wed, 09 Dec 2026 12:03:55 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-10T07:47:33+00:00"
     }
   ]
 }
