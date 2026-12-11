@@ -1,175 +1,167 @@
-# Kandidáti — 2026-12-10T07:47:33+00:00 (43 položek)
+# Kandidáti — 2026-12-11T07:47:01+00:00 (41 položek)
 
-_Zdroje: Google News 170 · GDELT 0 (disabled) · feedy 1 · watch 0_
+_Zdroje: Google News 169 · GDELT 0 (disabled) · feedy 3 · watch 0_
 
-1. **Nejvyšší cenu Amnesty získali obhájci práv Palestinců a Palestinek** — https://amnesty.cz/feed/ [cs]
-   https://amnesty.cz/nejvyssi-cenu-amnesty-ziskali-obhajci-prav-palestincu-a-palestinek/
-   Amnesty International udělila cenu Velvyslanec svědomí Wesam Hamada, matce pětileté Hind Rajab, kterou v Gaze zabila izraelská armáda, palestinské organizaci Al-Haq, zvláštní zpravodajce OSN Francesce
+1. **Brigáda na recepci v IQ Roma servisu** — https://iqrs.cz/feed/ [cs]
+   https://iqrs.cz/brigada-na-recepci-v-iq-roma-servisu/
+   Hledáme posilu na recepci. Nabídka je otevřena studentům a studentkám SŠ, VOŠ, VŠ. K přihlášení zveme také studentky a studenty programu Gendalos. Účast v programu Gendalos není podmínkou ani výhodou 
 
-2. **Vnitro nevydá zprávu o extremismu, píší Seznam Zprávy** — https://ct24.ceskatelevize.cz/rss/hlavni-zpravy [cs]
-   https://ct24.ceskatelevize.cz/clanek/domaci/vnitro-nevyda-zpravu-o-extremismu-pisi-seznam-zpravy-380328
-   Ministerstvo vnitra přestalo vydávat zprávy o extremismu. Informace o předsudečně motivované nenávisti začlení do širších materiálů vnitra, zaměřených komplexně na vnitřní bezpečnost. Rozhodla o tom v
+2. **V Klubu Íkvéčko Daniel znovu našel odvahu mluvit o tom, co prožívá** — https://iqrs.cz/feed/ [cs]
+   https://iqrs.cz/v-klubu-ikvecko-daniel-znovu-nasel-odvahu-mluvit-o-tom-co-proziva/
+   Když se Daniel poprvé obrátil na Nízkoprahový klub Íkvéčko v Brně, žil v dětském domově. Dostal se tam poté, co se o něj rodiče už nechtěli dál starat. Tahle zkušenost otřásla jeho důvěrou v lidi a na
 
-3. **Ve věku 101 let zemřela Francouzka Kolinková, přeživší z Osvětimi-Březinky** — https://www.seznamzpravy.cz/rss [cs]
-   https://www.seznamzpravy.cz/clanek/zahranicni-ve-veku-101-let-zemrela-francouzka-kolinkova-prezivsi-z-osvetimi-brezinky-322597
-   Odešla jedna z posledních pamětnic holokaustu. Ve věku 101 let zemřela Ginette Kolinková, která přežila nacistický vyhlazovací tábor Osvětim-Březinka. O svém osudu vydala svědectví v knize Návrat do B
+3. **Normální i nenormální, zhodnotil Merz první jednání za účasti Siegmunda z AfD** — https://ct24.ceskatelevize.cz/rss/hlavni-zpravy [cs]
+   https://ct24.ceskatelevize.cz/clanek/svet/normalni-i-nenormalni-zhodnotil-merz-prvni-jednani-za-ucasti-siegmunda-z-afd-380383
+   Normální a nenormální zároveň bylo dle německého kancléře Friedricha Merze čtvrteční zasedání premiérů 16 spolkových zemí. Nenormální podle něj bylo proto, že u stolu poprvé seděl zástupce prokazateln
 
-4. **Pointa N: Andrej Babiš vyřešil extremismus v Česku. Stačilo si vzít SPD do vlády** — https://denikn.cz/feed/ [cs]
-   https://denikn.cz/2284355/pointa-n-andrej-babis-vyresil-extremismus-v-cesku-stacilo-si-vzit-spd-do-vlady/
-   Vláda Andreje Babiše přišla s kreativním řešením problémů kolem extremismu.
+4. **Normální i nenormální, popsal Merz první jednání premiérů se zástupcem AfD** — https://servis.idnes.cz/rss.aspx?c=zpravodaj [cs]
+   https://www.idnes.cz/zpravy/zahranicni/prvni-jednani-za-ucasti-siegmunda-z-afd-bylo-podle-merze-normalni-i-nenormalni.A261210_190743_zahranicni_kha#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main
+   Normální a nenormální zároveň bylo podle německého kancléře Friedricha Merze čtvrteční zasedání premiérů šestnácti německých spolkových zemí. Nenormální podle něj bylo proto, že u stolu poprvé seděl z
 
-5. **Vnitro nebude vydávat zprávy o extremismu, kritizují to prezident a opozice** — https://www.ceskenoviny.cz/sluzby/rss/cr.php [cs]
-   https://www.ceskenoviny.cz/zpravy/vnitro-nebude-vydavat-zpravy-o-extremismu-kritizuji-to-prezident-a-opozice-/2912905?utm_source=rss&utm_medium=feed
-   Praha - Ministerstvo vnitra už nebude samostatně vydávat zprávy o extremismu v Česku, což kritizují prezident Petr Pavel či představitelé sněmovních opozičních stran. Vnitro informace o předsudečně mo
+5. **Superdávka snížila životní úroveň nejzranitelnějším, míní poskytovatelé služeb** — https://www.ceskenoviny.cz/sluzby/rss/cr.php [cs]
+   https://www.ceskenoviny.cz/zpravy/superdavka-snizila-zivotni-uroven-nejzranitelnejsim-mini-poskytovatele-sluzeb/2913656?utm_source=rss&utm_medium=feed
+   Plzeň - Opožděné vyplácení peněz, opakované dokládání dokumentů a nejasnosti kolem výše přiznané podpory jsou hlavní důvody, kvůli kterým míří za sociálními pracovníky žadatelé o superdávku. Někteří m
 
-6. **Superdávka komplikuje klientům Charity Ostrava bydlení, část skončila na ulici** — https://www.ceskenoviny.cz/sluzby/rss/cr.php [cs]
-   https://www.ceskenoviny.cz/zpravy/superdavka-komplikuje-klientum-charity-ostrava-bydleni-cast-skoncila-na-ulici/2913050?utm_source=rss&utm_medium=feed
-   Ostrava - Problémy s vyřizováním a výplatou superdávky komplikují situaci klientům Charity Ostrava, kteří využívají sociální služby. Většině z nich podle zkušeností pracovníků vychází nová dávka nižší
+6. **V Broumově se postavili Romové proti Romům - ČT24** — ČT24 [cs]
+   https://news.google.com/rss/articles/CBMimgFBVV95cUxNMWlyaUZvMHByQndmVFk5YWQwYTJEdHdOZXdUcW5QSUJZR3YxNTYwMVBGeGhMMVg2cGZuY0N2czlLdTM4ZEhoaVBia1BMRGF0Tmp6d2FjVUtlLVhIaXV5T3VSVkFvY1llWmtMV2pBS3psSGFzV0VjME1ZR09RZ2dURVBoT1dHMFJPdnIxU01rTXloWGMtRkRfQXBR?oc=5
+   V Broumově se postavili Romové proti Romům ČT24
 
-7. **Superdávku stvořila nekompetence a víra ve zneužívání dávek** — https://a2larm.cz/feed/ [cs]
-   https://denikalarm.cz/2026/12/superdavku-stvorila-nekompetence-a-vira-ve-zneuzivani-davek/
-   Superdávka měla zjednodušit systém sociální pomoci. Místo toho přinesla přísnější kontroly a další byrokracii. Její podobu ovlivnila víra politiků ve zneužívání dávek.
+7. **Soud zamítl žádost o nové projednání smrti Stanislava Tomáše a útoku na Romy - Radiožurnál** — Radiožurnál [cs]
+   https://radiozurnal.rozhlas.cz/soud-zamitl-zadost-o-nove-projednani-smrti-stanislava-tomase-a-utoku-na-romy-9662098
+   Soud zamítl žádost o nové projednání smrti Stanislava Tomáše a útoku na Romy Radiožurnál
 
-8. **Kancléř bývalý neonacista, stopka Ukrajině, premiér z AfD: Sasko-Anhaltsko má vládu** — https://hlidacipes.org/feed/ [cs]
-   https://hlidacipes.org/premier-z-afd-kancler-byvaly-neonacista-konec-pomoci-ukrajine-sasko-anhaltsko-ma-vladu/
-   Sasko-Anhaltsko se stalo první zemí v Německu, která si zvolila ministerského předsedu ze strany AfD. A razantní změny v politickém kurzu na sebe zřejmě nenechají dlouho čekat. Nový premiér jmenoval k
+8. **Ceny Roma Spirit 2026 byly rozdány - ČT24** — ČT24 [cs]
+   https://news.google.com/rss/articles/CBMilwFBVV95cUxQTWp1WXV2cndoTHA3VTgydllYTnlrVEd3dGZmWEV3UUxIdnYzYng5VDloVzN1Vlg2Q01IVFFhWlJEaXRDNjZwVmR3Z1pfbVljY1JXZHBtVUxvdGVEamNCbjcwRFdQZkU4OVFzcTRUa0s1UlR1UGJXMjEtRzBRQ2dwbXFQc2VjMjh2QmY2NE03RXpyX0QtdnJR?oc=5
+   Ceny Roma Spirit 2026 byly rozdány ČT24
 
-9. **Zemřela oceňovaná romská spisovatelka Maria Siváková (†41): Dojemná slova přátel a kolegů** — https://www.blesk.cz/rss [cs]
+9. **Sokolov koupí domy ve vyloučené lokalitě u nádraží. Až 150 lidí se bude muset vystěhovat - ČT24** — ČT24 [cs]
+   https://news.google.com/rss/articles/CBMi1AFBVV95cUxNWXpGQWxkOXZxTlZtTjJ1cGk3cll1UkQ2NDJ4YzdGM0Z5dDNNLS1XUUY5cjZ0OVBzYkpEd2JTTXduQThXU1VpcDVDa3p1YWFpNmV1b181bF9WakhBLVpUeDhMYWFBZlEtbFVDdE5QRk5CYlJ1U0tsbjhqX1NKMmlOZXZCb09BeFkwcUctSzRsd2ZGbzYweDNSc2xBUFExOS1OaGVYekZ5NkdCZ0JKWUd0NFZnanJEcTkxRFNxNU5RSGU1UDBxNC1MR3JIZkhtMzcyUHBpaA?oc=5
+   Sokolov koupí domy ve vyloučené lokalitě u nádraží. Až 150 lidí se bude muset vystěhovat ČT24
+
+10. **Průvod Egetmanna 2027 | Termeno na Vinné stezce, Jižní Tyrolsko - Dolomiti.it** — Dolomiti.it [cs]
+   https://news.google.com/rss/articles/CBMibEFVX3lxTFA5R1BpMHVkUzg4dHFpTHdhRjlKbXJybEZVNWxqM21GX0Vra254WG1iRnBDeVZMS05jTThPaktmcEk3VGIycmNYbmpHTy14M3lvejQ4cEgtS2htY1lRcWdNeTBtcTdyMEpmMjZRSg?oc=5
+   Průvod Egetmanna 2027 | Termeno na Vinné stezce, Jižní Tyrolsko Dolomiti.it
+
+11. **Kulhal, přesto ušel 50 kilometrů denně. Jak Rom z Letů velel partyzánům na Vysočině - Aktuálně.cz** — Aktuálně.cz [cs]
+   https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSXNjN3JRemV5ajJhZm1KYjROWnFNQ0FaVTF1QUY1cjQzNzNiMGVVbEJKTlRnaEhBNHJ3WFdQSms3NWJUMDBMQThUdjRDXzFCZnlLSkxCUmpBNXNFMUVjWk4waGdFWUg5OVpBb0QwTmRUbjFlbVdlWjJTZU02S0ZJTEJUTy1UdUVJNDRFNGJsbzQtcE5nZXVjRWctVm5XcnNEekQ1REtuRGN1T05FaXNoWnVNQVdlT2VjSWtselBjSmM4WFZpdkJlZVFFU2pGbzRhUG9WNXZn?oc=5
+   Kulhal, přesto ušel 50 kilometrů denně. Jak Rom z Letů velel partyzánům na Vysočině Aktuálně.cz
+
+12. **Zemřela oceňovaná romská spisovatelka Maria Siváková (†41): Dojemná slova přátel a kolegů - Blesk.cz** — Blesk.cz [cs]
    https://www.blesk.cz/clanek/regiony-praha/854563/zemrela-ocenovana-romska-spisovatelka-maria-sivakova-41-dojemna-slova-pratel-a-kolegu.html
-   Ve věku 41 let zemřela v úterý romská spisovatelka a publicistka Maria Siváková. Uvedl to dnes server Romea.cz. Siváková přispěla třeba do knihy o nucené sterilizaci romských žen Podphandle mašľičkenc
+   Zemřela oceňovaná romská spisovatelka Maria Siváková (†41): Dojemná slova přátel a kolegů Blesk.cz
 
-10. **Zemřela romská spisovatelka Maria Siváková. Bylo jí 41 let - Novinky** — Novinky [cs]
-   https://www.novinky.cz/clanek/kultura-knihy-zemrela-romska-spisovatelka-maria-sivakova-bylo-ji-41-let-40612994
-   Zemřela romská spisovatelka Maria Siváková. Bylo jí 41 let Novinky
-
-11. **Vzpomínka na spisovatelku Mariu Sivákovou Ferencovou - Radiožurnál** — Radiožurnál [cs]
-   https://radiozurnal.rozhlas.cz/vzpominka-na-spisovatelku-mariu-sivakovou-ferencovou-9662101
-   Vzpomínka na spisovatelku Mariu Sivákovou Ferencovou Radiožurnál
-
-12. **Konec zprávy o extremismu bych považoval za chybu. Nejsem ale jediný, kdo s ní měl problém, říká Charvát - iROZHLAS** — iROZHLAS [cs]
-   https://www.irozhlas.cz/zpravy-domov/konec-zpravy-o-extremismu-bych-povazoval-za-chybu-nejsem-ale-jediny-kdo-s-ni-mel_2612091425_ako
-   Konec zprávy o extremismu bych považoval za chybu. Nejsem ale jediný, kdo s ní měl problém, říká Charvát iROZHLAS
-
-13. **Že uspějeme, nevěří ani někteří členové TOP 09. A to mě štve - RESPEKT** — RESPEKT [cs]
-   https://www.respekt.cz/rozhovor/predseda-top-09-budu-menit-zpusob-komunikace-lide-si-me-nespojuji-s-zadnou-emoci
-   Že uspějeme, nevěří ani někteří členové TOP 09. A to mě štve RESPEKT
-
-14. **Janšovy snahy o orbánovskou proměnu Slovinska narážejí na referenda a odpor voličů - RESPEKT** — RESPEKT [cs]
-   https://www.respekt.cz/newsletter-clanky/jansovy-snahy-o-orbanovskou-promenu-slovinska-narazeji-na-odpor-volicu
-   Janšovy snahy o orbánovskou proměnu Slovinska narážejí na referenda a odpor voličů RESPEKT
-
-15. **Psala také o sterilizaci Romek. Ve věku 41 let zemřela spisovatelka Siváková - Seznam Zprávy** — Seznam Zprávy [cs]
-   https://www.seznamzpravy.cz/clanek/kultura-zemrela-marie-sivakova-322585
-   Psala také o sterilizaci Romek. Ve věku 41 let zemřela spisovatelka Siváková Seznam Zprávy
-
-16. **Zemřela úspěšná spisovatelka Siváková. Odešla žena s velkou duší, shodují se známí - TN.cz** — TN.cz [cs]
-   https://tn.nova.cz/zpravodajstvi/clanek/663305-zemrela-uspesna-spisovatelka-sivakova-odesla-zena-s-velkou-dusi-shoduji-se-znami
-   Zemřela úspěšná spisovatelka Siváková. Odešla žena s velkou duší, shodují se známí TN.cz
-
-17. **Co se v mládí v STB naučíš.. Klempířova personální politika - Milion chvilek** — Milion chvilek [cs]
-   https://milionchvilek.cz/clanek/co-se-v-mladi-v-stb-naucis-klempirova-personalni-politika
-   Co se v mládí v STB naučíš.. Klempířova personální politika Milion chvilek
-
-18. **Podmínečně uzavřené hřiště a pokuta. Most pyká za rasistický výkřik diváka - iDNES.cz** — iDNES.cz [cs]
-   https://www.idnes.cz/hokej/hokejova-1-liga/most-rasismus-hokej-mladez-kauza.A261209_171927_hokej_hava
-   Podmínečně uzavřené hřiště a pokuta. Most pyká za rasistický výkřik diváka iDNES.cz
-
-19. **Za rasistické pokřiky diváka dostali Mostečtí Lvi pokutu 10 tisíc a podmínku - Mostecký deník** — Mostecký deník [cs]
-   https://news.google.com/rss/articles/CBMirgFBVV95cUxPbmRId1EtcHVmVVVPcWg4Q2dfTmpva3J1QXpSUXBIWjNGN3p1OFh6T3h1MHVVeDVDQWdUUXFsZHJzUS1xRFMwQ3h4aEFPVXpaMzFTVWNnYXY3Tnllb1F3MzJpcTdPQkJZamh5Rm9SWTlyQUhPTU1sUXZtOE55VzlCZlFaUF9ySFJWQmlLblFFWWxkWjhrWGphbFZDYlYyRDQtZWpqamNBaWlVRHlGdGc?oc=5
-   Za rasistické pokřiky diváka dostali Mostečtí Lvi pokutu 10 tisíc a podmínku Mostecký deník
-
-20. **Rozsudky ze Štrasburku jsou konečné. Česko zaplatí za to, že rasový motiv nehledalo - Britské listy** — Britské listy [cs]
-   https://blisty.cz/art/138054-rozsudky-ze-strasburku-jsou-konecne-cesko-zaplati-za-to-ze-rasovy-motiv-nehledalo
+13. **Rozsudky ze Štrasburku jsou konečné. Česko zaplatí za to, že rasový motiv nehledalo - Britské listy** — Britské listy [cs]
+   https://blisty.cz/art/138054-rozsudky-ze-strasburku-jsou-konecne-cesko-zaplati-za-to-ze-rasovy-motiv-nehledalo.html
    Rozsudky ze Štrasburku jsou konečné. Česko zaplatí za to, že rasový motiv nehledalo Britské listy
 
-21. **Rasistické urážky na hokeji v Mostě řeší i policie. Klub už dostal pokutu 10 tisíc korun a podmínku - e-Mostecko.cz** — e-Mostecko.cz [cs]
-   https://www.e-mostecko.cz/zpravy/sport/173346-padl-trest-za-rasisticke-urazky-na-hokeji-v-moste-klub-dostal-pokutu-10-tisic-korun-a-podminku
-   Rasistické urážky na hokeji v Mostě řeší i policie. Klub už dostal pokutu 10 tisíc korun a podmínku e-Mostecko.cz
+14. **Tohle je Evropa: V Sasku-Anhaltsku už úřaduje krajní pravice a Němci se hádají, kdo za to může - Deník N** — Deník N [cs]
+   https://denikn.cz/2285016/tohle-je-evropa-v-sasku-anhaltsku-uz-uraduje-krajni-pravice-a-nemci-se-hadaji-kdo-za-to-muze/
+   Tohle je Evropa: V Sasku-Anhaltsku už úřaduje krajní pravice a Němci se hádají, kdo za to může Deník N
 
-22. **Španělští praktikující katolíci volili převážně pravici. Krajní pravice míří do vlády - Christnet.eu** — Christnet.eu [cs]
-   https://news.google.com/rss/articles/CBMixAFBVV95cUxOTXh3ZHhwZnJJemxMbnBqbTV3TmM4RkJJdXdKaFNZZzh5ZlpKUkFmWkRGZ0huOVpzMHBaclpGVllzU3FhRjJ5T3lWOUg0RVRmUktyYXlOcnM3ZmNEbnA5eDNJTm5aME9sVmZGR3BnYW9sdkVfNGt5VEVTSXljSEpQTFM1eFEyNGNNb2F3MlIwbjlsZnBXcG43SGhrWFVQSnY2RUw5ODVNeFZvS2tiVTZXcERTQUJWbjBjMG0tOUJDSk1FYkZM?oc=5
-   Španělští praktikující katolíci volili převážně pravici. Krajní pravice míří do vlády Christnet.eu
+15. **Zprávy o extremismu vadily Okamurovi. Proč je Babišova vláda raději zrušila? - Lidovky.cz** — Lidovky.cz [cs]
+   https://news.google.com/rss/articles/CBMivAFBVV95cUxObHhRc1VySGVIS0hNWkI4NVYtbmFuOGh0TnNjby1MTHdJWV9KdVh0ZEtWUFliVXdQNUtFdmRXOGNjc3BvY0g0dTkxaDFUZFRrVzFzdnd3SU9tWUZNbnV3b2lKcXRZZ0pjdHJwdTY0OUxvRHVHNVZaNXZBMVJEZ0hXT1ZKajEzeEdrOUE5VWxqVXlqODRFWldWWUVQQVlEaEVJaVJ0RTQ4b0ZNNmpWZkQ1VXRfWGtTTWI2ZW1nNw?oc=5
+   Zprávy o extremismu vadily Okamurovi. Proč je Babišova vláda raději zrušila? Lidovky.cz
 
-23. **Zpráva o extremismu. Zpřísnění občanství Rusům zůstává. Slavia porazila Bayern - Radiožurnál** — Radiožurnál [cs]
-   https://radiozurnal.rozhlas.cz/zprava-o-extremismu-zprisneni-obcanstvi-rusum-zustava-slavia-porazila-bayern-9662043
-   Zpráva o extremismu. Zpřísnění občanství Rusům zůstává. Slavia porazila Bayern Radiožurnál
-
-24. **Poprvé od války povládne v Německu krajní pravice - Neovlivní** — Neovlivní [cs]
-   https://neovlivni.cz/poprve-od-valky-povladne-v-nemecku-krajni-pravice/
-   Poprvé od války povládne v Německu krajní pravice Neovlivní
-
-25. **Vnitro nevydá zprávu o extremismu, píší Seznam Zprávy - ČT24** — ČT24 [cs]
-   https://news.google.com/rss/articles/CBMipgFBVV95cUxNT2pEZVZNTUdqcGpLdGQwb01ubmlCcThBaExyenlTaWpzY3p1NG5JanpWRHk0eFJKU3k3UUZzTHJ0VGxaM2ZtNVpwSEFyTmlLejVPRTJLbXFMcFRjVEVHbTQ2aEFfUC1XT3RTTHd4cEpMMEYtemJLb0Rtek5xVTFZSThES1QtZTJqMTJGRzhPY1lXT3ZMWGEtbGFrd0RpWlNBUUxiZ3Nn?oc=5
-   Vnitro nevydá zprávu o extremismu, píší Seznam Zprávy ČT24
-
-26. **Krajní pravice jde poprvé v Německu vládnout. Znalci tuší, jak to dopadne - Aktuálně.cz** — Aktuálně.cz [cs]
-   https://zpravy.aktualne.cz/zahranici/mene-hitlera-vice-bismarcka-co-chce-vitezna-afd-zmenit-a-kde-narazi/r~aaa29a39cb2acd779cb3c1871e31eb09/
-   Krajní pravice jde poprvé v Německu vládnout. Znalci tuší, jak to dopadne Aktuálně.cz
-
-27. **Jak evropští lídři středové pravice otevírají dveře extrému při jeho cestě k moci a jakou roli v tom hraje Andrej Babiš - Hospodářské noviny** — Hospodářské noviny [cs]
-   https://archiv.hn.cz/c1-67970850-jak-evropsti-lidri-stredove-pravice-oteviraji-dvere-extremu-pri-jeho-ceste-k-moci-a-jakou-roli-v-tom-hraje-andrej-babis
-   Jak evropští lídři středové pravice otevírají dveře extrému při jeho cestě k moci a jakou roli v tom hraje Andrej Babiš Hospodářské noviny
-
-28. **Poprvé od druhé světové války povede německou spolkovou zemi krajní pravice. AfD získala moc v Sasku-Anhaltsku - Refresher.cz** — Refresher.cz [cs]
-   https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOXNzUXhSajVOYndOQ2I1b0FMSnV1ZklFS2lSSzVkVUFzT3FfaGRESDRzenlFM1RHQWtrZ2dzZ1JqNXRrblpyazJEUlJOUEZDTlJ5VEJyb1pyX2NiQjJINmg1TEd4Q1MyN3kteU1HemFVVnVKV3NNYzRPcl91NmV0bjR1VUlVT2dUM3pkRWFqY0hWbTBaR2NQTWVEcTNoSTREdVVXS2ZRWjB4eWJ4RWxzRTFsdUFTckxyS1FFek5qVnVsb0lFeWN6bmFsUXA1cWVXS2RVSUdVYVlZQQ?oc=5
-   Poprvé od druhé světové války povede německou spolkovou zemi krajní pravice. AfD získala moc v Sasku-Anhaltsku Refresher.cz
-
-29. **Okamura slaví: SPD vyhrálo všechny spory s vnitrem kvůli extremismu. Co se změní? - Česká justice** — Česká justice [cs]
-   https://news.google.com/rss/articles/CBMif0FVX3lxTE1aQ3paV2M1aG5lbXRTVWxxVnZrbXVPMGJ2VGpiMVVPeXVnVnFocm9seHFCQlQzRDQtY0ZMVjFqZjVIMDk2d0gyT2lCblMxdnpZTlpNZHBqcUJuTmljZGJmaGw5cTZiXzdSZkgxRkFKcHBKb2Vaai1lRllmQWEyYkU?oc=5
-   Okamura slaví: SPD vyhrálo všechny spory s vnitrem kvůli extremismu. Co se změní? Česká justice
-
-30. **Pavel by chtěl od Metnara slyšet argumenty pro nevydávání zpráv o extremismu - Strakonický deník** — Strakonický deník [cs]
-   https://news.google.com/rss/articles/CBMiswFBVV95cUxObzVCN3VlcGJCSGJGSHk5d3MtSW5vVFp0b0NZUkRyNEExVy1oVVRCZXNCV2ZMVk5qUU1ldmNEbm1jc2d5T1BPSTBNSDRoLVcxbzhhWlhRY2lrRmw1eHFSNGYtSmZkYm84MW5LbmduMWF1UFlTZ0JWdHBmT0piTF9nbXlVTjVwMGZ2TWc0bGJyY2RzT0VnWk5Yb3BXTy05UGppc2Y3UjhrRXNwMW9YZEtZSVBLRQ?oc=5
-   Pavel by chtěl od Metnara slyšet argumenty pro nevydávání zpráv o extremismu Strakonický deník
-
-31. **Vnitro v tichosti zrušilo zprávy o extremismu - Novinky** — Novinky [cs]
-   https://www.novinky.cz/clanek/domaci-vnitro-v-tichosti-zrusilo-zpravy-o-extremismu-40612819
-   Vnitro v tichosti zrušilo zprávy o extremismu Novinky
-
-32. **Konec vydávání zprávy o extremismu kritizují zástupci opozice - České noviny** — České noviny [cs]
-   https://news.google.com/rss/articles/CBMipgFBVV95cUxPNnFtUnNWSTFVVWMybFQxNDhaWlY2T3N4TThWNkJCR1ZSSURFNXlPS1ViMmhKRzAzU2V6QW1mbno4QkZ3SWZ2T1ZHT1pfT3VGVXB1WjUtZUpmU0dJeDlaYzlReUJOZm9ZNnl0dW9mdW1zRVh4VjlCckVFdF9MY3RtcGU0ajdoUlUtZmJDeEJfRW16dkkyaXFhR0ZvUzFOcWltdzlpY3hB?oc=5
+16. **Konec vydávání zprávy o extremismu kritizují zástupci opozice - České noviny** — České noviny [cs]
+   https://www.ceskenoviny.cz/zpravy/2912905
    Konec vydávání zprávy o extremismu kritizují zástupci opozice České noviny
 
-33. **„Vláda národní hanby.“ Opozice kritizuje konec vydávání zprávy o extremismu - Seznam Zprávy** — Seznam Zprávy [cs]
-   https://www.seznamzpravy.cz/clanek/domaci-politika-konec-vydavani-zpravy-o-extremismu-kritizuji-zastupci-opozicnich-stran-322538
-   „Vláda národní hanby.“ Opozice kritizuje konec vydávání zprávy o extremismu Seznam Zprávy
+17. **Konec zpráv o extremismu. Vnitro je začlení do zprávy o vnitřní bezpečnosti - Aktuálně.cz** — Aktuálně.cz [cs]
+   https://zpravy.aktualne.cz/domaci/konec-zprav-o-extremismu-vnitro-je-zacleni-do-zpravy-o-vnitrni-bezpecnosti/r~aaa298839f94e54aac8fd981105853bf/
+   Konec zpráv o extremismu. Vnitro je začlení do zprávy o vnitřní bezpečnosti Aktuálně.cz
 
-34. **‚Zmizela SPD, zpráva samotná i ministr.‘ Opozice kritizuje konec vydávání dokumentu o extremismu - iROZHLAS** — iROZHLAS [cs]
-   https://www.irozhlas.cz/zpravy-domov/zmizela-spd-zprava-samotna-i-ministr-opozice-kritizuje-konec-vydavani-dokumentu_2612091010_ako
-   ‚Zmizela SPD, zpráva samotná i ministr.‘ Opozice kritizuje konec vydávání dokumentu o extremismu iROZHLAS
+18. **T-Mobile a AC Sparta Praha společně bojují proti nenávistným projevům - České noviny** — České noviny [cs]
+   https://www.ceskenoviny.cz/tiskove/zpravy/t-mobile-a-ac-sparta-praha-spolecne-bojuji-proti-nenavistnym-projevum/2913607
+   T-Mobile a AC Sparta Praha společně bojují proti nenávistným projevům České noviny
 
-35. **Zpráva o extremismu, kde bývala SPD, nevyjde, rozhodla vláda. Je to poprvé po téměř 30 letech - iROZHLAS** — iROZHLAS [cs]
-   https://www.irozhlas.cz/zpravy-domov/zprava-o-extremismu-kde-byvala-spd-nevyjde-rozhodla-vlada-je-poprve-po-temer-30_2612090835_ako
-   Zpráva o extremismu, kde bývala SPD, nevyjde, rozhodla vláda. Je to poprvé po téměř 30 letech iROZHLAS
+19. **Superdávka vázne, matky s dětmi zvažují bydlení v autě: Tři kroky, jak získat peníze na nájem - CNN Prima NEWS** — CNN Prima NEWS [cs]
+   https://cnn.iprima.cz/prehledne-domacnosti-na-pokraji-bezdomovectvi-co-delat-kdyz-mate-problemy-se-superdavkou-529520
+   Superdávka vázne, matky s dětmi zvažují bydlení v autě: Tři kroky, jak získat peníze na nájem CNN Prima NEWS
 
-36. **Vnitro přestane vydávat zprávu o extremismu. Pravidelně v ní byla SPD - Hospodářské noviny** — Hospodářské noviny [cs]
-   https://archiv.hn.cz/c1-67970790-vnitro-prestane-vydavat-zpravu-o-extremismu-pravidelne-v-ni-byla-spd
-   Vnitro přestane vydávat zprávu o extremismu. Pravidelně v ní byla SPD Hospodářské noviny
+20. **Charita: Superdávka komplikuje lidem bez domova vyřizování dávek - Hradecký deník** — Hradecký deník [cs]
+   https://hradecky.denik.cz/zpravy-region/superdavka-charita-hradec-kralove-bezdomovec-komplikace-digitalizace/
+   Charita: Superdávka komplikuje lidem bez domova vyřizování dávek Hradecký deník
 
-37. **O jednorázovou sociální pomoc si zažádalo pětkrát více lidí než loni. Stojí za tím i superdávka - Novinky** — Novinky [cs]
-   https://www.novinky.cz/clanek/ekonomika-o-jednorazovou-socialni-pomoc-si-zazadalo-petkrat-vice-lidi-nez-loni-stoji-za-tim-i-superdavka-40601775
-   O jednorázovou sociální pomoc si zažádalo pětkrát více lidí než loni. Stojí za tím i superdávka Novinky
+21. **Superdávka komplikuje život lidem bez domova, upozorňuje královéhradecká charita - Christnet.eu** — Christnet.eu [cs]
+   https://www.christnet.eu/zpravy/33539/superdavka-komplikuje-zivot-lidem-bez-domova-upozornuje-kralovehradecka-charita.url
+   Superdávka komplikuje život lidem bez domova, upozorňuje královéhradecká charita Christnet.eu
 
-38. **Problémy se superdávkou? Richterová: Nastavení jsme kritizovali. Juchelka: Od října platí nové normativy. - Český rozhlas Plus** — Český rozhlas Plus [cs]
-   https://plus.rozhlas.cz/problemy-se-superdavkou-richterova-nastaveni-jsme-kritizovali-juchelka-od-rijna-9661977
-   Problémy se superdávkou? Richterová: Nastavení jsme kritizovali. Juchelka: Od října platí nové normativy. Český rozhlas Plus
+22. **Lidé na ubytovnách přicházejí o bydlení a některým už nezbývá ani na nájem. Poskytovatelé služeb viní superdávku - Metro.cz** — Metro.cz [cs]
+   https://www.metro.cz/kraje/plzensky-kraj/lide-na-ubytovnach-prichazeji-o-bydleni-a-nekterym-uz-nezbyva-ani-na-najem-poskytovatele-sluzeb-vini.A261210_151535_metro-plzen-zpravy_air
+   Lidé na ubytovnách přicházejí o bydlení a některým už nezbývá ani na nájem. Poskytovatelé služeb viní superdávku Metro.cz
 
-39. **Superdávka dělá klientům Respondea potíže. U některých už kvůli tomu visí na vlásku bydlení - Metro.cz** — Metro.cz [cs]
-   https://www.metro.cz/kraje/stredocesky-kraj/superdavka-dela-klientum-respondea-potize-u-nekterych-uz-kvuli-tomu-visi-na-vlasku-bydleni.A261209_111535_metro-praha-zpravy_air
-   Superdávka dělá klientům Respondea potíže. U některých už kvůli tomu visí na vlásku bydlení Metro.cz
+23. **Zmatek kolem superdávky dopadá na zranitelné. Brněnská charita upozorňuje na problémy - Brněnská Drbna** — Brněnská Drbna [cs]
+   https://brnenska.drbna.cz/spolecnost/908026-potize-se-superdavkou-dle-charity-v-brne-ovlivnuji-i-lidi-s-dusevnim.html
+   Zmatek kolem superdávky dopadá na zranitelné. Brněnská charita upozorňuje na problémy Brněnská Drbna
 
-40. **Místo kněžím by sloužila lidem v nouzi. Církev na faře plánuje sociální byty - Litoměřický deník** — Litoměřický deník [cs]
-   https://litomericky.denik.cz/zpravy-region/libochovice-fara-cirkev-promena-plany-socialni-byty-bydleni/
-   Místo kněžím by sloužila lidem v nouzi. Církev na faře plánuje sociální byty Litoměřický deník
+24. **Superdávka dělá v Ústeckém kraji problémy. Lidé přicházejí o bydlení, azylové domy jsou plné - Náš REGION** — Náš REGION [cs]
+   https://nasregion.cz/superdavka-dela-v-usteckem-kraji-problemy-lide-prichazeji-o-bydleni-azylove-domy-jsou-plne-476058/
+   Superdávka dělá v Ústeckém kraji problémy. Lidé přicházejí o bydlení, azylové domy jsou plné Náš REGION
 
-41. **ÚS odmítl zrušit zpřísněné podmínky pro ruské žadatele o občanství - ČT24** — ČT24 [cs]
-   https://ct24.ceskatelevize.cz/clanek/domaci/us-odmitl-zrusit-zprisnene-podminky-pro-ruske-zadatele-o-obcanstvi-380325
-   ÚS odmítl zrušit zpřísněné podmínky pro ruské žadatele o občanství ČT24
+25. **Lidé po zpackané superdávce nemají kde bydlet a z čeho platit účty. Politici se mezitím dohadují, čí je to vina - EnergoZrouti.cz** — EnergoZrouti.cz [cs]
+   https://energozrouti.cz/clanek/problemy-se-superdavkou-a-bydlenim
+   Lidé po zpackané superdávce nemají kde bydlet a z čeho platit účty. Politici se mezitím dohadují, čí je to vina EnergoZrouti.cz
 
-42. **ÚS zamítl návrh na zrušení zpřísněných podmínek pro ruské žadatele o občanství - České noviny** — České noviny [cs]
-   https://www.ceskenoviny.cz/zpravy/2912819
-   ÚS zamítl návrh na zrušení zpřísněných podmínek pro ruské žadatele o občanství České noviny
+26. **Proč si Juchelka nechal Trpkoše, ale pak ho vyhodil? ‚Měl zajistit hladký přechod na superdávku,‘ tvrdí - iROZHLAS** — iROZHLAS [cs]
+   https://www.irozhlas.cz/zpravy-domov/proc-si-juchelka-nechal-trpkose-ale-pak-ho-vyhodil-mel-zajistit-hladky-prechod_2612101425_mst
+   Proč si Juchelka nechal Trpkoše, ale pak ho vyhodil? ‚Měl zajistit hladký přechod na superdávku,‘ tvrdí iROZHLAS
 
-43. **Propadák IIHF u arbitráže. 110 stran důvodů, proč soudci nařídili návrat Rusů - Rádio Impuls** — Rádio Impuls [cs]
-   https://www.impuls.cz/zpravy/hokej/propadak-iihf-u-arbitraze-110-stran-duvodu-proc-soudci-naridili-navrat-rusu/
-   Propadák IIHF u arbitráže. 110 stran důvodů, proč soudci nařídili návrat Rusů Rádio Impuls
+27. **SMS v noci, ztracené dokumenty i výzvy po splnění úkolů. Charita Brno popisuje potíže se superdávkou - Metro.cz** — Metro.cz [cs]
+   https://www.metro.cz/kraje/jihomoravsky-kraj/sms-v-noci-ztracene-dokumenty-i-vyzvy-po-splneni-ukolu-charita-brno-popisuje-potize-se-superdavkou.A261210_101535_metro-brno-zpravy_air
+   SMS v noci, ztracené dokumenty i výzvy po splnění úkolů. Charita Brno popisuje potíže se superdávkou Metro.cz
+
+28. **MPSV má podle Juchelky splněnou asi polovinu bodů z programového prohlášení - České noviny** — České noviny [cs]
+   https://www.ceskenoviny.cz/zpravy/mpsv-ma-podle-juchelky-splnenou-asi-polovinu-bodu-z-programoveho-prohlaseni/2913522
+   MPSV má podle Juchelky splněnou asi polovinu bodů z programového prohlášení České noviny
+
+29. **Chybí psychiatrická péče i dostupné bydlení, upozorňuje ombudsmanka - ČT24** — ČT24 [cs]
+   https://ct24.ceskatelevize.cz/clanek/domaci/chybi-psychiatricka-pece-i-dostupne-bydleni-upozornuje-ombudsmanka-380367
+   Chybí psychiatrická péče i dostupné bydlení, upozorňuje ombudsmanka ČT24
+
+30. **V německém městě platí za nájem méně než jedno euro ročně. Výjimečný projekt bydlení funguje už přes 500 let - Marianne.cz** — Marianne.cz [cs]
+   https://www.marianne.cz/marianne-bydleni/lide-mista/v-nemeckem-meste-plati-za-najem-mene-nez-jedno-euro-rocne-797ff
+   V německém městě platí za nájem méně než jedno euro ročně. Výjimečný projekt bydlení funguje už přes 500 let Marianne.cz
+
+31. **Kraj plánuje ve Dvoře Králové dostupné bydlení. Pozemek získal za jiných podmínek, než město nabízelo soukromému sektoru - Královédvorsko** — Královédvorsko [cs]
+   https://www.kralovedvorsko.cz/sluzby-obcanum/rozvoj-regionu/kraj-planuje-ve-dvore-kralove-dostupne-bydleni-pozemek-ziskal-za-jinych-podminek-nez-mesto-nabizelo-soukromemu-sektoru.html
+   Kraj plánuje ve Dvoře Králové dostupné bydlení. Pozemek získal za jiných podmínek, než město nabízelo soukromému sektoru Královédvorsko
+
+32. **Svrab na Příbramsku hlásí dvojnásobný nárůst. Hygienici nejčastěji řeší sociální zařízení a ubytovny - Pribram.cz** — Pribram.cz [cs]
+   https://www.pribram.cz/clanek/svrab-na-pribramsku-hlasi-dvojnasobny-narust-hygienici-nejcasteji-resi-socialni-zarizeni-a-ubytovny/35893/
+   Svrab na Příbramsku hlásí dvojnásobný nárůst. Hygienici nejčastěji řeší sociální zařízení a ubytovny Pribram.cz
+
+33. **Ombudsmanka: V bytové nouzi žilo loni přes 160.000 lidí - České noviny** — České noviny [cs]
+   https://www.ceskenoviny.cz/zpravy/ombudsmanka-v-bytove-nouzi-zilo-loni-pres-160000-lidi/2913592
+   Ombudsmanka: V bytové nouzi žilo loni přes 160.000 lidí České noviny
+
+34. **Tyto dostupné ojetiny zvládnou stovky tisíc kilometrů a dle majitelů jsou bezstarostné - Autojournal.cz** — Autojournal.cz [cs]
+   https://www.autojournal.cz/tyto-dostupne-ojetiny-zvladnou-stovky-tisic-kilometru-a-dle-majitelu-jsou-bezstarostne/
+   Tyto dostupné ojetiny zvládnou stovky tisíc kilometrů a dle majitelů jsou bezstarostné Autojournal.cz
+
+35. **V bytové nouzi loni žilo přes 160 tisíc lidí, upozorňuje ombudsmanka - Stisk online** — Stisk online [cs]
+   https://stisk.online/a/pEEYJ/v-bytove-nouzi-loni-zilo-pres-160-tisic-lidi-upozornuje-ombudsmanka
+   V bytové nouzi loni žilo přes 160 tisíc lidí, upozorňuje ombudsmanka Stisk online
+
+36. **Překotné schvalování zákonů, horší podmínky neziskovek i napadání novinářů. Ombudsmanka napomíná vládu - Deník N** — Deník N [cs]
+   https://denikn.cz/2285579/prekotne-schvalovani-zakonu-horsi-podminky-neziskovek-i-napadani-novinaru-ombudsmanka-napomina-vladu/
+   Překotné schvalování zákonů, horší podmínky neziskovek i napadání novinářů. Ombudsmanka napomíná vládu Deník N
+
+37. **Topíte, a stejně je vám zima? Samotný teploměr nestačí, rozhoduje číslo, které doma skoro nikdo neměří - Tiscali.cz** — Tiscali.cz [cs]
+   https://zpravy.tiscali.cz/topite-a-stejne-je-vam-zima-samotny-teplomer-nestaci-rozhoduje-cislo-ktere-doma-skoro-nikdo-nemeri-824277
+   Topíte, a stejně je vám zima? Samotný teploměr nestačí, rozhoduje číslo, které doma skoro nikdo neměří Tiscali.cz
+
+38. **Přes 160 000 lidí v ČR žije v bytové nouzi, třetina jsou děti - ZdraveZpravy.cz** — ZdraveZpravy.cz [cs]
+   https://www.zdravezpravy.cz/2026/12/10/pres-160-000-lidi-v-cr-zije-v-bytove-nouzi-tretina-jsou-deti/
+   Přes 160 000 lidí v ČR žije v bytové nouzi, třetina jsou děti ZdraveZpravy.cz
+
+39. **„Možné zneužívání bezpečnostních prověrek.“ Dění kolem Kateřiny Jacques nabírá obrátky - Aktuálně.cz** — Aktuálně.cz [cs]
+   https://zpravy.aktualne.cz/domaci/mozne-zneuzivani-bezpecnostnich-proverek-deni-kolem-kateriny-jacques-nabira-obratky/r~aaa29315f9ec028ca910040b1f09f633/
+   „Možné zneužívání bezpečnostních prověrek.“ Dění kolem Kateřiny Jacques nabírá obrátky Aktuálně.cz
+
+40. **Necháváte otevřené dveře, ať se ložnice prohřeje z obýváku? Tak to nefunguje a spíš si tak škodíte, varují odborníci - Tiscali.cz** — Tiscali.cz [cs]
+   https://zpravy.tiscali.cz/nechavate-otevrene-dvere-at-se-loznice-prohreje-z-obyvaku-tak-to-nefunguje-a-spis-si-tak-skodite-varuji-odbornici-825048
+   Necháváte otevřené dveře, ať se ložnice prohřeje z obýváku? Tak to nefunguje a spíš si tak škodíte, varují odborníci Tiscali.cz
+
+41. **Nehoda kamionu uzavřela D5 na Rokycansku směrem na Prahu - Aktuálně.cz** — Aktuálně.cz [cs]
+   https://zpravy.aktualne.cz/domaci/nehoda-kamionu-uzavrela-d5-na-rokycansku-smerem-na-prahu/r~aaa294b2c76b199bf2f3f631e1810a36/
+   Nehoda kamionu uzavřela D5 na Rokycansku směrem na Prahu Aktuálně.cz
