@@ -1,1136 +1,1226 @@
 {
-  "generated_utc": "2026-12-11T07:44:11+00:00",
-  "count": 123,
+  "generated_utc": "2026-12-12T07:43:58+00:00",
+  "count": 133,
   "sources": {
     "profile": "world",
-    "google_news": 188,
+    "google_news": 211,
     "google_news_status": "ok",
-    "gdelt": 30,
+    "gdelt": 25,
     "gdelt_status": "ok",
     "gdelt_note": "",
-    "feeds": 38,
+    "feeds": 32,
     "sections": 3,
     "news_feeds": 0,
-    "watch": 6,
-    "before_dedup": 255,
-    "total": 220,
-    "skipped_seen": 97,
-    "gn_resolved": 102,
-    "gn_resolve_tried": 106,
+    "watch": 5,
+    "before_dedup": 270,
+    "total": 227,
+    "skipped_seen": 94,
+    "gn_resolved": 117,
+    "gn_resolve_tried": 121,
     "dropped_after_resolve": 0,
-    "new": 123,
+    "new": 133,
     "carried_over": 0,
-    "window_start": "2026-12-10T07:43:36+00:00",
+    "window_start": "2026-12-11T07:44:11+00:00",
     "publish_run": true,
     "vps_trigger": "ok"
   },
   "candidates": [
     {
-      "title": "Serbia and Roma",
-      "url": "https://rroma.org/serbia-and-roma-11/?utm_source=rss&utm_medium=rss&utm_campaign=serbia-and-roma-11",
+      "title": "Burgenland",
+      "url": "https://rroma.org/burgenland-2/?utm_source=rss&utm_medium=rss&utm_campaign=burgenland-2",
       "source": "https://rroma.org/feed/",
-      "snippet": "On International Human Rights Day, YUROM Center urges Serbian institutions to implement concrete reforms that citizens can feel in their […]",
-      "published": "Thu, 10 Dec 2026 16:04:02 +0000",
+      "snippet": "The Volksgruppenhaus in Oberwart serves as a meeting place for the Burgenland Croats, Burgenland Hungarians, and the Roma community despite […]",
+      "published": "Fri, 11 Dec 2026 15:49:48 +0000",
       "lang": "en",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
+      "collected_utc": "2026-12-12T07:43:58+00:00"
     },
     {
-      "title": "Song",
-      "url": "https://rroma.org/song/?utm_source=rss&utm_medium=rss&utm_campaign=song",
+      "title": "Roma Electorate",
+      "url": "https://rroma.org/roma-electorate/?utm_source=rss&utm_medium=rss&utm_campaign=roma-electorate",
       "source": "https://rroma.org/feed/",
-      "snippet": "The new song “Nikdo 2” by Deizee continues the narrative of Bobby Blaze’s original song “Nikdo” and addresses bullying and […]",
-      "published": "Thu, 10 Dec 2026 16:03:13 +0000",
+      "snippet": "The article discusses the presence and political potential of the Roma community in Slovakia, highlighting that around 450,000 Roma live […]",
+      "published": "Fri, 11 Dec 2026 15:48:07 +0000",
       "lang": "en",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
+      "collected_utc": "2026-12-12T07:43:58+00:00"
     },
     {
-      "title": "Selma Selman",
-      "url": "https://rroma.org/selma-selman/?utm_source=rss&utm_medium=rss&utm_campaign=selma-selman",
+      "title": "Human Rights",
+      "url": "https://rroma.org/human-rights-2/?utm_source=rss&utm_medium=rss&utm_campaign=human-rights-2",
       "source": "https://rroma.org/feed/",
-      "snippet": "Selma Selman, a Bosnian Roma artist, explores her ancestry and the stories of her female ancestors in her exhibition at […]",
-      "published": "Thu, 10 Dec 2026 16:02:24 +0000",
+      "snippet": "Human rights organizations in Slovakia report ongoing issues with the protection of human rights, particularly for women facing domestic violence, […]",
+      "published": "Fri, 11 Dec 2026 15:46:36 +0000",
       "lang": "en",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
+      "collected_utc": "2026-12-12T07:43:58+00:00"
     },
     {
-      "title": "Crisis Housing",
-      "url": "https://rroma.org/crisis-housing/?utm_source=rss&utm_medium=rss&utm_campaign=crisis-housing",
+      "title": "Discrimination",
+      "url": "https://rroma.org/discrimination-11/?utm_source=rss&utm_medium=rss&utm_campaign=discrimination-11",
       "source": "https://rroma.org/feed/",
-      "snippet": "The Union of Roma in Slovakia proposes a crisis housing system in Revúca to assist families in housing distress, utilizing […]",
-      "published": "Thu, 10 Dec 2026 16:01:26 +0000",
+      "snippet": "Despite existing legal mechanisms and strategic documents aimed at improving the status of Roma, their implementation remains ineffective, leaving many […]",
+      "published": "Fri, 11 Dec 2026 15:45:47 +0000",
       "lang": "en",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
+      "collected_utc": "2026-12-12T07:43:58+00:00"
     },
     {
-      "title": "Forced Marriages",
-      "url": "https://rroma.org/forced-marriages/?utm_source=rss&utm_medium=rss&utm_campaign=forced-marriages",
+      "title": "School Abuse",
+      "url": "https://rroma.org/school-abuse/?utm_source=rss&utm_medium=rss&utm_campaign=school-abuse",
       "source": "https://rroma.org/feed/",
-      "snippet": "Florin Manole, the Romanian Minister of Labour, advocates for the prohibition of forced marriages among the Roma community, emphasizing the […]",
-      "published": "Thu, 10 Dec 2026 16:00:34 +0000",
+      "snippet": "The Pleven District Prosecutor’s Office has initiated two investigations into allegations of systemic physical and psychological abuse of children at […]",
+      "published": "Fri, 11 Dec 2026 15:44:50 +0000",
       "lang": "en",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
+      "collected_utc": "2026-12-12T07:43:58+00:00"
     },
     {
-      "title": "Cohabitation",
-      "url": "https://rroma.org/cohabitation/?utm_source=rss&utm_medium=rss&utm_campaign=cohabitation",
-      "source": "https://rroma.org/feed/",
-      "snippet": "Residents from both Roma and majority communities in southeastern Slovenia presented a joint call for better coexistence, featuring 137 specific […]",
-      "published": "Thu, 10 Dec 2026 15:59:34 +0000",
-      "lang": "en",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
+      "title": "Saobraćajna nesreća u Rečici kod Žitorađe: Dobijen pisani odgovor Opštine, zahtevi za bezbedan put ostaju na snazi",
+      "url": "https://romaworld.rs/saobracajna-nesreca-u-recici-kod-zitoradje-dobijen-pisani-odgovor-opstine-zahtevi-za-bezbedan-put-ostaju-na-snazi/",
+      "source": "https://romaworld.rs/feed/",
+      "snippet": "ŽITORAĐA / REČICA – Građanima opštine Žitorađa i okoline upućen je javni apel nakon saobraćajne nezgode koja se dogodila 11. novembra 2026. godine oko 17 časova u mestu Rečica kod Žitorađe, u kojoj je teško povređena Radmila Mestanović, dok su dvoje maloletne dece koja su se nalazila u vozilu zadobi",
+      "published": "Fri, 11 Dec 2026 22:58:54 +0000",
+      "lang": "sr",
+      "collected_utc": "2026-12-12T07:43:58+00:00"
     },
     {
-      "title": "Roland Farkas: Reflections from Villa Romana Artist Residency 2026",
-      "url": "https://eriac.org/roland-farkas-reflections-from-villa-romana-artist-residency-2026/",
-      "source": "https://eriac.org/feed/",
-      "snippet": "Roland Farkas is the 2026 recipient of the Villa Romana Artist Residency, a cooperation between the European Roma Institute for Arts and Culture (ERIAC) and Villa Romana, Florence. Initiated in 2020, the partnership between ERIAC and Villa Romana represents a shared commitment to supporting the deve",
-      "published": "Thu, 10 Dec 2026 14:45:17 +0000",
-      "lang": "en",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
+      "title": "RADNA PRAVA SU LJUDSKA PRAVA",
+      "url": "https://romaworld.rs/radna-prava-su-ljudska-prava/",
+      "source": "https://romaworld.rs/feed/",
+      "snippet": "Povodom 10. decembra – Međunarodnog dana ljudskih prava, Romski akademski krug ističe da su radna prava sastavni deo osnovnih ljudskih prava i upućuje sledeće zahteve: Zakonska i ekonomska zaštita sakupljača sekundarnih sirovina: Zahtevamo zakone koji štite siromašne sakupljače koji prehranjuju poro",
+      "published": "Fri, 11 Dec 2026 22:28:50 +0000",
+      "lang": "sr",
+      "collected_utc": "2026-12-12T07:43:58+00:00"
     },
     {
-      "title": "Rómovia po storočiach útlaku nedôverujú evidencii. Slovensko napriek tomu zbiera dáta založené na pripísanej etnicite",
-      "url": "https://romanoforum.dennikn.sk/romovia-po-storociach-utlaku-nedoveruju-evidencii-slovensko-napriek-tomu-zbiera-data-zalozene-na-pripisanej-etnicite/",
-      "source": "https://romanoforum.dennikn.sk/feed/",
-      "snippet": "„Tak ako na Slovensku sa verejné politiky nenastavujú nikde v Európe,“ argumentuje etnografka.",
-      "published": "Thu, 10 Dec 2026 08:29:18 +0000",
-      "lang": "sk",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
-    },
-    {
-      "title": "Di le flogoskere grupnendar ando parlamento | Dialogoskeri seletoskeri forma taj mulatintschago",
-      "url": "https://volksgruppen.orf.at/roma/stories/3383110/",
-      "source": "https://rss.orf.at/roma.xml",
-      "snippet": "O austritiko flogoskero grupnengero tschatschipe adabersch leskero 50-berschengero jubilejum mulatinel. Vaschoda, ando parlamento o „Di le flogoskere grupnendar“ ando cajchn le schov aun prindscharde flogoskere grupnendar terscholahi. Use jek dialogoskeri seletoskeri forma, fatreterkiji taj fatreter",
-      "published": "Thu, 10 Dec 2026 09:40:58 +0000",
-      "lang": "rom",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
-    },
-    {
-      "title": "Romani lernen – kostenlos",
-      "url": "https://volksgruppen.orf.at/roma/meldungen/stories/3383167/",
-      "source": "ORF Volksgruppen – Roma",
-      "snippet": "Am 1. Februar 2027 läutet die gemeinnützige Organisation Nová škola das 30-jährige Jubiläum des Wettbewerbs „Romano suno“ ein. Der Wettbewerb findet in Tschechien statt. Sein Name bedeutet auf Romani „Roma-Traum“.",
-      "published": "Thu, 10 Dec 2026 13:09:20 +0000",
-      "lang": "de",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
-    },
-    {
-      "title": "Tag der Volksgruppen im Parlament | Dialogplattform und Festakt",
-      "url": "https://volksgruppen.orf.at/roma/meldungen/stories/3383055/",
-      "source": "ORF Volksgruppen – Roma",
-      "snippet": "Das österreichische Volksgruppengesetz feiert heuer sein 50-jähriges Bestehen. Aus diesem Anlass stand im Parlament der „Tag der Volksgruppen“ ganz im Zeichen der sechs anerkannten Volksgruppen. Bei einer Dialogplattform...",
-      "published": "Thu, 10 Dec 2026 09:40:27 +0000",
-      "lang": "de",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
-    },
-    {
-      "title": "A roma kultúra egyik különösen szép és értékes része a vendégszeretet, amelynek mély gyökerei vannak a családi és közösségi életben - DIKH Média",
-      "url": "https://dikhmedia.hu/hirek/a-roma-kultura-egyik-kulonosen-szep-es-ertekes-resze-a-vendegszeretet-amelynek-mely-gyokerei-vannak-a-csaladi-es-kozossegi-eletben/",
-      "source": "DIKH Média",
-      "snippet": "A roma kultúra egyik különösen szép és értékes része a vendégszeretet, amelynek mély gyökerei vannak a családi és közösségi életben DIKH Média",
-      "published": "Thu, 10 Dec 2026 15:01:12 GMT",
-      "lang": "hu",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
-    },
-    {
-      "title": "A Magyar Máltai Szeretetszolgálat szerepe a roma családok és gyermekek támogatásában - DIKH Média",
-      "url": "https://dikhmedia.hu/hirek/a-magyar-maltai-szeretetszolgalat-szerepe-a-roma-csaladok-es-gyermekek-tamogatasaban/",
-      "source": "DIKH Média",
-      "snippet": "A Magyar Máltai Szeretetszolgálat szerepe a roma családok és gyermekek támogatásában DIKH Média",
-      "published": "Thu, 10 Dec 2026 15:24:10 GMT",
-      "lang": "hu",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
-    },
-    {
-      "title": "Nová detská hviezda! Desaťročná Letícia má vlastnú pieseň i veľký sen - Roma Television",
-      "url": "https://romatv.sk/kultura/nov%C3%A1-detsk%C3%A1-hviezda-desa%C5%A5ro%C4%8Dn%C3%A1-let%C3%ADcia-m%C3%A1-vlastn%C3%BA-piese%C5%88-i-ve%C4%BEk%C3%BD-sen/1401268?utm_source=website&utm_medium=related-stories",
+      "title": "Amnesty varuje: Rómske deti naďalej čelia segregácii v školách - Roma Television",
+      "url": "https://romatv.sk/slovensko/amnesty-varuje-r%C3%B3mske-deti-na%C4%8Falej-%C4%8Delia-segreg%C3%A1cii-v-%C5%A1kol%C3%A1ch/1401271",
       "source": "Roma Television",
-      "snippet": "Nová detská hviezda! Desaťročná Letícia má vlastnú pieseň i veľký sen Roma Television",
-      "published": "Wed, 09 Dec 2026 17:28:54 GMT",
+      "snippet": "Amnesty varuje: Rómske deti naďalej čelia segregácii v školách Roma Television",
+      "published": "Fri, 11 Dec 2026 15:20:52 GMT",
       "lang": "sk",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
+      "collected_utc": "2026-12-12T07:43:58+00:00"
     },
     {
-      "title": "Revúca odmieta presun rodín z Kolačkova. Únia Rómov navrhuje 27 bytov - Roma Television",
-      "url": "https://romatv.sk/slovensko/rev%C3%BAca-odmieta-presun-rod%C3%ADn-z-kola%C4%8Dkova-%C3%BAnia-r%C3%B3mov-navrhuje-27-bytov/1401269",
-      "source": "Roma Television",
-      "snippet": "Revúca odmieta presun rodín z Kolačkova. Únia Rómov navrhuje 27 bytov Roma Television",
-      "published": "Thu, 10 Dec 2026 06:12:32 GMT",
-      "lang": "sk",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
-    },
-    {
-      "title": "Prídavok na dieťa čakajú zmeny. Rodičia môžu prísť aj dávky - Roma Television",
-      "url": "https://romatv.sk/slovensko/pr%C3%ADdavok-na-die%C5%A5a-%C4%8Dakaj%C3%BA-zmeny-rodi%C4%8Dia-m%C3%B4%C5%BEu-pr%C3%ADs%C5%A5-aj-d%C3%A1vky/1401270",
-      "source": "Roma Television",
-      "snippet": "Prídavok na dieťa čakajú zmeny. Rodičia môžu prísť aj dávky Roma Television",
-      "published": "Thu, 10 Dec 2026 17:37:37 GMT",
-      "lang": "sk",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
-    },
-    {
-      "title": "Matovič pochopil voličský potenciál Rómov a jeho ľudia majú systém, ako ho efektívne využiť - HNonline",
-      "url": "https://hnonline.sk/komentare/komentare/96317853-matovic-pochopil-volicsky-potencial-romov-a-jeho-ludia-maju-system-ako-ho-efektivne-vyuzit",
-      "source": "HNonline",
-      "snippet": "Matovič pochopil voličský potenciál Rómov a jeho ľudia majú systém, ako ho efektívne využiť HNonline",
-      "published": "Thu, 10 Dec 2026 13:22:00 GMT",
-      "lang": "sk",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
-    },
-    {
-      "title": "Mimovládky upozorňujú na nedostatky v ochrane ľudských práv - Spravodajský portál RTVS",
-      "url": "https://spravy.stvr.sk/2026/12/zeny-nie-su-dostatocne-chranene-romske-deti-celia-segregacii-a-lgbt-ludia-diskriminacii-mimovladky-upozornuju-na-nedostatky-v-ochrane-ludskych-prav/",
-      "source": "Spravodajský portál RTVS",
-      "snippet": "Mimovládky upozorňujú na nedostatky v ochrane ľudských práv Spravodajský portál RTVS",
-      "published": "Thu, 10 Dec 2026 10:55:00 GMT",
-      "lang": "sk",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
-    },
-    {
-      "title": "Ľudia z okolia Matoviča sa prisali na peniaze rómskych obcí - Plus 7 Dní",
-      "url": "https://plus7dni.pluska.sk/kauzy/matovicovci-sa-prisali-na-peniaze-obci-v-ktorych-vyhrali-aj-ich-menej-gramotni-starostovia",
-      "source": "Plus 7 Dní",
-      "snippet": "Ľudia z okolia Matoviča sa prisali na peniaze rómskych obcí Plus 7 Dní",
-      "published": "Thu, 10 Dec 2026 08:00:00 GMT",
-      "lang": "sk",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
-    },
-    {
-      "title": "Komentár: Vyriešia internáty Rómov? - fotogaléria 1 - Aktuality",
-      "url": "https://www.aktuality.sk/foto/204190/komentar-vyriesia-internaty-romov/1/detail/",
+      "title": "Ako si kúpiť rómsky hlas? V osadách bodoval najmä Smer - fotogaléria 1 - Aktuality",
+      "url": "https://www.aktuality.sk/foto/324677/ako-kupit-romsky-hlas-v-osadach-bodoval-najma-smer/1/detail/",
       "source": "Aktuality",
-      "snippet": "Komentár: Vyriešia internáty Rómov? - fotogaléria 1 Aktuality",
-      "published": "Thu, 10 Dec 2026 12:41:49 GMT",
+      "snippet": "Ako si kúpiť rómsky hlas? V osadách bodoval najmä Smer - fotogaléria 1 Aktuality",
+      "published": "Fri, 11 Dec 2026 08:44:02 GMT",
       "lang": "sk",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
+      "collected_utc": "2026-12-12T07:43:58+00:00"
     },
     {
-      "title": "Rio de Janeiro lawmakers approve tourist fee - WTVB",
-      "url": "https://wtvbam.com/2026/12/10/rio-de-janeiro-lawmakers-approve-tourist-fee/",
+      "title": "Rómske deti, susedia O. Dobrovodského, žijú v odpadkoch - fotogaléria 1 - Aktuality",
+      "url": "https://www.aktuality.sk/foto/215669/romske-deti-susedia-o-dobrovodskeho-ziju-v-odpadkoch/1/detail/",
+      "source": "Aktuality",
+      "snippet": "Rómske deti, susedia O. Dobrovodského, žijú v odpadkoch - fotogaléria 1 Aktuality",
+      "published": "Fri, 11 Dec 2026 08:11:47 GMT",
+      "lang": "sk",
+      "collected_utc": "2026-12-12T07:43:58+00:00"
+    },
+    {
+      "title": "Ľuďom z Kolačkova sa rozpadla nádej, že si ich vypočujú v parlamente, že sa s nimi stretnú premiér a minister vnútra - Denník N",
+      "url": "https://dennikn.sk/minuta/5904336/?ref=n3_sticker",
+      "source": "Denník N",
+      "snippet": "Ľuďom z Kolačkova sa rozpadla nádej, že si ich vypočujú v parlamente, že sa s nimi stretnú premiér a minister vnútra Denník N",
+      "published": "Fri, 11 Dec 2026 00:07:30 GMT",
+      "lang": "sk",
+      "collected_utc": "2026-12-12T07:43:58+00:00"
+    },
+    {
+      "title": "Úrad vlády poskytne obciam na výstavbu nájomných bytov vyše 19 mil.eur - TERAZ.sk",
+      "url": "https://www.teraz.sk/najnovsie/urad-vlady-poskytne-obciam-na-vystavb/1014791-clanok.html",
+      "source": "TERAZ.sk",
+      "snippet": "Úrad vlády poskytne obciam na výstavbu nájomných bytov vyše 19 mil.eur TERAZ.sk",
+      "published": "Fri, 11 Dec 2026 14:14:00 GMT",
+      "lang": "sk",
+      "collected_utc": "2026-12-12T07:43:58+00:00"
+    },
+    {
+      "title": "Ľudskoprávna koalícia upozornila na nezabezpečenie ochrany práv - TERAZ.sk",
+      "url": "https://www.teraz.sk/slovensko/ludskopravna-koalicia-upozornila-na-n/1014527-clanok.html",
+      "source": "TERAZ.sk",
+      "snippet": "Ľudskoprávna koalícia upozornila na nezabezpečenie ochrany práv TERAZ.sk",
+      "published": "Thu, 10 Dec 2026 15:59:00 GMT",
+      "lang": "sk",
+      "collected_utc": "2026-12-12T07:43:58+00:00"
+    },
+    {
+      "title": "Veľký zvrat v kauze Kolačkov: Tri rodiny sa môžu už čoskoro sťahovať do bytov v Revúcej! - https://dennikprospekt.sk/",
+      "url": "https://dennikprospekt.sk/spravodajstvo/velky-zvrat-v-kauze-kolackov-tri-rodiny-sa-mozu-uz-coskoro-stahovat-do-bytov-v-revucej",
+      "source": "https://dennikprospekt.sk/",
+      "snippet": "Veľký zvrat v kauze Kolačkov: Tri rodiny sa môžu už čoskoro sťahovať do bytov v Revúcej! https://dennikprospekt.sk/",
+      "published": "Fri, 11 Dec 2026 12:54:00 GMT",
+      "lang": "sk",
+      "collected_utc": "2026-12-12T07:43:58+00:00"
+    },
+    {
+      "title": "Honoring Mary through sacred music - Catholic Star Herald",
+      "url": "https://catholicstarherald.org/honoring-mary-through-sacred-music/",
+      "source": "Catholic Star Herald",
+      "snippet": "Honoring Mary through sacred music Catholic Star Herald",
+      "published": "Sat, 12 Dec 2026 00:33:41 GMT",
+      "lang": "en",
+      "collected_utc": "2026-12-12T07:43:58+00:00"
+    },
+    {
+      "title": "ProbablyMonsters Nekome: Nazi Hunter Reveals Brutal New Gameplay Trailer During The Game Awards - OpenCritic",
+      "url": "https://opencritic.com/news/41288/probablymonsters-nekome-nazi-hunter-reveals-brutal-new-gameplay-trailer-during-the-game-awards",
+      "source": "OpenCritic",
+      "snippet": "ProbablyMonsters Nekome: Nazi Hunter Reveals Brutal New Gameplay Trailer During The Game Awards OpenCritic",
+      "published": "Fri, 11 Dec 2026 20:44:58 GMT",
+      "lang": "en",
+      "collected_utc": "2026-12-12T07:43:58+00:00"
+    },
+    {
+      "title": "A family tragedy, a warning for our times - Morning Star | The People’s Daily",
+      "url": "https://morningstaronline.co.uk/article/family-tragedy-warning-our-times",
+      "source": "Morning Star | The People’s Daily",
+      "snippet": "A family tragedy, a warning for our times Morning Star | The People’s Daily",
+      "published": "Sat, 12 Dec 2026 03:16:45 GMT",
+      "lang": "en",
+      "collected_utc": "2026-12-12T07:43:58+00:00"
+    },
+    {
+      "title": "Ten rescued, 15 missing after fishing ship sinks off Brazil’s southern coast - Internazionale",
+      "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/12/ten-rescued-15-missing-after-fishing-ship-sinks-off-brazil-s-southern-coast",
+      "source": "Internazionale",
+      "snippet": "Ten rescued, 15 missing after fishing ship sinks off Brazil’s southern coast Internazionale",
+      "published": "Fri, 11 Dec 2026 23:23:14 GMT",
+      "lang": "en",
+      "collected_utc": "2026-12-12T07:43:58+00:00"
+    },
+    {
+      "title": "From Bassano del Grappa to Tivoli: The 10 Finalists for the Title of Italian Capital of Culture 2029 - jiji press",
+      "url": "https://jen.jiji.com/partners/adnkronos/20261212KRONOS-202612121807984995_eng/",
+      "source": "jiji press",
+      "snippet": "From Bassano del Grappa to Tivoli: The 10 Finalists for the Title of Italian Capital of Culture 2029 jiji press",
+      "published": "Fri, 11 Dec 2026 18:46:45 GMT",
+      "lang": "en",
+      "collected_utc": "2026-12-12T07:43:58+00:00"
+    },
+    {
+      "title": "Sona Mohapatra Celebrates 20 Years in the Music Industry - IndiaWest",
+      "url": "https://indiawest.com/sona-mohapatra-celebrates-two-decades-in-music-industry/",
+      "source": "IndiaWest",
+      "snippet": "Sona Mohapatra Celebrates 20 Years in the Music Industry IndiaWest",
+      "published": "Fri, 11 Dec 2026 17:49:59 GMT",
+      "lang": "en",
+      "collected_utc": "2026-12-12T07:43:58+00:00"
+    },
+    {
+      "title": "Walk through vineyards and history in Colonna - inITALY",
+      "url": "https://www.initaly.it/en/articolo/una-camminata-tra-vigne-e-storia-a-colonna-47070",
+      "source": "inITALY",
+      "snippet": "Walk through vineyards and history in Colonna inITALY",
+      "published": "Fri, 11 Dec 2026 13:57:09 GMT",
+      "lang": "en",
+      "collected_utc": "2026-12-12T07:43:58+00:00"
+    },
+    {
+      "title": "The Sicilian architect building homes with 3D printing - la Repubblica",
+      "url": "https://www.repubblica.it/en/venerdi/2026/12/14/news/the_sicilian_architect_building_homes_with_3d_printing-425788803/",
+      "source": "la Repubblica",
+      "snippet": "The Sicilian architect building homes with 3D printing la Repubblica",
+      "published": "Fri, 11 Dec 2026 17:08:24 GMT",
+      "lang": "en",
+      "collected_utc": "2026-12-12T07:43:58+00:00"
+    },
+    {
+      "title": "Brazil’s Raizen begins process to sell fuel distribution and lubricants business, sources say - WTVB",
+      "url": "https://wtvbam.com/2026/12/10/brazils-raizen-begins-process-to-sell-fuel-distribution-and-lubricants-business-sources-say/",
       "source": "WTVB",
-      "snippet": "Rio de Janeiro lawmakers approve tourist fee WTVB",
-      "published": "Fri, 11 Dec 2026 01:05:27 GMT",
+      "snippet": "Brazil’s Raizen begins process to sell fuel distribution and lubricants business, sources say WTVB",
+      "published": "Fri, 11 Dec 2026 02:05:27 GMT",
       "lang": "en",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
+      "collected_utc": "2026-12-12T07:43:58+00:00"
     },
     {
-      "title": "Brazil’s Raizen begins process to sell fuel distribution and lubricants business, sources say - WKZO",
-      "url": "https://wkzo.com/2026/12/10/brazils-raizen-begins-process-to-sell-fuel-distribution-and-lubricants-business-sources-say/",
-      "source": "WKZO",
-      "snippet": "Brazil’s Raizen begins process to sell fuel distribution and lubricants business, sources say WKZO",
-      "published": "Fri, 11 Dec 2026 00:10:11 GMT",
-      "lang": "en",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
-    },
-    {
-      "title": "Marshtackie Florida Cafe brings farm fresh menu to historic Hastings - St. Augustine Record",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNcXdfWHF2N3drRjgwRHJDQzdQQlRWeWJJUWRKUDlNLXAxem1zREd2ZGNhcXlWRHlkc1pmUUMzZGNZUlJoZ3hUVE10R3lHOFY5V0hsZjhHZE0yVEJYM3d6M0ZMcWlSYW9FQ2hpOEZOSXRiSWd1N2VzZG9PMDBldGxUSFBhRUkxclQydml3dlMxMXljbFV3b3R4SnNiRGZ6elZnb2JLeUdERHRKV0dJa0JpVlBTbVkzaHhsOEV1SWhsOENPTFhDNzdHUmI2S1J5T1hBT3V1T3dKY1gtQQ?oc=5",
-      "source": "St. Augustine Record",
-      "snippet": "Marshtackie Florida Cafe brings farm fresh menu to historic Hastings St. Augustine Record",
-      "published": "Thu, 10 Dec 2026 16:13:00 GMT",
-      "lang": "en",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
-    },
-    {
-      "title": "Nekome: Nazi Hunter Reveals New Trailer At The Game Awards 2026, Featuring 86 Elimination Methods - Noisy Pixel",
-      "url": "https://noisypixel.net/nekome-nazi-hunter-new-trailer-86-elimination-methods/",
-      "source": "Noisy Pixel",
-      "snippet": "Nekome: Nazi Hunter Reveals New Trailer At The Game Awards 2026, Featuring 86 Elimination Methods Noisy Pixel",
-      "published": "Fri, 11 Dec 2026 04:29:33 GMT",
-      "lang": "en",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
-    },
-    {
-      "title": "Brazil’s Congress passes new tax on audiovisual streaming firms - WSAU",
-      "url": "https://wsau.com/2026/12/09/brazils-congress-passes-new-tax-on-audiovisual-streaming-firms/",
-      "source": "WSAU",
-      "snippet": "Brazil’s Congress passes new tax on audiovisual streaming firms WSAU",
-      "published": "Thu, 10 Dec 2026 00:35:08 GMT",
-      "lang": "en",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
-    },
-    {
-      "title": "VIDEO: The music chapel of St. Mary Major honors Mary through song - EWTN Vatican",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTTZkMmFfanpuUE5TSzhDVmNTYzlDQ2RpZ1pIWjByd3ZKcHU4aU9KYTg3MUx2c3M2UjloRUFRWmR6akY3TFl0bFRYZ094QXBpa29VdHpZb1NQUHZjWjE1ZGFMcEN6dHFXejNvdzAxTEFwVTlpYS1NS2VleVFQM2hIbjQyQ2J5c2dyaTNta3loVlRLMy04ZFdrUnM2MnJPdw?oc=5",
-      "source": "EWTN Vatican",
-      "snippet": "VIDEO: The music chapel of St. Mary Major honors Mary through song EWTN Vatican",
-      "published": "Wed, 09 Dec 2026 08:41:42 GMT",
-      "lang": "en",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
-    },
-    {
-      "title": "Life in a Motorhome and a Family Story: How Tyson Fury Became the Gypsy King - UA.NEWS",
-      "url": "https://ua.news/en/sport/zhittia-v-budinku-na-kolesakh-i-rodinna-istoriia-iak-taison-fiuri-stav-tsiganskim-korolem",
-      "source": "UA.NEWS",
-      "snippet": "Life in a Motorhome and a Family Story: How Tyson Fury Became the Gypsy King UA.NEWS",
-      "published": "Thu, 10 Dec 2026 08:45:07 GMT",
-      "lang": "en",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
-    },
-    {
-      "title": "ProbablyMonsters Unveils Nekome: Nazi Hunter Trailer at The Game Awards With Almost 100 Ways to Kill - Wisevoter",
-      "url": "https://wisevoter.com/world/2026/12/11/nekome-nazi-hunter-trailer-game-awards",
+      "title": "Netflix's The Hunchback: Soul of Paris Debuts With 44% Audience Score on Rotten Tomatoes - Wisevoter",
+      "url": "https://wisevoter.com/world/2026/12/11/hunchback-soul-of-paris-netflix-audience-score",
       "source": "Wisevoter",
-      "snippet": "ProbablyMonsters Unveils Nekome: Nazi Hunter Trailer at The Game Awards With Almost 100 Ways to Kill Wisevoter",
-      "published": "Fri, 11 Dec 2026 04:55:00 GMT",
+      "snippet": "Netflix's The Hunchback: Soul of Paris Debuts With 44% Audience Score on Rotten Tomatoes Wisevoter",
+      "published": "Fri, 11 Dec 2026 21:22:00 GMT",
       "lang": "en",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
+      "collected_utc": "2026-12-12T07:43:58+00:00"
     },
     {
-      "title": "Rajzokon elevenítették meg a cigányság történetét a bátaszéki gyerekek - tolnamegyeihirek.hu",
-      "url": "https://tolnamegyeihirek.hu/rajzokon-elevenitettek-meg-a-ciganysag-tortenetet-a-bataszeki-gyerekek/",
-      "source": "tolnamegyeihirek.hu",
-      "snippet": "Rajzokon elevenítették meg a cigányság történetét a bátaszéki gyerekek tolnamegyeihirek.hu",
-      "published": "Thu, 10 Dec 2026 08:01:42 GMT",
+      "title": "KineDok closes its twelfth edition with documentaries in alternative venues - Foro3D",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOODRWVVRHZEUtS1ZKZl9ZdHdrTXc3aWFTcUlSSFczcHZFM0ZCOXFfTFExMUpydjlHODFBR1JRYXF2WTFKSlFzd3J2bHJ5NnFTSUtSdlhWbDFwdTJtYXVuVzBod2wwRUc5U1VWbEhVdjYwQkFJVWVaUUZBN2p3eTQxMEM3TkVOeW92Y3A1N3NOMUFrS2hVckdlTjFNVXNrblR5ajlwLW9WQVA5WVh4d193YVFn?oc=5",
+      "source": "Foro3D",
+      "snippet": "KineDok closes its twelfth edition with documentaries in alternative venues Foro3D",
+      "published": "Fri, 11 Dec 2026 02:07:52 GMT",
+      "lang": "en",
+      "collected_utc": "2026-12-12T07:43:58+00:00"
+    },
+    {
+      "title": "El akarunk menni innen. Milyen egy fakunyhóban aludni, amikor nem zár rendesen a kályha, és bármelyik pillanatban maga alá temethet a hegy? (riport) - Napunk",
+      "url": "https://napunk.dennikn.sk/hu/5904844/el-akarunk-menni-innen-milyen-egy-fakunyhoban-aludni-amikor-nem-zar-rendesen-a-kalyha-es-barmelyik-pillanatban-maga-ala-temethet-a-hegy-riport/",
+      "source": "Napunk",
+      "snippet": "El akarunk menni innen. Milyen egy fakunyhóban aludni, amikor nem zár rendesen a kályha, és bármelyik pillanatban maga alá temethet a hegy? (riport) Napunk",
+      "published": "Fri, 11 Dec 2026 11:03:21 GMT",
       "lang": "hu",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
+      "collected_utc": "2026-12-12T07:43:58+00:00"
     },
     {
-      "title": "A 100 Tagú Cigányzenekar 30. Jubileumi Évzáró Gálakoncertje. Vendég: Király Linda és Király Viktor - ATV.hu",
-      "url": "https://www.atv.hu/videok/a-100-tagu-ciganyzenekar-30-jubileumi-evzaro-galakoncertje-vendeg-kiraly-linda-es-kiraly-viktor/",
-      "source": "ATV.hu",
-      "snippet": "A 100 Tagú Cigányzenekar 30. Jubileumi Évzáró Gálakoncertje. Vendég: Király Linda és Király Viktor ATV.hu",
-      "published": "Thu, 10 Dec 2026 15:36:24 GMT",
+      "title": "Varga Zoltán életrajza, véleményei - reakcio.hu",
+      "url": "https://reakcio.hu/ki-kicsoda/varga-zoltan-2",
+      "source": "reakcio.hu",
+      "snippet": "Varga Zoltán életrajza, véleményei reakcio.hu",
+      "published": "Thu, 10 Dec 2026 18:27:12 GMT",
       "lang": "hu",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
+      "collected_utc": "2026-12-12T07:43:58+00:00"
     },
     {
-      "title": "Összefog a Toyota, a Honda és a Nissan a kínaiak előretörése ellen - Autoszektor",
-      "url": "https://www.autoszektor.hu/hu/content/osszefog-toyota-honda-es-nissan-kinaiak-eloretorese-ellen",
-      "source": "Autoszektor",
-      "snippet": "Összefog a Toyota, a Honda és a Nissan a kínaiak előretörése ellen Autoszektor",
-      "published": "Thu, 10 Dec 2026 06:10:50 GMT",
+      "title": "Herendi Gábor: Már eszembe sem jut, hogy remake-ekről van szó - Hírstart",
+      "url": "https://www.hirstart.hu/hk/20261211_csanyi_sandor_en_masodallasban_vagyok_cigany_foallasban_szinesz_vagyok",
+      "source": "Hírstart",
+      "snippet": "Herendi Gábor: Már eszembe sem jut, hogy remake-ekről van szó Hírstart",
+      "published": "Fri, 11 Dec 2026 09:02:20 GMT",
       "lang": "hu",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
+      "collected_utc": "2026-12-12T07:43:58+00:00"
     },
     {
-      "title": "A nőket becsmérli, a legionáriusokat dicsőíti – Sorin Lavric a kulturális bizottság élén - Maszol",
-      "url": "https://maszol.ro/belfold/A-noket-becsmerli-a-legionariusokat-dicsoiti-Sorin-Lavric-a-kulturalis-bizottsag-elen",
-      "source": "Maszol",
-      "snippet": "A nőket becsmérli, a legionáriusokat dicsőíti – Sorin Lavric a kulturális bizottság élén Maszol",
-      "published": "Thu, 10 Dec 2026 15:38:00 GMT",
+      "title": "Csányi Sándor: „Én másodállásban vagyok cigány. Főállásban színész vagyok” - sassy.hu",
+      "url": "https://sassy.hu/sztar/csanyi-sandor-en-masodallasban-vagyok-cigany-foallasban-szinesz-vagyok/",
+      "source": "sassy.hu",
+      "snippet": "Csányi Sándor: „Én másodállásban vagyok cigány. Főállásban színész vagyok” sassy.hu",
+      "published": "Fri, 11 Dec 2026 08:56:18 GMT",
       "lang": "hu",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
+      "collected_utc": "2026-12-12T07:43:58+00:00"
     },
     {
-      "title": "Panoramă însorită a Romei pictată de Turner, record de artist - Curatorial",
-      "url": "https://curatorial.ro/arta/panorama-insorita-a-romei-pictata-de-turner-record-de-artist/",
-      "source": "Curatorial",
-      "snippet": "Panoramă însorită a Romei pictată de Turner, record de artist Curatorial",
-      "published": "Thu, 10 Dec 2026 13:02:37 GMT",
+      "title": "Absenteism școlar se menține ridicat în rândul copiilor romi. Aproape 70% lipsesc de la ore - TVR MOLDOVA",
+      "url": "https://tvrmoldova.md/article/00a07da7cd9838e8/aproape-70-dintre-copiii-romi-de-varsta-scolara-lipsesc-de-la-ore.html",
+      "source": "TVR MOLDOVA",
+      "snippet": "Absenteism școlar se menține ridicat în rândul copiilor romi. Aproape 70% lipsesc de la ore TVR MOLDOVA",
+      "published": "Fri, 11 Dec 2026 18:30:00 GMT",
       "lang": "ro",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
+      "collected_utc": "2026-12-12T07:43:58+00:00"
     },
     {
-      "title": "Mihaela Blaga și Lucian Ștefan (CSU Alba Iulia/Mica Roma Blaj), la Campionatul European de cros de la Belgrad, duminică, 13 decembrie - Ziarul Unirea",
-      "url": "https://ziarulunirea.ro/mihaela-blaga-si-lucian-stefan-csu-alba-iulia-mica-roma-blaj-la-campionatul-european-de-cros-de-la-belgrad-duminica-13-decembrie-1023514/",
-      "source": "Ziarul Unirea",
-      "snippet": "Mihaela Blaga și Lucian Ștefan (CSU Alba Iulia/Mica Roma Blaj), la Campionatul European de cros de la Belgrad, duminică, 13 decembrie Ziarul Unirea",
-      "published": "Thu, 10 Dec 2026 08:53:29 GMT",
+      "title": "George Simion, la reuniunea organizată de Meloni la Roma: Comisia Europeană ar trebui redusă la un simplu secretariat - Spotmedia.ro",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNVzZtNllUQXQ5SDhLZW9VX01ma2VzMEg4ZEpZN1Q4cWlBaHkzQUhmRUNrRENHSDJMSm81RHZycW45VkZIR1o5S3ZHWEJZLVhUaUl2NXhrZW1sZzJ3eEh0YVdQZTJrU2thTllkN2ZpcnNsbldDVnZOcVlyQmZtX2RzWXVNWjNXSzI5YThDNmFxUFpwOXd3SVVCblJscFY1WnZmVG5icFBnR253RFVXVC1NUDJKY3BCR0dsUXhLeXFWWEFfZTRycUtJLUE5TS01TVNBR3VVc1l1N2V3ZXJyeTZKVjA5T2s5QQ?oc=5",
+      "source": "Spotmedia.ro",
+      "snippet": "George Simion, la reuniunea organizată de Meloni la Roma: Comisia Europeană ar trebui redusă la un simplu secretariat Spotmedia.ro",
+      "published": "Fri, 11 Dec 2026 17:06:09 GMT",
       "lang": "ro",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
+      "collected_utc": "2026-12-12T07:43:58+00:00"
     },
     {
-      "title": "Manole, despre combaterea violenței împotriva femeilor: Pași tot mai concreți în acest sens - Mediafax",
-      "url": "https://www.mediafax.ro/politic/manole-despre-combaterea-violentei-impotriva-femeilor-pasi-tot-mai-concreti-in-acest-sens-23857184",
+      "title": "George Simion, critici dure la adresa Comisiei Europene, de pe scena Atreju: „Europa este casa… - Mediafax",
+      "url": "https://www.mediafax.ro/politic/george-simion-critici-dure-la-adresa-comisiei-europene-de-pe-scena-atreju-europa-este-casa-noastra-o-casa-care-se-autodistruge-de-10-15-ani-singurele-solutii-realiste-sunt-cele-pe-care-n-23858497",
       "source": "Mediafax",
-      "snippet": "Manole, despre combaterea violenței împotriva femeilor: Pași tot mai concreți în acest sens Mediafax",
-      "published": "Wed, 09 Dec 2026 19:20:18 GMT",
+      "snippet": "George Simion, critici dure la adresa Comisiei Europene, de pe scena Atreju: „Europa este casa… Mediafax",
+      "published": "Fri, 11 Dec 2026 18:16:42 GMT",
       "lang": "ro",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
+      "collected_utc": "2026-12-12T07:43:58+00:00"
     },
     {
-      "title": "„Inscripția-fantomă” din Colosseum a fost descifrată. Ar putea rescrie istoria unui împărat al cărui nume a fost șters după moarte / foto - Ora de Sibiu",
-      "url": "https://www.oradesibiu.ro/2026/12/10/inscriptia-fantoma-din-colosseum-a-fost-descifrata-ar-putea-rescrie-istoria-unui-imparat-al-carui-nume-a-fost-sters-dupa-moarte-foto/",
-      "source": "Ora de Sibiu",
-      "snippet": "„Inscripția-fantomă” din Colosseum a fost descifrată. Ar putea rescrie istoria unui împărat al cărui nume a fost șters după moarte / foto Ora de Sibiu",
-      "published": "Thu, 10 Dec 2026 08:23:33 GMT",
+      "title": "Ministerul Sănătății pregătește o serie de modificări legislative care vizează reorganizarea spitalelor, schimbarea modului de stabilire a necesarului de personal medical și digitalizarea documentelor utilizate în relația cu pacienții #rogobete #sanatate #spitale #stirilezilei #mediafax - Facebook",
+      "url": "https://www.facebook.com/mediafax.ro/videos/ministerul-s%C4%83n%C4%83t%C4%83%C8%9Bii-preg%C4%83te%C8%99te-o-serie-de-modific%C4%83ri-legislative-care-vizeaz%C4%83-r/4156886367949693/",
+      "source": "Facebook",
+      "snippet": "Ministerul Sănătății pregătește o serie de modificări legislative care vizează reorganizarea spitalelor, schimbarea modului de stabilire a necesarului de personal medical și digitalizarea documentelor utilizate în relația cu pacienții #rogobete #sanatate #spitale #stirilezilei #mediafax Facebook",
+      "published": "Fri, 11 Dec 2026 15:02:06 GMT",
       "lang": "ro",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
+      "collected_utc": "2026-12-12T07:43:58+00:00"
     },
     {
-      "title": "Foto: blăjeanul Tudor Balu (Dinamo), debut în Liga Campionilor la volei masculin! - Ziarul Unirea",
-      "url": "https://ziarulunirea.ro/foto-blajeanul-tudor-balu-dinamo-debut-in-liga-campionilor-la-volei-masculin-1023468/",
+      "title": "CSM Deva - CIL Blaj 1-0 (1-0), în derby-ul pentru play-off! Echipa din „Mica Romă\" a coborât pe poziția a patra - Ziarul Unirea",
+      "url": "https://ziarulunirea.ro/csm-deva-cil-blaj-1-0-1-0-in-derby-ul-pentru-play-off-echipa-din-mica-roma-a-coborat-pe-pozitia-a-patra-1023273/",
       "source": "Ziarul Unirea",
-      "snippet": "Foto: blăjeanul Tudor Balu (Dinamo), debut în Liga Campionilor la volei masculin! Ziarul Unirea",
-      "published": "Thu, 10 Dec 2026 05:44:41 GMT",
+      "snippet": "CSM Deva - CIL Blaj 1-0 (1-0), în derby-ul pentru play-off! Echipa din „Mica Romă\" a coborât pe poziția a patra Ziarul Unirea",
+      "published": "Fri, 11 Dec 2026 13:54:20 GMT",
       "lang": "ro",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
+      "collected_utc": "2026-12-12T07:43:58+00:00"
     },
     {
-      "title": "Foto: Volei Alba Blaj, 3-1 cu CSM București, în tur, și pas spre semifinalele Cupei României! - Ziarul Unirea",
-      "url": "https://ziarulunirea.ro/foto-volei-alba-blaj-3-1-cu-csm-bucuresti-in-tur-si-pas-spre-semifinalele-cupei-romaniei-1023434/",
-      "source": "Ziarul Unirea",
-      "snippet": "Foto: Volei Alba Blaj, 3-1 cu CSM București, în tur, și pas spre semifinalele Cupei României! Ziarul Unirea",
-      "published": "Wed, 09 Dec 2026 16:10:44 GMT",
+      "title": "Universitatea de Vest din Timișoara a găzduit conferința finală a proiectului PRO-VOCEM – „Vocile din Probațiune care Reînvie Amintiri” - Ziua de Vest",
+      "url": "https://www.ziuadevest.ro/universitatea-de-vest-din-timisoara-a-gazduit-conferinta-finala-a-proiectului-pro-vocem-vocile-din-probatiune-care-reinvie-amintiri/",
+      "source": "Ziua de Vest",
+      "snippet": "Universitatea de Vest din Timișoara a găzduit conferința finală a proiectului PRO-VOCEM – „Vocile din Probațiune care Reînvie Amintiri” Ziua de Vest",
+      "published": "Fri, 11 Dec 2026 11:51:43 GMT",
       "lang": "ro",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
+      "collected_utc": "2026-12-12T07:43:58+00:00"
     },
     {
-      "title": "INFO Râmnicelu – Mesaj pentru cartierul de romi din satul Râmnicelu - blitz24.ro",
-      "url": "https://blitz24.ro/stiri-locale/actualitate/info-ramnicelu-mesaj-pentru-cartierul-de-romi-din-satul-ramnicelu/",
-      "source": "blitz24.ro",
-      "snippet": "INFO Râmnicelu – Mesaj pentru cartierul de romi din satul Râmnicelu blitz24.ro",
-      "published": "Thu, 10 Dec 2026 13:47:56 GMT",
+      "title": "Arhiva video - Pagina 11045 - Stirile ProTV",
+      "url": "https://stirileprotv.ro/video/arhiva/?page=11045",
+      "source": "Stirile ProTV",
+      "snippet": "Arhiva video - Pagina 11045 Stirile ProTV",
+      "published": "Fri, 11 Dec 2026 18:41:54 GMT",
       "lang": "ro",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
+      "collected_utc": "2026-12-12T07:43:58+00:00"
     },
     {
-      "title": "VIDEO. Vest: o familie de romi grătare cu foc deschis chiar lângă Hotelul Moneasa - au ridicat și o casă improvizată pe un teren din curtea hotelului - Buletin de Timișoara",
-      "url": "https://buletindetimisoara.ro/hotel-moneasa-disputa-teren-curte-sonde-apa-termominerala/",
-      "source": "Buletin de Timișoara",
-      "snippet": "VIDEO. Vest: o familie de romi grătare cu foc deschis chiar lângă Hotelul Moneasa - au ridicat și o casă improvizată pe un teren din curtea hotelului Buletin de Timișoara",
-      "published": "Thu, 10 Dec 2026 18:08:49 GMT",
+      "title": "„Darul Crăciunului”. Damian Drăghici aduce colindele la Opera Națională București - Jurnalul",
+      "url": "https://jurnalul.ro/cultura/muzica/darul-craciunului-damian-draghici-aduce-colindele-la-opera-nationala-bucuresti-1051893.html",
+      "source": "Jurnalul",
+      "snippet": "„Darul Crăciunului”. Damian Drăghici aduce colindele la Opera Națională București Jurnalul",
+      "published": "Fri, 11 Dec 2026 13:45:01 GMT",
       "lang": "ro",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
+      "collected_utc": "2026-12-12T07:43:58+00:00"
     },
     {
-      "title": "Ministrul Muncii vrea interzicerea căsătoriilor forțate între romi: „Nu trebuie să mai existe într-o societate… - Gândul",
-      "url": "https://www.gandul.ro/poze/ministrul-muncii-interzicerea-casatoriilor-fortate-intre-romi-21086327",
+      "title": "George Simion at Meloni’s gathering in Rome: The European Commission should be reduced to a mere secretariat - Spotmedia.ro",
+      "url": "https://spotmedia.ro/en/news/politics/george-simion-at-melonis-gathering-in-rome-the-european-commission-should-be-reduced-to-a-mere-secretariat",
+      "source": "Spotmedia.ro",
+      "snippet": "George Simion at Meloni’s gathering in Rome: The European Commission should be reduced to a mere secretariat Spotmedia.ro",
+      "published": "Fri, 11 Dec 2026 21:50:10 GMT",
+      "lang": "ro",
+      "collected_utc": "2026-12-12T07:43:58+00:00"
+    },
+    {
+      "title": "Colinde în limba romani la Cluj. Glasurile tinerilor colindători romi au vestit Nașterea Domnului - Cluj24.ro",
+      "url": "https://cluj24.ro/colinde-in-limba-romani-la-cluj-glasurile-tinerilor-colindatori-romi-au-vestit-nasterea-domnului-313704.html",
+      "source": "Cluj24.ro",
+      "snippet": "Colinde în limba romani la Cluj. Glasurile tinerilor colindători romi au vestit Nașterea Domnului Cluj24.ro",
+      "published": "Fri, 11 Dec 2026 09:36:42 GMT",
+      "lang": "ro",
+      "collected_utc": "2026-12-12T07:43:58+00:00"
+    },
+    {
+      "title": "Iulian Paraschiv, la Conferința Consiliului Europei de la Roma: Accesul la sănătate nu este un privilegiu, ci un drept fundamental - DCNews",
+      "url": "https://www.dcnews.ro/iulian-paraschiv-conferinta-consiliului-europei-roma-accesul_1102095.html",
+      "source": "DCNews",
+      "snippet": "Iulian Paraschiv, la Conferința Consiliului Europei de la Roma: Accesul la sănătate nu este un privilegiu, ci un drept fundamental DCNews",
+      "published": "Fri, 11 Dec 2026 10:36:00 GMT",
+      "lang": "ro",
+      "collected_utc": "2026-12-12T07:43:58+00:00"
+    },
+    {
+      "title": "Rândunică și Oneață, liderul romilor și regele barbutului, dezvăluiri impresionante la „Fiță cu... - Kanal D Romania",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBCbXNqbElkcWphQ3BINmlnYXJNakE3eksyWXdJVGo3VkRNd2VRUTRBalNiQnFCZTYwRWNSNEpBTy0xS3pGd1VjeUZ4aktnYzk5RXNmUVRaWdIBXEFVX3lxTE5VU2ZHcW9temtOTWo4YjN5a21sTXk4M19UZTdSQ0F0Y1RaNE1zNnpNalpZb1c0NWZwdDV3VFhEdy1QUHlWVE9uelhraE9Qc1NYZnpqdXdoNnNiRTRz?oc=5",
+      "source": "Kanal D Romania",
+      "snippet": "Rândunică și Oneață, liderul romilor și regele barbutului, dezvăluiri impresionante la „Fiță cu... Kanal D Romania",
+      "published": "Thu, 10 Dec 2026 12:58:27 GMT",
+      "lang": "ro",
+      "collected_utc": "2026-12-12T07:43:58+00:00"
+    },
+    {
+      "title": "MrBeast stârnește controverse în Italia după ce a filmat „Jocurile Bestiei” la Colosseumul din Roma.… - Gândul",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOOHhGQWMtNktJNDRMc2VTUkxiRWhtakwtakdPamVWZmNJYWRBY01CenFkTldyYkl5M2JiTWJ3YlVCU1J2QlV6SUZYVjkxUGh2MVI2NjFGQk1jdnAwcjFEN2JZa0hHYW1MMFRnVVR4eUk2TXcwd0MwOXQ3SVUycmxndW9lQ1loQzA3RzdRQ19kckhsRjAya3dGczEwNFhlQk850gGmAUFVX3lxTE5PVmt3aDZGYmxsbXBjcmI2bEZ0N3pSLUJnMXVLckhVN2xvNzhyZjgwemxGeWl6VmtRdWxPVkkxdHZ1VTF0Ykh3eVd6T0pRT0hpRTdBZzdYZDZKelZuSHNGWXBnMFdjZTBNOEgxejdfLTd0RzhHNm9uQ2dPWFpETF9TZzh5WDNtYnJWQ01ZaGluOVJ4NzdxbmNOWVNvRXkzbFFUZDBpeUE?oc=5",
       "source": "Gândul",
-      "snippet": "Ministrul Muncii vrea interzicerea căsătoriilor forțate între romi: „Nu trebuie să mai existe într-o societate… Gândul",
-      "published": "Wed, 09 Dec 2026 22:01:21 GMT",
+      "snippet": "MrBeast stârnește controverse în Italia după ce a filmat „Jocurile Bestiei” la Colosseumul din Roma.… Gândul",
+      "published": "Fri, 11 Dec 2026 21:33:32 GMT",
       "lang": "ro",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
+      "collected_utc": "2026-12-12T07:43:58+00:00"
     },
     {
-      "title": "Ambasadorul României în Regatul Țărilor de Jos, Nicolae Comănescu, ales președinte al Adunării Statelor Părți la Statutul de la Roma al CPI - Ecopolitic",
-      "url": "https://ecopolitic.ro/ambasadorul-romaniei-in-regatul-tarilor-de-jos-nicolae-comanescu-ales-presedinte-al-adunarii-statelor-parti-la-statutul-de-la-roma-al-cpi/",
-      "source": "Ecopolitic",
-      "snippet": "Ambasadorul României în Regatul Țărilor de Jos, Nicolae Comănescu, ales președinte al Adunării Statelor Părți la Statutul de la Roma al CPI Ecopolitic",
-      "published": "Thu, 10 Dec 2026 17:51:03 GMT",
-      "lang": "ro",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
+      "title": "El Campus de Jerez aborda el antigitanismo y la escasa representación gitana en las instituciones - Cadiznoticias",
+      "url": "https://cadiznoticias.es/el-campus-de-jerez-aborda-el-antigitanismo-y-la-escasa-representacion-gitana-en-las-instituciones/",
+      "source": "Cadiznoticias",
+      "snippet": "El Campus de Jerez aborda el antigitanismo y la escasa representación gitana en las instituciones Cadiznoticias",
+      "published": "Sat, 12 Dec 2026 02:16:41 GMT",
+      "lang": "es",
+      "collected_utc": "2026-12-12T07:43:58+00:00"
     },
     {
-      "title": "Podcast „Romano Drom” cu Steliana Imanverdieva: „Neacceptarea la serviciu duce la migrație”: problemele romilor din Soroca / VIDEO - Observatorul de Nord",
-      "url": "https://observatorul.md/steliana-emanverdieva-romano-drom-migratie-romi-soroca/",
-      "source": "Observatorul de Nord",
-      "snippet": "Podcast „Romano Drom” cu Steliana Imanverdieva: „Neacceptarea la serviciu duce la migrație”: problemele romilor din Soroca / VIDEO Observatorul de Nord",
-      "published": "Thu, 10 Dec 2026 06:00:48 GMT",
-      "lang": "ro",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
+      "title": "Azúcar Moreno: de cantar en la calle, a la osadía ante las leyes gitanas y la aceptación de su edad - EL PAÍS",
+      "url": "https://elpais.com/expres/2026-12-12/azucar-moreno-de-cantar-en-la-calle-a-la-osadia-ante-las-leyes-gitanas-y-la-aceptacion-de-su-edad.html",
+      "source": "EL PAÍS",
+      "snippet": "Azúcar Moreno: de cantar en la calle, a la osadía ante las leyes gitanas y la aceptación de su edad EL PAÍS",
+      "published": "Sat, 12 Dec 2026 05:55:00 GMT",
+      "lang": "es",
+      "collected_utc": "2026-12-12T07:43:58+00:00"
     },
     {
-      "title": "Robots quirúrgicos, empleo gitano, oposiciones... la batería de anuncios de Page - La Tribuna de Ciudad Real",
-      "url": "https://www.latribunadeciudadreal.es/noticia/z82c26f1b-7142-4f0d-b4dd08fb6c90fa03/202612/robots-empleo-gitano-oposiciones-anuncios-que-trae-page",
-      "source": "La Tribuna de Ciudad Real",
-      "snippet": "Robots quirúrgicos, empleo gitano, oposiciones... la batería de anuncios de Page La Tribuna de Ciudad Real",
+      "title": "El origen de ‘El rey gitano’: la historia del sobrenombre del boxeador Tyson Fury - Diario AS",
+      "url": "https://as.com/masdeporte/polideportivo/el-origen-de-el-rey-gitano-la-historia-del-sobrenombre-del-boxeador-tyson-fury-f202612-n/",
+      "source": "Diario AS",
+      "snippet": "El origen de ‘El rey gitano’: la historia del sobrenombre del boxeador Tyson Fury Diario AS",
+      "published": "Fri, 11 Dec 2026 10:41:27 GMT",
+      "lang": "es",
+      "collected_utc": "2026-12-12T07:43:58+00:00"
+    },
+    {
+      "title": "Zaragoza se rinde al arte gitano: \"No hay mejor manera de reivindicarnos que a través del arte\" - Aragón Digital",
+      "url": "https://www.aragondigital.es/articulo/cultura/zaragoza-rinde-arte-gitano-mejor-manera-reivindicarnos-que-traves-arte/202612111942331027709.html",
+      "source": "Aragón Digital",
+      "snippet": "Zaragoza se rinde al arte gitano: \"No hay mejor manera de reivindicarnos que a través del arte\" Aragón Digital",
+      "published": "Fri, 11 Dec 2026 18:42:33 GMT",
+      "lang": "es",
+      "collected_utc": "2026-12-12T07:43:58+00:00"
+    },
+    {
+      "title": "Jóvenes gitanos que “callan bocas” y se convierten en referentes formándose para encontrar un buen empleo en Ferrol - Diario de Ferrol",
+      "url": "https://diariodeferrol.elidealgallego.com/ferrol/2026-12-12/jovenes-gitanos-callan-bocas-convierten-referentes-formandose-encontrar-buen-empleo-ferrol-896299.html",
+      "source": "Diario de Ferrol",
+      "snippet": "Jóvenes gitanos que “callan bocas” y se convierten en referentes formándose para encontrar un buen empleo en Ferrol Diario de Ferrol",
+      "published": "Sat, 12 Dec 2026 03:15:00 GMT",
+      "lang": "es",
+      "collected_utc": "2026-12-12T07:43:58+00:00"
+    },
+    {
+      "title": "Hoy, I Zambomba de la Hermandad de Los Gitanos - ArteSacro",
+      "url": "https://www.artesacro.org/Noticia/Ver/170006/hoy-i-zambomba-hermandad-gitanos",
+      "source": "ArteSacro",
+      "snippet": "Hoy, I Zambomba de la Hermandad de Los Gitanos ArteSacro",
+      "published": "Sat, 12 Dec 2026 04:52:30 GMT",
+      "lang": "es",
+      "collected_utc": "2026-12-12T07:43:58+00:00"
+    },
+    {
+      "title": "La jornada ‘Rompiendo barreras’ visibiliza al pueblo gitano andaluz en el Campus de Jerez - Diario de Jerez",
+      "url": "https://www.diariodejerez.es/jerez/jornada-rompiendo-barreras-visibiliza-pueblo-gitano-campus-jerez-gitanaccion-asociacion_0_2008718089.html",
+      "source": "Diario de Jerez",
+      "snippet": "La jornada ‘Rompiendo barreras’ visibiliza al pueblo gitano andaluz en el Campus de Jerez Diario de Jerez",
+      "published": "Fri, 11 Dec 2026 17:23:34 GMT",
+      "lang": "es",
+      "collected_utc": "2026-12-12T07:43:58+00:00"
+    },
+    {
+      "title": "El flamenco de calidad e intensidad de Luis El Marquesito inaugura los actos de la Tertulia Flamenca de Temas Gitanos de Utrera - www.utreraweb.com",
+      "url": "https://www.utreraweb.com/noticias-de-utrera/cultura/2011/124/el-flamenco-de-calidad-e-intensidad-de-luis-el-marquesito-inaugura-los-actos-de-la-tertulia-flamenca-de-temas-gitanos-de-utrera/",
+      "source": "www.utreraweb.com",
+      "snippet": "El flamenco de calidad e intensidad de Luis El Marquesito inaugura los actos de la Tertulia Flamenca de Temas Gitanos de Utrera www.utreraweb.com",
+      "published": "Sat, 12 Dec 2026 04:14:00 GMT",
+      "lang": "es",
+      "collected_utc": "2026-12-12T07:43:58+00:00"
+    },
+    {
+      "title": "La USC reivindica el capital cultural y social de las mujeres gitanas a través de un proyecto de investigación - Diario de Santiago",
+      "url": "https://www.diariodesantiago.es/santiago/la-usc-reivindica-el-capital-cultural-y-social-de-las-mujeres-gitanas-a-traves-de-un-proyecto-de-investigacion/",
+      "source": "Diario de Santiago",
+      "snippet": "La USC reivindica el capital cultural y social de las mujeres gitanas a través de un proyecto de investigación Diario de Santiago",
+      "published": "Fri, 11 Dec 2026 12:20:48 GMT",
+      "lang": "es",
+      "collected_utc": "2026-12-12T07:43:58+00:00"
+    },
+    {
+      "title": "La USC presenta un libro escrito por mujeres gitanas sobre su capital social - diariogallego.es",
+      "url": "https://diariogallego.es/es/santiago/general/la-usc-presenta-un-libro-escrito-por-mujeres-gitanas-sobre-su-capital-social",
+      "source": "diariogallego.es",
+      "snippet": "La USC presenta un libro escrito por mujeres gitanas sobre su capital social diariogallego.es",
+      "published": "Fri, 11 Dec 2026 13:10:59 GMT",
+      "lang": "es",
+      "collected_utc": "2026-12-12T07:43:58+00:00"
+    },
+    {
+      "title": "La Casa de las Mujeres de Avilés invita a participar y a usar sus recursos a las gitanas rumanas - El Comercio",
+      "url": "https://www.elcomercio.es/aviles/casa-mujeres-aviles-invita-participar-usar-recursos-gitanas-20261211182355-nt.html",
+      "source": "El Comercio",
+      "snippet": "La Casa de las Mujeres de Avilés invita a participar y a usar sus recursos a las gitanas rumanas El Comercio",
+      "published": "Fri, 11 Dec 2026 17:26:42 GMT",
+      "lang": "es",
+      "collected_utc": "2026-12-12T07:43:58+00:00"
+    },
+    {
+      "title": "Robots quirúrgicos, empleo gitano, oposiciones... la batería de anuncios de Page - La Tribuna de Albacete",
+      "url": "https://www.latribunadealbacete.es/noticia/z82c26f1b-7142-4f0d-b4dd08fb6c90fa03/202612/robots-empleo-gitano-oposiciones-anuncios-que-trae-page",
+      "source": "La Tribuna de Albacete",
+      "snippet": "Robots quirúrgicos, empleo gitano, oposiciones... la batería de anuncios de Page La Tribuna de Albacete",
       "published": "Fri, 11 Dec 2026 04:00:00 GMT",
       "lang": "es",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
+      "collected_utc": "2026-12-12T07:43:58+00:00"
     },
     {
-      "title": "Secretariado Gitano entrega los diplomas del curso ‘Formatéate con garantía 2026’ - Diario de Ferrol",
-      "url": "https://diariodeferrol.elidealgallego.com/ferrolterra/2026-12-10/secretariado-gitano-entrega-los-diplomas-del-curso-formateate-con-garantia-895954.html",
-      "source": "Diario de Ferrol",
-      "snippet": "Secretariado Gitano entrega los diplomas del curso ‘Formatéate con garantía 2026’ Diario de Ferrol",
-      "published": "Thu, 10 Dec 2026 12:28:09 GMT",
+      "title": "Una diputación socialista premia con 6.000 euros al podcast que criticó que en Madrid hay discriminación gitana - El Debate",
+      "url": "https://www.eldebate.com/espana/andalucia/20261211/diputacion-socialista-premia-6000-euros-podcast-critico-discriminacion-gitana-madrid_490693.html",
+      "source": "El Debate",
+      "snippet": "Una diputación socialista premia con 6.000 euros al podcast que criticó que en Madrid hay discriminación gitana El Debate",
+      "published": "Fri, 11 Dec 2026 11:54:30 GMT",
       "lang": "es",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
+      "collected_utc": "2026-12-12T07:43:58+00:00"
     },
     {
-      "title": "La Junta renueva el Consejo Andaluz para mantener su apoyo al Pueblo Gitano - Córdoba Buenas Noticias",
-      "url": "https://www.cordobabn.com/andalucia/junta-reafirma-compromiso-pueblo-gitano-renovacion-consejo-andaluz/20261210092441276827.html",
-      "source": "Córdoba Buenas Noticias",
-      "snippet": "La Junta renueva el Consejo Andaluz para mantener su apoyo al Pueblo Gitano Córdoba Buenas Noticias",
-      "published": "Thu, 10 Dec 2026 08:24:41 GMT",
+      "title": "Lolita recuerda el acoso escolar que sufrió por ser gitana: \"No se juntaban conmigo por ser muy negra\" - RTVE.es",
+      "url": "https://www.rtve.es/play/noticias/20261211/lolita-recuerda-acoso-escolar-sufrio-por-ser-gitana-no-se-juntaban-conmigo-por-ser-muy-negra/17351354.shtml",
+      "source": "RTVE.es",
+      "snippet": "Lolita recuerda el acoso escolar que sufrió por ser gitana: \"No se juntaban conmigo por ser muy negra\" RTVE.es",
+      "published": "Fri, 11 Dec 2026 22:05:30 GMT",
       "lang": "es",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
+      "collected_utc": "2026-12-12T07:43:58+00:00"
     },
     {
-      "title": "Comunidad Gitana celebra el 16N con flamenco - Noticias de Almería",
-      "url": "https://www.noticiasdealmeria.com/noticia/243929/provincia/talleres-de-flamenco-en-vicar-por-el-dia-internacional-del-flamenco.html",
-      "source": "Noticias de Almería",
-      "snippet": "Comunidad Gitana celebra el 16N con flamenco Noticias de Almería",
-      "published": "Thu, 10 Dec 2026 14:14:33 GMT",
+      "title": "EN IMÁGENES.- Así ha sido la gran final del concurso del Talento Gitano Zaragoza - Aragón Digital",
+      "url": "https://www.aragondigital.es/album/fotorreportajes/imagenes-asi-ha-sido-gran-final-concurso-talento-gitano-zaragoza/202612111938191027706.html",
+      "source": "Aragón Digital",
+      "snippet": "EN IMÁGENES.- Así ha sido la gran final del concurso del Talento Gitano Zaragoza Aragón Digital",
+      "published": "Fri, 11 Dec 2026 18:38:19 GMT",
       "lang": "es",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
+      "collected_utc": "2026-12-12T07:43:58+00:00"
     },
     {
-      "title": "Romancero gitano conquista al público del Teatro Español con propuesta íntima sobre Lorca - Región Digital",
-      "url": "https://www.regiondigital.com/noticias/cultura/439912-romancero-gitano-conquista-al-publico-del-teatro-espanol-con-propuesta-intima-sobre-lorca.html",
-      "source": "Región Digital",
-      "snippet": "Romancero gitano conquista al público del Teatro Español con propuesta íntima sobre Lorca Región Digital",
-      "published": "Thu, 10 Dec 2026 10:03:46 GMT",
+      "title": "Tal día como hoy, en 2005, publicábamos: Cante jondo en una boda gitana en Arjona - www.diariojaen.es",
+      "url": "https://www.diariojaen.es/provincia/tal-dia-como-hoy-en-2005-publicabamos-cante-jondo-en-una-boda-gitana-en-arjona-CB11768596",
+      "source": "www.diariojaen.es",
+      "snippet": "Tal día como hoy, en 2005, publicábamos: Cante jondo en una boda gitana en Arjona www.diariojaen.es",
+      "published": "Fri, 11 Dec 2026 07:46:00 GMT",
       "lang": "es",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
+      "collected_utc": "2026-12-12T07:43:58+00:00"
     },
     {
-      "title": "Crítica de 'Romancero gitano': Lección sencilla y primorosa sobre Lorca ★★★★☆ - La Razón",
-      "url": "https://www.larazon.es/cultura/teatro/critica-de-romancero-gitano-leccion-sencilla-y-primorosa-sobre-lorca_202612106b196b3e3ff32874f90fc9cb.html",
-      "source": "La Razón",
-      "snippet": "Crítica de 'Romancero gitano': Lección sencilla y primorosa sobre Lorca ★★★★☆ La Razón",
-      "published": "Thu, 10 Dec 2026 10:00:16 GMT",
-      "lang": "es",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
-    },
-    {
-      "title": "La Lotería Nacional reparte 5,5 millones en la Hermandad de los Gitanos de Lebrija: \"Vamos a despedir la feria por todo lo alto\" - lavozdelsur.es",
-      "url": "https://www.lavozdelsur.es/ediciones/sevilla-provincia/la-loteria-nacional-reparte-55-millones-en-la-hermandad-de-los-gitanos-de-lebrija-vamos-a-despedir-la-feria-por-todo-lo-alto.html",
-      "source": "lavozdelsur.es",
-      "snippet": "La Lotería Nacional reparte 5,5 millones en la Hermandad de los Gitanos de Lebrija: \"Vamos a despedir la feria por todo lo alto\" lavozdelsur.es",
-      "published": "Wed, 09 Dec 2026 08:00:00 GMT",
-      "lang": "es",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
-    },
-    {
-      "title": "Política Social pone en marcha un nuevo proyecto para impulsar el desarrollo y la inclusión del pueblo gitano - Murcia.com",
-      "url": "https://www.murcia.com/jumilla/noticias/2026/12/09-politica-social-pone-en-marcha-un-nuevo-proyecto-para-impulsar-el-desarrollo-y-la-inclusion-del-pueblo-gitano.asp",
-      "source": "Murcia.com",
-      "snippet": "Política Social pone en marcha un nuevo proyecto para impulsar el desarrollo y la inclusión del pueblo gitano Murcia.com",
-      "published": "Thu, 10 Dec 2026 00:28:04 GMT",
-      "lang": "es",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
-    },
-    {
-      "title": "El Museo Marítimo de Luanco acoge las jornadas de CC OO sobre la lucha por los derechos de las mujeres gitanas - El Comercio",
-      "url": "https://www.elcomercio.es/area-metropolitana-asturias/gozon/museo-maritimo-luanco-acoge-jornadas-sobre-lucha-20261209134014-nt.html",
-      "source": "El Comercio",
-      "snippet": "El Museo Marítimo de Luanco acoge las jornadas de CC OO sobre la lucha por los derechos de las mujeres gitanas El Comercio",
-      "published": "Wed, 09 Dec 2026 12:40:14 GMT",
-      "lang": "es",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
-    },
-    {
-      "title": "Imágenes y fotos de la película Sangre gitana, 1934 en el portal Kinoafisha - kinoafisha.info",
-      "url": "https://www.kinoafisha.info/es/movies/8117940/shots/",
-      "source": "kinoafisha.info",
-      "snippet": "Imágenes y fotos de la película Sangre gitana, 1934 en el portal Kinoafisha kinoafisha.info",
-      "published": "Thu, 10 Dec 2026 20:54:10 GMT",
-      "lang": "es",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
-    },
-    {
-      "title": "Los talleres de flamenco reúnen a mayores y pequeños en las barriadas de Vícar - Diario de Almería",
-      "url": "https://www.diariodealmeria.es/provincia/vicar/talleres-flamenco-reunen-mayores-pequenos_0_2008707722.html",
-      "source": "Diario de Almería",
-      "snippet": "Los talleres de flamenco reúnen a mayores y pequeños en las barriadas de Vícar Diario de Almería",
-      "published": "Thu, 10 Dec 2026 15:41:25 GMT",
-      "lang": "es",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
-    },
-    {
-      "title": "Vícar celebra el Día Internacional del Flamenco con talleres creativos en La Cimilla y La Lomilla - La Voz de Almería",
-      "url": "https://www.lavozdealmeria.com/provincia/vicar/727910/vicar-celebra-dia-internacional-flamenco-talleres-creativos-cimilla-lomilla.html",
-      "source": "La Voz de Almería",
-      "snippet": "Vícar celebra el Día Internacional del Flamenco con talleres creativos en La Cimilla y La Lomilla La Voz de Almería",
-      "published": "Thu, 10 Dec 2026 17:23:52 GMT",
-      "lang": "es",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
-    },
-    {
-      "title": "Accueil des gens du voyage : pourquoi ces communes de Lorient Agglomération peinent à se mettre en conformité - Ouest-France",
-      "url": "https://www.ouest-france.fr/bretagne/lorient-56100/accueil-des-gens-du-voyage-pourquoi-ces-communes-de-lorient-agglomeration-peinent-a-se-mettre-en-conformite-a1d380ee-f2e9-11f1-9da8-b471bf7a4477",
+      "title": "Erdre-en-Anjou. Une aire de gens du voyage en projet ? - Ouest-France",
+      "url": "https://www.ouest-france.fr/pays-de-la-loire/erdre-en-anjou-49220/erdre-en-anjou-une-aire-de-gens-du-voyage-en-projet-fd91dd25-8e78-4c24-8dbe-4fa440e8b528",
       "source": "Ouest-France",
-      "snippet": "Accueil des gens du voyage : pourquoi ces communes de Lorient Agglomération peinent à se mettre en conformité Ouest-France",
-      "published": "Fri, 11 Dec 2026 06:13:04 GMT",
+      "snippet": "Erdre-en-Anjou. Une aire de gens du voyage en projet ? Ouest-France",
+      "published": "Sat, 12 Dec 2026 05:03:10 GMT",
       "lang": "fr",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
+      "collected_utc": "2026-12-12T07:43:58+00:00"
     },
     {
-      "title": "Branchement illégal de gens du voyage sur le réseau électrique : après 9 heures d'arrêt, le téléphérique toulousain Téléo a repris du service - ladepeche.fr",
-      "url": "https://www.ladepeche.fr/2026/12/11/branchement-illegal-de-gens-du-voyage-sur-le-reseau-electrique-apres-9-heures-darret-le-telepherique-toulousain-teleo-a-repris-du-service-13697791.php",
+      "title": "Le pire a été évité sur le téléphérique de Toulouse : un branchement illégal des gens du voyage déclenche une panne de courant pendant plusieurs heures - Centre Presse Aveyron",
+      "url": "https://www.centrepresseaveyron.fr/2026/12/11/le-pire-a-ete-evite-sur-le-telepherique-de-toulouse-un-branchement-illegal-des-gens-du-voyage-declenche-une-panne-de-courant-pendant-plusieurs-heures-13698783.php",
+      "source": "Centre Presse Aveyron",
+      "snippet": "Le pire a été évité sur le téléphérique de Toulouse : un branchement illégal des gens du voyage déclenche une panne de courant pendant plusieurs heures Centre Presse Aveyron",
+      "published": "Fri, 11 Dec 2026 17:34:00 GMT",
+      "lang": "fr",
+      "collected_utc": "2026-12-12T07:43:58+00:00"
+    },
+    {
+      "title": "Branchement illégal de gens du voyage sur le réseau électrique de Téléo : le juge ordonne en urgence l'évacuation du parking de l'Oncopole à Toulouse - ladepeche.fr",
+      "url": "https://www.ladepeche.fr/2026/12/11/branchement-illegal-de-gens-du-voyage-sur-le-reseau-electrique-de-teleo-le-juge-ordonne-en-urgence-levacuation-du-parking-de-loncopole-a-toulouse-13698656.php",
       "source": "ladepeche.fr",
-      "snippet": "Branchement illégal de gens du voyage sur le réseau électrique : après 9 heures d'arrêt, le téléphérique toulousain Téléo a repris du service ladepeche.fr",
-      "published": "Fri, 11 Dec 2026 07:10:00 GMT",
+      "snippet": "Branchement illégal de gens du voyage sur le réseau électrique de Téléo : le juge ordonne en urgence l'évacuation du parking de l'Oncopole à Toulouse ladepeche.fr",
+      "published": "Fri, 11 Dec 2026 16:45:00 GMT",
       "lang": "fr",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
+      "collected_utc": "2026-12-12T07:43:58+00:00"
     },
     {
-      "title": "Près de Bordeaux, cette association suffoque face à l’occupation illégale des gens du voyage : \"On est seuls au monde\" - Actu.fr",
-      "url": "https://actu.fr/nouvelle-aquitaine/pessac_33318/pres-de-bordeaux-cette-association-suffoque-face-a-l-occupation-illegale-des-gens-du-voyage-on-est-seuls-au-monde_65158913.html",
+      "title": "Acceuil des gens du voyage à Saint-James : l’opposition appelle à davantage de concertation - Actu.fr",
+      "url": "https://actu.fr/normandie/saint-james_50487/acceuil-des-gens-du-voyage-a-saint-james-lopposition-appelle-a-davantage-de-concertation_65155443.html",
       "source": "Actu.fr",
-      "snippet": "Près de Bordeaux, cette association suffoque face à l’occupation illégale des gens du voyage : \"On est seuls au monde\" Actu.fr",
-      "published": "Fri, 11 Dec 2026 05:32:02 GMT",
+      "snippet": "Acceuil des gens du voyage à Saint-James : l’opposition appelle à davantage de concertation Actu.fr",
+      "published": "Fri, 11 Dec 2026 11:04:01 GMT",
       "lang": "fr",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
+      "collected_utc": "2026-12-12T07:43:58+00:00"
     },
     {
-      "title": "Gens du voyage : Baroin écrit au ministre - Canal 32",
-      "url": "https://www.canal32.fr/gens-du-voyage-tcm-interpelle-letat",
-      "source": "Canal 32",
-      "snippet": "Gens du voyage : Baroin écrit au ministre Canal 32",
-      "published": "Thu, 10 Dec 2026 18:04:06 GMT",
+      "title": "Le FC Sarreguemines à l’arrêt, son stade occupé par des gens du voyage - StrasInfo.fr",
+      "url": "https://strasinfo.fr/2026/12/11/sarreguemines-fc-stade-gens-voyage/",
+      "source": "StrasInfo.fr",
+      "snippet": "Le FC Sarreguemines à l’arrêt, son stade occupé par des gens du voyage StrasInfo.fr",
+      "published": "Fri, 11 Dec 2026 15:41:59 GMT",
       "lang": "fr",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
+      "collected_utc": "2026-12-12T07:43:58+00:00"
     },
     {
-      "title": "Des caravanes de gens du voyage repérés sur le parking d'un hypermarché Auchan au nord de Tours, en Indre-et-Loire - Actu.fr",
-      "url": "https://actu.fr/centre-val-de-loire/tours_37261/des-caravanes-de-gens-du-voyage-reperes-sur-le-parking-dun-hypermarche-auchan-au-nord-de-tours-en-indre-et-loire_65165660.html",
-      "source": "Actu.fr",
-      "snippet": "Des caravanes de gens du voyage repérés sur le parking d'un hypermarché Auchan au nord de Tours, en Indre-et-Loire Actu.fr",
-      "published": "Thu, 10 Dec 2026 16:10:19 GMT",
+      "title": "Les gens du voyage s’installent à Torvilliers - L'Est éclair",
+      "url": "https://www.lest-eclair.fr/id845877/article/2026-12-11/les-gens-du-voyage-sinstallent-torvilliers",
+      "source": "L'Est éclair",
+      "snippet": "Les gens du voyage s’installent à Torvilliers L'Est éclair",
+      "published": "Fri, 11 Dec 2026 08:35:14 GMT",
       "lang": "fr",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
+      "collected_utc": "2026-12-12T07:43:58+00:00"
     },
     {
-      "title": "Le Téléo est à l'arrêt total depuis des heures à Toulouse : un branchement illégal de gens du voyage près de l'Oncopole serait en cause - ladepeche.fr",
-      "url": "https://www.ladepeche.fr/2026/12/10/le-teleo-est-a-larret-total-depuis-des-heures-a-toulouse-un-branchement-illegal-de-gens-du-voyage-pres-de-loncopole-serait-en-cause-13696595.php",
-      "source": "ladepeche.fr",
-      "snippet": "Le Téléo est à l'arrêt total depuis des heures à Toulouse : un branchement illégal de gens du voyage près de l'Oncopole serait en cause ladepeche.fr",
-      "published": "Thu, 10 Dec 2026 18:53:00 GMT",
+      "title": "EmuDeck sur 3 consoles : ROM communes en 13 étapes, 90 min - shattered.io",
+      "url": "https://shattered.io/fr/emudeck-bibliotheque-rom-commune-steam-deck-oled-rog-xbox-ally-x20-legion-go-2-tutoriel-2026/",
+      "source": "shattered.io",
+      "snippet": "EmuDeck sur 3 consoles : ROM communes en 13 étapes, 90 min shattered.io",
+      "published": "Sat, 12 Dec 2026 02:08:53 GMT",
       "lang": "fr",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
+      "collected_utc": "2026-12-12T07:43:58+00:00"
     },
     {
-      "title": "\"Un branchement non-autorisé\" entraîne une panne géante de Téléo : les gens du voyage pointés du doigt à Toulouse - Actu.fr",
-      "url": "https://actu.fr/occitanie/toulouse_31555/un-branchement-non-autorise-entraine-une-panne-geante-de-teleo-les-gens-du-voyage-pointes-du-doigt-a-toulouse_65166168.html",
-      "source": "Actu.fr",
-      "snippet": "\"Un branchement non-autorisé\" entraîne une panne géante de Téléo : les gens du voyage pointés du doigt à Toulouse Actu.fr",
-      "published": "Thu, 10 Dec 2026 17:41:49 GMT",
+      "title": "« Des discussions ont été menées avec ces habitants » : des gens du voyage vont bientôt payer un loyer sur une aire d’accueil - Le Dauphiné Libéré",
+      "url": "https://www.ledauphine.com/politique/2026/12/11/des-discussions-ont-ete-menees-avec-ces-habitants-des-gens-du-voyage-vont-bientot-payer-un-loyer-sur-une-aire-d-accueil",
+      "source": "Le Dauphiné Libéré",
+      "snippet": "« Des discussions ont été menées avec ces habitants » : des gens du voyage vont bientôt payer un loyer sur une aire d’accueil Le Dauphiné Libéré",
+      "published": "Fri, 11 Dec 2026 07:24:58 GMT",
       "lang": "fr",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
+      "collected_utc": "2026-12-12T07:43:58+00:00"
     },
     {
-      "title": "Chauvency-le-Château. Un concert de jazz manouche au profit de la restauration de l'église - L'Est Républicain",
-      "url": "https://www.estrepublicain.fr/culture-loisirs/2026/12/10/un-concert-de-jazz-manouche-au-profit-de-la-restauration-de-l-eglise",
-      "source": "L'Est Républicain",
-      "snippet": "Chauvency-le-Château. Un concert de jazz manouche au profit de la restauration de l'église L'Est Républicain",
-      "published": "Thu, 10 Dec 2026 04:40:03 GMT",
+      "title": "Accueil des gens du voyage : pourquoi ces communes de Lorient Agglomération peinent à se mettre en conformité - maville.com",
+      "url": "https://lorient.maville.com/actu/actudet_-accueil-des-gens-du-voyage-pourquoi-ces-communes-de-lorient-agglomeration-peinent-a-se-mettre-en-conformite_-7608425_actu.Htm",
+      "source": "maville.com",
+      "snippet": "Accueil des gens du voyage : pourquoi ces communes de Lorient Agglomération peinent à se mettre en conformité maville.com",
+      "published": "Fri, 11 Dec 2026 07:13:00 GMT",
       "lang": "fr",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
+      "collected_utc": "2026-12-12T07:43:58+00:00"
     },
     {
-      "title": "« La Prairie de Mauves n’est pas Mauves ! » : cette commune interpelle TF1 et ne veut pas être mêlée aux histoires de casinos clandestins - Ouest-France",
-      "url": "https://www.ouest-france.fr/pays-de-la-loire/mauves-sur-loire-44470/la-prairie-de-mauves-nest-pas-mauves-cette-commune-interpelle-tf1-et-ne-veut-pas-etre-melee-aux-histoires-de-casinos-clandestins-c753c88a-f4b3-11f1-9da8-b471bf7a4477",
-      "source": "Ouest-France",
-      "snippet": "« La Prairie de Mauves n’est pas Mauves ! » : cette commune interpelle TF1 et ne veut pas être mêlée aux histoires de casinos clandestins Ouest-France",
-      "published": "Thu, 10 Dec 2026 16:27:09 GMT",
+      "title": "Le téléphérique urbain de Toulouse à l'arrêt pendant 9 heures à cause d'un branchement illégal des gens du voyage - France 3 Régions",
+      "url": "https://france3-regions.franceinfo.fr/occitanie/haute-garonne/toulouse/le-telepherique-urbain-de-toulouse-a-l-arret-pendant-9-heures-a-cause-d-un-branchement-illegal-des-gens-du-voyage-3464483.html",
+      "source": "France 3 Régions",
+      "snippet": "Le téléphérique urbain de Toulouse à l'arrêt pendant 9 heures à cause d'un branchement illégal des gens du voyage France 3 Régions",
+      "published": "Fri, 11 Dec 2026 10:00:03 GMT",
       "lang": "fr",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
+      "collected_utc": "2026-12-12T07:43:58+00:00"
     },
     {
-      "title": "Commentez sur l'article \"Actu Tours - Des caravanes de gens du voyage repérés sur le parking d'un hypermarché Auchan au nord de Tours, en Indre-et-Loire\" - Actu.fr",
-      "url": "https://actu.fr/espace-debat/commentaires/65165660?initArgument=true&utm_source=article&utm_campaign=65165660&utm_content=65165660",
-      "source": "Actu.fr",
-      "snippet": "Commentez sur l'article \"Actu Tours - Des caravanes de gens du voyage repérés sur le parking d'un hypermarché Auchan au nord de Tours, en Indre-et-Loire\" Actu.fr",
-      "published": "Thu, 10 Dec 2026 16:20:55 GMT",
-      "lang": "fr",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
-    },
-    {
-      "title": "Téléo en panne suite à \"un branchement non autorisé\" : le téléphérique de Toulouse refonctionne-il ce vendredi ? - Actu.fr",
-      "url": "https://actu.fr/occitanie/toulouse_31555/teleo-en-panne-suite-a-un-branchement-non-autorise-le-telepherique-de-toulouse-refonctionne-il-ce-vendredi_65166865.html",
-      "source": "Actu.fr",
-      "snippet": "Téléo en panne suite à \"un branchement non autorisé\" : le téléphérique de Toulouse refonctionne-il ce vendredi ? Actu.fr",
-      "published": "Fri, 11 Dec 2026 07:33:33 GMT",
-      "lang": "fr",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
-    },
-    {
-      "title": "Rezé. Tensions au dernier conseil municipal - Ouest-France",
-      "url": "https://www.ouest-france.fr/pays-de-la-loire/reze-44400/reze-tensions-au-dernier-conseil-municipal-93a2136f-6148-49d0-afc3-644f048893fe",
-      "source": "Ouest-France",
-      "snippet": "Rezé. Tensions au dernier conseil municipal Ouest-France",
-      "published": "Fri, 11 Dec 2026 05:10:37 GMT",
-      "lang": "fr",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
-    },
-    {
-      "title": "Luigi Toscano bringt Porträts von NS-Überlebenden nach New York - Wochenblatt Reporter",
-      "url": "https://www.wochenblatt-reporter.de/mannheim/c-lokales/luigi-toscano-bringt-portraets-von-ns-ueberlebenden-nach-new-york_a968782",
-      "source": "Wochenblatt Reporter",
-      "snippet": "Luigi Toscano bringt Porträts von NS-Überlebenden nach New York Wochenblatt Reporter",
-      "published": "Thu, 10 Dec 2026 15:54:07 GMT",
+      "title": "Program tv dla Der lange Weg der Sinti und Roma - Pilot WP",
+      "url": "https://pilot.wp.pl/program-tv/program/der-lange-weg-der-sinti-und-roma-e3c3b78ee3744736ac0ea6cca93ebb05",
+      "source": "Pilot WP",
+      "snippet": "Program tv dla Der lange Weg der Sinti und Roma Pilot WP",
+      "published": "Sat, 12 Dec 2026 04:48:21 GMT",
       "lang": "de",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
+      "collected_utc": "2026-12-12T07:43:58+00:00"
     },
     {
-      "title": "Sorben zur AfD-Wahl: Sorge um den Minderheitenschutz - Audimax.de",
-      "url": "https://audimax.de/politik/sorben-zur-afd-wahl-uns-ist-nicht-gleichgultig-was-in-sachsen-anhalt-geschieht/",
-      "source": "Audimax.de",
-      "snippet": "Sorben zur AfD-Wahl: Sorge um den Minderheitenschutz Audimax.de",
-      "published": "Thu, 10 Dec 2026 17:47:47 GMT",
+      "title": "STATIONEN | ARD alpha | Fernsehen - BR",
+      "url": "https://www.br.de/fernsehen/ard-alpha/programmkalender/sendung-4550668.html",
+      "source": "BR",
+      "snippet": "STATIONEN | ARD alpha | Fernsehen BR",
+      "published": "Fri, 11 Dec 2026 09:02:14 GMT",
       "lang": "de",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
+      "collected_utc": "2026-12-12T07:43:58+00:00"
     },
     {
-      "title": "Antifa Ratschlag Berlin 2027 - Indymedia",
-      "url": "https://de.indymedia.org/node/879239",
-      "source": "Indymedia",
-      "snippet": "Antifa Ratschlag Berlin 2027 Indymedia",
-      "published": "Thu, 10 Dec 2026 13:04:00 GMT",
+      "title": "Indoor in Berlin am 20.12.26: \"Gegen das Vergessen\" - Newsflash24",
+      "url": "https://newsflash24.de/kultur-freizeit/berlin/indoor-in-berlin-am-20-12-26-gegen-das-vergessen/",
+      "source": "Newsflash24",
+      "snippet": "Indoor in Berlin am 20.12.26: \"Gegen das Vergessen\" Newsflash24",
+      "published": "Fri, 11 Dec 2026 10:00:00 GMT",
       "lang": "de",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
+      "collected_utc": "2026-12-12T07:43:58+00:00"
     },
     {
-      "title": "Lamezia, \"Rom, antiziganismo e sopravvivenza\": talk l'11 dicembre allo spazio Colma - il Lametino.it",
-      "url": "https://www.lametino.it/eventi/lamezia-rom-antiziganismo-e-sopravvivenza-talk-l11-dicembre-allo-spazio-colma.html",
-      "source": "il Lametino.it",
-      "snippet": "Lamezia, \"Rom, antiziganismo e sopravvivenza\": talk l'11 dicembre allo spazio Colma il Lametino.it",
-      "published": "Thu, 10 Dec 2026 08:52:35 GMT",
+      "title": "Milano, MTM – Teatro Litta: “Bùbaro dei bùbari” - GBOPERA",
+      "url": "https://www.gbopera.it/2026/12/milano-mtm-teatro-litta-bubaro-dei-bubari/",
+      "source": "GBOPERA",
+      "snippet": "Milano, MTM – Teatro Litta: “Bùbaro dei bùbari” GBOPERA",
+      "published": "Fri, 11 Dec 2026 13:37:16 GMT",
       "lang": "it",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
+      "collected_utc": "2026-12-12T07:43:58+00:00"
     },
     {
-      "title": "Lamezia, COLMA 2 – sul bordo che straripa: l’arte contemporanea apre le porte dei luoghi nascosti di Sambiase - Corriere di Lamezia",
-      "url": "https://www.corrieredilamezia.it/cultura/2026_12_09/lamezia-colma-2-sul-bordo-che-straripa-larte-contemporanea-apre-le-porte-dei-luoghi-nascosti-di-sambiase_69015/",
-      "source": "Corriere di Lamezia",
-      "snippet": "Lamezia, COLMA 2 – sul bordo che straripa: l’arte contemporanea apre le porte dei luoghi nascosti di Sambiase Corriere di Lamezia",
-      "published": "Wed, 09 Dec 2026 09:40:18 GMT",
+      "title": "Campi Rom di Selargius e Monserrato (CA): tra sgomberi, discriminazione e squadrismo mediatico - Pressenza - International Press Agency",
+      "url": "https://www.pressenza.com/it/2026/12/campi-rom-di-selargius-e-monserrato-ca-tra-sgomberi-discriminazione-e-squadrismo-mediatico/",
+      "source": "Pressenza - International Press Agency",
+      "snippet": "Campi Rom di Selargius e Monserrato (CA): tra sgomberi, discriminazione e squadrismo mediatico Pressenza - International Press Agency",
+      "published": "Fri, 11 Dec 2026 22:49:36 GMT",
       "lang": "it",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
+      "collected_utc": "2026-12-12T07:43:58+00:00"
     },
     {
-      "title": "Саня Петкова: Борба с дрогата очевидно няма - БНР Новини",
-      "url": "https://bnrnews.bg/horizont/post/570438/sanya-petkova-borba-s-drogata-ochevidno-nyama",
+      "title": "\"Legna da ardere e un albero di Natale per i bambini\": l'appello dei volontari di InConTra per il campo rom di Japigia - BariToday",
+      "url": "https://www.baritoday.it/cronaca/nuovo-incendio-campo-rom-japigia-appello-incontra..html",
+      "source": "BariToday",
+      "snippet": "\"Legna da ardere e un albero di Natale per i bambini\": l'appello dei volontari di InConTra per il campo rom di Japigia BariToday",
+      "published": "Fri, 11 Dec 2026 13:56:00 GMT",
+      "lang": "it",
+      "collected_utc": "2026-12-12T07:43:58+00:00"
+    },
+    {
+      "title": "Incendio nel campo rom di Japigia a Bari, Cavone: \"Rogo di dimensioni contenute, il Comune è già intervenuto\" - Borderline24.com",
+      "url": "https://www.borderline24.com/2026/12/11/incendio-nel-campo-rom-di-japigia-a-bari-cavone-rogo-di-dimensioni-contenute-il-comune-e-gia-intervenuto/",
+      "source": "Borderline24.com",
+      "snippet": "Incendio nel campo rom di Japigia a Bari, Cavone: \"Rogo di dimensioni contenute, il Comune è già intervenuto\" Borderline24.com",
+      "published": "Fri, 11 Dec 2026 13:11:10 GMT",
+      "lang": "it",
+      "collected_utc": "2026-12-12T07:43:58+00:00"
+    },
+    {
+      "title": "Incendio nel campo Rom di Japigia, appello di InConTra: \"Servono viveri e coperte. È Natale\" - FOTO - Telebari",
+      "url": "https://www.telebari.it/attualita/274189-incendio-nel-campo-rom-di-japigia-appello-di-incontra-servono-viveri-e-coperte-e-natale-foto.html",
+      "source": "Telebari",
+      "snippet": "Incendio nel campo Rom di Japigia, appello di InConTra: \"Servono viveri e coperte. È Natale\" - FOTO Telebari",
+      "published": "Fri, 11 Dec 2026 10:34:34 GMT",
+      "lang": "it",
+      "collected_utc": "2026-12-12T07:43:58+00:00"
+    },
+    {
+      "title": "Спектакълът \"Ромска сватба\" ще бъде представен в Стара Загора - БНР Новини",
+      "url": "https://bnrnews.bg/starazagora/post/571298/spektakalat-romska-svatba-shte-bade-predstaven-v-stara-zagora",
       "source": "БНР Новини",
-      "snippet": "Саня Петкова: Борба с дрогата очевидно няма БНР Новини",
-      "published": "Thu, 10 Dec 2026 08:48:34 GMT",
+      "snippet": "Спектакълът \"Ромска сватба\" ще бъде представен в Стара Загора БНР Новини",
+      "published": "Fri, 11 Dec 2026 13:54:59 GMT",
       "lang": "bg",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
+      "collected_utc": "2026-12-12T07:43:58+00:00"
     },
     {
-      "title": "Виенският разкош от баловете на императрица Сиси очарова и днес - Новини СЕГА",
-      "url": "https://www.segabg.com/category-lyubopitno/vienskiyat-razkosh-balovete-na-imperatrica-sisi-ocharova-i-dnes",
-      "source": "Новини СЕГА",
-      "snippet": "Виенският разкош от баловете на императрица Сиси очарова и днес Новини СЕГА",
-      "published": "Thu, 10 Dec 2026 13:28:49 GMT",
+      "title": "Пресконференция за представяне на решенията на проведения XV Световен ромски конгрес в София на 29 и 30 октомври 2026 г. - БТА",
+      "url": "https://www.bta.bg/bg/pressclub/archive-local/sofia/40871",
+      "source": "БТА",
+      "snippet": "Пресконференция за представяне на решенията на проведения XV Световен ромски конгрес в София на 29 и 30 октомври 2026 г. БТА",
+      "published": "Fri, 11 Dec 2026 21:14:00 GMT",
       "lang": "bg",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
+      "collected_utc": "2026-12-12T07:43:58+00:00"
     },
     {
-      "title": "Прокуратурата проверява сигналите за насилие и незаконно лишаване от свобода в интерната в село Подем - bTV Новините",
-      "url": "https://btvnovinite.bg/bulgaria/prokuraturata-proverjava-signalite-za-nasilie-i-nezakonno-lishavane-ot-svoboda-v-internata-v-selo-podem.html",
-      "source": "bTV Новините",
-      "snippet": "Прокуратурата проверява сигналите за насилие и незаконно лишаване от свобода в интерната в село Подем bTV Новините",
-      "published": "Thu, 10 Dec 2026 09:15:33 GMT",
+      "title": "Михаил Иванов: Ахмед Доган избра мафията вместо интелигенцията - БНР Новини",
+      "url": "https://bnrnews.bg/kardzhali/post/571167/mihail-ivanov-ahmed-dogan-izbra-mafiyata-vmesto-inteligentsiyata",
+      "source": "БНР Новини",
+      "snippet": "Михаил Иванов: Ахмед Доган избра мафията вместо интелигенцията БНР Новини",
+      "published": "Fri, 11 Dec 2026 11:49:36 GMT",
       "lang": "bg",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
+      "collected_utc": "2026-12-12T07:43:58+00:00"
     },
     {
-      "title": "Скандалът с интерната в Подем се разраства: Проверяват за насилие, принуда и противозаконно лишаване от свобода на деца - Горещите новини на Подбалкана",
-      "url": "https://www.pbnovini.com/balgariya/2026/skandalat-s-internata-v-podem-se-razrastva-proveryavat-za-nasilie-prinuda-i-protivozakonno-lishavane-ot-svoboda-na-detsa/",
-      "source": "Горещите новини на Подбалкана",
-      "snippet": "Скандалът с интерната в Подем се разраства: Проверяват за насилие, принуда и противозаконно лишаване от свобода на деца Горещите новини на Подбалкана",
-      "published": "Thu, 10 Dec 2026 12:23:52 GMT",
+      "title": "Нови места за паркиране и обновени тротоари в Ямбол - БНР Новини",
+      "url": "https://bnrnews.bg/starazagora/post/571397/novi-mesta-za-parkirane-i-obnoveni-trotoari-v-yambol",
+      "source": "БНР Новини",
+      "snippet": "Нови места за паркиране и обновени тротоари в Ямбол БНР Новини",
+      "published": "Fri, 11 Dec 2026 16:36:00 GMT",
       "lang": "bg",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
+      "collected_utc": "2026-12-12T07:43:58+00:00"
     },
     {
-      "title": "Трима образователни медиатори в град Трън са мостът между институциите, училището, детската градина и родителите - Zapadno.com",
-      "url": "https://zapadno.com/2026/12/11/%D1%82%D1%80%D0%B8%D0%BC%D0%B0-%D0%BE%D0%B1%D1%80%D0%B0%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D0%BD%D0%B8-%D0%BC%D0%B5%D0%B4%D0%B8%D0%B0%D1%82%D0%BE%D1%80%D0%B8-%D0%B2-%D0%B3%D1%80%D0%B0%D0%B4/",
-      "source": "Zapadno.com",
-      "snippet": "Трима образователни медиатори в град Трън са мостът между институциите, училището, детската градина и родителите Zapadno.com",
-      "published": "Fri, 11 Dec 2026 07:02:17 GMT",
+      "title": "Джошуа победи Фюри в битката за Великобритания - Petel.bg",
+      "url": "https://petel.bg/Dzhoshua-pobedi-Fyuri-v-bitkata-za-Velikobritaniya__682137",
+      "source": "Petel.bg",
+      "snippet": "Джошуа победи Фюри в битката за Великобритания Petel.bg",
+      "published": "Sat, 12 Dec 2026 04:56:00 GMT",
       "lang": "bg",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
+      "collected_utc": "2026-12-12T07:43:58+00:00"
     },
     {
-      "title": "Созопол започна проект за работа и здравна помощ на уязвими групи и роми - BurgasMedia",
-      "url": "https://burgasmedia.com/news/sozopol-zapochna-proekt-za-rabota-i-zdravna-pomosht-na-uyazvimi-grupi-i-romi",
-      "source": "BurgasMedia",
-      "snippet": "Созопол започна проект за работа и здравна помощ на уязвими групи и роми BurgasMedia",
-      "published": "Thu, 10 Dec 2026 11:23:50 GMT",
+      "title": "Десет години без Есма Реджепова, кралицата на ромската музика — тя отгледа 47 деца и пя пред Тито, Индира Ганди и Кадафи - Слободен печат",
+      "url": "https://www.slobodenpecat.mk/bg/deset-godini-bez-esma-redzhepova-kralicata-na-romskata-muzika-odgleda-47-deca-i-peeshe-pred-tito-indira-gandi-i-gadafi/",
+      "source": "Слободен печат",
+      "snippet": "Десет години без Есма Реджепова, кралицата на ромската музика — тя отгледа 47 деца и пя пред Тито, Индира Ганди и Кадафи Слободен печат",
+      "published": "Fri, 11 Dec 2026 17:30:16 GMT",
       "lang": "bg",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
+      "collected_utc": "2026-12-12T07:43:58+00:00"
     },
     {
-      "title": "Спектакъл поставя на сцената в Стара Загора темата за ранните бракове и свободата на личния избор - ФОКУС",
-      "url": "https://www.focus-news.net/novini/regioni/Spektakul-postavya-na-scenata-v-Stara-Zagora-temata-za-rannite-brakove-i-svobodata-na-lichniya-izbor-3070385",
-      "source": "ФОКУС",
-      "snippet": "Спектакъл поставя на сцената в Стара Загора темата за ранните бракове и свободата на личния избор ФОКУС",
-      "published": "Fri, 11 Dec 2026 07:00:00 GMT",
+      "title": "Прокуратурата в Плевен възложи проверка по сигналите за насилие в интерната в село Подем - DenNews.bg",
+      "url": "https://www.dennews.bg/news/2026/12/10/81691-prokuraturata-v-pleven-vuzloji-proverka-po-signalite-za-nasilie-v-internata-v-selo-podem",
+      "source": "DenNews.bg",
+      "snippet": "Прокуратурата в Плевен възложи проверка по сигналите за насилие в интерната в село Подем DenNews.bg",
+      "published": "Thu, 10 Dec 2026 16:15:31 GMT",
       "lang": "bg",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
+      "collected_utc": "2026-12-12T07:43:58+00:00"
     },
     {
-      "title": "Ергенката Акира призна: От ромски произход съм! - bgdnes.bg",
-      "url": "https://www.bgdnes.bg/index.php/shou/article/24072069",
-      "source": "bgdnes.bg",
-      "snippet": "Ергенката Акира призна: От ромски произход съм! bgdnes.bg",
-      "published": "Wed, 09 Dec 2026 19:39:05 GMT",
+      "title": "Известните рожденици на 12 декември - Blitz.bg",
+      "url": "https://blitz.bg/layfstayl/izvestnite-rozhdenici-na-12-dekemvri-11_news1186966.html",
+      "source": "Blitz.bg",
+      "snippet": "Известните рожденици на 12 декември Blitz.bg",
+      "published": "Sat, 12 Dec 2026 05:31:00 GMT",
       "lang": "bg",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
+      "collected_utc": "2026-12-12T07:43:58+00:00"
     },
     {
-      "title": "Прокуратурата възложи проверка за противозаконно лишаване от свобода и принуда в интерната в Подем - plevenutre.bg",
-      "url": "https://plevenutre.bg/2026/12/10/653210-prokuraturata_vuzlozhi_proverka_za_protivozakonno_lishavane_ot_svoboda_i_prinuda_v_internata_v_podem",
-      "source": "plevenutre.bg",
-      "snippet": "Прокуратурата възложи проверка за противозаконно лишаване от свобода и принуда в интерната в Подем plevenutre.bg",
-      "published": "Thu, 10 Dec 2026 11:14:51 GMT",
+      "title": "Годишната пресконференция на Путин (на живо) - Новини | Novini - Скандално",
+      "url": "https://skandalno.net/%D0%B3%D0%BE%D0%B4%D0%B8%D1%88%D0%BD%D0%B0%D1%82%D0%B0-%D0%BF%D1%80%D0%B5%D1%81%D0%BA%D0%BE%D0%BD%D1%84%D0%B5%D1%80%D0%B5%D0%BD%D1%86%D0%B8%D1%8F-%D0%BD%D0%B0-%D0%BF%D1%83%D1%82%D0%B8%D0%BD-%D0%BD/",
+      "source": "Скандално",
+      "snippet": "Годишната пресконференция на Путин (на живо) - Новини | Novini Скандално",
+      "published": "Thu, 10 Dec 2026 12:51:42 GMT",
       "lang": "bg",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
+      "collected_utc": "2026-12-12T07:43:58+00:00"
     },
     {
-      "title": "Деян Колев от Център „Амалипе“ пред ФАКТИ: Общините си затварят очите за празните училища, защото родителите са избиратели - Fakti.bg",
-      "url": "https://fakti.bg/amp/mnenia/1109639-dean-kolev-ot-centar-amalipe-pred-fakti-obshtinite-si-zatvarat-ochite-za-praznite-uchilishta-zashtoto-roditelite-sa-izbirateli",
-      "source": "Fakti.bg",
-      "snippet": "Деян Колев от Център „Амалипе“ пред ФАКТИ: Общините си затварят очите за празните училища, защото родителите са избиратели Fakti.bg",
-      "published": "Thu, 10 Dec 2026 06:57:00 GMT",
-      "lang": "bg",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
-    },
-    {
-      "title": "След доклада на омбудсмана: МВР проверява възможни престъпления срещу деца в интерната в Подем - Труд",
-      "url": "https://trud.bg/a/articles/sled-doklada-na-ombudsmana-mvr-proveriava-vazmojni-prestaplenia-sreshtu-detsa-v-internata-v-podem",
-      "source": "Труд",
-      "snippet": "След доклада на омбудсмана: МВР проверява възможни престъпления срещу деца в интерната в Подем Труд",
-      "published": "Thu, 10 Dec 2026 10:53:32 GMT",
-      "lang": "bg",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
-    },
-    {
-      "title": "Ρόδος: Στο Ίδρυμα Αγωγής Ανηλίκων Βόλου ο 14χρονος με τις 115 κλοπές - Η ΡΟΔΙΑΚΗ",
-      "url": "https://rodiaki.gr/article/558318/rodos-sto-idryma-agwghs-anhlikwn-boloy-o-14xronos-me-tis-115-klopes",
-      "source": "Η ΡΟΔΙΑΚΗ",
-      "snippet": "Ρόδος: Στο Ίδρυμα Αγωγής Ανηλίκων Βόλου ο 14χρονος με τις 115 κλοπές Η ΡΟΔΙΑΚΗ",
-      "published": "Fri, 11 Dec 2026 07:15:02 GMT",
+      "title": "Εικόνες ακραίας βίας στον ΧΥΤΑ Φυλής: Ρομά παρέσυρε ομόφυλό του με αυτοκίνητο, άγριο ξύλο μεταξύ αντίπαλων ομάδων για χαλκό και αλουμίνιο - ProtoThema",
+      "url": "https://www.protothema.gr/greece/article/1925810/eikones-akraias-vias-ston-huta-fulis-roma-paresure-omofulo-tou-me-to-autokinito-agrio-xulo-metaxu-adipalon-omadon-gia-/",
+      "source": "ProtoThema",
+      "snippet": "Εικόνες ακραίας βίας στον ΧΥΤΑ Φυλής: Ρομά παρέσυρε ομόφυλό του με αυτοκίνητο, άγριο ξύλο μεταξύ αντίπαλων ομάδων για χαλκό και αλουμίνιο ProtoThema",
+      "published": "Fri, 11 Dec 2026 19:31:00 GMT",
       "lang": "el",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
+      "collected_utc": "2026-12-12T07:43:58+00:00"
     },
     {
-      "title": "24ωρη απεργία για τα ταξί στην Αττική στις 15 Δεκεμβρίου - HuffPost Greece",
-      "url": "https://www.huffingtonpost.gr/kinonia/24ori-apergia-gia-ta-taxi-stin-attiki-stis-15-dekemvriou24ori-apergia-gia-ta-taxi-stin-attiki-stis-15-dekemvriou/",
+      "title": "Αγριότητες από συμμορίες Ρομά στον ΧΥΤΑ Φυλής (βίντεο) - HuffPost Greece",
+      "url": "https://www.huffingtonpost.gr/kinonia/agriothtes-roma-fylh/",
       "source": "HuffPost Greece",
-      "snippet": "24ωρη απεργία για τα ταξί στην Αττική στις 15 Δεκεμβρίου HuffPost Greece",
-      "published": "Thu, 10 Dec 2026 08:28:54 GMT",
+      "snippet": "Αγριότητες από συμμορίες Ρομά στον ΧΥΤΑ Φυλής (βίντεο) HuffPost Greece",
+      "published": "Fri, 11 Dec 2026 20:14:25 GMT",
       "lang": "el",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
+      "collected_utc": "2026-12-12T07:43:58+00:00"
     },
     {
-      "title": "Καταδικασμένη για κλοπή στη Σάμο η 46χρονη που «άδειαζε» σπίτια στη Ρόδο - Η ΡΟΔΙΑΚΗ",
-      "url": "https://rodiaki.gr/article/558308/katadikasmenh-gia-kloph-sth-samo-h-46xronh-poy-adeiaze-spitia-sth-rodo",
-      "source": "Η ΡΟΔΙΑΚΗ",
-      "snippet": "Καταδικασμένη για κλοπή στη Σάμο η 46χρονη που «άδειαζε» σπίτια στη Ρόδο Η ΡΟΔΙΑΚΗ",
-      "published": "Thu, 10 Dec 2026 18:00:04 GMT",
+      "title": "Χώρος υγειονομικής ταφής Φυλής – Αγριότητες από συμμορίες Ρομά - Alpha Tv",
+      "url": "https://www.alphatv.gr/koinonia/xoros-igeionomikis-tafis-filis-agriotites-apo-simmories-roma/",
+      "source": "Alpha Tv",
+      "snippet": "Χώρος υγειονομικής ταφής Φυλής – Αγριότητες από συμμορίες Ρομά Alpha Tv",
+      "published": "Fri, 11 Dec 2026 18:23:00 GMT",
       "lang": "el",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
+      "collected_utc": "2026-12-12T07:43:58+00:00"
     },
     {
-      "title": "Η «λευκή ντουλάπα» στο σπίτι του Κουρτάκη που έκρυβε λίστα με δήμους - Aftodioikisi.gr",
-      "url": "https://www.aftodioikisi.gr/koinonia/i-leyki-ntoylapa-sto-spiti-toy-koyrtaki-poy-ekryve-lista-me-dimoys/",
-      "source": "Aftodioikisi.gr",
-      "snippet": "Η «λευκή ντουλάπα» στο σπίτι του Κουρτάκη που έκρυβε λίστα με δήμους Aftodioikisi.gr",
-      "published": "Thu, 10 Dec 2026 07:00:30 GMT",
+      "title": "Ρομά παρέσυρε ομόφυλό του σε συμπλοκή για χαλκό και αλουμίνιο στον ΧΥΤΑ Φυλής - Flash.gr",
+      "url": "https://www.flash.gr/roma-paresyre-omofylo-tou-se-sybloki-gia-chalko-ston-chyta-fylis-1667728",
+      "source": "Flash.gr",
+      "snippet": "Ρομά παρέσυρε ομόφυλό του σε συμπλοκή για χαλκό και αλουμίνιο στον ΧΥΤΑ Φυλής Flash.gr",
+      "published": "Fri, 11 Dec 2026 20:16:00 GMT",
       "lang": "el",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
+      "collected_utc": "2026-12-12T07:43:58+00:00"
     },
     {
-      "title": "Τι συμβαίνει εδώ και χρόνια στη Λητή Θεσσαλονίκης; – Οι καταγγελίες των κατοίκων απαιτούν απαντήσεις !!! — palavos.gr - Howl.Link",
-      "url": "https://t.co/ErZsHdlhxT",
-      "source": "Howl.Link",
-      "snippet": "Τι συμβαίνει εδώ και χρόνια στη Λητή Θεσσαλονίκης; – Οι καταγγελίες των κατοίκων απαιτούν απαντήσεις !!! — palavos.gr Howl.Link",
-      "published": "Thu, 10 Dec 2026 11:13:00 GMT",
+      "title": "ΧΥΤΑ Φυλής: Άντρας παρασύρεται από αυτοκίνητο ανάμεσα στα σκουπίδια- Βίντεο-ντοκουμέντο - Libre.gr",
+      "url": "https://www.libre.gr/2026/12/11/chyta-fylis-antras-parasyretai-apo-aft/",
+      "source": "Libre.gr",
+      "snippet": "ΧΥΤΑ Φυλής: Άντρας παρασύρεται από αυτοκίνητο ανάμεσα στα σκουπίδια- Βίντεο-ντοκουμέντο Libre.gr",
+      "published": "Fri, 11 Dec 2026 20:28:37 GMT",
       "lang": "el",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
+      "collected_utc": "2026-12-12T07:43:58+00:00"
+    },
+    {
+      "title": "Με εξαιρετικά μεγάλη συμμετοχή πολιτών η παρουσίαση του κοινωνικού απολογισμού των δομών του Δήμου Ναυπλιέων - Αργολικές Ειδήσεις",
+      "url": "https://www.argolikeseidhseis.gr/2026/12/blog-post_651.html",
+      "source": "Αργολικές Ειδήσεις",
+      "snippet": "Με εξαιρετικά μεγάλη συμμετοχή πολιτών η παρουσίαση του κοινωνικού απολογισμού των δομών του Δήμου Ναυπλιέων Αργολικές Ειδήσεις",
+      "published": "Fri, 11 Dec 2026 09:37:17 GMT",
+      "lang": "el",
+      "collected_utc": "2026-12-12T07:43:58+00:00"
     },
     {
       "title": "Έρχονταν στη Ρόδο και αφαιρούσαν χρήματα και κοσμήματα από σπίτια - Η ΡΟΔΙΑΚΗ",
-      "url": "https://rodiaki.gr/article/558255",
+      "url": "https://rodiaki.gr/article/558255/erxontan-sth-rodo-kai-afairoysan-xrhmata-kai-kosmhmata-apo-spitia",
       "source": "Η ΡΟΔΙΑΚΗ",
       "snippet": "Έρχονταν στη Ρόδο και αφαιρούσαν χρήματα και κοσμήματα από σπίτια Η ΡΟΔΙΑΚΗ",
-      "published": "Thu, 10 Dec 2026 07:00:04 GMT",
+      "published": "Fri, 11 Dec 2026 06:30:46 GMT",
       "lang": "el",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
+      "collected_utc": "2026-12-12T07:43:58+00:00"
     },
     {
-      "title": "Κτίριο της ΔΥΠΑ παραχωρείται για τη δημιουργία Κέντρου Γειτονιάς Ρομά - Ilia.news",
-      "url": "https://ilia.news/%CE%BA%CF%84%CE%AF%CF%81%CE%B9%CE%BF-%CF%84%CE%B7%CF%82-%CE%B4%CF%85%CF%80%CE%B1-%CF%80%CE%B1%CF%81%CE%B1%CF%87%CF%89%CF%81%CE%B5%CE%AF%CF%84%CE%B1%CE%B9-%CE%B3%CE%B9%CE%B1-%CF%84%CE%B7-%CE%B4%CE%B7/",
-      "source": "Ilia.news",
-      "snippet": "Κτίριο της ΔΥΠΑ παραχωρείται για τη δημιουργία Κέντρου Γειτονιάς Ρομά Ilia.news",
-      "published": "Thu, 10 Dec 2026 18:31:09 GMT",
+      "title": "Συμπλοκή Ρομά στον ΧΥΤΑ Φυλής: Άγριο ξύλο μεταξύ αντίπαλων ομάδων - Η Βραδυνή",
+      "url": "https://www.vradini.gr/ellada/symploki-roma-ston-xyta-fylis-agrio-xylo-metaxy-antipalon-omadon/1813585/",
+      "source": "Η Βραδυνή",
+      "snippet": "Συμπλοκή Ρομά στον ΧΥΤΑ Φυλής: Άγριο ξύλο μεταξύ αντίπαλων ομάδων Η Βραδυνή",
+      "published": "Fri, 11 Dec 2026 20:53:50 GMT",
       "lang": "el",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
+      "collected_utc": "2026-12-12T07:43:58+00:00"
     },
     {
-      "title": "Απύθμενο θράσος: Ρομά ηλεκτροδοτούσαν μία ολόκληρη γειτονιά από μία κολόνα της ΔΕΗ - Epoli.gr",
-      "url": "https://www.epoli.gr/apythmeno_thrasos_roma_ilektrodotoysan_mia_olokliri_geitonia_apo_mia_kolona_tis_dei-a-228645.html",
-      "source": "Epoli.gr",
-      "snippet": "Απύθμενο θράσος: Ρομά ηλεκτροδοτούσαν μία ολόκληρη γειτονιά από μία κολόνα της ΔΕΗ Epoli.gr",
-      "published": "Wed, 09 Dec 2026 12:53:00 GMT",
+      "title": "ΧΥΤΑ Φυλής: Ρομά πιάστηκαν στα χέρια για τον χαλκό και το αλουμίνιο. Τον χτύπησε με το αυτοκίνητο! - LamiaFM1.gr",
+      "url": "https://lamiafm1.gr/chyta-fylis-roma-piastikan-sta-cheria-gia-ton-chalko-kai-to-alouminio-ton-chtypise-me-to-aftokinito/",
+      "source": "LamiaFM1.gr",
+      "snippet": "ΧΥΤΑ Φυλής: Ρομά πιάστηκαν στα χέρια για τον χαλκό και το αλουμίνιο. Τον χτύπησε με το αυτοκίνητο! LamiaFM1.gr",
+      "published": "Sat, 12 Dec 2026 06:54:18 GMT",
       "lang": "el",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
+      "collected_utc": "2026-12-12T07:43:58+00:00"
     },
     {
-      "title": "Δωρεάν εξετάσεις HIV και ΣΜΝ σε πληθυσμό Ρομά του Δήμου Κομοτηνής από τον ΕΟΔΥ - φωνη της ροδοπης",
-      "url": "https://fonirodopis.gr/170356/dorean-exetaseis-hiv-kai-smn-se-plithysmo-roma-toy-dimoy-komotinis-apo-ton-eody/",
-      "source": "φωνη της ροδοπης",
-      "snippet": "Δωρεάν εξετάσεις HIV και ΣΜΝ σε πληθυσμό Ρομά του Δήμου Κομοτηνής από τον ΕΟΔΥ φωνη της ροδοπης",
-      "published": "Wed, 09 Dec 2026 16:23:24 GMT",
+      "title": "Μάχη μεταξύ Ρομά στον ΧΥΤΑ Φυλής - Παρέσυρε αντίπαλο με αυτοκίνητο για τα μέταλλα (βίντεο) - εφημερίδα δημοκρατία",
+      "url": "https://www.dimokratia.gr/ellada/776204/machi-metaxy-roma-ston-chyta-fylis-paresyre-antipalo-me-aytokinito-gia-ta/",
+      "source": "εφημερίδα δημοκρατία",
+      "snippet": "Μάχη μεταξύ Ρομά στον ΧΥΤΑ Φυλής - Παρέσυρε αντίπαλο με αυτοκίνητο για τα μέταλλα (βίντεο) εφημερίδα δημοκρατία",
+      "published": "Fri, 11 Dec 2026 21:29:46 GMT",
       "lang": "el",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
+      "collected_utc": "2026-12-12T07:43:58+00:00"
     },
     {
-      "title": "Θεσσαλονίκη: Άγρια καταδίωξη με οδηγό 14χρονο Ρομά – Εμβόλισε δύο περιπολικά για να ξεφύγει - HappenedNow.gr",
-      "url": "https://happenednow.gr/thessaloniki-agria-katadioxi-me-odigo-14chrono-roma-emvolise-dyo-peripolika-gia-na-xefygei/",
-      "source": "HappenedNow.gr",
-      "snippet": "Θεσσαλονίκη: Άγρια καταδίωξη με οδηγό 14χρονο Ρομά – Εμβόλισε δύο περιπολικά για να ξεφύγει HappenedNow.gr",
-      "published": "Thu, 10 Dec 2026 10:00:09 GMT",
+      "title": "Άγρια συμπλοκή Ρομά στον ΧΥΤΑ Φυλής: Άνδρας παρέσυρε με αυτοκίνητο μέλος αντίπαλης συμμορίας – Καταγγελίες για απειλές και ξυλοδαρμούς - KontraNews",
+      "url": "https://www.kontranews.gr/koinonia/agria-sybloki-roma-ston-chyta-fylis-andras-paresyre-me-aftokinito-melos-antipalis-symmorias-katangelies-gia-apeiles-kai-xylodarmous/",
+      "source": "KontraNews",
+      "snippet": "Άγρια συμπλοκή Ρομά στον ΧΥΤΑ Φυλής: Άνδρας παρέσυρε με αυτοκίνητο μέλος αντίπαλης συμμορίας – Καταγγελίες για απειλές και ξυλοδαρμούς KontraNews",
+      "published": "Fri, 11 Dec 2026 18:58:00 GMT",
       "lang": "el",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
+      "collected_utc": "2026-12-12T07:43:58+00:00"
     },
     {
-      "title": "Πάτρα: Απόπειρα απόδρασης από το Αστυνομικό Μέγαρο – τραυματίστηκε αστυνομικός - newsfire.gr",
-      "url": "https://newsfire.gr/koinonia/patra-apopeira-apodrasis-apo-to-astynomiko-megaro-travmatistike-astynomikos/",
-      "source": "newsfire.gr",
-      "snippet": "Πάτρα: Απόπειρα απόδρασης από το Αστυνομικό Μέγαρο – τραυματίστηκε αστυνομικός newsfire.gr",
-      "published": "Thu, 10 Dec 2026 11:33:44 GMT",
+      "title": "Φυλή: Αγριότητες από συμμορία Ρομά στον Χώρο Υγειονομικής Ταφής - Οδηγός εμβόλισε πεζό! - TheCaller",
+      "url": "https://thecaller.gr/ellada/fyli-agriotites-apo-symmoria-roma-ston-choro-ygeionomikis-tafis-odigos-emvolise-pezo/",
+      "source": "TheCaller",
+      "snippet": "Φυλή: Αγριότητες από συμμορία Ρομά στον Χώρο Υγειονομικής Ταφής - Οδηγός εμβόλισε πεζό! TheCaller",
+      "published": "Fri, 11 Dec 2026 19:58:05 GMT",
       "lang": "el",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
+      "collected_utc": "2026-12-12T07:43:58+00:00"
     },
     {
-      "title": "Głośno o tym, jak Fury potraktował Joshuę. Zawrzało przed walką - Interia Sport",
-      "url": "https://sport.interia.pl/boks/news-glosno-o-tym-jak-fury-potraktowal-joshue-zawrzalo-przed-walk,nId,23586389",
-      "source": "Interia Sport",
-      "snippet": "Głośno o tym, jak Fury potraktował Joshuę. Zawrzało przed walką Interia Sport",
-      "published": "Fri, 11 Dec 2026 06:47:28 GMT",
+      "title": "ΧΥΤΑ Φυλής: Άγρια συμπλοκή για τη συλλογή μετάλλων – Ρομά παρέσυρε με αυτοκίνητο μέλος αντίπαλης ομάδας - Ok News Gr",
+      "url": "https://oknews.gr/televtaies-eidiseis/chyta-fylis-agria-sybloki-gia-ti-syllogi-metallon-roma-paresyre-me-aftokinito-melos-antipalis-omadas/",
+      "source": "Ok News Gr",
+      "snippet": "ΧΥΤΑ Φυλής: Άγρια συμπλοκή για τη συλλογή μετάλλων – Ρομά παρέσυρε με αυτοκίνητο μέλος αντίπαλης ομάδας Ok News Gr",
+      "published": "Fri, 11 Dec 2026 19:51:11 GMT",
+      "lang": "el",
+      "collected_utc": "2026-12-12T07:43:58+00:00"
+    },
+    {
+      "title": "Αιματηρή συμπλοκή των Ρομά στον ΧΥΤΑ Φυλής: «Μας πιέζουν, έχουμε προβλήματα» – Καταγγελίες των εργαζομένων για απειλές και ξυλοδαρμούς - Athens Magazine",
+      "url": "https://www.athensmagazine.gr/article/news/ellada/aimatiri-simploki-ton-roma-ston-xita-filis-mas-piezoun-exoume-provlimata-katangelies-ton-ergazomenon-gia-apeiles-kai-xilodarmous/",
+      "source": "Athens Magazine",
+      "snippet": "Αιματηρή συμπλοκή των Ρομά στον ΧΥΤΑ Φυλής: «Μας πιέζουν, έχουμε προβλήματα» – Καταγγελίες των εργαζομένων για απειλές και ξυλοδαρμούς Athens Magazine",
+      "published": "Fri, 11 Dec 2026 19:17:21 GMT",
+      "lang": "el",
+      "collected_utc": "2026-12-12T07:43:58+00:00"
+    },
+    {
+      "title": "Βίντεο: Ρομά παρασύρει με το όχημά του μέλος αντίπαλης ομάδας στον ΧΥΤΑ Φυλής - Pronews.gr",
+      "url": "https://www.pronews.gr/amyna-asfaleia/esoteriki-asfaleia/vinteo-roma-parasyrei-me-to-oxima-tou-melos-antipalis-omadas-ston-xyta-fylis/",
+      "source": "Pronews.gr",
+      "snippet": "Βίντεο: Ρομά παρασύρει με το όχημά του μέλος αντίπαλης ομάδας στον ΧΥΤΑ Φυλής Pronews.gr",
+      "published": "Fri, 11 Dec 2026 19:44:15 GMT",
+      "lang": "el",
+      "collected_utc": "2026-12-12T07:43:58+00:00"
+    },
+    {
+      "title": "Δέκα χρόνια χωρίς την Έσμα Ρετζέποβα, τη βασίλισσα της μουσικής των Ρομά — μεγάλωσε 47 παιδιά και τραγούδησε μπροστά στον Τίτο, την Ίντιρα Γκάντι και τον Καντάφι - Слободен печат",
+      "url": "https://www.slobodenpecat.mk/el/deset-godini-bez-esma-redzhepova-kralicata-na-romskata-muzika-odgleda-47-deca-i-peeshe-pred-tito-indira-gandi-i-gadafi/",
+      "source": "Слободен печат",
+      "snippet": "Δέκα χρόνια χωρίς την Έσμα Ρετζέποβα, τη βασίλισσα της μουσικής των Ρομά — μεγάλωσε 47 παιδιά και τραγούδησε μπροστά στον Τίτο, την Ίντιρα Γκάντι και τον Καντάφι Слободен печат",
+      "published": "Fri, 11 Dec 2026 17:30:16 GMT",
+      "lang": "el",
+      "collected_utc": "2026-12-12T07:43:58+00:00"
+    },
+    {
+      "title": "Tak żyje i mieszka Don Vasyl. Król Romów urządził swoją niezwykłą willę w pałacowym stylu. Jest dużo złota i czerwieni - Gazeta Krakowska",
+      "url": "https://gazetakrakowska.pl/tak-zyje-i-mieszka-don-vasyl-krol-romow-urzadzil-swoja-niezwykla-wille-w-palacowym-stylu-jest-duzo-zlota-i-czerwieni/ar/c1p2-29605113",
+      "source": "Gazeta Krakowska",
+      "snippet": "Tak żyje i mieszka Don Vasyl. Król Romów urządził swoją niezwykłą willę w pałacowym stylu. Jest dużo złota i czerwieni Gazeta Krakowska",
+      "published": "Fri, 11 Dec 2026 16:28:33 GMT",
       "lang": "pl",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
+      "collected_utc": "2026-12-12T07:43:58+00:00"
     },
     {
-      "title": "Program tv dla Życie na marginesie. W romskich obozowiskach - Pilot WP",
-      "url": "https://pilot.wp.pl/program-tv/film/zycie-na-marginesie-w-romskich-obozowiskach-5728f8568c36cc1666160a7211b8ef67",
-      "source": "Pilot WP",
-      "snippet": "Program tv dla Życie na marginesie. W romskich obozowiskach Pilot WP",
-      "published": "Fri, 11 Dec 2026 00:27:54 GMT",
+      "title": "Najważniejsze newsy zebrane dla Ciebie. Oto przegląd wydarzeń dla Nowego Sącza (12.12). - Nowy Sącz Nasze Miasto",
+      "url": "https://nowysacz.naszemiasto.pl/prasowka-z-nowego-sacza-12-12-2026-przeglad-prasy-zestawienie-najwazniejszych-informacji/ar/c1p1-19738649",
+      "source": "Nowy Sącz Nasze Miasto",
+      "snippet": "Najważniejsze newsy zebrane dla Ciebie. Oto przegląd wydarzeń dla Nowego Sącza (12.12). Nowy Sącz Nasze Miasto",
+      "published": "Sat, 12 Dec 2026 04:49:37 GMT",
       "lang": "pl",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
+      "collected_utc": "2026-12-12T07:43:58+00:00"
     },
     {
       "title": "Tak luksusowo mieszka Don Vasyl. Zobacz bogate wnętrza domu artysty! - GP24",
-      "url": "https://gp24.pl/zloto-krysztaly-i-cyganska-dusza-tak-wyglada-luksusowa-rezydencja-dona-vasyla-11-12-2026/ar/c9p2-29417133",
+      "url": "https://gp24.pl/zloto-krysztaly-i-cyganska-dusza-tak-wyglada-luksusowa-rezydencja-dona-vasyla-12-12-2026/ar/c9p2-29417133",
       "source": "GP24",
       "snippet": "Tak luksusowo mieszka Don Vasyl. Zobacz bogate wnętrza domu artysty! GP24",
-      "published": "Fri, 11 Dec 2026 06:54:12 GMT",
+      "published": "Sat, 12 Dec 2026 00:14:35 GMT",
       "lang": "pl",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
+      "collected_utc": "2026-12-12T07:43:58+00:00"
     },
     {
-      "title": "Gorąco na ważeniu. Joshua wyciągnął rękę. Zobacz, co zrobił Fury - SportoweFakty",
-      "url": "https://sportowefakty.wp.pl/boks/1288680/goraco-na-wazeniu-joshua-wyciagnal-reke-zobacz-co-zrobil-fury",
+      "title": "Joanna Kulig chętnie wraca w rodzinne strony. To Muszynka ją ukształtowała - Gazeta Krakowska",
+      "url": "https://gazetakrakowska.pl/tak-mieszka-i-zyje-joanna-kulig-w-warszawskiej-kamienicy-z-malej-muszynki-na-swiatowe-ekrany-aktorka-chetnie-wraca-w-rodzinne-strony/gh/c13p2-29208903/3",
+      "source": "Gazeta Krakowska",
+      "snippet": "Joanna Kulig chętnie wraca w rodzinne strony. To Muszynka ją ukształtowała Gazeta Krakowska",
+      "published": "Sat, 12 Dec 2026 00:20:59 GMT",
+      "lang": "pl",
+      "collected_utc": "2026-12-12T07:43:58+00:00"
+    },
+    {
+      "title": "Tak mieszka i żyje Joanna Kulig w warszawskiej kamienicy. Z małej Muszynki na światowe ekrany. Aktorka chętnie wraca w rodzinne strony - Gazeta Krakowska",
+      "url": "https://gazetakrakowska.pl/tak-mieszka-i-zyje-joanna-kulig-w-warszawskiej-kamienicy-z-malej-muszynki-na-swiatowe-ekrany-aktorka-chetnie-wraca-w-rodzinne-strony/gh/c13p2-29208903/2",
+      "source": "Gazeta Krakowska",
+      "snippet": "Tak mieszka i żyje Joanna Kulig w warszawskiej kamienicy. Z małej Muszynki na światowe ekrany. Aktorka chętnie wraca w rodzinne strony Gazeta Krakowska",
+      "published": "Fri, 11 Dec 2026 23:22:44 GMT",
+      "lang": "pl",
+      "collected_utc": "2026-12-12T07:43:58+00:00"
+    },
+    {
+      "title": "Wojciech Cejrowski - boso przez świat, Odcinek 89 - Pilot WP",
+      "url": "https://pilot.wp.pl/vod/kanaly-tv,34/zoom,8409/2026-12-13/wojciech-cejrowski---boso-przez-swiat,10187910",
+      "source": "Pilot WP",
+      "snippet": "Wojciech Cejrowski - boso przez świat, Odcinek 89 Pilot WP",
+      "published": "Sat, 12 Dec 2026 00:45:57 GMT",
+      "lang": "pl",
+      "collected_utc": "2026-12-12T07:43:58+00:00"
+    },
+    {
+      "title": "Jedni odetchnęli, na Klinach powiało grozą. Tak Kraków reaguje na nowe warianty trasy S7 do Myślenic - Gazeta Krakowska",
+      "url": "https://gazetakrakowska.pl/jedni-odetchneli-na-klinach-powialo-groza-tak-krakow-reaguje-na-nowe-warianty-trasy-s7-do-myslenic/gh/c1p2-29604553/2",
+      "source": "Gazeta Krakowska",
+      "snippet": "Jedni odetchnęli, na Klinach powiało grozą. Tak Kraków reaguje na nowe warianty trasy S7 do Myślenic Gazeta Krakowska",
+      "published": "Fri, 11 Dec 2026 18:49:28 GMT",
+      "lang": "pl",
+      "collected_utc": "2026-12-12T07:43:58+00:00"
+    },
+    {
+      "title": "Lekarze dawali mu jeden procent szans. Wygrał najważniejszą walkę życia - Przegląd Sportowy",
+      "url": "https://przegladsportowy.onet.pl/boks/lekarze-dawali-mu-jeden-procent-szans-wygral-najwazniejsza-walke-zycia/10ef4fn",
+      "source": "Przegląd Sportowy",
+      "snippet": "Lekarze dawali mu jeden procent szans. Wygrał najważniejszą walkę życia Przegląd Sportowy",
+      "published": "Fri, 11 Dec 2026 18:30:00 GMT",
+      "lang": "pl",
+      "collected_utc": "2026-12-12T07:43:58+00:00"
+    },
+    {
+      "title": "Po tym geście w ringu zawrzało. Hughie Fury ruszył do Joshuy. Ochrona w akcji - Interia Sport",
+      "url": "https://sport.interia.pl/boks/news-po-tym-gescie-w-ringu-zawrzalo-hughie-fury-ruszyl-do-joshuy,nId,23587062",
+      "source": "Interia Sport",
+      "snippet": "Po tym geście w ringu zawrzało. Hughie Fury ruszył do Joshuy. Ochrona w akcji Interia Sport",
+      "published": "Sat, 12 Dec 2026 06:56:58 GMT",
+      "lang": "pl",
+      "collected_utc": "2026-12-12T07:43:58+00:00"
+    },
+    {
+      "title": "\"Kryminał\". Grzmią po walce Fury-Joshua - SportoweFakty",
+      "url": "https://sportowefakty.wp.pl/boks/1288915/kryminal-grzmia-po-walce-fury-joshua",
       "source": "SportoweFakty",
-      "snippet": "Gorąco na ważeniu. Joshua wyciągnął rękę. Zobacz, co zrobił Fury SportoweFakty",
-      "published": "Thu, 10 Dec 2026 20:29:43 GMT",
+      "snippet": "\"Kryminał\". Grzmią po walce Fury-Joshua SportoweFakty",
+      "published": "Sat, 12 Dec 2026 06:46:21 GMT",
       "lang": "pl",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
+      "collected_utc": "2026-12-12T07:43:58+00:00"
     },
     {
-      "title": "Życie w przyczepie kempingowej i historia rodziny: jak Tyson Fury stał się Królem Cyganów - UA.NEWS",
-      "url": "https://ua.news/pl/sport/zhittia-v-budinku-na-kolesakh-i-rodinna-istoriia-iak-taison-fiuri-stav-tsiganskim-korolem",
-      "source": "UA.NEWS",
-      "snippet": "Życie w przyczepie kempingowej i historia rodziny: jak Tyson Fury stał się Królem Cyganów UA.NEWS",
-      "published": "Thu, 10 Dec 2026 08:44:32 GMT",
+      "title": "Ma siedmioro dzieci. Wszystkim synom daje takie samo imię - SportoweFakty",
+      "url": "https://sportowefakty.wp.pl/boks-zawodowy/1288744/ma-siedmioro-dzieci-wszystkim-synom-daje-takie-samo-imie",
+      "source": "SportoweFakty",
+      "snippet": "Ma siedmioro dzieci. Wszystkim synom daje takie samo imię SportoweFakty",
+      "published": "Fri, 11 Dec 2026 10:18:47 GMT",
       "lang": "pl",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
+      "collected_utc": "2026-12-12T07:43:58+00:00"
     },
     {
-      "title": "Wspierała Nord Stream 2. Może przejąć kontrolę nad SPD! - wPolityce.pl",
-      "url": "https://wpolityce.pl/swiat/wspierala-nord-stream-2-moze-przejac-kontrole-nad-spd,369081",
-      "source": "wPolityce.pl",
-      "snippet": "Wspierała Nord Stream 2. Może przejąć kontrolę nad SPD! wPolityce.pl",
-      "published": "Thu, 10 Dec 2026 10:16:33 GMT",
+      "title": "Sceny pod hotelem. Doszło do skandalu przed hitową walką - SportoweFakty",
+      "url": "https://sportowefakty.wp.pl/boks/1288815/sceny-pod-hotelem-doszlo-do-skandalu-przed-hitowa-walka",
+      "source": "SportoweFakty",
+      "snippet": "Sceny pod hotelem. Doszło do skandalu przed hitową walką SportoweFakty",
+      "published": "Fri, 11 Dec 2026 16:21:18 GMT",
       "lang": "pl",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
+      "collected_utc": "2026-12-12T07:43:58+00:00"
     },
     {
-      "title": "To miejsce domagało się w Krakowie upamiętnienia. Memoriał Muzeum KL Plaszow gotowy - Dziennik Polski",
-      "url": "https://dziennikpolski24.pl/to-miejsce-domagalo-sie-w-krakowie-upamietnienia-memorial-muzeum-kl-plaszow-gotowy/ar/c13p2-29600285",
-      "source": "Dziennik Polski",
-      "snippet": "To miejsce domagało się w Krakowie upamiętnienia. Memoriał Muzeum KL Plaszow gotowy Dziennik Polski",
-      "published": "Thu, 10 Dec 2026 13:45:15 GMT",
+      "title": "Miała 16 lat, gdy wyszła za mąż. Ojciec wydał zgodę - SportoweFakty",
+      "url": "https://sportowefakty.wp.pl/sportowybar/1288794/miala-16-lat-gdy-wyszla-za-maz-ojciec-wydal-zgode",
+      "source": "SportoweFakty",
+      "snippet": "Miała 16 lat, gdy wyszła za mąż. Ojciec wydał zgodę SportoweFakty",
+      "published": "Fri, 11 Dec 2026 14:07:55 GMT",
       "lang": "pl",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
+      "collected_utc": "2026-12-12T07:43:58+00:00"
     },
     {
-      "title": "Gorąco między Furym a Joshuą. Mocna wymiana zdań na konferencji - MMA.pl",
-      "url": "https://mma.pl/goraco-miedzy-furym-a-joshua-mocna-wymiana-zdan-na-konferencji/?utm_source=rss&utm_medium=rss&utm_campaign=goraco-miedzy-furym-a-joshua-mocna-wymiana-zdan-na-konferencji",
-      "source": "MMA.pl",
-      "snippet": "Gorąco między Furym a Joshuą. Mocna wymiana zdań na konferencji MMA.pl",
-      "published": "Thu, 10 Dec 2026 09:59:00 GMT",
-      "lang": "pl",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
-    },
-    {
-      "title": "Literatura cigana e quilombola é tema de encontro na Biblioteca Nacional - Correio Braziliense",
-      "url": "https://www.correiobraziliense.com.br/diversao-e-arte/2026/12/7552506-literatura-cigana-e-quilombola-e-tema-de-encontro-gratuito-na-biblioteca-nacional.html",
-      "source": "Correio Braziliense",
-      "snippet": "Literatura cigana e quilombola é tema de encontro na Biblioteca Nacional Correio Braziliense",
-      "published": "Thu, 10 Dec 2026 20:16:00 GMT",
+      "title": "Este episódio não se encontra disponível - RTP",
+      "url": "https://www.rtp.pt/play/p17520/e/querido-amanha",
+      "source": "RTP",
+      "snippet": "Este episódio não se encontra disponível RTP",
+      "published": "Fri, 11 Dec 2026 03:14:19 GMT",
       "lang": "pt",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
+      "collected_utc": "2026-12-12T07:43:58+00:00"
     },
     {
-      "title": "Letras ciganas e quilombolas - www.correiodamanha.com.br",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWTJleHpBMDJwS0FsRzJPNEJjb2t4aHNnUkYxaEhSbHNHRHZ2VUM3T3pSbGJ5bGc0bGxoUm9ZZGRfWFdQTDh2aTdCcVhWcFpRV3YyZ3FzZHVPYjJkS2VvV1BDVW5OTkRkdmJjeWVYOV9PV0FRTC1pS3ZLc05hVjBZWDFGTFJuamxZYnBURU1jMVI1R0pNTFVxbDdFRHR2THVuTk9FXzB4TGg5Zk50cmI1dGkzWXVWRFhqUVh3?oc=5",
-      "source": "www.correiodamanha.com.br",
-      "snippet": "Letras ciganas e quilombolas www.correiodamanha.com.br",
-      "published": "Thu, 10 Dec 2026 20:11:00 GMT",
+      "title": "Família contesta ação da PM e cobra apuração em caso de cigano morto em Camaçari - Bahia Notícias",
+      "url": "https://www.bahianoticias.com.br/amp/municipios/noticia/53780-familia-contesta-acao-da-pm-apos-cigano-morrer-baleado-em-camacari",
+      "source": "Bahia Notícias",
+      "snippet": "Família contesta ação da PM e cobra apuração em caso de cigano morto em Camaçari Bahia Notícias",
+      "published": "Fri, 11 Dec 2026 20:30:00 GMT",
       "lang": "pt",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
+      "collected_utc": "2026-12-12T07:43:58+00:00"
     },
     {
-      "title": "Aleto recebe jovens de comunidades tradicionais, com apresentação de projetos de educação ambiental - Assembleia Legislativa do Estado do Tocantins",
-      "url": "https://www.al.to.leg.br/noticia/17254/aleto-recebe-jovens-de-comunidades-tradicionais-com-apresentacao-de-projetos-de-educacao-ambiental",
-      "source": "Assembleia Legislativa do Estado do Tocantins",
-      "snippet": "Aleto recebe jovens de comunidades tradicionais, com apresentação de projetos de educação ambiental Assembleia Legislativa do Estado do Tocantins",
-      "published": "Wed, 09 Dec 2026 20:39:00 GMT",
+      "title": "Jovem cigano morre após ser baleado durante ação policial em Camaçari - Portal Abrantes",
+      "url": "https://www.portalabrantes.com.br/noticia/50412-jovem-cigano-morre-apos-ser-baleado-durante-acao-policial-em-camacari",
+      "source": "Portal Abrantes",
+      "snippet": "Jovem cigano morre após ser baleado durante ação policial em Camaçari Portal Abrantes",
+      "published": "Fri, 11 Dec 2026 09:10:00 GMT",
       "lang": "pt",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
+      "collected_utc": "2026-12-12T07:43:58+00:00"
     },
     {
-      "title": "Cigano é morto durante operação policial em Camaçari; familiares pedem justiça - Aratu On",
-      "url": "https://aratuon.com.br/seguranca/cigano-e-morto-durante-acao-policial-em-camacari-familiares-pedem-justica-/",
-      "source": "Aratu On",
-      "snippet": "Cigano é morto durante operação policial em Camaçari; familiares pedem justiça Aratu On",
-      "published": "Thu, 10 Dec 2026 15:45:00 GMT",
+      "title": "Família contesta ação da Polícia Militar e exige apuração sobre morte de jovem cigano em Camaçari - O Eco Jornal Online",
+      "url": "https://oecojornal.com.br/familia-contesta-acao-da-pm-cigano-morto-camacari/",
+      "source": "O Eco Jornal Online",
+      "snippet": "Família contesta ação da Polícia Militar e exige apuração sobre morte de jovem cigano em Camaçari O Eco Jornal Online",
+      "published": "Fri, 11 Dec 2026 20:53:41 GMT",
       "lang": "pt",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
+      "collected_utc": "2026-12-12T07:43:58+00:00"
     },
     {
-      "title": "Cigano de 26 anos morre após confronto com policiais em Camaçari - A TARDE",
-      "url": "https://atarde.com.br/policia/cigano-de-26-anos-morre-apos-confronto-com-policiais-em-camacari-1412295",
-      "source": "A TARDE",
-      "snippet": "Cigano de 26 anos morre após confronto com policiais em Camaçari A TARDE",
-      "published": "Thu, 10 Dec 2026 19:13:26 GMT",
+      "title": "TCE-MG suspende licenciamento de projetos de terras raras no Sul de Minas - O Fator",
+      "url": "https://ofator.com.br/informacao/tce-mg-suspende-licenciamento-de-projetos-de-terras-raras-no-sul-de-minas/",
+      "source": "O Fator",
+      "snippet": "TCE-MG suspende licenciamento de projetos de terras raras no Sul de Minas O Fator",
+      "published": "Fri, 11 Dec 2026 16:50:00 GMT",
       "lang": "pt",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
+      "collected_utc": "2026-12-12T07:43:58+00:00"
     },
     {
-      "title": "Os ambiciosos planos do cigano são dificultados pela dura realidade - Segunda Base",
-      "url": "https://www.segundabase.com.br/competicoes/os-ambiciosos-planos-do-cigano-sao-dificultados-pela-dura-realidade/376389/",
-      "source": "Segunda Base",
-      "snippet": "Os ambiciosos planos do cigano são dificultados pela dura realidade Segunda Base",
-      "published": "Thu, 10 Dec 2026 19:32:27 GMT",
+      "title": "UEPB vai abrir quase 6 mil vagas no Sisu 2027 - G1",
+      "url": "https://g1.globo.com/google/amp/pb/paraiba/la-vem-o-enem/noticia/2026/12/10/uepb-vai-abrir-quase-6-mil-vagas-no-sisu-2027.ghtml",
+      "source": "G1",
+      "snippet": "UEPB vai abrir quase 6 mil vagas no Sisu 2027 G1",
+      "published": "Thu, 10 Dec 2026 23:04:11 GMT",
       "lang": "pt",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
+      "collected_utc": "2026-12-12T07:43:58+00:00"
     },
     {
-      "title": "Ação da polícia deixa jovem morto em acampamento cigano de Camaçari - bahia no ar",
-      "url": "https://bahianoar.com/acao-da-policia-deixa-jovem-morto-em-acampamento-cigano-de-camacari/",
-      "source": "bahia no ar",
-      "snippet": "Ação da polícia deixa jovem morto em acampamento cigano de Camaçari bahia no ar",
-      "published": "Thu, 10 Dec 2026 19:37:46 GMT",
+      "title": "UEPB no Sisu 2027 reserva metade das vagas para cotas: veja quem pode concorrer - Blog do Vestibular",
+      "url": "https://www.blogdovestibular.com/sisu/uepb-sisu-2027-vagas-cursos-cotas.html",
+      "source": "Blog do Vestibular",
+      "snippet": "UEPB no Sisu 2027 reserva metade das vagas para cotas: veja quem pode concorrer Blog do Vestibular",
+      "published": "Fri, 11 Dec 2026 16:29:30 GMT",
       "lang": "pt",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
+      "collected_utc": "2026-12-12T07:43:58+00:00"
     },
     {
-      "title": "Família cigana é levada à delegacia após confusão em bar no bairro Santíssimo, em Santarém. VEJA VÍDEO - Portal do Zacarias",
-      "url": "https://portaldozacarias.com.br/site/noticia/familia-cigana-e-levada-a-delegacia-apos-confusao-em-bar-no-bairro-santissimo--em-santarem--veja-video/",
-      "source": "Portal do Zacarias",
-      "snippet": "Família cigana é levada à delegacia após confusão em bar no bairro Santíssimo, em Santarém. VEJA VÍDEO Portal do Zacarias",
-      "published": "Thu, 10 Dec 2026 14:35:58 GMT",
+      "title": "ABC Paulista recebe primeira Feira Literária da Casa de Bruxa, com lançamentos e atividades sobre magia e esoterismo - ABC Repórter",
+      "url": "https://abcreporter.com.br/2026/12/11/abc-paulista-recebe-primeira-feira-literaria-da-casa-de-bruxa-com-lancamentos-e-atividades-sobre-magia-e-esoterismo/",
+      "source": "ABC Repórter",
+      "snippet": "ABC Paulista recebe primeira Feira Literária da Casa de Bruxa, com lançamentos e atividades sobre magia e esoterismo ABC Repórter",
+      "published": "Fri, 11 Dec 2026 16:02:42 GMT",
       "lang": "pt",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
+      "collected_utc": "2026-12-12T07:43:58+00:00"
     },
     {
-      "title": "URGENTE! Homem é morto a tiros dentro de acampamento cigano em Camaçari - Alô Juca",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZHRuam9FT0Q4UDJ4eWwxZjZiMWd2V0wzUnJVOEVRYXZTbE1pUnc5bXB3UmlaZW1fNUptMU5QQzliZUpWSWE5MmtFU19zZDh3Zi0xdExDWHhXOEs0ZWV6bFBOenIyVEd4QlgydHhlcWlvLVptWVROMW9ocHRYc2ZJX1FmcnNidm9NSnY1Wm01SnJsZ0JCaTdfUG9sS2dybmk2WlhlNWd0R1g?oc=5",
-      "source": "Alô Juca",
-      "snippet": "URGENTE! Homem é morto a tiros dentro de acampamento cigano em Camaçari Alô Juca",
-      "published": "Thu, 10 Dec 2026 15:50:00 GMT",
+      "title": "DF tem lançamento de disco, exposição e colônia de férias neste fim de semana - Portal do Holanda",
+      "url": "https://novo2026.portaldoholanda.com.br/brasilia/df-tem-lancamento-de-disco-exposicao-e-colonia-de-ferias-neste-fim-de-semana",
+      "source": "Portal do Holanda",
+      "snippet": "DF tem lançamento de disco, exposição e colônia de férias neste fim de semana Portal do Holanda",
+      "published": "Fri, 11 Dec 2026 05:11:00 GMT",
       "lang": "pt",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
+      "collected_utc": "2026-12-12T07:43:58+00:00"
     },
     {
-      "title": "Homem morre após atropelamentos repetidos e agressão no nordeste da Bahia - Itamaraju Notícias",
-      "url": "https://itamarajunoticias.com.br/editorial/bahia/video-homem-morre-apos-ser-atropelado-varias-vezes-e-agredido-no-nordeste-da-bahia/",
-      "source": "Itamaraju Notícias",
-      "snippet": "Homem morre após atropelamentos repetidos e agressão no nordeste da Bahia Itamaraju Notícias",
-      "published": "Thu, 10 Dec 2026 12:04:54 GMT",
+      "title": "Niltinho exalta perfil conciliador de Otto Alencar e cita conselho sobre brigas na política - Política ao Ponto",
+      "url": "https://politicaaoponto.com.br/niltinho-exalta-perfil-conciliador-de-otto-alencar-e-cita-conselho-sobre-brigas-na-politica/",
+      "source": "Política ao Ponto",
+      "snippet": "Niltinho exalta perfil conciliador de Otto Alencar e cita conselho sobre brigas na política Política ao Ponto",
+      "published": "Thu, 10 Dec 2026 15:12:46 GMT",
       "lang": "pt",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
+      "collected_utc": "2026-12-12T07:43:58+00:00"
     },
     {
-      "title": "SD kritiska mot romska gravar på kyrkogård i Malmö - TV4 Nyheterna",
-      "url": "https://www.tv4.se/klipp/va/20913321/sd-kritiska-mot-romska-gravar-pa-kyrkogard-i-malmo",
-      "source": "TV4 Nyheterna",
-      "snippet": "SD kritiska mot romska gravar på kyrkogård i Malmö TV4 Nyheterna",
-      "published": "Thu, 10 Dec 2026 04:58:36 GMT",
-      "lang": "sv",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
+      "title": "Anthony Joshua entrou em confronto com o irmão de Tyson Fury, Hugh, no ringue após o gesto de cortar a garganta do Rei Cigano - www.segundabase.com.br",
+      "url": "https://www.segundabase.com.br/competicoes/anthony-joshua-entrou-em-confronto-com-o-irmao-de-tyson-fury-hugh-no-ringue-apos-o-gesto-de-cortar-a-garganta-do-rei-cigano/376835/",
+      "source": "www.segundabase.com.br",
+      "snippet": "Anthony Joshua entrou em confronto com o irmão de Tyson Fury, Hugh, no ringue após o gesto de cortar a garganta do Rei Cigano www.segundabase.com.br",
+      "published": "Sat, 12 Dec 2026 03:45:29 GMT",
+      "lang": "pt",
+      "collected_utc": "2026-12-12T07:43:58+00:00"
     },
     {
-      "title": "Regionstyrelsen 10 december 2026 - Region Skåne",
-      "url": "https://www.skane.se/om-region-skane/press-och-nyheter/nyheter/2026/regionstyrelsen-10-december-2026/?parentQueryReferer=true",
-      "source": "Region Skåne",
-      "snippet": "Regionstyrelsen 10 december 2026 Region Skåne",
-      "published": "Thu, 10 Dec 2026 11:10:46 GMT",
-      "lang": "sv",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
+      "title": "Morte de jovem cigano durante ação da PM em Camaçari gera revolta e cobrança por investigação - Mais Região",
+      "url": "https://www.maisregiao.com.br/noticia/96823/morte-de-jovem-cigano-durante-acao-da-pm-em-camacari-gera-revolta-e-cobranca-por-investigacao",
+      "source": "Mais Região",
+      "snippet": "Morte de jovem cigano durante ação da PM em Camaçari gera revolta e cobrança por investigação Mais Região",
+      "published": "Fri, 11 Dec 2026 14:08:00 GMT",
+      "lang": "pt",
+      "collected_utc": "2026-12-12T07:43:58+00:00"
     },
     {
-      "title": "Elever i Ulricehamn byggde Auschwitz som pepparkakshus - Omni – Alla nyheter. Alla perspektiv.",
-      "url": "https://omni.se/elever-i-ulricehamn-byggde-auschwitz-som-pepparkakshus/a/GPaE0x",
-      "source": "Omni – Alla nyheter. Alla perspektiv.",
-      "snippet": "Elever i Ulricehamn byggde Auschwitz som pepparkakshus Omni – Alla nyheter. Alla perspektiv.",
-      "published": "Wed, 09 Dec 2026 13:35:15 GMT",
-      "lang": "sv",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
-    },
-    {
-      "title": "Alma & Britt-Inger: Sostar djas palal na anglal? Kaski si e rensponsibilita? - Sveriges Radio",
-      "url": "https://www.sverigesradio.se/artikel/alma-britt-inger-sostar-djas-palal-na-anglal-kaski-si-e-rensponsibilita",
+      "title": "Nevimata - nyheter för romer - Sveriges Radio",
+      "url": "https://www.sverigesradio.se/avsnitt/2896971",
       "source": "Sveriges Radio",
-      "snippet": "Alma & Britt-Inger: Sostar djas palal na anglal? Kaski si e rensponsibilita? Sveriges Radio",
-      "published": "Thu, 10 Dec 2026 13:32:18 GMT",
+      "snippet": "Nevimata - nyheter för romer Sveriges Radio",
+      "published": "Fri, 11 Dec 2026 11:36:16 GMT",
       "lang": "sv",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
+      "collected_utc": "2026-12-12T07:43:58+00:00"
     },
     {
-      "title": "Soraya Post chi pachal ke o raporto kerela pharujipe - Sveriges Radio",
-      "url": "https://www.sverigesradio.se/artikel/soraya-post-chi-pachal-ke-o-raporto-kerela-pharujipe",
+      "title": "RomanoParken – Jekh than kaj sikavel e romengi historia - Sveriges Radio",
+      "url": "https://www.sverigesradio.se/artikel/romanoparken-jekh-than-kaj-sikavel-e-romengi-historia",
       "source": "Sveriges Radio",
-      "snippet": "Soraya Post chi pachal ke o raporto kerela pharujipe Sveriges Radio",
-      "published": "Thu, 10 Dec 2026 06:46:38 GMT",
+      "snippet": "RomanoParken – Jekh than kaj sikavel e romengi historia Sveriges Radio",
+      "published": "Fri, 11 Dec 2026 13:33:17 GMT",
       "lang": "sv",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
+      "collected_utc": "2026-12-12T07:43:58+00:00"
     },
     {
-      "title": "Ce planuri are familia Pavăl după intrarea Dedeman pe piața din Grecia",
-      "url": "https://www.cotidianul.ro/ce-planuri-are-familia-paval-dupa-intrarea-dedeman-pe-piata-din-grecia/",
-      "source": "cotidianul.ro",
+      "title": "Gelo e povertà uccidono nel 2026 : così un neonato è morto per il freddo nel passeggino",
+      "url": "https://www.ilgiorno.it/pavia/cronaca/neonato-morto-per-il-freddo-nel-passeggikno-gz2th3ud",
+      "source": "ilgiorno.it",
       "snippet": "",
-      "published": "20261210T150000Z",
-      "lang": "Romanian",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
+      "published": "20261212T013000Z",
+      "lang": "Italian",
+      "collected_utc": "2026-12-12T07:43:58+00:00"
     },
     {
-      "title": "Sanz vincula el nuevo plan de salud pública a la IA y pide mayor proyección internacional a la EASP de Granada",
-      "url": "https://www.ideal.es/granada/sanz-vincula-nuevo-plan-salud-publica-ia-20261210135052-nt.html",
-      "source": "ideal.es",
+      "title": "เช็กดวงประจำวันที่ 12 ธ . ค . 69 ราศีที่ดาวศรีสถิต  ตุล  ราศีที่ดาวกาลีสถิต  พิจิก  ",
+      "url": "https://www.dailynews.co.th/articles/6429799/",
+      "source": "dailynews.co.th",
       "snippet": "",
-      "published": "20261210T150000Z",
+      "published": "20261212T013000Z",
+      "lang": "Thai",
+      "collected_utc": "2026-12-12T07:43:58+00:00"
+    },
+    {
+      "title": "Tyson Fury v Anthony Joshua : Live updates from heavyweight clash in Wales",
+      "url": "https://www.nzherald.co.nz/sport/boxing/tyson-fury-v-anthony-joshua-live-updates-from-heavyweight-clash-in-wales/GFEXJ57JSZAQRKYQANT3CEO4NQ/",
+      "source": "nzherald.co.nz",
+      "snippet": "",
+      "published": "20261212T013000Z",
+      "lang": "English",
+      "collected_utc": "2026-12-12T07:43:58+00:00"
+    },
+    {
+      "title": "Fogones solidarios con Astrapace",
+      "url": "https://www.laverdad.es/gastronomia/fogones-solidarios-astrapace-20261210235039-nt.html",
+      "source": "laverdad.es",
+      "snippet": "",
+      "published": "20261212T013000Z",
       "lang": "Spanish",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
+      "collected_utc": "2026-12-12T07:43:58+00:00"
     },
     {
-      "title": "El Ayuntamiento colabora con Secretariado Gitano para promover la inclusión laboral del colectivo mejorando la formación y el acceso al empleo",
-      "url": "https://www.lacerca.com/noticias/albacete/ayuntamiento-secretariado-gitano-promover-inclusion-colectivo-formacion-acceso-840599-1.html",
-      "source": "lacerca.com",
+      "title": "Why Gypsy Rose Blanchard Feels  Broken  After Death Of Partner Ken Urker",
+      "url": "https://mix1033fm.iheart.com/content/2026-12-09-why-gypsy-rose-blanchard-feels-broken-after-death-of-partner-ken-urker/",
+      "source": "mix1033fm.iheart.com",
       "snippet": "",
-      "published": "20261210T150000Z",
-      "lang": "Spanish",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
-    },
-    {
-      "title": "Un total de 52 clubes deportivos son beneficiarios en dos convocatorias de ayudas del Ayuntamiento de Cuenca por una cuantía total de 320 . 000 euros",
-      "url": "https://www.lacerca.com/noticias/cuenca/total-clubes-deportivos-ayudas-cuenca-cuantia-000-euros-840613-1.html",
-      "source": "lacerca.com",
-      "snippet": "",
-      "published": "20261210T150000Z",
-      "lang": "Spanish",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
-    },
-    {
-      "title": "Más de 50 clubes deportivos de Cuenca reciben 320 . 000 euros a través de dos convocatorias de ayudas del Ayuntamiento",
-      "url": "https://www.lacerca.com/noticias/cuenca/clubes-deportivos-cuenca-000-euros-convocatorias-ayudas-ayuntamiento-840607-1.html",
-      "source": "lacerca.com",
-      "snippet": "",
-      "published": "20261210T150000Z",
-      "lang": "Spanish",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
-    },
-    {
-      "title": "Прокуратурата в Плевен проверява насилието в интерната в Подем",
-      "url": "https://tv7.bg/novini/bulgaria/prokuraturata-v-pleven-proveryava-nasilieto-v-internata-v-podem/",
-      "source": "tv7.bg",
-      "snippet": "",
-      "published": "20261210T150000Z",
-      "lang": "Bulgarian",
-      "collected_utc": "2026-12-11T07:44:11+00:00"
+      "published": "20261209T234500Z",
+      "lang": "English",
+      "collected_utc": "2026-12-12T07:43:58+00:00"
     }
   ]
 }
