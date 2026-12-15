@@ -1,143 +1,135 @@
-# Kandidáti — 2026-12-15T07:47:10+00:00 (35 položek)
+# Kandidáti — 2026-12-15T20:28:01+00:00 (33 položek)
 
-_Zdroje: Google News 96 · GDELT 0 (disabled) · feedy 5 · watch 2_
+_Zdroje: Google News 125 · GDELT 0 (disabled) · feedy 7 · watch 3_
 
-1. **Dobrá zpráva: Soud v Argentině uznal útok na čtyři lesbické ženy za zločin z nenávisti. Pachatele odsoudil na doživotí** — https://amnesty.cz/feed/ [cs]
-   https://amnesty.cz/dobra-zprava-soud-v-argentine-uznal-utok-na-ctyri-lesbicke-zeny-za-zlocin-z-nenavisti-pachatele-odsoudil-na-dozivoti/
-   Argentinský soud odsoudil pachatele brutálního útoku na čtyři lesbické ženy ve čtvrti Barracas v Buenos Aires k doživotnímu vězení. Uznal přitom, že jeho čin byl motivován nenávistí a diskriminací na 
+1. **Reforma tlačí lidi do bytové nouze a na ulici. Organizace vyzývají premiéra Babiše k okamžité nápravě a nabízí pomocnou ruku** — https://socialnibydleni.org/feed [cs]
+   https://socialnibydleni.org/aktuality/reforma-tlaci-lidi-do-bytove-nouze-a-na-ulici-organizace-vyzyvaji-premiera-babise-k-okamzite-naprave-a-nabizi-pomocnou-ruku
+   Praha, 15. 12. 2026 Devastační dopady na chudé domácnosti, měsíce dlouhé čekání na peníze na bydlení, přetížené sociální služby i úředníci na úřadech práce a pád dalších a dalších rodin na dno. I tak 
 
-2. **Izrael prodloužil zadržování doktora Hussama Abu Safiyi o dalších šest měsíců. Nadále nemá přístup k odpovídající zdravotní péči** — https://amnesty.cz/feed/ [cs]
-   https://amnesty.cz/izrael-prodlouzil-zadrzovani-doktora-hussama-abu-safiyi-o-dalsich-sest-mesicu-nadale-nema-pristup-k-odpovidajici-zdravotni-peci/
-   Dne 18. listopadu 2026 izraelský okresní soud potvrdil další prodloužení svévolného zadržování doktora Hussama Abu Safiyi, dětského lékaře a bývalého ředitele nemocnice Kamal Adwan v severní části Pás
+2. **Dřív se nechával strhnout partou. Dnes se v Íkvéčku zastává těch, kteří se sami bránit nedokážou** — https://iqrs.cz/feed/ [cs]
+   https://iqrs.cz/driv-se-nechaval-strhnout-partou-dnes-se-v-ikvecku-zastava-tech-kteri-se-sami-branit-nedokazou/
+   Když se venku schylovalo k bitce, Honza většinou nechyběl. Stačilo, aby někdo z party zavelel, a šel s ostatními. Přemýšlet nad tím, co se může stát, jaké následky může mít jeho jednání nebo komu může
 
-3. **Vyjádření Platformy pro sociální bydlení k mediálním výstupům o prověřování dotací Úřadem evropského veřejného žalobce: Nezávislé prověření vítáme, věříme, že se ukáže, že jde nepodložená obvinění** — https://socialnibydleni.org/feed [cs]
-   https://socialnibydleni.org/aktuality/vyjadreni-platformy-pro-socialni-bydleni-k-medialnim-vystupum-o-proverovani-dotaci-uradem-evropskeho-verejneho-zalobce-nezavisle-provereni-vitame-verime-ze-se-ukaze-ze-jde-nepodlozena-obvineni
-   Praha, 14. 12. 2026 V souvislosti s článkem na serveru iDNES.cz ze dne 8. prosince 2026 (Kam šly miliony. Evropský žalobce šetří dotace pro Platformu pro sociální bydlení) opakujeme základní a ověřite
+3. **Slovensko porušilo unijní právo při umisťování Romů do speciálních škol** — https://ct24.ceskatelevize.cz/rss/hlavni-zpravy [cs]
+   https://ct24.ceskatelevize.cz/clanek/svet/soud-eu-slovensko-porusilo-unijni-pravo-pri-umistovani-romu-do-specialnich-skol-380491
+   Slovensko systematicky a trvale porušovalo právo Evropské unie tím, že umisťovalo nepřiměřený počet romských dětí do speciálních škol nebo do tříd pro děti s mentálním postižením. K tomuto závěru dosp
 
-4. **Tomáš Lucbauer z Gendalos: Pomáháme studentům narovnat podmínky, aby mohli ukázat, co v nich je** — https://iqrs.cz/feed/ [cs]
-   https://iqrs.cz/tomas-lucbauer-z-gendalos-pomahame-studentum-narovnat-podminky-aby-mohli-ukazat-co-v-nich-je/
-   Roman si vybral obor truhlář, protože ho baví práce se dřevem a řemeslu se v jeho rodině věnovali po generace. Nejvíc se těšil do dílny. První měsíc školy si ale musel nářadí půjčovat od spolužáků. Kv
+4. **Už nejsme schopni bojovat. Ruská sabotážní skupina Rusič přiznala zdrcující porážku** — https://www.novinky.cz/rss [cs]
+   https://www.novinky.cz/clanek/zahranicni-uz-nejsme-schopni-bojovat-ruska-neonacisticka-sabotazni-skupina-rusic-priznala-zdrcujici-porazku-40614069
+   Ukrajinská armáda na frontě rozdrtila ruskou diverzní skupinu Rusič. Podle portálu Dialog.ua tento útvar již není schopen boje. To přiznala i tato zmíněná neonacistická jednotka, která je nechvalně pr
 
-5. **Nadační fond Hyundai přinese do Moravskoslezského kraje přes 2 miliony korun** — https://osf.cz/feed/ [cs]
-   https://osf.cz/2026/12/14/nadacni-fond-hyundai-do-obcanskeho-sektoru-investuje-pres-2-miliony-korun/
-   Do nové grantové výzvy Nadačního fondu Hyundai se přihlásilo 71 organizací. Dvanáct z nich získá podporu v celkové výši 2 161 905 korun. Granty pomohou rozvíjet občanskou společnost a chránit životní 
+5. **„Zasáhne to všechny děti. Systém se začne pomalu hroutit zevnitř.“ Ředitel školy kritizuje novelu o inkluzi** — https://denikn.cz/feed/ [cs]
+   https://denikn.cz/2287489/zasahne-to-vsechny-deti-system-se-zacne-pomalu-hroutit-zevnitr-reditel-skoly-kritizuje-novelu-o-inkluzi/
+   Boj o inkluzi se ve Sněmovně posunul do druhého čtení. Novelu se pokouší změnit Michal Vodička, který vede soukromou školu v Přerově. „Poslanec Motoristů Miroslav Krejčí mi na rovinu řekl, že chce, ab
 
-6. **Kvůli zpoždění superdávky přicházejí lidé o střechu nad hlavou, chybí ubytovny** — https://servis.idnes.cz/rss.aspx?c=zpravodaj [cs]
-   https://www.idnes.cz/ostrava/zpravy/reforma-davek-dopadla-v-ostrave-na-rodiny-s-detmi-i-dusevne-nemocne-kterym-stat-dluzi-penize.A261214_994105_ostrava-zpravy_dmk#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main
-   Měsíční prodlevy ve vyplácení superdávky a nižší podpora po loňské reformě dopadají i na nejzranitelnější obyvatele Ostravy. Situaci vyhrotilo nedávné zrušení několika velkých ubytoven, takže rodiny s
+6. **Slovensko porušovalo právo EU. Romské děti posílalo do speciálních škol** — https://www.denik.cz/rss/zpravy.html [cs]
+   https://www.denik.cz/evropa/slovensko-porusovalo-pravo-eu-romske-deti-posilalo-do-specialnich-skol/?utm_source=rss&utm_medium=feed-vse&utm_campaign=www.denik.cz&utm_content=evropa
+   Slovensko systematicky a trvale porušovalo právo Evropské unie tím, že umísťovalo nepřiměřený počet romských dětí do speciálních škol nebo do tříd pro děti s mentálním postižením. K tomuto závěru dosp
 
-7. **Trump si myslí, že „Putin chce mír víc než Zelenskyj“. Na ukrajinského lídra zvýšil hlas. Trumpův svět (694.–696. den)** — https://denikn.cz/feed/ [cs]
-   https://denikn.cz/2288992/trump-si-mysli-ze-putin-chce-mir-vic-nez-zelenskyj-na-ukrajinskeho-lidra-zvysil-hlas-trumpuv-svet-694-696-den/
-   Po měsících opatrných výroků Zelenskyj čím dál častěji kritizuje Trumpa. Minulý týden prohlásil, že si americká vláda nepřeje vítězství Ukrajiny nad Ruskem. Pokud se nebudete víc dělit o své bohatství
+7. **Plnění programového prohlášení vlády za rok 2026 - Vláda České republiky** — Vláda České republiky [cs]
+   https://vlada.gov.cz/assets/media-centrum/aktualne/Plneni-programoveho-prohlaseni-vlady-za-rok-2026.pdf
+   Plnění programového prohlášení vlády za rok 2026 Vláda České republiky
 
-8. **Robert Břešťan: Babišova vláda krok za krokem, jak podle manuálu z Kremlu** — https://hlidacipes.org/feed/ [cs]
-   https://hlidacipes.org/babisova-vlada-jde-jak-podle-manualu-z-kremlu-pet-bodu-ktere-postupne-plni/
-   ANALÝZA. Na kroky vlády ideově variabilního Andreje Babiše s extremisty z SPD a jurodivými Motoristy se obvykle nahlíží jako na postupnou českou cestu k ficovskému Slovensku či orbánovskému Maďarsku. 
+8. **Soud EU: Slovensko porušilo unijní právo při umisťování Romů do speciálních škol - České noviny** — České noviny [cs]
+   https://www.ceskenoviny.cz/zpravy/soud-eu-slovensko-porusilo-unijni-pravo-pri-umistovani-romu-do-specialnich-skol/2915837
+   Soud EU: Slovensko porušilo unijní právo při umisťování Romů do speciálních škol České noviny
 
-9. **Úspěšnost žalob proti diskriminaci roste. Výzkum zástupce ombudsmanky však ukazuje i přetrvávající problémy - Veřejný ochránce práv | Ombudsman** — Veřejný ochránce práv | Ombudsman [cs]
-   https://www.ochrance.cz/aktualne/uspesnost-zalob-proti-diskriminaci-roste-vyzkum-zastupce-ombudsmanky-vsak-ukazuje-i-pretrvavajici-problemy/
-   Úspěšnost žalob proti diskriminaci roste. Výzkum zástupce ombudsmanky však ukazuje i přetrvávající problémy Veřejný ochránce práv | Ombudsman
+9. **Romské děti neprávem končily mezi mentálně postiženými. Slovensko prohrálo spor s EU - Česká justice** — Česká justice [cs]
+   https://www.ceska-justice.cz/2026/12/romske-deti-mezi-mentalne-postizenymi-slovensko-eu/
+   Romské děti neprávem končily mezi mentálně postiženými. Slovensko prohrálo spor s EU Česká justice
 
-10. **- MPSV** — MPSV [cs]
-   https://davkyuk.mpsv.cz/uk/zadost/prilohy
-   MPSV
+10. **První romský vánoční čardáš: Zazpívali ho Jan Bendig a Eliška Mrázová - TV Nova** — TV Nova [cs]
+   https://tv.nova.cz/porad/snidane-s-novou/video-bonus/138273-prvni-romsky-vanocni-cardas-zazpivali-ho-jan-bendig-a-eliska-mrazova
+   První romský vánoční čardáš: Zazpívali ho Jan Bendig a Eliška Mrázová TV Nova
 
-11. **Hvězda StarDance Tomášová: Šikanovali mě, že jsem Romka. Nechci, aby etnicita určovala moji identitu - Dotyk** — Dotyk [cs]
-   https://www.dotyk.cz/zabava/stardance-luciana-tomasova-sikana/
-   Hvězda StarDance Tomášová: Šikanovali mě, že jsem Romka. Nechci, aby etnicita určovala moji identitu Dotyk
+11. **Slovensko umisťováním romských dětí do speciálních škol porušilo právo EU - Novinky** — Novinky [cs]
+   https://www.novinky.cz/clanek/zahranicni-slovensko-umistovanim-romskych-deti-do-specialnich-skol-porusilo-pravo-eu-40613884
+   Slovensko umisťováním romských dětí do speciálních škol porušilo právo EU Novinky
 
-12. **Unikátní ostravská Vesnička soužití, kde spolu žijí chudé romské a neromské rodiny, se rozšíří - Novinky** — Novinky [cs]
-   https://www.novinky.cz/clanek/domaci-zpravy-moravskoslezsky-kraj-unikatni-ostravska-vesnicka-souziti-kde-spolu-ziji-chude-romske-a-neromske-rodiny-se-rozsiri-40613589
-   Unikátní ostravská Vesnička soužití, kde spolu žijí chudé romské a neromské rodiny, se rozšíří Novinky
+12. **Slovensko diskriminovalo romské děti ve školách, rozhodl soud EU. Část žaloby zamítl - Aktuálně.cz** — Aktuálně.cz [cs]
+   https://video.aktualne.cz/zahranici/slovensko-diskriminovalo-romske-deti-ve-skolach-rozhodl-soud-eu-cast-zaloby-zamitl/r~aaa299011a70aa2362ada382156ccb8f/
+   Slovensko diskriminovalo romské děti ve školách, rozhodl soud EU. Část žaloby zamítl Aktuálně.cz
 
-13. **Benjamin Netanjahu podpořil násilné a rasistické izraelské protivládní protesty - Britské listy** — Britské listy [cs]
-   https://blisty.cz/art/138120-benjamin-netanjahu-podporil-nasilne-a-rasisticke-izraelske-protivladni-protesty.html
-   Benjamin Netanjahu podpořil násilné a rasistické izraelské protivládní protesty Britské listy
+13. **Tanec spojuje mladé z romské komunity v Budišově a táhne je dopředu: Míří na prestižní soutěž - Noviny kraje** — Noviny kraje [cs]
+   https://www.novinykraje.cz/moravskoslezsky/2026/12/15/tanec-spojuje-mlade-z-romske-komunity-v-budisove-a-tahne-je-dopredu-miri-na-prestizni-soutez/
+   Tanec spojuje mladé z romské komunity v Budišově a táhne je dopředu: Míří na prestižní soutěž Noviny kraje
 
-14. **Šťastné pondělí: Nová hvězda krajní pravice. Od koho opisuje Vondráček - Seznam Zprávy** — Seznam Zprávy [cs]
-   https://www.seznamzpravy.cz/clanek/porady-stastne-pondeli-jindricha-sidla-11-sezona-stastne-pondeli-nacisti-nasadili-kravaty-slovensky-model-funguje-322736
-   Šťastné pondělí: Nová hvězda krajní pravice. Od koho opisuje Vondráček Seznam Zprávy
+14. **Politička dala sobovi napít piva kvůli fotce. Ochránci zvířat běsní - iDNES.cz** — iDNES.cz [cs]
+   https://www.idnes.cz/zpravy/zahranicni/hansonova-australie-sob-pivo-ochranci-zvirat-krajni-pravice.A261215_125727_zahranicni_dtt
+   Politička dala sobovi napít piva kvůli fotce. Ochránci zvířat běsní iDNES.cz
 
-15. **Šíření nenávisti se vláda rozhodla ignorovat - iROZHLAS** — iROZHLAS [cs]
-   https://www.irozhlas.cz/komentare/sireni-nenavisti-se-vlada-rozhodla-ignorovat_2612140629_cen
-   Šíření nenávisti se vláda rozhodla ignorovat iROZHLAS
+15. **Michopulos: Babišova vláda nevydáváním zpráv o extrémismu říká, že extremismus se stal mainstreamem - Howl.Link** — Howl.Link [cs]
+   https://t.co/zD5KvrhGui
+   Michopulos: Babišova vláda nevydáváním zpráv o extrémismu říká, že extremismus se stal mainstreamem Howl.Link
 
-16. **Šíleně smutná princezna radí Evropě - RESPEKT** — RESPEKT [cs]
-   https://www.respekt.cz/tydenik/2026/51/silena-princezna-radi-evrope
-   Šíleně smutná princezna radí Evropě RESPEKT
-
-17. **AfD už naznačuje podkopávání institucí, všímá si Petříček. Zahradil: Ohrožení demokracie se neobávám - iROZHLAS** — iROZHLAS [cs]
-   https://www.irozhlas.cz/zpravy-svet/afd-uz-naznacuje-podkopavani-instituci-vsima-si-petricek-zahradil-ohrozeni_2612142242_cen
-   AfD už naznačuje podkopávání institucí, všímá si Petříček. Zahradil: Ohrožení demokracie se neobávám iROZHLAS
-
-18. **Šťastný podcast: Jen další nácek z korporátu? Koho poslouchá Vondráček - Seznam Zprávy** — Seznam Zprávy [cs]
-   https://www.seznamzpravy.cz/clanek/audio-podcast-stastny-podcast-stastny-podcast-jen-dalsi-nacek-z-korporatu-koho-posloucha-vondracek-322903
-   Šťastný podcast: Jen další nácek z korporátu? Koho poslouchá Vondráček Seznam Zprávy
-
-19. **Výměna na kraji. Starostka z Ústí se stala radní pro sociálně vyloučené lokality - Ústecký deník** — Ústecký deník [cs]
-   https://ustecky.denik.cz/zpravy-region/starosta-usti-tomkova-radni-kraj-vyloucene-lokality/
+16. **Výměna na kraji. Starostka z Ústí se stala radní pro sociálně vyloučené lokality - Ústecký deník** — Ústecký deník [cs]
+   https://ustecky.denik.cz/zpravy-region/starosta-usti-tomkova-radni-kraj-vyloucene-lokality/?utm_source=rss&utm_medium=feed-vse&utm_campaign=ustecky.denik.cz&utm_content=zpravy-region
    Výměna na kraji. Starostka z Ústí se stala radní pro sociálně vyloučené lokality Ústecký deník
 
-20. **Z děcáku na univerzitu: Teď zakládám svůj sen a měním život dětem z ghetta - Donio** — Donio [cs]
-   https://donio.cz/z-decaku-na-univerzitu-ted-zakladam-svuj-sen
-   Z děcáku na univerzitu: Teď zakládám svůj sen a měním život dětem z ghetta Donio
+17. **Superdávka dělá z lidí dlužníky. Slíbená náprava nepřišla - Penize.cz** — Penize.cz [cs]
+   https://www.penize.cz/davka-statni-socialni-pomoci-superdavka/501557-kvuli-vypadku-superdavky-lide-dluzi-za-najem-slibena-naprava-neprisla
+   Superdávka dělá z lidí dlužníky. Slíbená náprava nepřišla Penize.cz
 
-21. **Yveta Tomková se stala novou členkou Rady Ústeckého kraje - Ústecký kraj** — Ústecký kraj [cs]
-   https://www.kr-ustecky.cz/yveta-tomkova-se-stala-novou-clenkou-rady-usteckeho-kraje
-   Yveta Tomková se stala novou členkou Rady Ústeckého kraje Ústecký kraj
+18. **„Zacyklená“ superdávka. Rekordman poslal jeden dokument 77x, stát slibuje nápravu - Hospodářské noviny** — Hospodářské noviny [cs]
+   https://archiv.hn.cz/c1-67973800-bdquo-zacyklena-ldquo-superdavka-rekordman-poslal-jeden-dokument-77x-stat-slibuje-napravu
+   „Zacyklená“ superdávka. Rekordman poslal jeden dokument 77x, stát slibuje nápravu Hospodářské noviny
 
-22. **Superdávka je absolutní sh*t, rozohnil se Babiš ve studiu. Jurečku označil za drzého pokrytce - Stream.cz** — Stream.cz [cs]
-   https://news.google.com/rss/articles/CBMi0wFBVV95cUxOVk5adk1uMmFHZGRoNEZHTThpaGJtXzZQUURZUkJSbEtVOVVReklhd2pkQTQ1TlFYLWhIdWMyWDQ3MnJ6NnZjcy1EYjIzNFVUWVppaHpFc1hwUXQzTnk5X0xvNlFCbjIxRUhCZlhGaVNfeDFFLWc1OVJkdVZiaXVMQ2VOYTlGX0twQ1dYMi11aGFVYnBjdVoxaDEtaVRWLUZOXzFxY0EyeC0xMGYyUzl4Mk8wSk04eEllR0NqdDdSUDJJTGZfZHpmVkpGQ3BXNFRhMGtz?oc=5
-   Superdávka je absolutní sh*t, rozohnil se Babiš ve studiu. Jurečku označil za drzého pokrytce Stream.cz
+19. **Systém superdávky selhává. Jsou potřeba okamžité úpravy, vyzvaly vládu neziskové organizace - Novinky** — Novinky [cs]
+   https://www.novinky.cz/clanek/ekonomika-system-superdavky-selhava-jsou-potreba-okamzite-upravy-vyzvaly-vladu-neziskove-organizace-40613970
+   Systém superdávky selhává. Jsou potřeba okamžité úpravy, vyzvaly vládu neziskové organizace Novinky
 
-23. **Superdávka komplikuje život desítkám klientů olomoucké Charity. Rodinám hrozí dluhy i ztráta bydlení - Hanácké novinky** — Hanácké novinky [cs]
-   https://hanackenovinky.cz/2026/12/superdavka-komplikuje-zivot-desitkam-klientu-olomoucke-charity-rodinam-hrozi-dluhy-i-ztrata-bydleni
-   Superdávka komplikuje život desítkám klientů olomoucké Charity. Rodinám hrozí dluhy i ztráta bydlení Hanácké novinky
+20. **Dluhy, prázdné peněženky i hrozba vystěhování. Charita Olomouc varuje před dopady superdávky - Olomoucký Report** — Olomoucký Report [cs]
+   https://www.report.cz/charita-olomouc-superdavka-urady-socialni-system-klienty-ticha-povoden-seniori-lide-s-dusevnimi-poruchami-nefunkcni-system-vyzva-pro-mpsv
+   Dluhy, prázdné peněženky i hrozba vystěhování. Charita Olomouc varuje před dopady superdávky Olomoucký Report
 
-24. **Samoživitelé mohli dostat více peněz, přiznává Jurečka. Upozornil na chybu v nastavení superdávky - EnergoZrouti.cz** — EnergoZrouti.cz [cs]
-   https://energozrouti.cz/clanek/nastaveni-superdavky-pro-samozivitele
-   Samoživitelé mohli dostat více peněz, přiznává Jurečka. Upozornil na chybu v nastavení superdávky EnergoZrouti.cz
+21. **Kvůli zpoždění superdávky přicházejí lidé o střechu nad hlavou, chybí ubytovny - iDNES.cz** — iDNES.cz [cs]
+   https://www.idnes.cz/ostrava/zpravy/reforma-davek-dopadla-v-ostrave-na-rodiny-s-detmi-i-dusevne-nemocne-kterym-stat-dluzi-penize.A261214_994105_ostrava-zpravy_dmk
+   Kvůli zpoždění superdávky přicházejí lidé o střechu nad hlavou, chybí ubytovny iDNES.cz
 
-25. **Důchodci v nájmu mohou získat dalších 5 220 Kč. Rozhodující je i adresa bydliště - Vlasta.cz** — Vlasta.cz [cs]
-   https://www.vlasta.cz/inspirace/duchodci-najem-superdavka-prispevek-na-bydleni/
-   Důchodci v nájmu mohou získat dalších 5 220 Kč. Rozhodující je i adresa bydliště Vlasta.cz
+22. **Češi na superdávce si sami nespočítají, kolik jim patří. Chybu úřadu často ani nepoznají - Centrum.cz** — Centrum.cz [cs]
+   https://www.centrum.cz/clanek/cesi-na-superdavce-si-sami-nespocitaji-kolik-jim-patri-chybu-uradu-casto-ani-nepoznaji-362619
+   Češi na superdávce si sami nespočítají, kolik jim patří. Chybu úřadu často ani nepoznají Centrum.cz
 
-26. **Jako malé děti: Problémy se superdávkou svádějí politici jeden na druhého. Lidé mezitím řeší, z čeho budou žít - České důchody** — České důchody [cs]
-   https://ceskeduchody.cz/zpravy/jako-male-deti-problemy-se-superdavkou-svadeji-politici-jeden-na-druheho-lide-mezitim-resi-z-ceho-budou-zit
-   Jako malé děti: Problémy se superdávkou svádějí politici jeden na druhého. Lidé mezitím řeší, z čeho budou žít České důchody
+23. **Superdávka měla zásadní problém. Bez změny pravidel by si pohoršilo 57 % domácností - Centrum.cz** — Centrum.cz [cs]
+   https://www.centrum.cz/clanek/superdavka-mela-zasadni-problem-bez-zmeny-pravidel-by-si-pohorsilo-57-domacnosti-338014
+   Superdávka měla zásadní problém. Bez změny pravidel by si pohoršilo 57 % domácností Centrum.cz
 
-27. **Nezabavitelná částka se pro dlužníky od roku 2027 zvýší. Vláda schválila nová pravidla pro její výpočet - Finance.cz** — Finance.cz [cs]
-   https://www.finance.cz/aktuality/nezabavitelna-castka-se-pro-dluzniky-od-roku-2027-zvysi-vlada-schvalila-nova-pravidla-pro-jeji-vypocet/
-   Nezabavitelná částka se pro dlužníky od roku 2027 zvýší. Vláda schválila nová pravidla pro její výpočet Finance.cz
+24. **Superdávka připravila seniora o tisíce: Místo 2 680 Kč má 37 Kč měsíčně. Ministerstvo práce změny vyhodnocuje - Centrum.cz** — Centrum.cz [cs]
+   https://www.centrum.cz/clanek/superdavka-pripravila-seniora-o-tisice-misto-2-680-kc-ma-37-kc-mesicne-ministerstvo-prace-zmeny-vyhodnocuje-364796
+   Superdávka připravila seniora o tisíce: Místo 2 680 Kč má 37 Kč měsíčně. Ministerstvo práce změny vyhodnocuje Centrum.cz
 
-28. **Babiš: Poplatky řeším já s Schillerovou. Superdávka je Jurečkův shit, Juchelka to měl zrušit - Echo24** — Echo24 [cs]
-   https://news.google.com/rss/articles/CBMikgFBVV95cUxQYnJGZnJKRTNscFFQX0VYbDBDTkc0dVdQUzdZUEV5Z2VVaWVFTEd4b3QxRUo4ZkhOdTFWMEFldzlQbkk4VnMwcFhjU0RKcm54dFZ5TzBmenY5Q0xqZDBCYUE1R0l0cVVSbXdISllQekNQUmotMHlIN0NpV0l6aFJiWmVTYmJmLVVHeVpfWEhOU1p3QQ?oc=5
-   Babiš: Poplatky řeším já s Schillerovou. Superdávka je Jurečkův shit, Juchelka to měl zrušit Echo24
+25. **Senioři v nájmu si často myslí, že nárok nemají: Superdávka jim v Praze může doplatit 13 930 Kč měsíčně - Centrum.cz** — Centrum.cz [cs]
+   https://www.centrum.cz/clanek/seniori-v-najmu-si-casto-mysli-ze-narok-nemaji-superdavka-jim-v-praze-muze-doplatit-13-930-kc-mesicne-365555
+   Senioři v nájmu si často myslí, že nárok nemají: Superdávka jim v Praze může doplatit 13 930 Kč měsíčně Centrum.cz
 
-29. **Babiš ostře pálí do vlastních řad: Tvrdý útok na Jurečku a nečekaná kritika Juchelky - Extra.cz** — Extra.cz [cs]
-   https://www.extra.cz/zpravy-babis-ostre-pali-do-vlastnich-rad-tvrdy-utok-na-jurecku-a-necekana-kritika-juchelky-2227f
-   Babiš ostře pálí do vlastních řad: Tvrdý útok na Jurečku a nečekaná kritika Juchelky Extra.cz
+26. **Bytová nouze trápí přes 60 tisíc dětí. Nejhorší je to na Ústecku - Novinky** — Novinky [cs]
+   https://www.novinky.cz/clanek/ekonomika-bytova-nouze-trapi-pres-60-tisic-deti-nejhorsi-je-to-na-ustecku-40613431
+   Bytová nouze trápí přes 60 tisíc dětí. Nejhorší je to na Ústecku Novinky
 
-30. **„Jsem dobrej. Já ty ministři jmenoval,“ pochválil se Babiš a prohlásil, že si vláda vede skvěle - forum 24** — forum 24 [cs]
-   https://www.forum24.cz/jsem-dobrej-ja-ty-ministri-jmenoval-pochvalil-se-babis-a-prohlasil-ze-si-vlada-vede-skvele
-   „Jsem dobrej. Já ty ministři jmenoval,“ pochválil se Babiš a prohlásil, že si vláda vede skvěle forum 24
+27. **Kriminalisté z pražské Palmovky zadrželi podezřelého z přepadení benzínky - Týdeník Policie** — Týdeník Policie [cs]
+   https://tydenikpolicie.cz/kriminaliste-z-prazske-palmovky-zadrzeli-podezreleho-z-prepadeni-benzinky/
+   Kriminalisté z pražské Palmovky zadrželi podezřelého z přepadení benzínky Týdeník Policie
 
-31. **Krizové centrum v Malíně zvládlo po požáru ubytovny v Lorci první velkou zkoušku - Kutnohorský deník** — Kutnohorský deník [cs]
-   https://kutnohorsky.denik.cz/zpravy-region/kutna-hora-krizove-centrum-malin-sokolovna-nouzove-ubytovani-2026/
-   Krizové centrum v Malíně zvládlo po požáru ubytovny v Lorci první velkou zkoušku Kutnohorský deník
+28. **Klíčové procesy v HARTMANN - RICO chrání záloha o výkonu 1000 kW - Metro.cz** — Metro.cz [cs]
+   https://www.metro.cz/protext/klicove-procesy-v-hartmann-rico-chrani-zaloha-o-vykonu-1000-kw.A261215_084100_metro-protext_air
+   Klíčové procesy v HARTMANN - RICO chrání záloha o výkonu 1000 kW Metro.cz
 
-32. **Povolání komorník: Za 34 let v Bílém domě zažil Eugene Allen 8 prezidentů - kvety.cz** — kvety.cz [cs]
-   https://www.kvety.cz/lide/povolani-komornik-eugene-allen-34-let-osm-americkych-prezidentu-bily-dum/
-   Povolání komorník: Za 34 let v Bílém domě zažil Eugene Allen 8 prezidentů kvety.cz
+29. **Šance vyhrát spor o diskriminaci se zdvojnásobila, odškodnění je ale mizivé - Česká justice** — Česká justice [cs]
+   https://www.ceska-justice.cz/2026/12/sance-vyhrat-spor-o-diskriminaci-se-zdvojnasobila/
+   Šance vyhrát spor o diskriminaci se zdvojnásobila, odškodnění je ale mizivé Česká justice
 
-33. **Spory ve vládní koalici: Rozpočet, migranti, Ukrajina a teď i alkohol - Novinky** — Novinky [cs]
-   https://www.novinky.cz/clanek/domaci-spory-ve-vladni-koalici-rozpocet-migranti-ukrajina-a-ted-i-alkohol-40612451
-   Spory ve vládní koalici: Rozpočet, migranti, Ukrajina a teď i alkohol Novinky
+30. **Lidé po padesátce narážejí při hledání práce na novou překážku. Jejich životopis často vyřadí počítač a k personalistovi se vůbec nedostane - České důchody** — České důchody [cs]
+   https://ceskeduchody.cz/magazin/lide-po-padesatce-narazeji-pri-hledani-prace-na-novou-prekazku-jejich-zivotopis-casto-vyradi-pocitac-a-k-personalistovi-se-vubec-nedostane
+   Lidé po padesátce narážejí při hledání práce na novou překážku. Jejich životopis často vyřadí počítač a k personalistovi se vůbec nedostane České důchody
 
-34. **Ombudsman: Pacienti s poruchami polykání potřebují mezioborovou péči - ParlamentniListy.cz** — ParlamentniListy.cz [cs]
-   https://www.parlamentnilisty.cz/zpravy/tiskovezpravy/Ombudsman-Pacienti-s-poruchami-polykani-potrebuji-mezioborovou-peci-800862
-   Ombudsman: Pacienti s poruchami polykání potřebují mezioborovou péči ParlamentniListy.cz
+31. **Diskuze: Lavrov dostal na summitu G20 pořádnou nakládačku. Putin ale získal přesně to, co chtěl - Reflex.cz** — Reflex.cz [cs]
+   https://www.reflex.cz/diskuse/1384100/1
+   Diskuze: Lavrov dostal na summitu G20 pořádnou nakládačku. Putin ale získal přesně to, co chtěl Reflex.cz
 
-35. **Tomáš přišel o konzoli i výplatu. Nakonec dostal 10 380,02 Kč - Blesk.cz** — Blesk.cz [cs]
-   https://www.blesk.cz/clanek/radce-pravni-poradna/854839/tomas-25-prodaval-playstation-na-vinted-prisel-o-10-tisic-korun-ombudsman-blesku-zasahl.html
-   Tomáš přišel o konzoli i výplatu. Nakonec dostal 10 380,02 Kč Blesk.cz
+32. **Konec oddělování dětí od vězněných matek? Problémem bývá pojištění - Česká justice** — Česká justice [cs]
+   https://www.ceska-justice.cz/2026/12/oddelovani-deti-od-veznenych-matek-pojisteni/
+   Konec oddělování dětí od vězněných matek? Problémem bývá pojištění Česká justice
+
+33. **Obce nemusí trvale zachovávat všechny opuštěné německé hroby, rozhodl brněnský soud - Brňan** — Brňan [cs]
+   https://www.brnan.cz/udalosti/obce-nemusi-trvale-zachovavat-vsechny-opustene-nemecke-hroby-rozhodl-brnensky-soud
+   Obce nemusí trvale zachovávat všechny opuštěné německé hroby, rozhodl brněnský soud Brňan

@@ -1,344 +1,326 @@
 {
-  "generated_utc": "2026-12-15T07:47:10+00:00",
-  "count": 35,
+  "generated_utc": "2026-12-15T20:28:01+00:00",
+  "count": 33,
   "sources": {
     "profile": "cz",
-    "google_news": 96,
+    "google_news": 125,
     "google_news_status": "ok",
     "gdelt": 0,
     "gdelt_status": "disabled",
     "gdelt_note": "GDELT je v tomto profilu vypnutý",
-    "feeds": 5,
+    "feeds": 7,
     "sections": 0,
-    "news_feeds": 5,
-    "watch": 2,
-    "before_dedup": 66,
-    "total": 55,
-    "skipped_seen": 18,
-    "gn_resolved": 27,
-    "gn_resolve_tried": 29,
-    "dropped_after_resolve": 2,
-    "new": 35,
+    "news_feeds": 8,
+    "watch": 3,
+    "before_dedup": 95,
+    "total": 76,
+    "skipped_seen": 42,
+    "gn_resolved": 28,
+    "gn_resolve_tried": 28,
+    "dropped_after_resolve": 1,
+    "new": 33,
     "carried_over": 0,
-    "window_start": "2026-12-14T07:46:45+00:00",
-    "publish_run": true,
+    "window_start": "2026-12-15T07:47:10+00:00",
+    "publish_run": false,
     "vps_trigger": "ok"
   },
   "candidates": [
     {
-      "title": "Dobrá zpráva: Soud v Argentině uznal útok na čtyři lesbické ženy za zločin z nenávisti. Pachatele odsoudil na doživotí",
-      "url": "https://amnesty.cz/dobra-zprava-soud-v-argentine-uznal-utok-na-ctyri-lesbicke-zeny-za-zlocin-z-nenavisti-pachatele-odsoudil-na-dozivoti/",
-      "source": "https://amnesty.cz/feed/",
-      "snippet": "Argentinský soud odsoudil pachatele brutálního útoku na čtyři lesbické ženy ve čtvrti Barracas v Buenos Aires k doživotnímu vězení. Uznal přitom, že jeho čin byl motivován nenávistí a diskriminací na základě sexuální orientace obětí. Jde o historický precedens v právním uznání násilí namířeného prot",
-      "published": "Mon, 14 Dec 2026 12:35:08 +0000",
-      "lang": "cs",
-      "collected_utc": "2026-12-15T07:47:10+00:00"
-    },
-    {
-      "title": "Izrael prodloužil zadržování doktora Hussama Abu Safiyi o dalších šest měsíců. Nadále nemá přístup k odpovídající zdravotní péči",
-      "url": "https://amnesty.cz/izrael-prodlouzil-zadrzovani-doktora-hussama-abu-safiyi-o-dalsich-sest-mesicu-nadale-nema-pristup-k-odpovidajici-zdravotni-peci/",
-      "source": "https://amnesty.cz/feed/",
-      "snippet": "Dne 18. listopadu 2026 izraelský okresní soud potvrdil další prodloužení svévolného zadržování doktora Hussama Abu Safiyi, dětského lékaře a bývalého ředitele nemocnice Kamal Adwan v severní části Pásma Gazy. Na základě izraelského zákona o nezákonných bojovnících má zůstat ve vazbě dalších šest měs",
-      "published": "Mon, 14 Dec 2026 12:32:58 +0000",
-      "lang": "cs",
-      "collected_utc": "2026-12-15T07:47:10+00:00"
-    },
-    {
-      "title": "Vyjádření Platformy pro sociální bydlení k mediálním výstupům o prověřování dotací Úřadem evropského veřejného žalobce: Nezávislé prověření vítáme, věříme, že se ukáže, že jde nepodložená obvinění",
-      "url": "https://socialnibydleni.org/aktuality/vyjadreni-platformy-pro-socialni-bydleni-k-medialnim-vystupum-o-proverovani-dotaci-uradem-evropskeho-verejneho-zalobce-nezavisle-provereni-vitame-verime-ze-se-ukaze-ze-jde-nepodlozena-obvineni",
+      "title": "Reforma tlačí lidi do bytové nouze a na ulici. Organizace vyzývají premiéra Babiše k okamžité nápravě a nabízí pomocnou ruku",
+      "url": "https://socialnibydleni.org/aktuality/reforma-tlaci-lidi-do-bytove-nouze-a-na-ulici-organizace-vyzyvaji-premiera-babise-k-okamzite-naprave-a-nabizi-pomocnou-ruku",
       "source": "https://socialnibydleni.org/feed",
-      "snippet": "Praha, 14. 12. 2026 V souvislosti s článkem na serveru iDNES.cz ze dne 8. prosince 2026 (Kam šly miliony. Evropský žalobce šetří dotace pro Platformu pro sociální bydlení) opakujeme základní a ověřitelný rámec: to, že se věcí zabývá evropský žalobce, není potvrzením toho, že by se Platforma pro soci",
-      "published": "Mon, 14 Dec 2026 16:21:32 +0000",
+      "snippet": "Praha, 15. 12. 2026 Devastační dopady na chudé domácnosti, měsíce dlouhé čekání na peníze na bydlení, přetížené sociální služby i úředníci na úřadech práce a pád dalších a dalších rodin na dno. I tak v praxi funguje nová dávka státní sociální pomoci (DSSP), tzv. „superdávka“, kterou připravila a sch",
+      "published": "Tue, 15 Dec 2026 10:44:23 +0000",
       "lang": "cs",
-      "collected_utc": "2026-12-15T07:47:10+00:00"
+      "collected_utc": "2026-12-15T20:28:01+00:00"
     },
     {
-      "title": "Tomáš Lucbauer z Gendalos: Pomáháme studentům narovnat podmínky, aby mohli ukázat, co v nich je",
-      "url": "https://iqrs.cz/tomas-lucbauer-z-gendalos-pomahame-studentum-narovnat-podminky-aby-mohli-ukazat-co-v-nich-je/",
+      "title": "Dřív se nechával strhnout partou. Dnes se v Íkvéčku zastává těch, kteří se sami bránit nedokážou",
+      "url": "https://iqrs.cz/driv-se-nechaval-strhnout-partou-dnes-se-v-ikvecku-zastava-tech-kteri-se-sami-branit-nedokazou/",
       "source": "https://iqrs.cz/feed/",
-      "snippet": "Roman si vybral obor truhlář, protože ho baví práce se dřevem a řemeslu se v jeho rodině věnovali po generace. Nejvíc se těšil do dílny. První měsíc školy si ale musel nářadí půjčovat od spolužáků. Kvůli opakovaným napomenutím za to že neměl pomůcky pro něj začala být praxe tak stresující, že na ni ",
-      "published": "Mon, 14 Dec 2026 10:19:38 +0000",
+      "snippet": "Když se venku schylovalo k bitce, Honza většinou nechyběl. Stačilo, aby někdo z party zavelel, a šel s ostatními. Přemýšlet nad tím, co se může stát, jaké následky může mít jeho jednání nebo komu může ublížit, v tu chvíli nebylo důležité. Mnohem důležitější pro něj bylo někam patřit, získat respekt ",
+      "published": "Tue, 15 Dec 2026 12:27:13 +0000",
       "lang": "cs",
-      "collected_utc": "2026-12-15T07:47:10+00:00"
+      "collected_utc": "2026-12-15T20:28:01+00:00"
     },
     {
-      "title": "Nadační fond Hyundai přinese do Moravskoslezského kraje přes 2 miliony korun",
-      "url": "https://osf.cz/2026/12/14/nadacni-fond-hyundai-do-obcanskeho-sektoru-investuje-pres-2-miliony-korun/",
-      "source": "https://osf.cz/feed/",
-      "snippet": "Do nové grantové výzvy Nadačního fondu Hyundai se přihlásilo 71 organizací. Dvanáct z nich získá podporu v celkové výši 2 161 905 korun. Granty pomohou rozvíjet občanskou společnost a chránit životní prostředí v Moravskoslezském kraji. Podpořené projekty se zaměří na ... Celý článek",
-      "published": "Mon, 14 Dec 2026 12:36:10 +0000",
+      "title": "Slovensko porušilo unijní právo při umisťování Romů do speciálních škol",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/soud-eu-slovensko-porusilo-unijni-pravo-pri-umistovani-romu-do-specialnich-skol-380491",
+      "source": "https://ct24.ceskatelevize.cz/rss/hlavni-zpravy",
+      "snippet": "Slovensko systematicky a trvale porušovalo právo Evropské unie tím, že umisťovalo nepřiměřený počet romských dětí do speciálních škol nebo do tříd pro děti s mentálním postižením. K tomuto závěru dospěl Soudní dvůr EU, který rozhodoval o žalobě Evropské komise. Ta podle soudu ale neprokázala, že Bra",
+      "published": "Tue, 15 Dec 2026 11:52:18 GMT",
       "lang": "cs",
-      "collected_utc": "2026-12-15T07:47:10+00:00"
+      "collected_utc": "2026-12-15T20:28:01+00:00"
     },
     {
-      "title": "Kvůli zpoždění superdávky přicházejí lidé o střechu nad hlavou, chybí ubytovny",
-      "url": "https://www.idnes.cz/ostrava/zpravy/reforma-davek-dopadla-v-ostrave-na-rodiny-s-detmi-i-dusevne-nemocne-kterym-stat-dluzi-penize.A261214_994105_ostrava-zpravy_dmk#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
-      "source": "https://servis.idnes.cz/rss.aspx?c=zpravodaj",
-      "snippet": "Měsíční prodlevy ve vyplácení superdávky a nižší podpora po loňské reformě dopadají i na nejzranitelnější obyvatele Ostravy. Situaci vyhrotilo nedávné zrušení několika velkých ubytoven, takže rodiny s dětmi i lidé s duševním onemocněním přicházejí o bydlení a znovu se zadlužují u lichvářů. Podle zás",
-      "published": "Tue, 15 Dec 2026 05:23:00 GMT",
+      "title": "Už nejsme schopni bojovat. Ruská sabotážní skupina Rusič přiznala zdrcující porážku",
+      "url": "https://www.novinky.cz/clanek/zahranicni-uz-nejsme-schopni-bojovat-ruska-neonacisticka-sabotazni-skupina-rusic-priznala-zdrcujici-porazku-40614069",
+      "source": "https://www.novinky.cz/rss",
+      "snippet": "Ukrajinská armáda na frontě rozdrtila ruskou diverzní skupinu Rusič. Podle portálu Dialog.ua tento útvar již není schopen boje. To přiznala i tato zmíněná neonacistická jednotka, která je nechvalně proslulá tím, že vyzývala k mučení a popravám ukrajinských válečných zajatců.",
+      "published": "Tue, 15 Dec 2026 18:26:55 +0100",
       "lang": "cs",
-      "collected_utc": "2026-12-15T07:47:10+00:00"
+      "collected_utc": "2026-12-15T20:28:01+00:00"
     },
     {
-      "title": "Trump si myslí, že „Putin chce mír víc než Zelenskyj“. Na ukrajinského lídra zvýšil hlas. Trumpův svět (694.–696. den)",
-      "url": "https://denikn.cz/2288992/trump-si-mysli-ze-putin-chce-mir-vic-nez-zelenskyj-na-ukrajinskeho-lidra-zvysil-hlas-trumpuv-svet-694-696-den/",
+      "title": "„Zasáhne to všechny děti. Systém se začne pomalu hroutit zevnitř.“ Ředitel školy kritizuje novelu o inkluzi",
+      "url": "https://denikn.cz/2287489/zasahne-to-vsechny-deti-system-se-zacne-pomalu-hroutit-zevnitr-reditel-skoly-kritizuje-novelu-o-inkluzi/",
       "source": "https://denikn.cz/feed/",
-      "snippet": "Po měsících opatrných výroků Zelenskyj čím dál častěji kritizuje Trumpa. Minulý týden prohlásil, že si americká vláda nepřeje vítězství Ukrajiny nad Ruskem. Pokud se nebudete víc dělit o své bohatství, hrozí nám socialismus, varoval Vance ředitele velkých firem. Extremista v Milwaukee zaútočil na is",
-      "published": "Mon, 14 Dec 2026 10:33:42 +0000",
+      "snippet": "Boj o inkluzi se ve Sněmovně posunul do druhého čtení. Novelu se pokouší změnit Michal Vodička, který vede soukromou školu v Přerově. „Poslanec Motoristů Miroslav Krejčí mi na rovinu řekl, že chce, aby děti s potížemi odešly do speciálních škol a tříd,“ líčí v rozhovoru.",
+      "published": "Tue, 15 Dec 2026 14:26:54 +0000",
       "lang": "cs",
-      "collected_utc": "2026-12-15T07:47:10+00:00"
+      "collected_utc": "2026-12-15T20:28:01+00:00"
     },
     {
-      "title": "Robert Břešťan: Babišova vláda krok za krokem, jak podle manuálu z Kremlu",
-      "url": "https://hlidacipes.org/babisova-vlada-jde-jak-podle-manualu-z-kremlu-pet-bodu-ktere-postupne-plni/",
-      "source": "https://hlidacipes.org/feed/",
-      "snippet": "ANALÝZA. Na kroky vlády ideově variabilního Andreje Babiše s extremisty z SPD a jurodivými Motoristy se obvykle nahlíží jako na postupnou českou cestu k ficovskému Slovensku či orbánovskému Maďarsku. Zjevné je, že tato vláda postupně naplňuje pět klíčových fází ruské strategie zpravodajského a vlivo",
-      "published": "Mon, 14 Dec 2026 10:30:15 +0000",
+      "title": "Slovensko porušovalo právo EU. Romské děti posílalo do speciálních škol",
+      "url": "https://www.denik.cz/evropa/slovensko-porusovalo-pravo-eu-romske-deti-posilalo-do-specialnich-skol/?utm_source=rss&utm_medium=feed-vse&utm_campaign=www.denik.cz&utm_content=evropa",
+      "source": "https://www.denik.cz/rss/zpravy.html",
+      "snippet": "Slovensko systematicky a trvale porušovalo právo Evropské unie tím, že umísťovalo nepřiměřený počet romských dětí do speciálních škol nebo do tříd pro děti s mentálním postižením. K tomuto závěru dospěl podle úterní tiskové zprávy Soudní dvůr EU, který rozhodoval o žalobě Evropské komise (EK). Ta po",
+      "published": "Tue, 15 Dec 2026 16:30:58 +0100",
       "lang": "cs",
-      "collected_utc": "2026-12-15T07:47:10+00:00"
+      "collected_utc": "2026-12-15T20:28:01+00:00"
     },
     {
-      "title": "Úspěšnost žalob proti diskriminaci roste. Výzkum zástupce ombudsmanky však ukazuje i přetrvávající problémy - Veřejný ochránce práv | Ombudsman",
-      "url": "https://www.ochrance.cz/aktualne/uspesnost-zalob-proti-diskriminaci-roste-vyzkum-zastupce-ombudsmanky-vsak-ukazuje-i-pretrvavajici-problemy/",
-      "source": "Veřejný ochránce práv | Ombudsman",
-      "snippet": "Úspěšnost žalob proti diskriminaci roste. Výzkum zástupce ombudsmanky však ukazuje i přetrvávající problémy Veřejný ochránce práv | Ombudsman",
-      "published": "Tue, 15 Dec 2026 06:39:00 GMT",
+      "title": "Plnění programového prohlášení vlády za rok 2026 - Vláda České republiky",
+      "url": "https://vlada.gov.cz/assets/media-centrum/aktualne/Plneni-programoveho-prohlaseni-vlady-za-rok-2026.pdf",
+      "source": "Vláda České republiky",
+      "snippet": "Plnění programového prohlášení vlády za rok 2026 Vláda České republiky",
+      "published": "Tue, 15 Dec 2026 07:22:21 GMT",
       "lang": "cs",
-      "collected_utc": "2026-12-15T07:47:10+00:00"
+      "collected_utc": "2026-12-15T20:28:01+00:00"
     },
     {
-      "title": "- MPSV",
-      "url": "https://davkyuk.mpsv.cz/uk/zadost/prilohy",
-      "source": "MPSV",
-      "snippet": "MPSV",
-      "published": "Mon, 14 Dec 2026 22:37:16 GMT",
+      "title": "Soud EU: Slovensko porušilo unijní právo při umisťování Romů do speciálních škol - České noviny",
+      "url": "https://www.ceskenoviny.cz/zpravy/soud-eu-slovensko-porusilo-unijni-pravo-pri-umistovani-romu-do-specialnich-skol/2915837",
+      "source": "České noviny",
+      "snippet": "Soud EU: Slovensko porušilo unijní právo při umisťování Romů do speciálních škol České noviny",
+      "published": "Tue, 15 Dec 2026 08:23:00 GMT",
       "lang": "cs",
-      "collected_utc": "2026-12-15T07:47:10+00:00"
+      "collected_utc": "2026-12-15T20:28:01+00:00"
     },
     {
-      "title": "Hvězda StarDance Tomášová: Šikanovali mě, že jsem Romka. Nechci, aby etnicita určovala moji identitu - Dotyk",
-      "url": "https://www.dotyk.cz/zabava/stardance-luciana-tomasova-sikana/",
-      "source": "Dotyk",
-      "snippet": "Hvězda StarDance Tomášová: Šikanovali mě, že jsem Romka. Nechci, aby etnicita určovala moji identitu Dotyk",
-      "published": "Tue, 15 Dec 2026 04:46:35 GMT",
+      "title": "Romské děti neprávem končily mezi mentálně postiženými. Slovensko prohrálo spor s EU - Česká justice",
+      "url": "https://www.ceska-justice.cz/2026/12/romske-deti-mezi-mentalne-postizenymi-slovensko-eu/",
+      "source": "Česká justice",
+      "snippet": "Romské děti neprávem končily mezi mentálně postiženými. Slovensko prohrálo spor s EU Česká justice",
+      "published": "Tue, 15 Dec 2026 10:32:52 GMT",
       "lang": "cs",
-      "collected_utc": "2026-12-15T07:47:10+00:00"
+      "collected_utc": "2026-12-15T20:28:01+00:00"
     },
     {
-      "title": "Unikátní ostravská Vesnička soužití, kde spolu žijí chudé romské a neromské rodiny, se rozšíří - Novinky",
-      "url": "https://www.novinky.cz/clanek/domaci-zpravy-moravskoslezsky-kraj-unikatni-ostravska-vesnicka-souziti-kde-spolu-ziji-chude-romske-a-neromske-rodiny-se-rozsiri-40613589",
+      "title": "První romský vánoční čardáš: Zazpívali ho Jan Bendig a Eliška Mrázová - TV Nova",
+      "url": "https://tv.nova.cz/porad/snidane-s-novou/video-bonus/138273-prvni-romsky-vanocni-cardas-zazpivali-ho-jan-bendig-a-eliska-mrazova",
+      "source": "TV Nova",
+      "snippet": "První romský vánoční čardáš: Zazpívali ho Jan Bendig a Eliška Mrázová TV Nova",
+      "published": "Tue, 15 Dec 2026 12:00:00 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-15T20:28:01+00:00"
+    },
+    {
+      "title": "Slovensko umisťováním romských dětí do speciálních škol porušilo právo EU - Novinky",
+      "url": "https://www.novinky.cz/clanek/zahranicni-slovensko-umistovanim-romskych-deti-do-specialnich-skol-porusilo-pravo-eu-40613884",
       "source": "Novinky",
-      "snippet": "Unikátní ostravská Vesnička soužití, kde spolu žijí chudé romské a neromské rodiny, se rozšíří Novinky",
-      "published": "Mon, 14 Dec 2026 10:56:41 GMT",
+      "snippet": "Slovensko umisťováním romských dětí do speciálních škol porušilo právo EU Novinky",
+      "published": "Tue, 15 Dec 2026 09:16:46 GMT",
       "lang": "cs",
-      "collected_utc": "2026-12-15T07:47:10+00:00"
+      "collected_utc": "2026-12-15T20:28:01+00:00"
     },
     {
-      "title": "Benjamin Netanjahu podpořil násilné a rasistické izraelské protivládní protesty - Britské listy",
-      "url": "https://blisty.cz/art/138120-benjamin-netanjahu-podporil-nasilne-a-rasisticke-izraelske-protivladni-protesty.html",
-      "source": "Britské listy",
-      "snippet": "Benjamin Netanjahu podpořil násilné a rasistické izraelské protivládní protesty Britské listy",
-      "published": "Sun, 13 Dec 2026 23:47:14 GMT",
+      "title": "Slovensko diskriminovalo romské děti ve školách, rozhodl soud EU. Část žaloby zamítl - Aktuálně.cz",
+      "url": "https://video.aktualne.cz/zahranici/slovensko-diskriminovalo-romske-deti-ve-skolach-rozhodl-soud-eu-cast-zaloby-zamitl/r~aaa299011a70aa2362ada382156ccb8f/",
+      "source": "Aktuálně.cz",
+      "snippet": "Slovensko diskriminovalo romské děti ve školách, rozhodl soud EU. Část žaloby zamítl Aktuálně.cz",
+      "published": "Tue, 15 Dec 2026 10:33:00 GMT",
       "lang": "cs",
-      "collected_utc": "2026-12-15T07:47:10+00:00"
+      "collected_utc": "2026-12-15T20:28:01+00:00"
     },
     {
-      "title": "Šťastné pondělí: Nová hvězda krajní pravice. Od koho opisuje Vondráček - Seznam Zprávy",
-      "url": "https://www.seznamzpravy.cz/clanek/porady-stastne-pondeli-jindricha-sidla-11-sezona-stastne-pondeli-nacisti-nasadili-kravaty-slovensky-model-funguje-322736",
-      "source": "Seznam Zprávy",
-      "snippet": "Šťastné pondělí: Nová hvězda krajní pravice. Od koho opisuje Vondráček Seznam Zprávy",
-      "published": "Mon, 14 Dec 2026 06:10:00 GMT",
+      "title": "Tanec spojuje mladé z romské komunity v Budišově a táhne je dopředu: Míří na prestižní soutěž - Noviny kraje",
+      "url": "https://www.novinykraje.cz/moravskoslezsky/2026/12/15/tanec-spojuje-mlade-z-romske-komunity-v-budisove-a-tahne-je-dopredu-miri-na-prestizni-soutez/",
+      "source": "Noviny kraje",
+      "snippet": "Tanec spojuje mladé z romské komunity v Budišově a táhne je dopředu: Míří na prestižní soutěž Noviny kraje",
+      "published": "Tue, 15 Dec 2026 15:07:56 GMT",
       "lang": "cs",
-      "collected_utc": "2026-12-15T07:47:10+00:00"
+      "collected_utc": "2026-12-15T20:28:01+00:00"
     },
     {
-      "title": "Šíření nenávisti se vláda rozhodla ignorovat - iROZHLAS",
-      "url": "https://www.irozhlas.cz/komentare/sireni-nenavisti-se-vlada-rozhodla-ignorovat_2612140629_cen",
-      "source": "iROZHLAS",
-      "snippet": "Šíření nenávisti se vláda rozhodla ignorovat iROZHLAS",
-      "published": "Mon, 14 Dec 2026 05:29:00 GMT",
+      "title": "Politička dala sobovi napít piva kvůli fotce. Ochránci zvířat běsní - iDNES.cz",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/hansonova-australie-sob-pivo-ochranci-zvirat-krajni-pravice.A261215_125727_zahranicni_dtt",
+      "source": "iDNES.cz",
+      "snippet": "Politička dala sobovi napít piva kvůli fotce. Ochránci zvířat běsní iDNES.cz",
+      "published": "Tue, 15 Dec 2026 12:21:00 GMT",
       "lang": "cs",
-      "collected_utc": "2026-12-15T07:47:10+00:00"
+      "collected_utc": "2026-12-15T20:28:01+00:00"
     },
     {
-      "title": "Šíleně smutná princezna radí Evropě - RESPEKT",
-      "url": "https://www.respekt.cz/tydenik/2026/51/silena-princezna-radi-evrope",
-      "source": "RESPEKT",
-      "snippet": "Šíleně smutná princezna radí Evropě RESPEKT",
-      "published": "Sun, 13 Dec 2026 11:07:42 GMT",
+      "title": "Michopulos: Babišova vláda nevydáváním zpráv o extrémismu říká, že extremismus se stal mainstreamem - Howl.Link",
+      "url": "https://t.co/zD5KvrhGui",
+      "source": "Howl.Link",
+      "snippet": "Michopulos: Babišova vláda nevydáváním zpráv o extrémismu říká, že extremismus se stal mainstreamem Howl.Link",
+      "published": "Tue, 15 Dec 2026 11:53:19 GMT",
       "lang": "cs",
-      "collected_utc": "2026-12-15T07:47:10+00:00"
-    },
-    {
-      "title": "AfD už naznačuje podkopávání institucí, všímá si Petříček. Zahradil: Ohrožení demokracie se neobávám - iROZHLAS",
-      "url": "https://www.irozhlas.cz/zpravy-svet/afd-uz-naznacuje-podkopavani-instituci-vsima-si-petricek-zahradil-ohrozeni_2612142242_cen",
-      "source": "iROZHLAS",
-      "snippet": "AfD už naznačuje podkopávání institucí, všímá si Petříček. Zahradil: Ohrožení demokracie se neobávám iROZHLAS",
-      "published": "Mon, 14 Dec 2026 21:42:00 GMT",
-      "lang": "cs",
-      "collected_utc": "2026-12-15T07:47:10+00:00"
-    },
-    {
-      "title": "Šťastný podcast: Jen další nácek z korporátu? Koho poslouchá Vondráček - Seznam Zprávy",
-      "url": "https://www.seznamzpravy.cz/clanek/audio-podcast-stastny-podcast-stastny-podcast-jen-dalsi-nacek-z-korporatu-koho-posloucha-vondracek-322903",
-      "source": "Seznam Zprávy",
-      "snippet": "Šťastný podcast: Jen další nácek z korporátu? Koho poslouchá Vondráček Seznam Zprávy",
-      "published": "Mon, 14 Dec 2026 15:00:00 GMT",
-      "lang": "cs",
-      "collected_utc": "2026-12-15T07:47:10+00:00"
+      "collected_utc": "2026-12-15T20:28:01+00:00"
     },
     {
       "title": "Výměna na kraji. Starostka z Ústí se stala radní pro sociálně vyloučené lokality - Ústecký deník",
-      "url": "https://ustecky.denik.cz/zpravy-region/starosta-usti-tomkova-radni-kraj-vyloucene-lokality/",
+      "url": "https://ustecky.denik.cz/zpravy-region/starosta-usti-tomkova-radni-kraj-vyloucene-lokality/?utm_source=rss&utm_medium=feed-vse&utm_campaign=ustecky.denik.cz&utm_content=zpravy-region",
       "source": "Ústecký deník",
       "snippet": "Výměna na kraji. Starostka z Ústí se stala radní pro sociálně vyloučené lokality Ústecký deník",
       "published": "Mon, 14 Dec 2026 12:35:08 GMT",
       "lang": "cs",
-      "collected_utc": "2026-12-15T07:47:10+00:00"
+      "collected_utc": "2026-12-15T20:28:01+00:00"
     },
     {
-      "title": "Z děcáku na univerzitu: Teď zakládám svůj sen a měním život dětem z ghetta - Donio",
-      "url": "https://donio.cz/z-decaku-na-univerzitu-ted-zakladam-svuj-sen",
-      "source": "Donio",
-      "snippet": "Z děcáku na univerzitu: Teď zakládám svůj sen a měním život dětem z ghetta Donio",
-      "published": "Mon, 14 Dec 2026 13:56:41 GMT",
+      "title": "Superdávka dělá z lidí dlužníky. Slíbená náprava nepřišla - Penize.cz",
+      "url": "https://www.penize.cz/davka-statni-socialni-pomoci-superdavka/501557-kvuli-vypadku-superdavky-lide-dluzi-za-najem-slibena-naprava-neprisla",
+      "source": "Penize.cz",
+      "snippet": "Superdávka dělá z lidí dlužníky. Slíbená náprava nepřišla Penize.cz",
+      "published": "Tue, 15 Dec 2026 13:49:00 GMT",
       "lang": "cs",
-      "collected_utc": "2026-12-15T07:47:10+00:00"
+      "collected_utc": "2026-12-15T20:28:01+00:00"
     },
     {
-      "title": "Yveta Tomková se stala novou členkou Rady Ústeckého kraje - Ústecký kraj",
-      "url": "https://www.kr-ustecky.cz/yveta-tomkova-se-stala-novou-clenkou-rady-usteckeho-kraje",
-      "source": "Ústecký kraj",
-      "snippet": "Yveta Tomková se stala novou členkou Rady Ústeckého kraje Ústecký kraj",
-      "published": "Mon, 14 Dec 2026 09:45:59 GMT",
+      "title": "„Zacyklená“ superdávka. Rekordman poslal jeden dokument 77x, stát slibuje nápravu - Hospodářské noviny",
+      "url": "https://archiv.hn.cz/c1-67973800-bdquo-zacyklena-ldquo-superdavka-rekordman-poslal-jeden-dokument-77x-stat-slibuje-napravu",
+      "source": "Hospodářské noviny",
+      "snippet": "„Zacyklená“ superdávka. Rekordman poslal jeden dokument 77x, stát slibuje nápravu Hospodářské noviny",
+      "published": "Tue, 15 Dec 2026 17:47:00 GMT",
       "lang": "cs",
-      "collected_utc": "2026-12-15T07:47:10+00:00"
+      "collected_utc": "2026-12-15T20:28:01+00:00"
     },
     {
-      "title": "Superdávka je absolutní sh*t, rozohnil se Babiš ve studiu. Jurečku označil za drzého pokrytce - Stream.cz",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOVk5adk1uMmFHZGRoNEZHTThpaGJtXzZQUURZUkJSbEtVOVVReklhd2pkQTQ1TlFYLWhIdWMyWDQ3MnJ6NnZjcy1EYjIzNFVUWVppaHpFc1hwUXQzTnk5X0xvNlFCbjIxRUhCZlhGaVNfeDFFLWc1OVJkdVZiaXVMQ2VOYTlGX0twQ1dYMi11aGFVYnBjdVoxaDEtaVRWLUZOXzFxY0EyeC0xMGYyUzl4Mk8wSk04eEllR0NqdDdSUDJJTGZfZHpmVkpGQ3BXNFRhMGtz?oc=5",
-      "source": "Stream.cz",
-      "snippet": "Superdávka je absolutní sh*t, rozohnil se Babiš ve studiu. Jurečku označil za drzého pokrytce Stream.cz",
-      "published": "Mon, 14 Dec 2026 13:50:05 GMT",
-      "lang": "cs",
-      "collected_utc": "2026-12-15T07:47:10+00:00"
-    },
-    {
-      "title": "Superdávka komplikuje život desítkám klientů olomoucké Charity. Rodinám hrozí dluhy i ztráta bydlení - Hanácké novinky",
-      "url": "https://hanackenovinky.cz/2026/12/superdavka-komplikuje-zivot-desitkam-klientu-olomoucke-charity-rodinam-hrozi-dluhy-i-ztrata-bydleni",
-      "source": "Hanácké novinky",
-      "snippet": "Superdávka komplikuje život desítkám klientů olomoucké Charity. Rodinám hrozí dluhy i ztráta bydlení Hanácké novinky",
-      "published": "Mon, 14 Dec 2026 20:34:48 GMT",
-      "lang": "cs",
-      "collected_utc": "2026-12-15T07:47:10+00:00"
-    },
-    {
-      "title": "Samoživitelé mohli dostat více peněz, přiznává Jurečka. Upozornil na chybu v nastavení superdávky - EnergoZrouti.cz",
-      "url": "https://energozrouti.cz/clanek/nastaveni-superdavky-pro-samozivitele",
-      "source": "EnergoZrouti.cz",
-      "snippet": "Samoživitelé mohli dostat více peněz, přiznává Jurečka. Upozornil na chybu v nastavení superdávky EnergoZrouti.cz",
-      "published": "Tue, 15 Dec 2026 06:23:01 GMT",
-      "lang": "cs",
-      "collected_utc": "2026-12-15T07:47:10+00:00"
-    },
-    {
-      "title": "Důchodci v nájmu mohou získat dalších 5 220 Kč. Rozhodující je i adresa bydliště - Vlasta.cz",
-      "url": "https://www.vlasta.cz/inspirace/duchodci-najem-superdavka-prispevek-na-bydleni/",
-      "source": "Vlasta.cz",
-      "snippet": "Důchodci v nájmu mohou získat dalších 5 220 Kč. Rozhodující je i adresa bydliště Vlasta.cz",
-      "published": "Tue, 15 Dec 2026 07:04:38 GMT",
-      "lang": "cs",
-      "collected_utc": "2026-12-15T07:47:10+00:00"
-    },
-    {
-      "title": "Jako malé děti: Problémy se superdávkou svádějí politici jeden na druhého. Lidé mezitím řeší, z čeho budou žít - České důchody",
-      "url": "https://ceskeduchody.cz/zpravy/jako-male-deti-problemy-se-superdavkou-svadeji-politici-jeden-na-druheho-lide-mezitim-resi-z-ceho-budou-zit",
-      "source": "České důchody",
-      "snippet": "Jako malé děti: Problémy se superdávkou svádějí politici jeden na druhého. Lidé mezitím řeší, z čeho budou žít České důchody",
-      "published": "Tue, 15 Dec 2026 04:42:38 GMT",
-      "lang": "cs",
-      "collected_utc": "2026-12-15T07:47:10+00:00"
-    },
-    {
-      "title": "Nezabavitelná částka se pro dlužníky od roku 2027 zvýší. Vláda schválila nová pravidla pro její výpočet - Finance.cz",
-      "url": "https://www.finance.cz/aktuality/nezabavitelna-castka-se-pro-dluzniky-od-roku-2027-zvysi-vlada-schvalila-nova-pravidla-pro-jeji-vypocet/",
-      "source": "Finance.cz",
-      "snippet": "Nezabavitelná částka se pro dlužníky od roku 2027 zvýší. Vláda schválila nová pravidla pro její výpočet Finance.cz",
-      "published": "Mon, 14 Dec 2026 17:37:22 GMT",
-      "lang": "cs",
-      "collected_utc": "2026-12-15T07:47:10+00:00"
-    },
-    {
-      "title": "Babiš: Poplatky řeším já s Schillerovou. Superdávka je Jurečkův shit, Juchelka to měl zrušit - Echo24",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQYnJGZnJKRTNscFFQX0VYbDBDTkc0dVdQUzdZUEV5Z2VVaWVFTEd4b3QxRUo4ZkhOdTFWMEFldzlQbkk4VnMwcFhjU0RKcm54dFZ5TzBmenY5Q0xqZDBCYUE1R0l0cVVSbXdISllQekNQUmotMHlIN0NpV0l6aFJiWmVTYmJmLVVHeVpfWEhOU1p3QQ?oc=5",
-      "source": "Echo24",
-      "snippet": "Babiš: Poplatky řeším já s Schillerovou. Superdávka je Jurečkův shit, Juchelka to měl zrušit Echo24",
-      "published": "Sun, 13 Dec 2026 11:43:00 GMT",
-      "lang": "cs",
-      "collected_utc": "2026-12-15T07:47:10+00:00"
-    },
-    {
-      "title": "Babiš ostře pálí do vlastních řad: Tvrdý útok na Jurečku a nečekaná kritika Juchelky - Extra.cz",
-      "url": "https://www.extra.cz/zpravy-babis-ostre-pali-do-vlastnich-rad-tvrdy-utok-na-jurecku-a-necekana-kritika-juchelky-2227f",
-      "source": "Extra.cz",
-      "snippet": "Babiš ostře pálí do vlastních řad: Tvrdý útok na Jurečku a nečekaná kritika Juchelky Extra.cz",
-      "published": "Mon, 14 Dec 2026 09:54:00 GMT",
-      "lang": "cs",
-      "collected_utc": "2026-12-15T07:47:10+00:00"
-    },
-    {
-      "title": "„Jsem dobrej. Já ty ministři jmenoval,“ pochválil se Babiš a prohlásil, že si vláda vede skvěle - forum 24",
-      "url": "https://www.forum24.cz/jsem-dobrej-ja-ty-ministri-jmenoval-pochvalil-se-babis-a-prohlasil-ze-si-vlada-vede-skvele",
-      "source": "forum 24",
-      "snippet": "„Jsem dobrej. Já ty ministři jmenoval,“ pochválil se Babiš a prohlásil, že si vláda vede skvěle forum 24",
-      "published": "Sun, 13 Dec 2026 10:59:07 GMT",
-      "lang": "cs",
-      "collected_utc": "2026-12-15T07:47:10+00:00"
-    },
-    {
-      "title": "Krizové centrum v Malíně zvládlo po požáru ubytovny v Lorci první velkou zkoušku - Kutnohorský deník",
-      "url": "https://kutnohorsky.denik.cz/zpravy-region/kutna-hora-krizove-centrum-malin-sokolovna-nouzove-ubytovani-2026/",
-      "source": "Kutnohorský deník",
-      "snippet": "Krizové centrum v Malíně zvládlo po požáru ubytovny v Lorci první velkou zkoušku Kutnohorský deník",
-      "published": "Mon, 14 Dec 2026 11:17:26 GMT",
-      "lang": "cs",
-      "collected_utc": "2026-12-15T07:47:10+00:00"
-    },
-    {
-      "title": "Povolání komorník: Za 34 let v Bílém domě zažil Eugene Allen 8 prezidentů - kvety.cz",
-      "url": "https://www.kvety.cz/lide/povolani-komornik-eugene-allen-34-let-osm-americkych-prezidentu-bily-dum/",
-      "source": "kvety.cz",
-      "snippet": "Povolání komorník: Za 34 let v Bílém domě zažil Eugene Allen 8 prezidentů kvety.cz",
-      "published": "Tue, 15 Dec 2026 01:01:06 GMT",
-      "lang": "cs",
-      "collected_utc": "2026-12-15T07:47:10+00:00"
-    },
-    {
-      "title": "Spory ve vládní koalici: Rozpočet, migranti, Ukrajina a teď i alkohol - Novinky",
-      "url": "https://www.novinky.cz/clanek/domaci-spory-ve-vladni-koalici-rozpocet-migranti-ukrajina-a-ted-i-alkohol-40612451",
+      "title": "Systém superdávky selhává. Jsou potřeba okamžité úpravy, vyzvaly vládu neziskové organizace - Novinky",
+      "url": "https://www.novinky.cz/clanek/ekonomika-system-superdavky-selhava-jsou-potreba-okamzite-upravy-vyzvaly-vladu-neziskove-organizace-40613970",
       "source": "Novinky",
-      "snippet": "Spory ve vládní koalici: Rozpočet, migranti, Ukrajina a teď i alkohol Novinky",
-      "published": "Mon, 14 Dec 2026 14:21:20 GMT",
+      "snippet": "Systém superdávky selhává. Jsou potřeba okamžité úpravy, vyzvaly vládu neziskové organizace Novinky",
+      "published": "Tue, 15 Dec 2026 13:49:16 GMT",
       "lang": "cs",
-      "collected_utc": "2026-12-15T07:47:10+00:00"
+      "collected_utc": "2026-12-15T20:28:01+00:00"
     },
     {
-      "title": "Ombudsman: Pacienti s poruchami polykání potřebují mezioborovou péči - ParlamentniListy.cz",
-      "url": "https://www.parlamentnilisty.cz/zpravy/tiskovezpravy/Ombudsman-Pacienti-s-poruchami-polykani-potrebuji-mezioborovou-peci-800862",
-      "source": "ParlamentniListy.cz",
-      "snippet": "Ombudsman: Pacienti s poruchami polykání potřebují mezioborovou péči ParlamentniListy.cz",
-      "published": "Tue, 15 Dec 2026 06:01:00 GMT",
+      "title": "Dluhy, prázdné peněženky i hrozba vystěhování. Charita Olomouc varuje před dopady superdávky - Olomoucký Report",
+      "url": "https://www.report.cz/charita-olomouc-superdavka-urady-socialni-system-klienty-ticha-povoden-seniori-lide-s-dusevnimi-poruchami-nefunkcni-system-vyzva-pro-mpsv",
+      "source": "Olomoucký Report",
+      "snippet": "Dluhy, prázdné peněženky i hrozba vystěhování. Charita Olomouc varuje před dopady superdávky Olomoucký Report",
+      "published": "Tue, 15 Dec 2026 13:05:00 GMT",
       "lang": "cs",
-      "collected_utc": "2026-12-15T07:47:10+00:00"
+      "collected_utc": "2026-12-15T20:28:01+00:00"
     },
     {
-      "title": "Tomáš přišel o konzoli i výplatu. Nakonec dostal 10 380,02 Kč - Blesk.cz",
-      "url": "https://www.blesk.cz/clanek/radce-pravni-poradna/854839/tomas-25-prodaval-playstation-na-vinted-prisel-o-10-tisic-korun-ombudsman-blesku-zasahl.html",
-      "source": "Blesk.cz",
-      "snippet": "Tomáš přišel o konzoli i výplatu. Nakonec dostal 10 380,02 Kč Blesk.cz",
-      "published": "Mon, 14 Dec 2026 08:07:00 GMT",
+      "title": "Kvůli zpoždění superdávky přicházejí lidé o střechu nad hlavou, chybí ubytovny - iDNES.cz",
+      "url": "https://www.idnes.cz/ostrava/zpravy/reforma-davek-dopadla-v-ostrave-na-rodiny-s-detmi-i-dusevne-nemocne-kterym-stat-dluzi-penize.A261214_994105_ostrava-zpravy_dmk",
+      "source": "iDNES.cz",
+      "snippet": "Kvůli zpoždění superdávky přicházejí lidé o střechu nad hlavou, chybí ubytovny iDNES.cz",
+      "published": "Tue, 15 Dec 2026 05:23:00 GMT",
       "lang": "cs",
-      "collected_utc": "2026-12-15T07:47:10+00:00"
+      "collected_utc": "2026-12-15T20:28:01+00:00"
+    },
+    {
+      "title": "Češi na superdávce si sami nespočítají, kolik jim patří. Chybu úřadu často ani nepoznají - Centrum.cz",
+      "url": "https://www.centrum.cz/clanek/cesi-na-superdavce-si-sami-nespocitaji-kolik-jim-patri-chybu-uradu-casto-ani-nepoznaji-362619",
+      "source": "Centrum.cz",
+      "snippet": "Češi na superdávce si sami nespočítají, kolik jim patří. Chybu úřadu často ani nepoznají Centrum.cz",
+      "published": "Tue, 15 Dec 2026 04:19:00 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-15T20:28:01+00:00"
+    },
+    {
+      "title": "Superdávka měla zásadní problém. Bez změny pravidel by si pohoršilo 57 % domácností - Centrum.cz",
+      "url": "https://www.centrum.cz/clanek/superdavka-mela-zasadni-problem-bez-zmeny-pravidel-by-si-pohorsilo-57-domacnosti-338014",
+      "source": "Centrum.cz",
+      "snippet": "Superdávka měla zásadní problém. Bez změny pravidel by si pohoršilo 57 % domácností Centrum.cz",
+      "published": "Tue, 15 Dec 2026 01:30:00 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-15T20:28:01+00:00"
+    },
+    {
+      "title": "Superdávka připravila seniora o tisíce: Místo 2 680 Kč má 37 Kč měsíčně. Ministerstvo práce změny vyhodnocuje - Centrum.cz",
+      "url": "https://www.centrum.cz/clanek/superdavka-pripravila-seniora-o-tisice-misto-2-680-kc-ma-37-kc-mesicne-ministerstvo-prace-zmeny-vyhodnocuje-364796",
+      "source": "Centrum.cz",
+      "snippet": "Superdávka připravila seniora o tisíce: Místo 2 680 Kč má 37 Kč měsíčně. Ministerstvo práce změny vyhodnocuje Centrum.cz",
+      "published": "Tue, 15 Dec 2026 01:26:00 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-15T20:28:01+00:00"
+    },
+    {
+      "title": "Senioři v nájmu si často myslí, že nárok nemají: Superdávka jim v Praze může doplatit 13 930 Kč měsíčně - Centrum.cz",
+      "url": "https://www.centrum.cz/clanek/seniori-v-najmu-si-casto-mysli-ze-narok-nemaji-superdavka-jim-v-praze-muze-doplatit-13-930-kc-mesicne-365555",
+      "source": "Centrum.cz",
+      "snippet": "Senioři v nájmu si často myslí, že nárok nemají: Superdávka jim v Praze může doplatit 13 930 Kč měsíčně Centrum.cz",
+      "published": "Tue, 15 Dec 2026 01:08:00 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-15T20:28:01+00:00"
+    },
+    {
+      "title": "Bytová nouze trápí přes 60 tisíc dětí. Nejhorší je to na Ústecku - Novinky",
+      "url": "https://www.novinky.cz/clanek/ekonomika-bytova-nouze-trapi-pres-60-tisic-deti-nejhorsi-je-to-na-ustecku-40613431",
+      "source": "Novinky",
+      "snippet": "Bytová nouze trápí přes 60 tisíc dětí. Nejhorší je to na Ústecku Novinky",
+      "published": "Tue, 15 Dec 2026 16:25:14 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-15T20:28:01+00:00"
+    },
+    {
+      "title": "Kriminalisté z pražské Palmovky zadrželi podezřelého z přepadení benzínky - Týdeník Policie",
+      "url": "https://tydenikpolicie.cz/kriminaliste-z-prazske-palmovky-zadrzeli-podezreleho-z-prepadeni-benzinky/",
+      "source": "Týdeník Policie",
+      "snippet": "Kriminalisté z pražské Palmovky zadrželi podezřelého z přepadení benzínky Týdeník Policie",
+      "published": "Tue, 15 Dec 2026 10:34:59 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-15T20:28:01+00:00"
+    },
+    {
+      "title": "Klíčové procesy v HARTMANN - RICO chrání záloha o výkonu 1000 kW - Metro.cz",
+      "url": "https://www.metro.cz/protext/klicove-procesy-v-hartmann-rico-chrani-zaloha-o-vykonu-1000-kw.A261215_084100_metro-protext_air",
+      "source": "Metro.cz",
+      "snippet": "Klíčové procesy v HARTMANN - RICO chrání záloha o výkonu 1000 kW Metro.cz",
+      "published": "Tue, 15 Dec 2026 07:41:00 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-15T20:28:01+00:00"
+    },
+    {
+      "title": "Šance vyhrát spor o diskriminaci se zdvojnásobila, odškodnění je ale mizivé - Česká justice",
+      "url": "https://www.ceska-justice.cz/2026/12/sance-vyhrat-spor-o-diskriminaci-se-zdvojnasobila/",
+      "source": "Česká justice",
+      "snippet": "Šance vyhrát spor o diskriminaci se zdvojnásobila, odškodnění je ale mizivé Česká justice",
+      "published": "Tue, 15 Dec 2026 10:12:52 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-15T20:28:01+00:00"
+    },
+    {
+      "title": "Lidé po padesátce narážejí při hledání práce na novou překážku. Jejich životopis často vyřadí počítač a k personalistovi se vůbec nedostane - České důchody",
+      "url": "https://ceskeduchody.cz/magazin/lide-po-padesatce-narazeji-pri-hledani-prace-na-novou-prekazku-jejich-zivotopis-casto-vyradi-pocitac-a-k-personalistovi-se-vubec-nedostane",
+      "source": "České důchody",
+      "snippet": "Lidé po padesátce narážejí při hledání práce na novou překážku. Jejich životopis často vyřadí počítač a k personalistovi se vůbec nedostane České důchody",
+      "published": "Tue, 15 Dec 2026 16:47:42 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-15T20:28:01+00:00"
+    },
+    {
+      "title": "Diskuze: Lavrov dostal na summitu G20 pořádnou nakládačku. Putin ale získal přesně to, co chtěl - Reflex.cz",
+      "url": "https://www.reflex.cz/diskuse/1384100/1",
+      "source": "Reflex.cz",
+      "snippet": "Diskuze: Lavrov dostal na summitu G20 pořádnou nakládačku. Putin ale získal přesně to, co chtěl Reflex.cz",
+      "published": "Tue, 15 Dec 2026 12:18:16 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-15T20:28:01+00:00"
+    },
+    {
+      "title": "Konec oddělování dětí od vězněných matek? Problémem bývá pojištění - Česká justice",
+      "url": "https://www.ceska-justice.cz/2026/12/oddelovani-deti-od-veznenych-matek-pojisteni/",
+      "source": "Česká justice",
+      "snippet": "Konec oddělování dětí od vězněných matek? Problémem bývá pojištění Česká justice",
+      "published": "Tue, 15 Dec 2026 14:12:56 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-15T20:28:01+00:00"
+    },
+    {
+      "title": "Obce nemusí trvale zachovávat všechny opuštěné německé hroby, rozhodl brněnský soud - Brňan",
+      "url": "https://www.brnan.cz/udalosti/obce-nemusi-trvale-zachovavat-vsechny-opustene-nemecke-hroby-rozhodl-brnensky-soud",
+      "source": "Brňan",
+      "snippet": "Obce nemusí trvale zachovávat všechny opuštěné německé hroby, rozhodl brněnský soud Brňan",
+      "published": "Tue, 15 Dec 2026 07:57:00 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-15T20:28:01+00:00"
     }
   ]
 }
