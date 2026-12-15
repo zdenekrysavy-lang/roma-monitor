@@ -1,453 +1,466 @@
-# Kandidáti — 2026-12-15T07:46:26+00:00 (114 položek)
+# Kandidáti — 2026-12-15T20:16:25+00:00 (116 položek)
 
-_Zdroje: Google News 156 · GDELT 12 (ok) · feedy 22 · watch 5_
+_Zdroje: Google News 200 · GDELT 11 (ok) · feedy 24 · watch 6_
 
-1. **Slovenia and Roma** — https://rroma.org/feed/ [en]
-   https://rroma.org/slovenia-and-roma-68/?utm_source=rss&utm_medium=rss&utm_campaign=slovenia-and-roma-68
-   A documentary directed by Bojan Peček explores the life, history, and cultural identity of Roma through personal narratives, highlighting their […]
+1. **Condemned** — https://rroma.org/feed/ [en]
+   https://rroma.org/condemned-7/?utm_source=rss&utm_medium=rss&utm_campaign=condemned-7
+   For years, the European Commission has accused Slovakia of discriminating against children from Roma families within its school system. The […]
 
-2. **Award** — https://rroma.org/feed/ [en]
-   https://rroma.org/award-6/?utm_source=rss&utm_medium=rss&utm_campaign=award-6
-   The Bogdán László Award was presented for the fifth time, honoring Orsós Lajos for his contributions to improving the quality […]
+2. **Scholarships** — https://rroma.org/feed/ [en]
+   https://rroma.org/scholarships-5/?utm_source=rss&utm_medium=rss&utm_campaign=scholarships-5
+   The Croatian Ministry of Science, Education, and Youth has decided to award scholarships to regular high school students from the […]
 
-3. **Hungarian Challenges** — https://rroma.org/feed/ [en]
-   https://rroma.org/hungarian-challenges/?utm_source=rss&utm_medium=rss&utm_campaign=hungarian-challenges
-   The article discusses the historical and ongoing socio-economic challenges faced by the Roma community in Hungary, emphasizing the need for […]
+3. **Conference** — https://rroma.org/feed/ [en]
+   https://rroma.org/conference-2/?utm_source=rss&utm_medium=rss&utm_campaign=conference-2
+   The Museum of Resistance and Deportation is hosting monthly conferences, featuring various speakers, including Mevlana Sahiti, a consultant and community […]
 
-4. **WIR ando 18to decemberi ando ORF 2** — https://rss.orf.at/roma.xml [rom]
-   https://volksgruppen.orf.at/roma/stories/3383620/
-   Ande amaro adaberschengero lejcti ardipe la sendungatar WIR | ČEŠI, HRVATI, MAGYAROK, ROMA, SLOVÁCI, SLOVENCI, paraschtujake, ando 18to decemberi, 10.45 orenge ando ORF 2, boschitschano ol. Amen o Rom
+4. **Dropouts** — https://rroma.org/feed/ [en]
+   https://rroma.org/dropouts/?utm_source=rss&utm_medium=rss&utm_campaign=dropouts
+   Over a hundred Roma children in Soroca and about 400 in Otaci, in Moldova, are not attending school, primarily due […]
 
-5. **Die Themen der Sendung am 18. Dezember** — ORF Volksgruppen – Roma [de]
-   https://volksgruppen.orf.at/roma/meldungen/stories/3201824/
-   Bei unserer letzten Sendung im heurigen Jahr wird es weihnachtlich. Wir feiern unter anderem den Roma Advent in Oberwart, trinken Punsch im Slowakischen Haus in Wien und backen Kipferl in Moos bei Ble
+5. **“Gypsy Schools”** — https://rroma.org/feed/ [en]
+   https://rroma.org/gypsy-schools/?utm_source=rss&utm_medium=rss&utm_campaign=gypsy-schools
+   In mid-20th century Bulgaria, schools for children with low cultural backgrounds, referred to as ‘Gypsy schools’, were established during socialism, […]
 
-6. **Deti zomreli, Cigániková hovorí o odmeňovaní rodičov v Kolačkove - Roma Television** — Roma Television [sk]
-   https://romatv.sk/slovensko/deti-zomreli-cig%C3%A1nikov%C3%A1-hovor%C3%AD-o-odme%C5%88ovan%C3%AD-rodi%C4%8Dov-v-kola%C4%8Dkove/1401275
-   Deti zomreli, Cigániková hovorí o odmeňovaní rodičov v Kolačkove Roma Television
+6. **Open Call for ERIAC Associate Members 2027** — https://eriac.org/feed/ [en]
+   https://eriac.org/open-call-for-eriac-associate-members-2027/
+   The European Roma Institute for Arts and Culture (ERIAC) is looking for new associate members. Applications are open from 15 December 2026 to 31 January 2027. ERIAC invites Roma and non-Roma artists, 
 
-7. **Patrik neprežil požiar v Kolačkove. Jeho otec ďakuje celému Slovensku - Roma Television** — Roma Television [sk]
-   https://romatv.sk/slovensko/patrik-nepre%C5%BEil-po%C5%BEiar-v-kola%C4%8Dkove-jeho-otec-%C4%8Fakuje-cel%C3%A9mu-slovensku/1401279
-   Patrik neprežil požiar v Kolačkove. Jeho otec ďakuje celému Slovensku Roma Television
+7. **V Jelšave sa darí znižovať záškoláctvo. Tresty nepomáhajú, dopravné karty a návštevy rodín áno, vraví riaditeľka** — https://romanoforum.dennikn.sk/feed/ [sk]
+   https://romanoforum.dennikn.sk/v-jelsave-sa-dari-znizovat-zaskolactvo-tresty-nepomahaju-dopravne-karty-a-navstevy-rodin-ano-vravi-riaditelka/
+   „Inklúzia nie je len o Rómoch, ako si to mnohí zjednodušene myslia. Týka sa všetkých detí bez rozdielu pôvodu, ktoré potrebujú akúkoľvek podporu," hovorí Andrea Houšková.
 
-8. **Na nájomné bývanie pôjde 19,4 milióna eur. Pomôže vyše tisícke ľudí - Roma Television** — Roma Television [sk]
-   https://romatv.sk/slovensko/na-n%C3%A1jomn%C3%A9-b%C3%BDvanie-p%C3%B4jde-194-mili%C3%B3na-eur-pom%C3%B4%C5%BEe-vy%C5%A1e-tis%C3%ADcke-%C4%BEud%C3%AD/1401276
-   Na nájomné bývanie pôjde 19,4 milióna eur. Pomôže vyše tisícke ľudí Roma Television
+8. **Slovakia: top EU court condemns systemic segregation of Romani children wrongly placed in 'special schools' - European Roma Rights Centre** — European Roma Rights Centre [en]
+   https://www.errc.org/press-releases/slovakia-top-EU-court-condemns-systemic-segregation-romani-children-in-special-schools
+   Slovakia: top EU court condemns systemic segregation of Romani children wrongly placed in 'special schools' European Roma Rights Centre
 
-9. **Hiri: Vyše 180 Rómov žije bez vody. V Lipanoch si platia aj za sprchu - Roma Television** — Roma Television [sk]
-   https://romatv.sk/slovensko/hiri-vy%C5%A1e-180-r%C3%B3mov-%C5%BEije-bez-vody-v-lipanoch-si-platia-aj-za-sprchu/1401277
-   Hiri: Vyše 180 Rómov žije bez vody. V Lipanoch si platia aj za sprchu Roma Television
+9. **Priveľa rómskych detí v špeciálnych školách. Slovensko porušilo právo - Roma Television** — Roma Television [sk]
+   https://romatv.sk/slovensko/prive%C4%BEa-r%C3%B3mskych-det%C3%AD-v-%C5%A1peci%C3%A1lnych-%C5%A1kol%C3%A1ch-slovensko-poru%C5%A1ilo-pr%C3%A1vo/1401280
+   Priveľa rómskych detí v špeciálnych školách. Slovensko porušilo právo Roma Television
 
-10. **Kolačkov: Ministerstvo vnútra odmietlo oba pozemky na núdzové bývanie - Roma Television** — Roma Television [sk]
-   https://romatv.sk/slovensko/kola%C4%8Dkov-ministerstvo-vn%C3%BAtra-odmietlo-oba-pozemky-na-n%C3%BAdzov%C3%A9-b%C3%BDvanie/1401278
-   Kolačkov: Ministerstvo vnútra odmietlo oba pozemky na núdzové bývanie Roma Television
+10. **Súdny dvor EÚ potvrdil, že Slovensko neprávom zaraďovalo rómske deti do špeciálnych škôl - Progresívne Slovensko** — Progresívne Slovensko [sk]
+   https://progresivne.sk/sudny-dvor-eu-potvrdil-ze-slovensko-nepravom-zaradovalo-romske-deti-do-specialnych-skol/
+   Súdny dvor EÚ potvrdil, že Slovensko neprávom zaraďovalo rómske deti do špeciálnych škôl Progresívne Slovensko
 
-11. **Linda Melikant: Všetko, čo som v detstve brala ako samozrejmosť, dnes vnímam ako privilégium - blog.sme.sk** — blog.sme.sk [sk]
-   https://blog.sme.sk/clovekvohrozeni/spolocnost/linda-melikant-vsetko-co-som-v-detstve-brala-ako-samozrejmost-dnes-vnimam-ako-privilegium
-   Linda Melikant: Všetko, čo som v detstve brala ako samozrejmosť, dnes vnímam ako privilégium blog.sme.sk
+11. **Slovensko prehralo spor s Bruselom, rómske deti posielalo do špeciálnych škôl neprávom - euBrief** — euBrief [sk]
+   https://eubrief.sme.sk/europska-politika/c/slovensko-prehralo-spor-s-bruselom-romske-deti-posielalo-do-specialnych-skol-nepravom
+   Slovensko prehralo spor s Bruselom, rómske deti posielalo do špeciálnych škôl neprávom euBrief
 
-12. **Keby ste mali inú adresu. Prečo ani práca a milióny v projektoch nestačia na odchod z osád - Korzár** — Korzár [sk]
-   https://korzar.sme.sk/kosice/c/keby-ste-mali-inu-adresu-preco-ani-praca-a-miliony-v-projektoch-nestacia-na-odchod-z-osad
-   Keby ste mali inú adresu. Prečo ani práca a milióny v projektoch nestačia na odchod z osád Korzár
+12. **Slovensko diskriminovalo rómske deti, keď ich posielalo do špeciálnych škôl, rozhodol európsky súd. Už dve stovky detí preradili do bežnej školy - Denník N** — Denník N [sk]
+   https://dennikn.sk/5912823/slovensko-diskriminovalo-romske-deti-ked-ich-posielalo-do-specialnych-skol-rozhodol-europsky-sud-uz-dve-stovky-deti-preradili-do-beznej-skoly/
+   Slovensko diskriminovalo rómske deti, keď ich posielalo do špeciálnych škôl, rozhodol európsky súd. Už dve stovky detí preradili do bežnej školy Denník N
 
-13. **Tibor je jediný Róm s univerzitným vzdelaním v Šíde: Komu dal raňajky zdarma? - Nový Čas** — Nový Čas [sk]
-   https://www.cas.sk/gal/spravy/v-obci-sid-je-jedinym-romom-s-vysokou-skolou-tibor-sa-stal-riaditelom-a-pre-deti-chysta-velku-vec?itm_modul=top_article_gallery&itm_brand=novycas&itm_template=article&itm_area=gallery_link
-   Tibor je jediný Róm s univerzitným vzdelaním v Šíde: Komu dal raňajky zdarma? Nový Čas
+13. **Tlačová beseda: Drucker reaguje na verdikt súdneho dvora o diskriminácii rómskych detí - JOJ24** — JOJ24 [sk]
+   https://joj24.noviny.sk/tlacove-besedy/1301337-drucker-sudny-dvor-verdikt-romske-deti-reakcia
+   Tlačová beseda: Drucker reaguje na verdikt súdneho dvora o diskriminácii rómskych detí JOJ24
 
-14. **Brazil’s Lula warns against weaponizing trade through discriminatory tariffs - WTVB** — WTVB [en]
-   https://wtvbam.com/2026/12/14/brazils-lula-warns-against-weaponizing-trade-through-discriminatory-tariffs/
-   Brazil’s Lula warns against weaponizing trade through discriminatory tariffs WTVB
+14. **SR porušila právo EÚ pre diskrimináciu rómskych detí vo vzdelávaní - TERAZ.sk** — TERAZ.sk [sk]
+   https://www.teraz.sk/najnovsie/sr-porusila-pravo-eu-pre-diskriminac/1015543-clanok.html
+   SR porušila právo EÚ pre diskrimináciu rómskych detí vo vzdelávaní TERAZ.sk
 
-15. **Slovakia: Three children buried in Kolačkov, hundreds more Roma still at risk of landslide, ministry rejects both plots of land offered by local authority for their relocation - Romea.cz** — Romea.cz [en]
-   https://romea.cz/en/world/slovakia-three-children-buried-in-kolackov-hundreds-more-roma-still-at-risk-of-landslide-ministry-rejects-both-plots-of-land-offered-by-local-authority-for-their-relocation/
-   Slovakia: Three children buried in Kolačkov, hundreds more Roma still at risk of landslide, ministry rejects both plots of land offered by local authority for their relocation Romea.cz
+15. **Súd EÚ rozhodol, že Slovensko diskriminovalo rómske deti vo vzdelávaní - Štandard** — Štandard [sk]
+   https://standard.sk/1390090/sud-eu-rozhodol-ze-slovensko-diskriminovalo-romske-deti-vo-vzdelavani
+   Súd EÚ rozhodol, že Slovensko diskriminovalo rómske deti vo vzdelávaní Štandard
 
-16. **Michigan State hockey drops series finale with Minnesota - San Luis Obispo Tribune** — San Luis Obispo Tribune [en]
-   https://www.sanluisobispo.com/sports/article318538560.html
-   Michigan State hockey drops series finale with Minnesota San Luis Obispo Tribune
+16. **Slovensko porušilo právo EÚ pri vzdelávaní rómskych detí. Verdikt potvrdzuje naše kroky, tvrdí Drucker - TA3** — TA3 [sk]
+   https://www.ta3.com/slovensko/clanok/1088205/slovensko-diskriminovalo-romskych-ziakov-rozhodol-sud-eu-neprimerane-ich-davalo-do-specialnych-tried
+   Slovensko porušilo právo EÚ pri vzdelávaní rómskych detí. Verdikt potvrdzuje naše kroky, tvrdí Drucker TA3
 
-17. **Brazilian Indigenous Chief Raoni Metuktire Has Died, G1 Reports - U.S. News & World Report** — U.S. News & World Report [en]
-   https://www.usnews.com/news/world/articles/2026-12-14/brazilian-indigenous-chief-raoni-metuktire-has-died-g1-reports
-   Brazilian Indigenous Chief Raoni Metuktire Has Died, G1 Reports U.S. News & World Report
+17. **DISKRIMINÁCIA RÓMOV PRI VZDELÁVANÍ - Noviny.sk** — Noviny.sk [sk]
+   https://www.noviny.sk/video/9cd3dbe0-0354-470e-b6e8-60831ed45f30/diskriminacia-romov-pri-vzdelavani
+   DISKRIMINÁCIA RÓMOV PRI VZDELÁVANÍ Noviny.sk
 
-18. **Ten Italian territories compete for the 2029 Culture Capital title - inITALY** — inITALY [en]
-   https://www.initaly.it/en/articolo/dieci-territori-in-gara-per-la-capitale-italiana-della-cultura-2029-47543
-   Ten Italian territories compete for the 2029 Culture Capital title inITALY
+18. **Organizácie po rozsudku SDEÚ: Segregácia rómskych detí pretrváva - TERAZ.sk** — TERAZ.sk [sk]
+   https://www.teraz.sk/spravy/organizacie-po-rozsudku-sdeu-segrega/1015669-clanok.html
+   Organizácie po rozsudku SDEÚ: Segregácia rómskych detí pretrváva TERAZ.sk
 
-19. **Samudaripen: The Genocide of Roma during WWII - NewsBreak: Local News & Alerts** — NewsBreak: Local News & Alerts [en]
-   https://www.newsbreak.com/event/6af8466adc3f7994db3d3dda-samudaripen-the-genocide-of-roma-during-wwii
-   Samudaripen: The Genocide of Roma during WWII NewsBreak: Local News & Alerts
+19. **Minister Drucker: Rozhodnutie Súdneho dvora EÚ potvrdzuje správnosť krokov Slovenska vo vzdelávaní rómskych detí - Aktuality** — Aktuality [sk]
+   https://www.aktuality.sk/clanok/peMAfm1/minister-drucker-rozhodnutie-sudneho-dvora-eu-potvrdzuje-spravnost-krokov-slovenska-vo-vzdelavani-romskych-deti/
+   Minister Drucker: Rozhodnutie Súdneho dvora EÚ potvrdzuje správnosť krokov Slovenska vo vzdelávaní rómskych detí Aktuality
 
-20. **Három hangulatban szólal meg Maszkura - Zene.hu** — Zene.hu [hu]
-   https://zene.hu/20261211_harom_hangulatban_szolal_meg_maszkura
-   Három hangulatban szólal meg Maszkura Zene.hu
+20. **Slovensko diskriminovalo rómske deti a porušilo tak európske právo, rozhodol súd v Luxemburgu - SME.sk** — SME.sk [sk]
+   https://www.sme.sk/domov/c/slovensko-diskriminaciou-romskych-deti-vo-vzdelavani-porusilo-pravo-eu-rozhodol-luxemburg
+   Slovensko diskriminovalo rómske deti a porušilo tak európske právo, rozhodol súd v Luxemburgu SME.sk
 
-21. **„Nem az számít, honnan indulsz” – ötödször adták át a Bogdán László-díjat Vásárhelyen - hodpress.hu** — hodpress.hu [hu]
-   https://www.hodpress.hu/nem-az-szamit-honnan-indulsz-otodszor-adtak-at-a-bogdan-laszlo-dijat-vasarhelyen/
-   „Nem az számít, honnan indulsz” – ötödször adták át a Bogdán László-díjat Vásárhelyen hodpress.hu
+21. **Slovensko porušilo právo EÚ diskrimináciou rómskych detí, rozhodol súd - Noviny.sk** — Noviny.sk [sk]
+   https://www.noviny.sk/slovensko/1301111-slovensko-sudny-dvor-eu-diskriminacia-romske-deti-vzdelavanie
+   Slovensko porušilo právo EÚ diskrimináciou rómskych detí, rozhodol súd Noviny.sk
 
-22. **Ádvent szemétben és sárban. Mindenki lerázza magáról a jegenyési telep ügyét - Napunk** — Napunk [hu]
-   https://napunk.dennikn.sk/hu/5910922/advent-szemetben-es-sarban-mindenki-lerazza-magarol-a-jegenyesi-telep-ugyet/
-   Ádvent szemétben és sárban. Mindenki lerázza magáról a jegenyési telep ügyét Napunk
+22. **Revúcki poslanci zriadili pracovnú skupinu na riešenie bytovky a chystajú rokovania s vlastníkom - Aktuality** — Aktuality [sk]
+   https://www.aktuality.sk/clanok/E3EyN9C/revucki-poslanci-zriadili-pracovnu-skupinu-na-riesenie-bytovky-a-chystaju-rokovania-s-vlastnikom/
+   Revúcki poslanci zriadili pracovnú skupinu na riešenie bytovky a chystajú rokovania s vlastníkom Aktuality
 
-23. **Magyar fejlesztésű bőrgyógyászati MI nyerte el Szlovákia rangos technológiai díját - ATV.hu** — ATV.hu [hu]
-   https://www.atv.hu/videok/magyar-fejlesztesu-borgyogyaszati-mi-nyerte-el-szlovakia-rangos-technologiai-dijat/
-   Magyar fejlesztésű bőrgyógyászati MI nyerte el Szlovákia rangos technológiai díját ATV.hu
+23. **Daško: Neprimerané zaraďovanie rómskych detí si vyžaduje zmeny - TERAZ.sk** — TERAZ.sk [sk]
+   https://www.teraz.sk/spravy/dasko-neprimerane-zaradovanie-romsk/1015750-clanok.html
+   Daško: Neprimerané zaraďovanie rómskych detí si vyžaduje zmeny TERAZ.sk
 
-24. **Vicc: Egy idős hölgy hazaérkezvén azt látja, hogy éppen kirabolják a házát… - Bikuci.hu** — Bikuci.hu [hu]
-   https://www.bikuci.hu/vicc-egy-idos-holgy-hazaerkezven-azt-latja-hogy-eppen-kiraboljak-a-hazat/
-   Vicc: Egy idős hölgy hazaérkezvén azt látja, hogy éppen kirabolják a házát… Bikuci.hu
+24. **Pollák: Navrhujeme povinné MŠ pre deti zo znevýhodneného prostredia - TERAZ.sk** — TERAZ.sk [sk]
+   https://www.teraz.sk/spravy/pollak-navrhujeme-povinne-ms-pre-det/1015674-clanok.html
+   Pollák: Navrhujeme povinné MŠ pre deti zo znevýhodneného prostredia TERAZ.sk
 
-25. **Platforma socială românească Gupi, la Rebuild din Paris. Romi Ianc: - start-up.ro** — start-up.ro [ro]
-   https://start-up.ro/platforma-sociala-romaneasca-gupi-la-rebuild-din-paris-romi-ianc-nu-ne-trebuie-un-facebook-european-ci-platforme-facute-pentru-comunitati-concrete/
-   Platforma socială românească Gupi, la Rebuild din Paris. Romi Ianc: start-up.ro
-
-26. **Fotbalul din Italia are un nou șef, de 82 de ani! A făcut deja prima "victimă" - Digi Sport** — Digi Sport [ro]
-   https://www.digisport.ro/fotbal/fotbalul-din-italia-are-un-nou-sef-de-82-de-ani-a-facut-deja-prima-victima-4661565
-   Fotbalul din Italia are un nou șef, de 82 de ani! A făcut deja prima "victimă" Digi Sport
-
-27. **Cum s-a simțit de la „firul ierbii” derby-ul dintre Lazio și AS Roma! Meciul din România comparat cu Derby della Capitale - Sport.ro** — Sport.ro [ro]
-   https://www.sport.ro/italia/cum-s-a-simtit-de-la-firul-ierbii-derby-ul-dintre-lazio-si-as-roma-meciul-din-romania-comparat-cu-derby-della-capitale.html
-   Cum s-a simțit de la „firul ierbii” derby-ul dintre Lazio și AS Roma! Meciul din România comparat cu Derby della Capitale Sport.ro
-
-28. **Roma Antică, readusă la viață pe VOYO. Cum a reușit Denzel Washington să fure toate privirile într-un film în care nu are rolul principal: „Gladiatorul 2” - VOYO** — VOYO [ro]
-   https://voyo.protv.ro/blog/938-roma-antica-readusa-la-viata-pe-voyo-cum-a-reusit-denzel-washington-sa-fure-toate-privirile-intr-un-film-in-care-nu-are-rolul-principal-gladiatorul-2
-   Roma Antică, readusă la viață pe VOYO. Cum a reușit Denzel Washington să fure toate privirile într-un film în care nu are rolul principal: „Gladiatorul 2” VOYO
-
-29. **Cere intervenția FRF, după scandările rasiste de la Voluntari - Dinamo - GSP** — GSP [ro]
-   https://www.gsp.ro/fotbal/liga-1/reactie-bogdan-olteanu-rasism-dinamo-rapid-1008861.html
-   Cere intervenția FRF, după scandările rasiste de la Voluntari - Dinamo GSP
-
-30. **R. Moldova, casa mai multor culturi. Comunitățile etnice și-au celebrat tradițiile - Moldova 1** — Moldova 1 [ro]
-   https://moldova1.md/p/92689
-   R. Moldova, casa mai multor culturi. Comunitățile etnice și-au celebrat tradițiile Moldova 1
-
-31. **Un sălăjean conduce o asociație care promovează identitatea romă. Conferință academică la București, ajunsă la a cincea ediție - Salajul liber** — Salajul liber [ro]
-   https://salajulliber.ro/un-salajean-conduce-o-asociatie-care-promoveaza-identitatea-roma-conferinta-academica-la-bucuresti-ajunsa-la-a-cincea-editie/
-   Un sălăjean conduce o asociație care promovează identitatea romă. Conferință academică la București, ajunsă la a cincea ediție Salajul liber
-
-32. **ROMI PENTRU ROMÂNIA / 13 12. 2026 - B1TV** — B1TV [ro]
-   https://www.b1tv.ro/record/romi-pentru-romania-281
-   ROMI PENTRU ROMÂNIA / 13 12. 2026 B1TV
-
-33. **ROMI PENTRU ROMANIA / 13 12. 2026 - B1TV** — B1TV [ro]
-   https://www.b1tv.ro/record/romi-pentru-romania-280
-   ROMI PENTRU ROMANIA / 13 12. 2026 B1TV
-
-34. **Scandal de rasism după FC Voluntari - Dinamo: "Este o situație deosebit de gravă" - Digi Sport** — Digi Sport [ro]
-   https://www.digisport.ro/amphtml/fotbal/liga-1/scandal-de-rasism-dupa-fc-voluntari-dinamo-este-o-situatie-deosebit-de-grava-4660255
-   Scandal de rasism după FC Voluntari - Dinamo: "Este o situație deosebit de gravă" Digi Sport
-
-35. **El pueblo gitano de Jaén tendrá voz propia en el Ayuntamiento con un nuevo consejo - Hora Jaén** — Hora Jaén [es]
-   https://www.horajaen.com/2026/12/15/el-pueblo-gitano-de-jaen-tendra-voz-propia-en-el-ayuntamiento-con-un-nuevo-consejo/
-   El pueblo gitano de Jaén tendrá voz propia en el Ayuntamiento con un nuevo consejo Hora Jaén
-
-36. **El Ayuntamiento de Jaén ha constituido el Consejo Local del Pueblo Gitano - Cadena SER** — Cadena SER [es]
-   https://cadenaser.com/andalucia/2026/12/14/el-ayuntamiento-de-jaen-ha-constituido-el-consejo-local-del-pueblo-gitano-radio-jaen/
-   El Ayuntamiento de Jaén ha constituido el Consejo Local del Pueblo Gitano Cadena SER
-
-37. **Secretos de un menú de Nochebuena muy gitano de Rocío Jiménez, desde los fogones de la peña flamenca Luis de la Pica - lavozdelsur.es** — lavozdelsur.es [es]
-   https://www.lavozdelsur.es/vida/sabor-del-sur/navidad/secretos-de-un-menu-de-nochebuena-muy-gitano-de-rocio-jimenez-desde-los-fogones-de-la-pena-flamenca-luis-de-la-pica.html
-   Secretos de un menú de Nochebuena muy gitano de Rocío Jiménez, desde los fogones de la peña flamenca Luis de la Pica lavozdelsur.es
-
-38. **La historia de los Gitanos y la recreación del antiguo convento del Carmen, este martes en “La Pasión” - Andalucía Información** — Andalucía Información [es]
-   https://www.andaluciainformacion.es/sevilla/la-pasion/historia-gitanos-recreacion-antiguo-convento-carmen-martes-pasion/202612141909503565652.html
-   La historia de los Gitanos y la recreación del antiguo convento del Carmen, este martes en “La Pasión” Andalucía Información
-
-39. **La Hermandad de los Gitanos celebra del 16 al 19 de diciembre el Solemne Triduo y la Función a la Virgen de la Esperanza - Utrera al día** — Utrera al día [es]
-   https://utreraaldia.com/la-hermandad-de-los-gitanos-celebra-del-16-al-19-de-diciembre-el-solemne-triduo-y-la-funcion-a-la-virgen-de-la-esperanza/
-   La Hermandad de los Gitanos celebra del 16 al 19 de diciembre el Solemne Triduo y la Función a la Virgen de la Esperanza Utrera al día
-
-40. **Política Social pone en marcha un proyecto de atención integral a la población gitana de Jumilla - Siete Días Jumilla** — Siete Días Jumilla [es]
-   https://sietediasjumilla.es/politica-social-pone-en-marcha-un-proyecto-de-atencion-integral-a-la-poblacion-gitana-de-jumilla/
-   Política Social pone en marcha un proyecto de atención integral a la población gitana de Jumilla Siete Días Jumilla
-
-41. **El Teatro Municipal “Miguel de Cervantes” celebra la segunda Zambomba Flamenca organizada por Esencia Gitana - Ayuntamiento de Villacañas** — Ayuntamiento de Villacañas [es]
-   https://www.aytovillacanas.com/actualidad-municipal/noticias/6368-el-teatro-municipal-%E2%80%9Cmiguel-de-cervantes%E2%80%9D-celebra-la-segunda-zambomba-flamenca-organizada-por-esencia-gitana
-   El Teatro Municipal “Miguel de Cervantes” celebra la segunda Zambomba Flamenca organizada por Esencia Gitana Ayuntamiento de Villacañas
-
-42. **Los paseos del escritor Montero Glez: “Madrid aún tiene el latido de la ciudad que durante tres años resistió la agresión fascista” - EL PAÍS** — EL PAÍS [es]
-   https://elpais.com/cultura/2026-12-15/los-paseos-del-escritor-montero-glez-madrid-aun-tiene-el-latido-de-la-ciudad-que-durante-tres-anos-resistio-la-agresion-fascista.html
-   Los paseos del escritor Montero Glez: “Madrid aún tiene el latido de la ciudad que durante tres años resistió la agresión fascista” EL PAÍS
-
-43. **El compás de la inclusión: Los niños del San Pedro de Alcántara bailan a los pies del Porrina - Hoy** — Hoy [es]
-   https://www.hoy.es/badajoz/compas-inclusion-ninos-san-pedro-alcantara-bailan-20261214135819-nt.html
-   El compás de la inclusión: Los niños del San Pedro de Alcántara bailan a los pies del Porrina Hoy
-
-44. **Preocupación en el mundo del Carnaval por Ramoni, alma máter de la comparsa de los Gitanos de El Puerto - lavozdelsur.es** — lavozdelsur.es [es]
-   https://www.lavozdelsur.es/ediciones/provincia-cadiz/el-puerto/preocupacion-en-el-mundo-del-carnaval-por-ramoni-alma-mater-de-la-comparsa-de-los-gitanos-de-el-puerto.html
-   Preocupación en el mundo del Carnaval por Ramoni, alma máter de la comparsa de los Gitanos de El Puerto lavozdelsur.es
-
-45. **Paralizado el desahucio a un matrimonio de 74 y 72 años de Logroñ - ABC** — ABC [es]
-   https://www.abc.es/sociedad/paralizado-desahucio-matrimonio-anos-logron-20261214144926-nt.html
-   Paralizado el desahucio a un matrimonio de 74 y 72 años de Logroñ ABC
-
-46. **Programación de Extreme Sports de mañana - ABC** — ABC [es]
-   https://www.abc.es/play/television/programacion-tv/extreme-teuve/martes-15-diciembre-2026/
-   Programación de Extreme Sports de mañana ABC
-
-47. **Racismo, xenofobia y nuevas formas de discriminación: así se extiende el odio en las redes - Zamora News** — Zamora News [es]
-   https://www.zamoranews.com/nacional/racismo-xenofobia-nuevas-formas-discriminacion-asi-extiende-odio-redes/20261214083621426666.amp.html
-   Racismo, xenofobia y nuevas formas de discriminación: así se extiende el odio en las redes Zamora News
-
-48. **Ames ejerce como concello de acogida y muestra su modelo de convivencia en el foro Integra - La Voz de Galicia** — La Voz de Galicia [es]
-   https://www.lavozdegalicia.es/noticia/santiago/ames/2026/12/15/ames-ejerce-concello-acogida-muestra-modelo-convivencia-foro-integra/0003_202612S15C5991.htm
-   Ames ejerce como concello de acogida y muestra su modelo de convivencia en el foro Integra La Voz de Galicia
-
-49. **La columna de Salvador Soler | Irene e Ione, dos mujeres valientes - lavozdelsur.es** — lavozdelsur.es [es]
-   https://www.lavozdelsur.es/opinion/irene-e-ione-dos-mujeres-valientes.html
-   La columna de Salvador Soler | Irene e Ione, dos mujeres valientes lavozdelsur.es
-
-50. **Conférence « Cultures roms aujourd’hui : des héritages vivants aux futurs à construire » - Sortir à Besançon** — Sortir à Besançon [fr]
-   https://sortir.besancon.fr/evenement/cycle-de-conferences-du-musee-de-la-resistance-et-de-la-deportation-2/
-   Conférence « Cultures roms aujourd’hui : des héritages vivants aux futurs à construire » Sortir à Besançon
-
-51. **Meurtre d’Angela Rostas, femme rom enceinte de sept mois (1/3) : récit d’un engrenage fatal sur fond de racisme - Libération** — Libération [fr]
-   https://www.liberation.fr/societe/police-justice/meurtre-dangela-rostas-femme-rom-enceinte-de-sept-mois-13-recit-dun-engrenage-fatal-sur-fond-de-racisme-20261215_A57QYWXGXNHWJNMEW4RPES5Q2E/
-   Meurtre d’Angela Rostas, femme rom enceinte de sept mois (1/3) : récit d’un engrenage fatal sur fond de racisme Libération
-
-52. **Des gens du voyage mettent le feu dans Dax : l'un des leurs ne peut pas sortir de prison pour l'enterrement de son père - Actu.fr** — Actu.fr [fr]
-   https://actu.fr/nouvelle-aquitaine/dax_40088/des-gens-du-voyage-mettent-le-feu-dans-dax-l-un-des-leurs-ne-peut-pas-sortir-de-prison-pour-l-enterrement-de-son-pere_65180072.html
-   Des gens du voyage mettent le feu dans Dax : l'un des leurs ne peut pas sortir de prison pour l'enterrement de son père Actu.fr
-
-53. **Dax : en colère, une cinquantaine de gens du voyage incendie pneus, poubelles et un véhicule - Sud Ouest** — Sud Ouest [fr]
-   https://www.sudouest.fr/landes/dax-en-colere-une-cinquantaine-de-gens-du-voyage-incendie-pneus-poubelles-et-un-vehicule-31920613.php
-   Dax : en colère, une cinquantaine de gens du voyage incendie pneus, poubelles et un véhicule Sud Ouest
-
-54. **« Indignes d’un élu » : les propos du maire de Cancale au conseil départemental sur l’accueil des gens du voyage provoquent des remous - Ouest-France** — Ouest-France [fr]
-   https://www.ouest-france.fr/politique/indigne-dun-elu-les-propos-du-maire-de-cancale-au-conseil-departemental-sur-laccueil-des-gens-du-voyage-provoquent-des-remous-11daecae-f7ce-11f1-b219-3f5f3696a494
-   « Indignes d’un élu » : les propos du maire de Cancale au conseil départemental sur l’accueil des gens du voyage provoquent des remous Ouest-France
-
-55. **Branchement illégal des gens du voyage : après la paralysie du téléphérique Téléo, la communauté a quitté le parking de l’Oncopole à Toulouse - ladepeche.fr** — ladepeche.fr [fr]
-   https://www.ladepeche.fr/2026/12/14/branchement-illegal-des-gens-du-voyage-apres-la-paralysie-du-telepherique-teleo-la-communaute-a-quitte-le-parking-de-loncopole-a-toulouse-13703004.php
-   Branchement illégal des gens du voyage : après la paralysie du téléphérique Téléo, la communauté a quitté le parking de l’Oncopole à Toulouse ladepeche.fr
-
-56. **Plusieurs dizaines de caravanes occupent des terrains privés à Ville-la-Grand - L'Essor Savoyard** — L'Essor Savoyard [fr]
-   https://lessorsavoyard.lemessager.fr/649361555/article/2026-12-14/plusieurs-dizaines-de-caravanes-occupent-des-terrains-prives-ville-la-grand
-   Plusieurs dizaines de caravanes occupent des terrains privés à Ville-la-Grand L'Essor Savoyard
-
-57. **« Indigne d’un élu » : les propos du maire de Cancale au conseil départemental sur l’accueil des gens du voyage provoquent des remous - maville.com** — maville.com [fr]
-   https://saint-malo.maville.com/actu/actudet_-indigne-d-un-elu-les-propos-du-maire-de-cancale-au-conseil-departemental-sur-l-accueil-des-gens-du-voyage-provoquent-des-remous_loc-7612523_actu.Htm
-   « Indigne d’un élu » : les propos du maire de Cancale au conseil départemental sur l’accueil des gens du voyage provoquent des remous maville.com
-
-58. **Châtenois. L’histoire des Weiss, famille manouche qui a vécu au lotissement des Champs, retracée dans un livre - Les Dernières Nouvelles d'Alsace** — Les Dernières Nouvelles d'Alsace [fr]
-   https://www.dna.fr/social/2026/12/14/l-histoire-des-weiss-famille-manouche-qui-a-vecu-au-lotissement-des-champs-retracee-dans-un-livre
-   Châtenois. L’histoire des Weiss, famille manouche qui a vécu au lotissement des Champs, retracée dans un livre Les Dernières Nouvelles d'Alsace
-
-59. **En Charente-Maritime, des gens du voyage arrêtés pour le vol "d'un million d'euros en bijoux" à un couple de retraités - Actu.fr** — Actu.fr [fr]
-   https://actu.fr/nouvelle-aquitaine/saintes_17415/en-charente-maritime-des-gens-du-voyage-arretes-pour-le-vol-d-un-million-d-euros-en-bijoux-a-un-couple-de-retraites_65176740.html
-   En Charente-Maritime, des gens du voyage arrêtés pour le vol "d'un million d'euros en bijoux" à un couple de retraités Actu.fr
-
-60. **Landes. « Il ne demandait qu’à voir son fils » : la communauté des gens du voyage en colère après le refus d’une permission de sortie pour un détenu - Sud Ouest** — Sud Ouest [fr]
-   https://www.sudouest.fr/landes/dax/landes-il-ne-demandait-qu-a-voir-son-fils-la-communaute-des-gens-du-voyage-en-colere-apres-le-refus-d-une-permission-de-sortie-pour-un-detenu-31921903.php
-   Landes. « Il ne demandait qu’à voir son fils » : la communauté des gens du voyage en colère après le refus d’une permission de sortie pour un détenu Sud Ouest
-
-61. **Commentez sur l'article "Actu Landes - Des gens du voyage mettent le feu dans Dax : l'un des leurs ne peut pas sortir de prison pour l'enterrement de son père" - Actu.fr** — Actu.fr [fr]
-   https://actu.fr/espace-debat/commentaires/65180072/
-   Commentez sur l'article "Actu Landes - Des gens du voyage mettent le feu dans Dax : l'un des leurs ne peut pas sortir de prison pour l'enterrement de son père" Actu.fr
-
-62. **Près de Dijon, ils vivent sans électricité dans leurs caravanes : pourquoi la justice refuse d'intervenir - Actu.fr** — Actu.fr [fr]
-   https://actu.fr/bourgogne-franche-comte/is-sur-tille_21317/pres-de-dijon-ils-vivent-sans-electricite-dans-leurs-caravanes-pourquoi-la-justice-refuse-d-intervenir_65178180.html
-   Près de Dijon, ils vivent sans électricité dans leurs caravanes : pourquoi la justice refuse d'intervenir Actu.fr
-
-63. **Vols en série dans l’Aisne, la Marne et les Ardennes : coup de filet chez les gens du voyage à Reims, cinq suspects écroués - L'Union** — L'Union [fr]
-   https://www.lunion.fr/id846604/article/2026-12-14/vols-en-serie-dans-laisne-la-marne-et-les-ardennes-coup-de-filet-chez-les-gens
-   Vols en série dans l’Aisne, la Marne et les Ardennes : coup de filet chez les gens du voyage à Reims, cinq suspects écroués L'Union
-
-64. **Г. Сакарова: Десегрегацията не е самотно занимание - БНР Новини** — БНР Новини [bg]
-   https://bnrnews.bg/shumen/post/572239/g-sakarova-desegregatsiyata-ne-e-samotno-zanimanie
-   Г. Сакарова: Десегрегацията не е самотно занимание БНР Новини
-
-65. **Над 10 състава се изявиха в пищния етноконцерт „Да празнуваме заедно“ в Пленарната зала - Rousse.Info** — Rousse.Info [bg]
-   https://rousse.info/nad-10-sastava-se-izyaviha-v-pisthniya-etnokonczert-da-praznuvame-zaedno/
-   Над 10 състава се изявиха в пищния етноконцерт „Да празнуваме заедно“ в Пленарната зала Rousse.Info
-
-66. **Над 120 деца събраха русенци на празничен етноконцерт - DUNAVMOST.com** — DUNAVMOST.com [bg]
-   https://www.dunavmost.com/novini/nad-120-detsa-sabraha-rusentsi-na-praznichen-etnokontsert
-   Над 120 деца събраха русенци на празничен етноконцерт DUNAVMOST.com
-
-67. **Над 120 деца и младежи от различни етноси празнуваха заедно на сцената в Русе - Русе Медиа** — Русе Медиа [bg]
-   https://www.rusemedia.com/%D0%BD%D0%B0%D0%B4-120-%D0%B4%D0%B5%D1%86%D0%B0-%D0%B8-%D0%BC%D0%BB%D0%B0%D0%B4%D0%B5%D0%B6%D0%B8-%D0%BE%D1%82-%D1%80%D0%B0%D0%B7%D0%BB%D0%B8%D1%87%D0%BD%D0%B8-%D0%B5%D1%82%D0%BD%D0%BE%D1%81%D0%B8/
-   Над 120 деца и младежи от различни етноси празнуваха заедно на сцената в Русе Русе Медиа
-
-68. **Повече от четвърт век различните етноси от русенския регион се събират в един уникален празник на музиката, толерантността и взаимното уважение - Утро Русе** — Утро Русе [bg]
-   https://news.google.com/rss/articles/CBMiTkFVX3lxTFBZbVlabldCemNVODk0VUVWUkZHdTRVckY3NEV5emtWaUZJRkg4em9KT0gzaEFFTGJET0dOM3ZMcG9UUVl1WUlEMzZtVEVwZ9IBSEFVX3lxTE0zUEJIRWYxbWZUZUFNN2NfYVRiUFpuNXdjdzRfcTIxTmlSMkJWaUxjTTl6anNxVE1OclVWWjg2Szd6VzBXVUlqYQ?oc=5
-   Повече от четвърт век различните етноси от русенския регион се събират в един уникален празник на музиката, толерантността и взаимното уважение Утро Русе
-
-69. **Стара Загора събра стотици каратисти в два коледни турнира / Стара Загора Новини - StaroZagorci.com** — StaroZagorci.com [bg]
-   https://www.starozagorci.com/news-51826.html
-   Стара Загора събра стотици каратисти в два коледни турнира / Стара Загора Новини StaroZagorci.com
-
-70. **Екшън в Благоевград! Шофьор с открадната кола вилня в града, помете паркирани коли, издирват го - вестник Струма** — вестник Струма [bg]
-   https://news.google.com/rss/articles/CBMinwFBVV95cUxOdHFzRFU2eE9IcThqSTQ0WWRQZll4Q2Z6WlJFa1oydWF6X280Qm15UnBQNXNnT0JEcXQ5X2VzRWRlOXJLMzNjYkVyaUZEMmZpYnVpY3EzTjBRY2ZiVG1HM3JrRDRKSnpic1VDbGpFc21wMHNNWEpGOFI1ZFhHUFJrbm9mWmFjcTAxVVhUMEFHcHZKM1VMUWtaaVg1NmZId0E?oc=5
-   Екшън в Благоевград! Шофьор с открадната кола вилня в града, помете паркирани коли, издирват го вестник Струма
-
-71. **Πάτρα – Ανησυχούν οι κάτοικοι για τις συμπλοκές ρομά - Alpha Tv** — Alpha Tv [el]
-   https://news.google.com/rss/articles/CBMiiwFBVV95cUxNaEVaUlJYOXJ3dDYzVDhyQ1FHYkFOYVgxVUh4Z1BCMFJaX05jaDNEdWtraU81b0tUemxMRGNjc2lhRmQtTkpVQ3hSZ2ZWSVNPT1VYaldWQVQ2aF9JMzNkclQtOXZlM3ZxX0tsYjBLak80ajduRkRuSk5FZnNXLXVjbTRTeHVqQUUwSDVj?oc=5
-   Πάτρα – Ανησυχούν οι κάτοικοι για τις συμπλοκές ρομά Alpha Tv
-
-72. **Να ταΐσει την οικογένειά του - ProtoThema** — ProtoThema [el]
-   https://news.google.com/rss/articles/CBMioAFBVV95cUxNWnRPWGRncnFUUUplRFh2U01SR0I4aV9VSmxsU0xVMWpqQTVkSTEtbHhGV2szZkZkSndiVHliVDFZWHRWR2FXdzllZlZFWklvVU12c2tuNzdyWnh2cXI2VkZMZWVDRFNPN0JKYTE4X3ppYVFwRFNjbnh6Sm5uM1ZsY0JqTktHRjd2cGt1aTZ0TlhSU2ZycngwNDk2X1hjWmRZ?oc=5
+25. **Slovensko podľa súdu EÚ diskriminuje rómske deti - Štandard** — Štandard [sk]
+   https://standard.sk/1390655/slovensko-podla-sudu-eu-diskriminuje-romske-deti
+   Slovensko podľa súdu EÚ diskriminuje rómske deti Štandard
+
+26. **Súdny dvor EÚ rozhodol proti Slovensku. Neprimerané zaraďovanie rómskych detí do špeciálnych škôl porušilo právo Únie - tnlive.sk** — tnlive.sk [sk]
+   https://tnlive.sk/zahranicne/clanok/1068347-sudny-dvor-eu-rozhodol-proti-slovensku-neprimerane-zaradovanie-romskych-deti-do-specialnych-skol-porusilo-pravo-unie
+   Súdny dvor EÚ rozhodol proti Slovensku. Neprimerané zaraďovanie rómskych detí do špeciálnych škôl porušilo právo Únie tnlive.sk
+
+27. **Európsky súd dal za pravdu Komisii. Slovensko neprimerane umiestňovalo rómske deti do špeciálnych škôl - tnlive.sk** — tnlive.sk [sk]
+   https://tnlive.sk/aktualne/12469-europsky-sud-dal-za-pravdu-komisii-slovensko-neprimerane-umiestnovalo-romske-deti-do-specialnych-skol
+   Európsky súd dal za pravdu Komisii. Slovensko neprimerane umiestňovalo rómske deti do špeciálnych škôl tnlive.sk
+
+28. **Slovakia: Top EU Court condemns systemic segregation of Romani children wrongly placed in ‘special schools’ - Amnesty International** — Amnesty International [en]
+   https://www.amnesty.org/en/latest/news/2026/12/slovakia-top-eu-court-condemns-systemic-segregation-of-romani-children-wrongly-placed-in-special-schools/
+   Slovakia: Top EU Court condemns systemic segregation of Romani children wrongly placed in ‘special schools’ Amnesty International
+
+29. **Giulio Brouzet’s Chromatic Harmonica - Newcity Music** — Newcity Music [en]
+   https://music.newcity.com/2026/12/15/giulio-brouzets-chromatic-harmonica/
+   Giulio Brouzet’s Chromatic Harmonica Newcity Music
+
+30. **The Huntington, Near Pasadena, to Host Dec. 16 Lecture on Noémie Ndiaye’s ‘The Whiteness Between Us’ - Pasadena Now** — Pasadena Now [en]
+   https://www.pasadenanow.com/weekendr/the-huntington-near-pasadena-to-host-dec-16-lecture-on-noemie-ndiayes-the-whiteness-between-us/
+   The Huntington, Near Pasadena, to Host Dec. 16 Lecture on Noémie Ndiaye’s ‘The Whiteness Between Us’ Pasadena Now
+
+31. **Basilica of Saint Mary Major: suspended scaffolding installed for the restoration of the Pauline Chapel - vaticanstate.va** — vaticanstate.va [en]
+   https://vaticanstate.va/en/component/content/article/basilica-of-saint-mary-major-suspended-scaffolding-installed-for-the-restoration-of-the-pauline-chapel.html?catid=50&Itemid=216
+   Basilica of Saint Mary Major: suspended scaffolding installed for the restoration of the Pauline Chapel vaticanstate.va
+
+32. **Subterranean channels in Syria: Water engineering across the ages - سانا** — سانا [en]
+   https://sana.sy/en/culture-and-arts/2368697/
+   Subterranean channels in Syria: Water engineering across the ages سانا
+
+33. **Flaminia Romani: The Art of Seeing Cinema Differently - openPR.com** — openPR.com [en]
+   https://www.openpr.com/news/4716301/flaminia-romani-the-art-of-seeing-cinema-differently
+   Flaminia Romani: The Art of Seeing Cinema Differently openPR.com
+
+34. **Cigány hagyományok szerint készült töltött káposzta a Mátyás utcai Olvasókörben - hodpress.hu** — hodpress.hu [hu]
+   https://www.hodpress.hu/cigany-hagyomanyok-szerint-keszult-toltott-kaposzta-a-matyas-utcai-olvasokorben/
+   Cigány hagyományok szerint készült töltött káposzta a Mátyás utcai Olvasókörben hodpress.hu
+
+35. **Napunk newsfilter: Nagy bajban vagyunk, ha Pellegrinitől várjuk a segítséget - Napunk** — Napunk [hu]
+   https://napunk.dennikn.sk/hu/5911537/napunk-newsfilter-nagy-bajban-vagyunk-ha-pellegrinitol-varjuk-a-segitseget/
+   Napunk newsfilter: Nagy bajban vagyunk, ha Pellegrinitől várjuk a segítséget Napunk
+
+36. **Öt tájegység táncaival és karácsonyi bemutatóval készül a Háromszék Táncszínház - Maszol** — Maszol [hu]
+   https://maszol.ro/kultura/Ot-tajegyseg-tancaival-es-karacsonyi-bemutatoval-keszul-a-Haromszek-Tancszinhaz
+   Öt tájegység táncaival és karácsonyi bemutatóval készül a Háromszék Táncszínház Maszol
+
+37. **Civil szervezetek: Továbbra is fennáll a roma gyerekek szegregációja Szlovákiában - BUMM.sk** — BUMM.sk [hu]
+   https://www.bumm.sk/2026/12/15/civil-szervezetek-tovabbra-is-fennall-a-roma-gyerekek-szegregacioja-szlovakiaban
+   Civil szervezetek: Továbbra is fennáll a roma gyerekek szegregációja Szlovákiában BUMM.sk
+
+38. **Slovacia: Justiția europeană condamnă discriminarea copiilor romi în școli - Agerpres** — Agerpres [ro]
+   https://agerpres.ro/social-extern/2026/12/15/slovacia-justitia-europeana-condamna-discriminarea-copiilor-romi-in-scoli--1622562
+   Slovacia: Justiția europeană condamnă discriminarea copiilor romi în școli Agerpres
+
+39. **Slovacia: Justiţia europeană condamnă discriminarea copiilor romi în şcoli - tvrinfo.ro** — tvrinfo.ro [ro]
+   https://tvrinfo.ro/slovacia-justitia-europeana-condamna-discriminarea-copiilor-romi-in-scoli/
+   Slovacia: Justiţia europeană condamnă discriminarea copiilor romi în şcoli tvrinfo.ro
+
+40. **Dublă românească, Dinamo - Volei Alba Blaj, în optimile de finală ale Cupei CEV! Miercuri, ora 18.00, manșa tur, debutul echipei din „Mica Romă” în competiția continentală - Ziarul Unirea** — Ziarul Unirea [ro]
+   https://ziarulunirea.ro/dubla-romaneasca-dinamo-volei-alba-blaj-in-optimile-de-finala-ale-cupei-cev-miercuri-ora-18-00-mansa-tur-debutul-echipei-din-mica-roma-in-competitia-continentala-1024354/
+   Dublă românească, Dinamo - Volei Alba Blaj, în optimile de finală ale Cupei CEV! Miercuri, ora 18.00, manșa tur, debutul echipei din „Mica Romă” în competiția continentală Ziarul Unirea
+
+41. **The 2026 Sakharov Prize has been awarded to the International Criminal Court and its officials - Spotmedia.ro** — Spotmedia.ro [ro]
+   https://spotmedia.ro/en/news/news/the-2026-sakharov-prize-has-been-awarded-to-the-international-criminal-court-and-its-officials
+   The 2026 Sakharov Prize has been awarded to the International Criminal Court and its officials Spotmedia.ro
+
+42. **Start-Up Nation: Două plăcuțe informative obligatorii la fiecare proiect finanțat; macheta oficială este disponibilă - Agerpres** — Agerpres [ro]
+   https://agerpres.ro/economic/2026/12/15/start-up-nation-doua-placute-informative-obligatorii-la-fiecare-proiect-finantat-macheta-oficiala-es--1622591
+   Start-Up Nation: Două plăcuțe informative obligatorii la fiecare proiect finanțat; macheta oficială este disponibilă Agerpres
+
+43. **Tradiții și culturi diferite, aceeași casă: R. Moldova își celebrează diversitatea - Radio Moldova** — Radio Moldova [ro]
+   https://radiomoldova.md/p/92057
+   Tradiții și culturi diferite, aceeași casă: R. Moldova își celebrează diversitatea Radio Moldova
+
+44. **Lazio a câștigat avantajul, rivalii lor primind înfrângeri. - Vietnam.vn** — Vietnam.vn [ro]
+   https://www.vietnam.vn/ro/lazio-chiem-uu-the-khi-cac-doi-thu-tu-thua
+   Lazio a câștigat avantajul, rivalii lor primind înfrângeri. Vietnam.vn
+
+45. **Primul an în afaceri | Micro sau impozit pe profit: ce alegi și ce cheltuieli poți deduce? - start-up.ro** — start-up.ro [ro]
+   https://start-up.ro/primul-an-in-afaceri-micro-sau-impozit-pe-profit-ce-alegi-si-ce-cheltuieli-poti-deduce/
+   Primul an în afaceri | Micro sau impozit pe profit: ce alegi și ce cheltuieli poți deduce? start-up.ro
+
+46. **Prefectura Hunedoara: Educația și sănătatea, principalele teme discutate la reuniunea Grupului Mixt de Lucru pentru incluziunea romilor - Accentmedia** — Accentmedia [ro]
+   https://accentmedia.ro/prefectura-hunedoara-educatia-si-sanatatea-principalele-teme-discutate-la-reuniunea-grupului-mixt-de-lucru-pentru-incluziunea-romilor/
+   Prefectura Hunedoara: Educația și sănătatea, principalele teme discutate la reuniunea Grupului Mixt de Lucru pentru incluziunea romilor Accentmedia
+
+47. **Volei Alba Blaj și Dinamo, duel românesc în optimile Cupei CEV! Prima confruntare se joacă miercuri, la București - stiri blaj** — stiri blaj [ro]
+   https://www.blajinfo.ro/volei-alba-blaj-si-dinamo-duel-romanesc-in-optimile-cupei-cev-prima-confruntare-se-joaca-miercuri-la-bucuresti-33944.html
+   Volei Alba Blaj și Dinamo, duel românesc în optimile Cupei CEV! Prima confruntare se joacă miercuri, la București stiri blaj
+
+48. **Preocupări antropologice (II) - Monitorul de Suceava** — Monitorul de Suceava [ro]
+   https://www.monitorulsv.ro/preocupari-antropologice-ii_dccf50/
+   Preocupări antropologice (II) Monitorul de Suceava
+
+49. **La Pastoral Gitana celebra la Navidad en el barrio Oliver con una zambomba y una eucaristía - Iglesia en Aragon** — Iglesia en Aragon [es]
+   https://www.iglesiaenaragon.com/la-pastoral-gitana-celebra-la-navidad-en-el-barrio-oliver-con-una-zambomba-y-una-eucaristia
+   La Pastoral Gitana celebra la Navidad en el barrio Oliver con una zambomba y una eucaristía Iglesia en Aragon
+
+50. **Gitanacción nace en Jerez para defender los derechos del pueblo gitano y combatir el antigitanismo - Andalucía Información** — Andalucía Información [es]
+   https://www.andaluciainformacion.es/jerez/gitanaccion-nace-jerez-defender-derechos-pueblo-gitano-combatir-antigitanismo/202612151427523566403.html
+   Gitanacción nace en Jerez para defender los derechos del pueblo gitano y combatir el antigitanismo Andalucía Información
+
+51. **La Asociación de Mujeres Gitanas Romi Camela Nakenar contará con un espacio municipal en Ingenio para impulsar sus proyectos sociales y comunitarios - Digital Faro Canarias** — Digital Faro Canarias [es]
+   https://www.digitalfarocanarias.com/index.php/2026/12/15/la-asociacion-de-mujeres-gitanas-romi-camela-nakenar-contara-con-un-espacio-municipal-en-ingenio-para-impulsar-sus-proyectos-sociales-y-comunitarios/
+   La Asociación de Mujeres Gitanas Romi Camela Nakenar contará con un espacio municipal en Ingenio para impulsar sus proyectos sociales y comunitarios Digital Faro Canarias
+
+52. **'Romancero Gitano' sustituye a 'Yerma' en el 27 Ciclo de Teatro Contemporáneo del Teatro de Rojas - Toledodiario** — Toledodiario [es]
+   https://toledodiario.es/romancero-gitano-sustituye-a-yerma-en-el-27-ciclo-de-teatro-contemporaneo-del-teatro-de-rojas/
+   'Romancero Gitano' sustituye a 'Yerma' en el 27 Ciclo de Teatro Contemporáneo del Teatro de Rojas Toledodiario
+
+53. **"Romancero gitano" sustituye a "Yerma" dentro del ciclo de Teatro Contemporáneo, posponiéndose su puesta en escena para la temporada de otoño de 2027 - Masescena** — Masescena [es]
+   https://www.masescena.es/actualidad/romancero-gitano-sustituye-a-yerma-dentro-del-ciclo-de-teatro-contemporaneo-posponiendose-su-puesta-en-escena-para-la-temporada-de-otono-de-2027/
+   "Romancero gitano" sustituye a "Yerma" dentro del ciclo de Teatro Contemporáneo, posponiéndose su puesta en escena para la temporada de otoño de 2027 Masescena
+
+54. **Nace en Jerez 'Gitanacción', asociación local que luchará por los derechos del pueblo gitano - Masjerez** — Masjerez [es]
+   https://masjerez.com/noticias/nace-en-jerez-gitanaccion-asociacion-local-que-luchara-por-los-derechos-del-pueblo-gitano
+   Nace en Jerez 'Gitanacción', asociación local que luchará por los derechos del pueblo gitano Masjerez
+
+55. **El TJUE condena a Eslovaquia por discriminar a niños gitanos sistemáticamente - Diario de Sevilla** — Diario de Sevilla [es]
+   https://www.diariodesevilla.es/mundo/tjue-condena-eslovaquia-discriminar-ninos_0_2008742295.html
+   El TJUE condena a Eslovaquia por discriminar a niños gitanos sistemáticamente Diario de Sevilla
+
+56. **Consejo del Pueblo Gitano archivos - Hora Jaén** — Hora Jaén [es]
+   https://www.horajaen.com/tag/consejo-del-pueblo-gitano/
+   Consejo del Pueblo Gitano archivos Hora Jaén
+
+57. **¿Quieres formar parte del cortejo de beduinos del Cartero Real de la Hermandad de Los Gitanos? - Hermandad de los Gitanos** — Hermandad de los Gitanos [es]
+   https://www.hermandaddelosgitanos.com/quieres-formar-parte-del-cortejo-de-beduinos-del-cartero-real-de-la-hermandad-de-los-gitanos-6/
+   ¿Quieres formar parte del cortejo de beduinos del Cartero Real de la Hermandad de Los Gitanos? Hermandad de los Gitanos
+
+58. **Dos noches de zambomba flamenca en Ceuta: Jóvenes Gitanos el miércoles y Rociera el jueves - Teleceuta** — Teleceuta [es]
+   https://teleceuta.com/dos-noches-de-zambomba-flamenca-en-ceuta-jovenes-gitanos-el-miercoles-y-rociera-el-jueves/
+   Dos noches de zambomba flamenca en Ceuta: Jóvenes Gitanos el miércoles y Rociera el jueves Teleceuta
+
+59. **Oña Gime y Gitano fueron los Grandes Campeones de la primera Expo Palena - Caballo y Rodeo** — Caballo y Rodeo [es]
+   https://www.caballoyrodeo.cl/portal_rodeo/site/artic/20261213/pags/20261213190030.html
+   Oña Gime y Gitano fueron los Grandes Campeones de la primera Expo Palena Caballo y Rodeo
+
+60. **Gens du voyage : les propos du maire de Cancale font polémique, une députée annonce saisir le procureur - Actu.fr** — Actu.fr [fr]
+   https://actu.fr/bretagne/cancale_35049/gens-du-voyage-les-propos-du-maire-de-cancale-font-polemique-une-deputee-annonce-saisir-le-procureur_65184578.html
+   Gens du voyage : les propos du maire de Cancale font polémique, une députée annonce saisir le procureur Actu.fr
+
+61. **UE-La Slovaquie condamnée pour discrimination des enfants roms à l'école - Boursorama** — Boursorama [fr]
+   https://www.boursorama.com/actualite-economique/actualites/ue-la-slovaquie-condamnee-pour-discrimination-des-enfants-roms-a-l-ecole-04138ad20669137b5282b7d2894c2c7f
+   UE-La Slovaquie condamnée pour discrimination des enfants roms à l'école Boursorama
+
+62. **Saint-James. Gens du voyage : le maire précise sa position - lamanchelibre.fr** — lamanchelibre.fr [fr]
+   https://www.lamanchelibre.fr/actualite-1252079-saint-james-gens-du-voyage-le-maire-precise-sa-position
+   Saint-James. Gens du voyage : le maire précise sa position lamanchelibre.fr
+
+63. **La Slovaquie condamnée pour placements d'enfants roms en classes spéciales - La Libre.be** — La Libre.be [fr]
+   https://www.lalibre.be/dernieres-depeches/2026/12/15/la-slovaquie-condamnee-pour-placements-denfants-roms-en-classes-speciales-3MEGL2P2Z5HH5NYOVE4MRLKSLE/
+   La Slovaquie condamnée pour placements d'enfants roms en classes spéciales La Libre.be
+
+64. **Landes : un détenu obtient une autorisation de sortie après la mobilisation de la communauté des gens du voyage à Dax - Sud Ouest** — Sud Ouest [fr]
+   https://www.sudouest.fr/faits-divers/faits-divers-dans-les-landes/landes-un-detenu-obtient-une-autorisation-de-sortie-apres-la-mobilisation-de-la-communaute-des-gens-du-voyage-a-dax-31929423.php
+   Landes : un détenu obtient une autorisation de sortie après la mobilisation de la communauté des gens du voyage à Dax Sud Ouest
+
+65. **Coutances. Les gens du voyage passeront les fêtes sur le site de cet ancien magasin - lamanchelibre.fr** — lamanchelibre.fr [fr]
+   https://www.lamanchelibre.fr/actualite-1252056-coutances-les-gens-du-voyage-passeront-les-fetes-sur-le-site-de-cet-ancien-magasin
+   Coutances. Les gens du voyage passeront les fêtes sur le site de cet ancien magasin lamanchelibre.fr
+
+66. **Dans les Landes, une vingtaine de pompiers déployés pour éteindre les feux allumés par les gens du voyage en colère - Actu.fr** — Actu.fr [fr]
+   https://actu.fr/nouvelle-aquitaine/dax_40088/dans-les-landes-une-vingtaine-de-pompiers-deployes-pour-eteindre-les-feux-allumes-par-les-gens-du-voyage-en-colere_65180784.html
+   Dans les Landes, une vingtaine de pompiers déployés pour éteindre les feux allumés par les gens du voyage en colère Actu.fr
+
+67. **Commentez sur l'article "Le Pays Malouin - Gens du voyage : les propos du maire de Cancale font polémique, une députée annonce saisir le procureur" - Actu.fr** — Actu.fr [fr]
+   https://actu.fr/espace-debat/commentaires/65184578/
+   Commentez sur l'article "Le Pays Malouin - Gens du voyage : les propos du maire de Cancale font polémique, une députée annonce saisir le procureur" Actu.fr
+
+68. **Landes. « On est pris en otage » : après la mobilisation des gens du voyage à Dax, la colère de l’adjoint au maire en charge de la sécurité - Sud Ouest** — Sud Ouest [fr]
+   https://www.sudouest.fr/faits-divers/landes-on-est-pris-en-otage-apres-la-mobilisation-des-gens-du-voyage-a-dax-la-colere-de-l-adjoint-au-maire-en-charge-de-la-securite-31925767.php
+   Landes. « On est pris en otage » : après la mobilisation des gens du voyage à Dax, la colère de l’adjoint au maire en charge de la sécurité Sud Ouest
+
+69. **Termine - Bundesrat gedenkt der Verfolgung von Sinti, Roma und Jenischen im Nationalsozialismus - Bundesrat** — Bundesrat [de]
+   https://www.bundesrat.de/SharedDocs/termine/DE/presse/2026/20261218-gedenken_sinti_roma_jenischen.html
+   Termine - Bundesrat gedenkt der Verfolgung von Sinti, Roma und Jenischen im Nationalsozialismus Bundesrat
+
+70. **Filmvorführung: „Schatten der Vergangenheit – leises Erzählen, lautes Schweigen“ - DemokraTEAM** — DemokraTEAM [de]
+   https://www.demokrateam.org/aktionen/filmvorfuehrung-schatten-der-vergangenheit-leises-erzaehlen-lautes-schweigen/
+   Filmvorführung: „Schatten der Vergangenheit – leises Erzählen, lautes Schweigen“ DemokraTEAM
+
+71. **"Gastfreundschaft beginnt, wo Hass und Hetze enden" - Wirtin startet Plakataktion gegen Rassismus - SWR** — SWR [de]
+   https://www.swr.de/swraktuell/baden-wuerttemberg/ulm/plakataktion-gegen-hass-und-hetze-in-blaubeuren-100.html
+   "Gastfreundschaft beginnt, wo Hass und Hetze enden" - Wirtin startet Plakataktion gegen Rassismus SWR
+
+72. **Luxemburg - EuGH-Urteil: Roma-Kinder in Slowakei zu oft in Sonderschulen unterrichtet - UNTERNEHMEN-HEUTE.de** — UNTERNEHMEN-HEUTE.de [de]
+   https://unternehmen-heute.de/news.php?newsid=6721188
+   Luxemburg - EuGH-Urteil: Roma-Kinder in Slowakei zu oft in Sonderschulen unterrichtet UNTERNEHMEN-HEUTE.de
+
+73. **Slowakei wegen Diskriminierung von Roma-Kindern verurteilt - Nau** — Nau [de]
+   https://www.nau.ch/politik/international/slowakei-wegen-diskriminierung-von-roma-kindern-verurteilt-67215551
+   Slowakei wegen Diskriminierung von Roma-Kindern verurteilt Nau
+
+74. **TV-Programm heute + 8-Wochen-Übersicht - hr-fernsehen.de** — hr-fernsehen.de [de]
+   https://www.hr-fernsehen.de/tv-programm/guide_hrfernsehen-100~_date-2026-12-15.html
+   TV-Programm heute + 8-Wochen-Übersicht hr-fernsehen.de
+
+75. **Almanacco 16 dicembre | Accadde oggi, compleanni, santo e proverbio del giorno - ArezzoNotizie** — ArezzoNotizie [it]
+   https://www.arezzonotizie.it/social/almanacco-oggi-16-novembre-2026.html
+   Almanacco 16 dicembre | Accadde oggi, compleanni, santo e proverbio del giorno ArezzoNotizie
+
+76. **Manet, nuovi studi e una mostra sull'enigmatica donna con sigaretta e cavalli: il dipinto che cambia identità attraverso i suoi titoli. Perché restò nell'atelier del pittore? Una zingara o una pellerossa? - Stile Arte** — Stile Arte [it]
+   https://www.stilearte.it/manet-bohemienne-donna-sigaretta-princeton/
+   Manet, nuovi studi e una mostra sull'enigmatica donna con sigaretta e cavalli: il dipinto che cambia identità attraverso i suoi titoli. Perché restò nell'atelier del pittore? Una zingara o una pellero
+
+77. **Съдът на ЕС постанови, че Словакия е дискриминирала ромски ученици - Dnevnik.bg** — Dnevnik.bg [bg]
+   https://www.dnevnik.bg/burzi-novini/2026/12/15/4992170_sudut_na_es_postanovi_che_slovakiia_e_diskriminirala/
+   Съдът на ЕС постанови, че Словакия е дискриминирала ромски ученици Dnevnik.bg
+
+78. **Съдът на ЕС установи системна дискриминация на ромските деца в образователната система на Словакия - bTV Новините** — bTV Новините [bg]
+   https://btvnovinite.bg/svetut/sadat-na-es-ustanovi-sistemna-diskriminacija-na-romskite-deca-v-obrazovatelnata-sistema-na-slovakija.html
+   Съдът на ЕС установи системна дискриминация на ромските деца в образователната система на Словакия bTV Новините
+
+79. **Съдът на ЕС осъди Словакия за системна сегрегация на ромски деца - Банкер** — Банкер [bg]
+   https://banker.bg/2026/12/15/slovakiya-romski-deca/
+   Съдът на ЕС осъди Словакия за системна сегрегация на ромски деца Банкер
+
+80. **РЗИ-инспектори се срещат с ромски родители за заразните болести - ЯмболСвят** — ЯмболСвят [bg]
+   https://news.google.com/rss/articles/CBMieEFVX3lxTFB2R3ZQWDFBV2NHbi1wMmZnVDRuc0lKeDRHcVhiTjVMaHV3LVpSWVdwcDdvQmxtbmtGbDUtQ3ozRUEzSnJGaVBod19TRktWNnp0TWMySE90eHhVcXNjd2N4T0Z2dEdDYnpJZkhaazRLUjRCZ3VnWEs2Mw?oc=5
+   РЗИ-инспектори се срещат с ромски родители за заразните болести ЯмболСвят
+
+81. **Община Бяла ще работи по проект за подкрепа за уязвими и маргинализирани общности - Русе Медиа** — Русе Медиа [bg]
+   https://www.rusemedia.com/%D0%BE%D0%B1%D1%89%D0%B8%D0%BD%D0%B0-%D0%B1%D1%8F%D0%BB%D0%B0-%D1%89%D0%B5-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B8-%D0%BF%D0%BE-%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82-%D0%B7%D0%B0-%D0%BF%D0%BE%D0%B4%D0%BA/
+   Община Бяла ще работи по проект за подкрепа за уязвими и маргинализирани общности Русе Медиа
+
+82. **Деца и младежи от шест етноса показаха своите традиции на концерт в Русе - Утро Русе** — Утро Русе [bg]
+   https://utroruse.com/article/1347680/
+   Деца и младежи от шест етноса показаха своите традиции на концерт в Русе Утро Русе
+
+83. **Срещу 76 млн. евро Варна търси фирми, които да чистят града в следващите пет години - Dnevnik.bg** — Dnevnik.bg [bg]
+   https://news.google.com/rss/articles/CBMipAFBVV95cUxNZHYyMzlPR0RBb1hsakhfd2gtX0xKeFpCSWNtRExQMmp2czByWEp6cmVIYzNmamhkbGhFR3JGM1ZiY1JqMlBsTC1QS2JGTldYS0dkNUNIeUdOT0lfQ3B2NnFjUldobGxnWTNFRUJNaV9seDd3a0RZcFI4RVJ3WFJ0eWZjRWVpaS0tMUFKcDdWZFIxckRWTzdRenNubWNWYTBOMkhuZA?oc=5
+   Срещу 76 млн. евро Варна търси фирми, които да чистят града в следващите пет години Dnevnik.bg
+
+84. **Община Бяла започна проект за социално включване на 200 души - Ruse news** — Ruse news [bg]
+   https://ruse.news/index.php/2026/12/15/obsthina-byala-startira-proekt-za-blizo-288-000-evro-v-podkrepa-na-uyazvimi-obsthnosti/
+   Община Бяла започна проект за социално включване на 200 души Ruse news
+
+85. **Жоро Ланеца опърли прасето - bgdnes.bg** — bgdnes.bg [bg]
+   https://news.google.com/rss/articles/CBMiY0FVX3lxTFByRUIwYlU2YjIyNWFIMkFsUTUyTmVHVkFWdHlzTkQ3aU9ZeE9aaEl5SFpsWVN1a3F4d0dKZENUSzg4SGV1MEFSbEM3UXJqTHRYWjQ2OFJ5NnZJMHp6bWVzWnV1cw?oc=5
+   Жоро Ланеца опърли прасето bgdnes.bg
+
+86. **Над 120 деца от различни общности се изявиха на концерт в Русе - Ruse news** — Ruse news [bg]
+   https://news.google.com/rss/articles/CBMilgJBVV95cUxQSDMxSkl3Z0U1dVFHNkRRWm15LW40ZU11RkRPZDZ6ZXF2LVNhZHpuM1R0RWVUam1TOGZWb1p1T010eXpXU09ISGlTZVRGcldyNXIxS3YyRnFPUThfS09GTUVqSG9ncW5HS0lGeEZJZUxBZk1mU2RTN3hEWEQxWGlXd0x3RTM1YzI4bFpEUl9ZcW4wRVREVGVjbC16bTZ4Smh5dnpCYWQzUXRfUVQ3T0VsVVViRnlwZjRsVHJ3VVdvWkh6TnJPU1JLVDFFcDhLSW95SGptNmd6WWowRlVjendSSTFhcldueU55VDZGVmdVekI3aElKemFYNTBHSmZsclhWQTJRckRXdVVsb2FDUlFXLXRIUjdxdw?oc=5
+   Над 120 деца от различни общности се изявиха на концерт в Русе Ruse news
+
+87. **Να ταΐσει την οικογένειά του - ProtoThema** — ProtoThema [el]
+   https://www.protothema.gr/blogs/anna-panagiotarea/article/1927194/na-taisei-tin-oikogeneia-tou/
    Να ταΐσει την οικογένειά του ProtoThema
 
-73. **Μέγαρα: Ρομά χτυπούν πόρτες παριστάνοντας τους δημοτικούς υπαλλήλους και ζητούν χριστουγεννιάτικο «δώρο» - Howl.Link** — Howl.Link [el]
-   https://news.google.com/rss/articles/CBMiO0FVX3lxTE1zZFlIUUNDVzg5R2RRc3ZsWVJlSWdMMEQ1RThjNjJWR1R6QnhkbFZuNDNESldZc2wzME5r?oc=5
-   Μέγαρα: Ρομά χτυπούν πόρτες παριστάνοντας τους δημοτικούς υπαλλήλους και ζητούν χριστουγεννιάτικο «δώρο» Howl.Link
+88. **ΔΕΕ: Η Σλοβακία παραβίασε συστηματικά το δίκαιο της ΕΕ με την τοποθέτηση παιδιών Ρομά σε ειδικά σχολεία - ΚΥΠΕ** — ΚΥΠΕ [el]
+   https://www.cna.org.cy/article/11359376/dee-i-slovakia-paraviase-systimatika-to-dikaio-tis-ee-me-tin-topothetisi-paidion-roma-se-eidika-scholeia
+   ΔΕΕ: Η Σλοβακία παραβίασε συστηματικά το δίκαιο της ΕΕ με την τοποθέτηση παιδιών Ρομά σε ειδικά σχολεία ΚΥΠΕ
 
-74. **Τέμπη: Να γίνουν εξετάσεις στα οστά εισηγείται η εισαγγελέας – Τι ζητά για τους 29 από τους νεκρούς - MeaCulpa.gr - Howl.Link** — Howl.Link [el]
-   https://t.co/jtfFNAM5B0
-   Τέμπη: Να γίνουν εξετάσεις στα οστά εισηγείται η εισαγγελέας – Τι ζητά για τους 29 από τους νεκρούς - MeaCulpa.gr Howl.Link
+89. **Ξωτικά και παραμύθια στο χριστουγεννιάτικο άναμμα του δέντρου στον οικισμό Ρομά Τυρνάβου - Ελευθερία** — Ελευθερία [el]
+   https://www.eleftheria.gr/tirnavos/xotika-kai-paramythia-sto-christougenniatiko-dentro-ston-oikismo-roma-tyrnavou/
+   Ξωτικά και παραμύθια στο χριστουγεννιάτικο άναμμα του δέντρου στον οικισμό Ρομά Τυρνάβου Ελευθερία
 
-75. **Predator: «Έχουμε έγγραφα και ονόματα χειριστών της ΕΥΠ» – Νέες αποκαλύψεις του δικηγόρου των θυμάτων - Howl.Link** — Howl.Link [el]
-   https://t.co/mYlE4Y46em
-   Predator: «Έχουμε έγγραφα και ονόματα χειριστών της ΕΥΠ» – Νέες αποκαλύψεις του δικηγόρου των θυμάτων Howl.Link
+90. **Μεσσηνία: Αστυνομική επιχείρηση σε καταυλισμούς Ρομά - ΕΛΕΥΘΕΡΙΑ Online** — ΕΛΕΥΘΕΡΙΑ Online [el]
+   https://eleftheriaonline.gr/local/koinonia/astynomika/item/364454-messinia-astynomiki-epixeirisi-se-katavlismoys-roma
+   Μεσσηνία: Αστυνομική επιχείρηση σε καταυλισμούς Ρομά ΕΛΕΥΘΕΡΙΑ Online
 
-76. **Βελόπουλος: Εκλογές χθες, μία διέξοδος υπάρχει – «Φορομπηχτικός» ο νέος προϋπολογισμός - MeaCulpa.gr - Howl.Link** — Howl.Link [el]
-   https://news.google.com/rss/articles/CBMiO0FVX3lxTE43Q3JWVzc3YXhGWFJEOHc5MjdUVEFvWlctMFF3c1pOTnhXQkhZUXlhQ3E1dFJIQWMtWUpV?oc=5
-   Βελόπουλος: Εκλογές χθες, μία διέξοδος υπάρχει – «Φορομπηχτικός» ο νέος προϋπολογισμός - MeaCulpa.gr Howl.Link
+91. **Πάτρα: Πάνω από 1 εκατ. ευρώ για Κέντρο Ρομά στα Ζαρουχλέικα - Η δομή θα εξυπηρετεί έως και 115 άτομα - dete.gr** — dete.gr [el]
+   https://dete.gr/patra-pano-apo-1-ekat-evro-gia-kentro-roma-sta-zarouchleika-i-domi-tha-exypiretei-eos-kai-115-atoma/
+   Πάτρα: Πάνω από 1 εκατ. ευρώ για Κέντρο Ρομά στα Ζαρουχλέικα - Η δομή θα εξυπηρετεί έως και 115 άτομα dete.gr
 
-77. **Ροδόπη: Συνελήφθη διακινητής λαθρομεταναστών μετά από καταδίωξη – Μετέφερε τρεις αλλοδαπούς - MeaCulpa.gr - Howl.Link** — Howl.Link [el]
-   https://t.co/d8in5bp3qf
-   Ροδόπη: Συνελήφθη διακινητής λαθρομεταναστών μετά από καταδίωξη – Μετέφερε τρεις αλλοδαπούς - MeaCulpa.gr Howl.Link
+92. **Τσοτύλι: Συνέλαβαν Ρομά που είχαν εξαπατήσει ηλικιωμένη στη Λούβρη - SieraFm** — SieraFm [el]
+   https://sierafm.gr/%CF%84%CF%83%CE%BF%CF%84%CF%8D%CE%BB%CE%B9-%CF%83%CF%85%CE%BD%CE%AD%CE%BB%CE%B1%CE%B2%CE%B1%CE%BD-%CF%81%CE%BF%CE%BC%CE%AC-%CF%80%CE%BF%CF%85-%CE%B5%CE%AF%CF%87%CE%B1%CE%BD-%CE%B5%CE%BE%CE%B1%CF%80/
+   Τσοτύλι: Συνέλαβαν Ρομά που είχαν εξαπατήσει ηλικιωμένη στη Λούβρη SieraFm
 
-78. **Μητσοτάκης: Οι κρίσιμες αποφάσεις για τις εκλογές και τα σενάρια που βρίσκονται στο τραπέζι - MeaCulpa.gr - Howl.Link** — Howl.Link [el]
-   https://news.google.com/rss/articles/CBMiO0FVX3lxTE90cVVHRDg5R3NMRE9JSnpQcFM0aHNvendhTFZFY0Yza2g3Q1d4TTJ2SGF6aUpYNmhyemFj?oc=5
-   Μητσοτάκης: Οι κρίσιμες αποφάσεις για τις εκλογές και τα σενάρια που βρίσκονται στο τραπέζι - MeaCulpa.gr Howl.Link
+93. **Η ιστορία των Ρομά και οι σημερινές διακρίσεις στο συνέδριο του REMORA - Ηπειρωτικός Αγών** — Ηπειρωτικός Αγών [el]
+   https://www.agon.gr/press-room/167772/i-istoria-ton-roma-kai-oi-simerines-diakriseis/
+   Η ιστορία των Ρομά και οι σημερινές διακρίσεις στο συνέδριο του REMORA Ηπειρωτικός Αγών
 
-79. **Με έως 115 ωφελούμενους: Στα Ζαρουχλέικα το νέο Κέντρο Γειτονιάς Ρομά - pelop.gr** — pelop.gr [el]
-   https://pelop.gr/me-eos-115-ofeloumenous-sta-zarouchleika-to-neo-kentro-geitonias-roma/
-   Με έως 115 ωφελούμενους: Στα Ζαρουχλέικα το νέο Κέντρο Γειτονιάς Ρομά pelop.gr
+94. **Άγιοι Θεόδωροι: Καταγγελίες για τρεις Ρομά που «τσεκάρουν» σταθμευμένα αυτοκίνητα – Οι περιγραφές που δίνουν οι κάτοικοι - Lawandorder.gr** — Lawandorder.gr [el]
+   https://news.google.com/rss/articles/CBMi2AFBVV95cUxPSGZiSGtjUW40aDVwc2wySWxWb01oUkZuMFRSXzc2cEJIU1drX1YxcWplakwzLU9Tc2J6TVBSNVNGNDFqWVBpN3RSUHZFTkQ1UFRpS0lzVy1Ia0ZGcHlsd2xBRGtlSXRwWF9tN29pU0xWX20tVFc1eG9ROVBvOUtWOXd6RUx3WGgxNUZKaVRxUnRGMjNfMDR0NzFsZFlaLWw1aXdkVjVacnNCWFVuWFpPbzFVNi1SaUFiYVZ6ZmxDdTVTaW9tQ3BlbjZkaFMxUUJEZDVpejdCYVU?oc=5
+   Άγιοι Θεόδωροι: Καταγγελίες για τρεις Ρομά που «τσεκάρουν» σταθμευμένα αυτοκίνητα – Οι περιγραφές που δίνουν οι κάτοικοι Lawandorder.gr
 
-80. **Κορινθία: Ρομά «ρήμαζαν» σπίτια και επιχειρήσεις – 32 κλοπές και λεία πάνω από 130.000 ευρώ - Lawandorder.gr** — Lawandorder.gr [el]
-   https://lawandorder.gr/korinthia-roma-rimazan-spitia-kai-epicheiriseis-32-klopes-kai-leia-pano-apo-130-000-evro/
-   Κορινθία: Ρομά «ρήμαζαν» σπίτια και επιχειρήσεις – 32 κλοπές και λεία πάνω από 130.000 ευρώ Lawandorder.gr
+95. **Ρομά «ρήμαζαν» σπίτια και επιχειρήσεις στην Κορινθία! 32 κλοπές και λεία πάνω από 130.000 ευρώ - ΕΔΩΛΙΟ5** — ΕΔΩΛΙΟ5 [el]
+   https://toedolio5.gr/2026/12/15/roma-rimazan-spitia-kai-epicheiriseis-stin-korinthia-32-klopes-kai-leia-pano-apo-130-000-evro/
+   Ρομά «ρήμαζαν» σπίτια και επιχειρήσεις στην Κορινθία! 32 κλοπές και λεία πάνω από 130.000 ευρώ ΕΔΩΛΙΟ5
 
-81. **Ανήλικος αλλοδαπός άρπαξε αλυσίδα λαιμού από 49χρονη στην πλατεία Βικτωρίας – Άλλαξε ρούχα για να μην τον αναγνωρίσουν - Howl.Link** — Howl.Link [el]
-   https://t.co/5yeOEVu18h
-   Ανήλικος αλλοδαπός άρπαξε αλυσίδα λαιμού από 49χρονη στην πλατεία Βικτωρίας – Άλλαξε ρούχα για να μην τον αναγνωρίσουν Howl.Link
+96. **Romskie dzieci kierowane do szkół specjalnych. TSUE orzekł przeciwko Słowacji - Rzeczpospolita** — Rzeczpospolita [pl]
+   https://www.rp.pl/edukacja/art45640511-segregacja-w-slowackich-szkolach-tsue-zarzuca-bratyslawie-dyskryminacje-romskich-dzieci
+   Romskie dzieci kierowane do szkół specjalnych. TSUE orzekł przeciwko Słowacji Rzeczpospolita
 
-82. **Τραμπ στη G20: «Εργαζόμαστε ακούραστα για να τερματίσουμε τον πόλεμο στην Ουκρανία» - Howl.Link** — Howl.Link [el]
-   https://t.co/xxGU5Le41k
-   Τραμπ στη G20: «Εργαζόμαστε ακούραστα για να τερματίσουμε τον πόλεμο στην Ουκρανία» Howl.Link
+97. **Romskie dzieci w szkołach specjalnych. Słowacja złamała prawo unijne - TVP Info** — TVP Info [pl]
+   https://www.tvp.info/97052326/trybunal-sprawiedliwosci-ue-slowacja-zlamala-prawo-unijne-umieszczajac-romskie-dzieci-w-szkolach-lub-klasach-specjalnych
+   Romskie dzieci w szkołach specjalnych. Słowacja złamała prawo unijne TVP Info
 
-83. **Πούτιν στη G20: «Δεν μπορεί να επιτευχθεί ειρηνευτική συμφωνία χωρίς εκλογές στην Ουκρανία» - MeaCulpa.gr - Howl.Link** — Howl.Link [el]
-   https://t.co/PJ4CGbQWKh
-   Πούτιν στη G20: «Δεν μπορεί να επιτευχθεί ειρηνευτική συμφωνία χωρίς εκλογές στην Ουκρανία» - MeaCulpa.gr Howl.Link
+98. **Dyskryminacja romskich dzieci w kraju UE. TSUE wydał wyrok - WP Wiadomości** — WP Wiadomości [pl]
+   https://wiadomosci.wp.pl/dyskryminacja-romskich-dzieci-w-kraju-ue-tsue-wydal-wyrok-7361879338223648a
+   Dyskryminacja romskich dzieci w kraju UE. TSUE wydał wyrok WP Wiadomości
 
-84. **Πάτρα: Στα όριά τους οι κάτοικοι από τις επαναλαμβανόμενες συμπλοκές Ρομά – Ζητούν άμεση παρέμβαση - Lawandorder.gr** — Lawandorder.gr [el]
-   https://news.google.com/rss/articles/CBMiugFBVV95cUxOM0ZiM3RMYkxlTkRsR1dES0owc25MQWJCZW8xTFZXelFPN3lkY2xDb1dUS1NYWGtiSVNnS0t5al9GWjJkV1Vpbkd1MU5HbnMzYkZ3VXZDTzNnbHJaaDl3aDN3VF9pbGhFc2Jya1dmU3NNcmg2ZERiM095NkJBa2pQOGRKUXlvb1l3NEQ3WEt2ZHJRaU54M043VThMb3B1WEZDNlFKS3BlTkRxY2w3QkxGLVdHd0pITjdXZHc?oc=5
-   Πάτρα: Στα όριά τους οι κάτοικοι από τις επαναλαμβανόμενες συμπλοκές Ρομά – Ζητούν άμεση παρέμβαση Lawandorder.gr
+99. **Dzieci romskie w szkołach specjalnych. TSUE wydał decyzję ws. Słowacji - Bankier.pl** — Bankier.pl [pl]
+   https://www.bankier.pl/wiadomosc/dzieci-romskie-w-szkolach-specjalnych-tsue-wydal-decyzje-ws-slowacji-9241783.html
+   Dzieci romskie w szkołach specjalnych. TSUE wydał decyzję ws. Słowacji Bankier.pl
 
-85. **Τύρναβος: Σε γιορτινό κλίμα το άναμμα του χριστουγεννιάτικου δέντρου στον οικισμό Ρομά - TirnavosPress.gr** — TirnavosPress.gr [el]
-   https://tirnavospress.gr/tyrnavos-se-giortino-klima-to-anamma-t/
-   Τύρναβος: Σε γιορτινό κλίμα το άναμμα του χριστουγεννιάτικου δέντρου στον οικισμό Ρομά TirnavosPress.gr
+100. **Umieszczali romskie dzieci w szkołach specjalnych. TSUE wydał surowy werdykt, w tle groźba kar finansowych - Forsal.pl** — Forsal.pl [pl]
+   https://forsal.pl/swiat/unia-europejska/artykuly/11417369,wyrok-tsue-slowacja-zlamala-prawo-ue-romskie-dzieci-szkoly-specjalne.html
+   Umieszczali romskie dzieci w szkołach specjalnych. TSUE wydał surowy werdykt, w tle groźba kar finansowych Forsal.pl
 
-86. **Πάτρα: «Κάθε χρόνο τα ίδια»- Καταγγελίες για εκσκαφές από ομάδα Ρομά στα Κάτω Συχαινά - THE BEST** — THE BEST [el]
-   https://www.thebest.gr/article/856362-patra-kathe-chrono-ta-idia-kataggelies-gia-ekskafes-apo-omada-roma-sta-kato-suchaina
-   Πάτρα: «Κάθε χρόνο τα ίδια»- Καταγγελίες για εκσκαφές από ομάδα Ρομά στα Κάτω Συχαινά THE BEST
+101. **Kontrowersyjne praktyki w słowackich szkołach. TSUE wydał wyrok ws. romskich dzieci - Polskie Radio 24** — Polskie Radio 24 [pl]
+   https://polskieradio24.pl/swiat/kontrowersyjne-praktyki-w-slowackich-szkolach-tsue-wydal-wyrok-ws-romskich-dzieci
+   Kontrowersyjne praktyki w słowackich szkołach. TSUE wydał wyrok ws. romskich dzieci Polskie Radio 24
 
-87. **Polsko-romska wigilia w Lublinie. Wspólne świętowanie bez uprzedzeń - TVP Lublin** — TVP Lublin [pl]
-   https://lublin.tvp.pl/97041207/polsko-romska-wigilia-w-lublinie-wspolne-swietowanie-bez-uprzedzen
-   Polsko-romska wigilia w Lublinie. Wspólne świętowanie bez uprzedzeń TVP Lublin
-
-88. **Jego konto bankowe pęka w szwach. Już ponad 2 miliardy złotych - Interia Sport** — Interia Sport [pl]
-   https://news.google.com/rss/articles/CBMiugFBVV95cUxPcV9FcXo0alZxSW9PVlQ1NnFoVWdCUzhvaENkdzRmQktOc0s4WUJaeGtEVnBaMWdDTDhVYVlmV25YRlpITF9vWHJJbXBOSk9JRG1NS3ZlVERzVW9qWG02T3RUZnVnWDFXNWt2cG1fdTdkZnJjbnAyR3k4X1lkUWJmYWI4aU9lUjZQU3ZzWERFVHh1aG40N0lOTWFMZWN3NklSNWl5UnNoQm14S0FCQ2pCUXhEdURINDdCTHc?oc=5
-   Jego konto bankowe pęka w szwach. Już ponad 2 miliardy złotych Interia Sport
-
-89. **Tak żyje i mieszka Don Vasyl. Król Romów urządził swoją niezwykłą willę w pałacowym stylu. Jest dużo złota i czerwieni - Gazeta Krakowska** — Gazeta Krakowska [pl]
-   https://gazetakrakowska.pl/don-vasyl-urzadzil-swoja-wille-jak-palac-tak-mieszka-krol-romow/gh/c13p2-29605113/4
+102. **Tak żyje i mieszka Don Vasyl. Król Romów urządził swoją niezwykłą willę w pałacowym stylu. Jest dużo złota i czerwieni - Gazeta Krakowska** — Gazeta Krakowska [pl]
+   https://gazetakrakowska.pl/don-vasyl-urzadzil-swoja-wille-jak-palac-tak-mieszka-krol-romow/gh/c13p2-29605113/5
    Tak żyje i mieszka Don Vasyl. Król Romów urządził swoją niezwykłą willę w pałacowym stylu. Jest dużo złota i czerwieni Gazeta Krakowska
 
-90. **Tak mieszka Don Vasyl w Ciechocinku. Oto luksusowe wnętrza domu Króla Cyganów - Gazeta Pomorska** — Gazeta Pomorska [pl]
-   https://pomorska.pl/tak-mieszka-don-vasyl-w-ciechocinku-oto-luksusowe-wnetrza-domu-krola-cyganow/ar/c9p2-29544697
-   Tak mieszka Don Vasyl w Ciechocinku. Oto luksusowe wnętrza domu Króla Cyganów Gazeta Pomorska
+103. **Szokujące praktyki w słowackich szkołach. TSUE wydał jednoznaczny wyrok - RMF24** — RMF24 [pl]
+   https://www.rmf24.pl/fakty/swiat/news-szokujace-praktyki-w-slowackich-szkolach-tsue-wydal-jednozna,nIdn,1030381
+   Szokujące praktyki w słowackich szkołach. TSUE wydał jednoznaczny wyrok RMF24
 
-91. **Program tv dla Życie na marginesie. W romskich obozowiskach - Pilot WP** — Pilot WP [pl]
-   https://pilot.wp.pl/program-tv/film/zycie-na-marginesie-w-romskich-obozowiskach-8be2da5435a599275e8aee391fcdf14e
-   Program tv dla Życie na marginesie. W romskich obozowiskach Pilot WP
+104. **Dzieci kierowano do szkół specjalnych. TSUE uznał to za naruszenie prawa - Strefa Edukacji** — Strefa Edukacji [pl]
+   https://news.google.com/rss/articles/CBMitAFBVV95cUxONlZuUkcxWnpKWjJFSjZIUFNVM2tvMk9TNG1IOGEwOU5UODBnMXlJUzJBcnRaZGtDckRpOVVFbU1mcVpwRkwyX09FRzRfVFE0VVFFeW81ZDJPaDBPSjlKWjNpMmE3YjlKd3lZZTZKSUpva2pfTkpMOWM0eFpXcVBlbC13WnZQRHp1QnkzSmdLajRadzFSMTFrT2E3a2pzZ1lucUpUSm5vQ1pTR0hEVEtlVVlyMDE?oc=5
+   Dzieci kierowano do szkół specjalnych. TSUE uznał to za naruszenie prawa Strefa Edukacji
 
-92. **Don Vasyl i jego trójka dzieci. Syn króla Cyganów zwany jest „łamaczem kobiecych serc” - Gazeta Pomorska** — Gazeta Pomorska [pl]
-   https://pomorska.pl/don-vasyl-i-jego-trojka-dzieci-syn-krola-cyganow-zwany-jest-lamaczem-kobiecych-serc/ar/c1p2-29423099
-   Don Vasyl i jego trójka dzieci. Syn króla Cyganów zwany jest „łamaczem kobiecych serc” Gazeta Pomorska
+105. **Spektakl "Jak pięknie żyć - ballada cygańska" w Łódzkim Centrum Wydarzeń - UMŁ** — UMŁ [pl]
+   https://uml.lodz.pl/kalendarz-wydarzen/wydarzenie/spektakl-jak-pieknie-zyc-ballada-cyganska-w-lodzkim-centrum-wydarzen-1-id187105/2026/12/17/
+   Spektakl "Jak pięknie żyć - ballada cygańska" w Łódzkim Centrum Wydarzeń UMŁ
 
-93. **Liga 40-latków. Zacięte pojedynki Galerii Jurajskiej i Mykanowa - wCzestochowie.pl** — wCzestochowie.pl [pl]
-   https://news.google.com/rss/articles/CBMikgFBVV95cUxPS291aklNUlVRRnRDMVFrR204MlhCTEhSZXpBVzVubEc4bUI1RW93RGtDUmVRa1ROTzEydnc1N2lIT3lSZmxPU0E2Qm5NZDNxX25sTWh6c3hNM3luNm5vZEhvOUg3OU53Nnc3MmRSSUQ5Q2M3eXhLTlVhdnVoRHdSNVJEbVhBTmZlV21rV085Wk1JQQ?oc=5
-   Liga 40-latków. Zacięte pojedynki Galerii Jurajskiej i Mykanowa wCzestochowie.pl
+106. **TSUE uznał za niezgodne z prawem kierowanie romskich dzieci do szkół specjalnych na Słowacji — RMF24 - UA.NEWS** — UA.NEWS [pl]
+   https://ua.news/pl/world/sud-es-viznav-nezakonnim-napravlennia-romskikh-ditei-do-spetsshkil-slovachchini-rmf24
+   TSUE uznał za niezgodne z prawem kierowanie romskich dzieci do szkół specjalnych na Słowacji — RMF24 UA.NEWS
 
-94. **Program tv dla Charlie Chaplin: duch włóczęgi - Pilot WP** — Pilot WP [pl]
-   https://pilot.wp.pl/program-tv/film/charlie-chaplin-duch-wloczegi-d416201a5db1376e962435fcd71659f0
-   Program tv dla Charlie Chaplin: duch włóczęgi Pilot WP
+107. **Zakopane. Wystawa „Weś gilaweł / Laś śpiewa / The forest Is singing” Małgorzaty Mirgi-Tas - Samorząd Województwa Małopolskiego** — Samorząd Województwa Małopolskiego [pl]
+   https://www.malopolska.pl/aktualnosci/kultura/zakopane-wystawa-wes-gilawel-las-spiewa-forest-singing-malgorzaty-mirgi-tas?v=calendar&termin=2026-12-15
+   Zakopane. Wystawa „Weś gilaweł / Laś śpiewa / The forest Is singing” Małgorzaty Mirgi-Tas Samorząd Województwa Małopolskiego
 
-95. **Tak żyje i mieszka Don Vasyl. Król Romów ma willę urządzoną jak pałac - Gazeta Krakowska** — Gazeta Krakowska [pl]
-   https://gazetakrakowska.pl/krol-romow-urzadzil-swoja-wille-jak-palac-tak-zyje-i-mieszka-don-vasyl/ar/c13p2-29605113
-   Tak żyje i mieszka Don Vasyl. Król Romów ma willę urządzoną jak pałac Gazeta Krakowska
+108. **Tak żyje i mieszka Helena Englert. Córka Beaty Ścibakówny i Jana Englerta lubi takie wnętrza. To nie ekskluzywny apartament - Gazeta Krakowska** — Gazeta Krakowska [pl]
+   https://news.google.com/rss/articles/CBMitAFBVV95cUxQQWE2dnE1V0JYNFBNNU1xbXltZEUxUzZYWnk2QVNsMXdtTzd2eGs5VVRSandhbEo2dzhFWnBPenY4Zm1vZVVmNnNLWm1XR0dZVDJDNms5S0tQZkdfZFJodmxaelJxQVBoaklkWEdaZFkyWFprOThIYk4tUFczREVqQXQ4bnBHVHNvQjdaQmE0ejBIVkFOTG1NRmJRNzRyQW0zalBUV0JldHhzWU5WVm1EemtwWUQ?oc=5
+   Tak żyje i mieszka Helena Englert. Córka Beaty Ścibakówny i Jana Englerta lubi takie wnętrza. To nie ekskluzywny apartament Gazeta Krakowska
 
-96. **Program tv dla Kobieta na krańcu świata , sezon 13, odc. 1/7 - Pilot WP** — Pilot WP [pl]
-   https://pilot.wp.pl/program-tv/serial/kobieta-na-krancu-swiata-d898cd06524a0b66dd0388880b8c8dab
-   Program tv dla Kobieta na krańcu świata , sezon 13, odc. 1/7 Pilot WP
+109. **Questionário à população ajuda a preparar plano de inclusão da comunidade cigana local - Região de Leiria** — Região de Leiria [pt]
+   https://www.regiaodeleiria.pt/2026/12/questionario-a-populacao-ajuda-a-preparar-plano-de-inclusao-da-comunidade-cigana-local/
+   Questionário à população ajuda a preparar plano de inclusão da comunidade cigana local Região de Leiria
 
-97. **„Nie każdy ma bogatych rodziców jak prezydent Łukasz Gibała”. Krakowscy urzędnicy upominają się o wynagrodzenia - Gazeta Krakowska** — Gazeta Krakowska [pl]
-   https://gazetakrakowska.pl/nie-kazdy-ma-bogatych-rodzicow-jak-prezydent-lukasz-gibala-krakowscy-urzednicy-upominaja-sie-o-wynagrodzenia/gh/c1p2-29612353/2
-   „Nie każdy ma bogatych rodziców jak prezydent Łukasz Gibała”. Krakowscy urzędnicy upominają się o wynagrodzenia Gazeta Krakowska
+110. **Mariana Gil, uma fazedora de impossíveis - National Geographic Portugal** — National Geographic Portugal [pt]
+   https://www.nationalgeographic.pt/mundo-national-geographic/mariana-gil-fazedora-impossiveis_7802
+   Mariana Gil, uma fazedora de impossíveis National Geographic Portugal
 
-98. **Próbny egzamin ósmoklasisty z polskiego. ARKUSZ z zadaniami - Gazeta Krakowska** — Gazeta Krakowska [pl]
-   https://gazetakrakowska.pl/probny-egzamin-osmoklasisty-2026-z-polskiego-jakie-lektury-byly-zobacz-arkusz-i-odpowiedzi/gh/c5p2-29610007/7
-   Próbny egzamin ósmoklasisty z polskiego. ARKUSZ z zadaniami Gazeta Krakowska
+111. **Caravana Cigana percorre sete cidades do Sudoeste do Paraná - Jornal de Beltrão** — Jornal de Beltrão [pt]
+   https://news.google.com/rss/articles/CBMihAFBVV95cUxNeS05QlF3Y0swRkt2dUQyMVRDOTFMLVVub2xHa2lUVU14bVdZWjg3MmRULUV0RnhNTnBGdnRkQ0pzNm11YllXVDl4NXhTc3N4LTE1cUtqVGIwQzVsQ18tQms1d2pxSm1MZzVlT0hhTHE2RzlpTThVWUxNT1BBR1hERTFJb0o?oc=5
+   Caravana Cigana percorre sete cidades do Sudoeste do Paraná Jornal de Beltrão
 
-99. **Świąteczne skarby na Pchlim Targu w Pałacu Długoszów w Gorlicach. Bombki, stroiki, jemioła i mnóstwo pomysłów na prezenty - Gazeta Krakowska** — Gazeta Krakowska [pl]
-   https://gazetakrakowska.pl/swiateczne-skarby-na-pchlim-targu-w-palacu-dlugoszow-w-gorlicach-bombki-stroiki-jemiola-i-mnostwo-pomyslow-na-prezenty/gh/c1p2-29608743/2
-   Świąteczne skarby na Pchlim Targu w Pałacu Długoszów w Gorlicach. Bombki, stroiki, jemioła i mnóstwo pomysłów na prezenty Gazeta Krakowska
+112. **Baralho cigano: veja as previsões para os 12 signos de 14 a 20 de dezembro de 2026 - CartaCapital** — CartaCapital [pt]
+   https://news.google.com/rss/articles/CBMilAJBVV95cUxOc1VZVUE0U2Ezd2dMUGk0YmxzZzRjTFpUX3lYbjhWN0ZMSV93Z2tVYzh2cFB1cTJYZlFuaGV5U2xnU0tMekNQSjRNdE5GQmtNTm1CaHZzZFZYWFhHQWFLa01nMEZwOEdGc21YdVFfcGlBblpPOXI2NldUN0JOQlVHR0ZaX0ZMdndJamU2WHJjNzFpU0l6QldDMEZwTVhmN1dJN3dzRHdROEpoSEVReHVQWjNKLU9zS284M2lpd2RNS3hvRmtpUEt6S1FpLWQ0OWVoTEdIdmtYbk5zQkJaQlAxS1NZZHRHV3BTaDQzU1VjYXdOTmtQSEFCSWQzWlg4X3NaX2hXYThab0ZHZ3ZHX3l3TnJpMzM?oc=5
+   Baralho cigano: veja as previsões para os 12 signos de 14 a 20 de dezembro de 2026 CartaCapital
 
-100. **Wygrała walkę z rakiem. Teraz żąda od szpitala w Nowym Sączu 250 tys. złotych - Gazeta Krakowska** — Gazeta Krakowska [pl]
-   https://gazetakrakowska.pl/wygrala-walke-z-rakiem-teraz-zada-od-szpitala-w-nowym-saczu-250-tysiecy-zlotych-chce-sprawiedliwosci-zaufalam-lekarzom/gh/c1p2-29610207/2
-   Wygrała walkę z rakiem. Teraz żąda od szpitala w Nowym Sączu 250 tys. złotych Gazeta Krakowska
+113. **Michael Jackson e a história por trás de sua jaqueta com ouro de 18 quilates - MJ Beats** — MJ Beats [pt]
+   https://mjbeats.com.br/2026/12/michael-jackson-e-a-historia-por-tras-de-sua-jaqueta-com-ouro-de-18-quilates/
+   Michael Jackson e a história por trás de sua jaqueta com ouro de 18 quilates MJ Beats
 
-101. **Program tv dla Małe światy według Marzeny Rogalskiej 2 - Pilot WP** — Pilot WP [pl]
-   https://pilot.wp.pl/program-tv/program/male-swiaty-wedlug-marzeny-rogalskiej-2-844fa3620604b0597e45017220e2e4ae
-   Program tv dla Małe światy według Marzeny Rogalskiej 2 Pilot WP
+114. **Baralho Cigano indica semana de analisar planos e faz alerta - Bons Fluidos** — Bons Fluidos [pt]
+   https://news.google.com/rss/articles/CBMirAFBVV95cUxPTV9ZSFJhSlFBVldpdXNkbm5FS2RUMVc5dHlUQlk4cWhMUnhmdUVWWkJWTDVMSDZESkZZeWJ0Y3Q3SDBXZ1kwQ3l0UUVyQ0JRM09Vc0hMWUgyWUlMRTFla1pEQ3hYeVNkSzhfTktVSFpsaHU5R2tiV0tGajBEUFlqOTFvcFZEdjFVaUtra1VaWFl6dHhYTElucERkMGJxdVU2UEgwREhkaERWaEkx?oc=5
+   Baralho Cigano indica semana de analisar planos e faz alerta Bons Fluidos
 
-102. **Site Autárquico CM Serpa - Serpa promove conversa pública sobre comunidade e inclusão - Câmara Municipal de Serpa** — Câmara Municipal de Serpa [pt]
-   https://www.cm-serpa.pt/pt/noticias/86628/serpa-promove-conversa-publica-sobre-comunidade-e-inclusao.aspx
-   Site Autárquico CM Serpa - Serpa promove conversa pública sobre comunidade e inclusão Câmara Municipal de Serpa
+115. **Horóscopo do Dia (Amanhã) dos signos - Horóscopo Virtual** — Horóscopo Virtual [pt]
+   https://news.google.com/rss/articles/CBMiYkFVX3lxTE5vWDFVODdudzA3dldpUFViaEZSUG92b2I4Qlg3aXprek9FX2NRVnJ3QUNxU0ZNM2JxWjBZRDFlZ2RRVkVZWXF1bmx0TFBITjJfSy1zeVhjUXRMYW5EVm5lQlln?oc=5
+   Horóscopo do Dia (Amanhã) dos signos Horóscopo Virtual
 
-103. **Baralho cigano: veja as previsões para os 12 signos de 14 a 20 de dezembro de 2026 - Portal EdiCase** — Portal EdiCase [pt]
-   https://portaledicase.com/baralho-cigano-veja-as-previsoes-para-os-12-signos-de-14-a-20-de-dezembro-de-2026/
-   Baralho cigano: veja as previsões para os 12 signos de 14 a 20 de dezembro de 2026 Portal EdiCase
-
-104. **Baralho cigano de 14 a 20 de dezembro prevê avanços, mas pede cautela - www.brasileirao.com.br** — www.brasileirao.com.br [pt]
-   https://www.brasileirao.com.br/baralho-cigano-previsoes-signos-dezembro
-   Baralho cigano de 14 a 20 de dezembro prevê avanços, mas pede cautela www.brasileirao.com.br
-
-105. **Uma carta pode mudar sua semana? Veja o que o baralho cigano prevê para seu signo - Diário do Pará** — Diário do Pará [pt]
-   https://diariodopara.com.br/entretenimento/uma-carta-pode-mudar-sua-semana-veja-o-que-o-baralho-cigano-preve-para-seu-signo/
-   Uma carta pode mudar sua semana? Veja o que o baralho cigano prevê para seu signo Diário do Pará
-
-106. **Lua hoje (14/12) segue na fase Nova e muda para Crescente em 17 de dezembro - www.brasileirao.com.br** — www.brasileirao.com.br [pt]
-   https://www.brasileirao.com.br/lua-hoje-fase-nova-dezembro-2026
-   Lua hoje (14/12) segue na fase Nova e muda para Crescente em 17 de dezembro www.brasileirao.com.br
-
-107. **Nevimata - nyheter för romer - Sveriges Radio** — Sveriges Radio [sv]
-   https://www.sverigesradio.se/avsnitt/2898778
-   Nevimata - nyheter för romer Sveriges Radio
-
-108. **Tony Palm: Bute romen naj sa jekh shaipe thaj chachipe ando Shvedo - Sveriges Radio** — Sveriges Radio [sv]
-   https://www.sverigesradio.se/artikel/tony-bute-romen-naj-sa-jekh-shaipe-ando-shvedo-sar-e-javerne
-   Tony Palm: Bute romen naj sa jekh shaipe thaj chachipe ando Shvedo Sveriges Radio
-
-109. **100个AI一起做科研 ， 它们开始作弊 、 结党 ， 最后不得不派出AI警察和卧底** — finance.sina.com.cn [Chinese]
-   https://finance.sina.com.cn/tech/roll/2026-12-15/doc-inkeermu7515572.shtml
-
-110. **Duy Hưng gây sốt phim VTV : Nữ chính từ chối thì để chị em ! ** — motthegioi.vn [Vietnamese]
-   https://motthegioi.vn/duy-hung-gay-sot-phim-vtv/
-
-111. **Italian Capital of Culture 2029 , Corigliano Rossano and Rosarno are among the ten finalists . Calabria hopes** — odnako.org [English]
-   https://www.odnako.org/italian-capital-of-culture-2029-corigliano-rossano-and-rosarno-are-among-the-ten-finalists-calabria-hopes/
-
-112. **Doctor Doom & Iron Man Connection Explained** — slashfilm.com [English]
-   https://www.slashfilm.com/2341375/doctor-doom-iron-man-connection-explained/
-
-113. **Gjykata Speciale publikoi aktgjykimin e plotë ndaj ish - krerëve të UÇK - së** — portalb.mk [Albanian]
-   https://portalb.mk/gjykata-speciale-publikoi-aktgjykimin-e-plote-ndaj-ish-krereve-te-uck-se/
-
-114. **Neri Marcorè :  Gli scacchi linguaggio universale senza confini  - Notizie** — ansa.it [Italian]
-   https://www.ansa.it/sito/notizie/cultura/2026/12/14/neri-marcore-gli-scacchi-linguaggio-universale-senza-confini_eb3ff17a-6ab5-4fa0-adfd-ac5b612a4509.html
+116. **EuGH : Slowakei wegen Diskriminierung von Roma - Kindern verurteilt** — tagesschau.de [German]
+   https://www.tagesschau.de/ausland/europa/eugh-slowakei-roma-diskriminierung-100.html
