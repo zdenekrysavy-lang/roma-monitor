@@ -1,30 +1,426 @@
 {
-  "generated_utc": "2026-12-15T20:16:25+00:00",
-  "count": 116,
+  "generated_utc": "2026-12-16T07:43:26+00:00",
+  "count": 160,
   "sources": {
     "profile": "world",
-    "google_news": 200,
+    "google_news": 194,
     "google_news_status": "ok",
-    "gdelt": 11,
+    "gdelt": 10,
     "gdelt_status": "ok",
     "gdelt_note": "",
     "feeds": 24,
     "sections": 1,
     "news_feeds": 0,
     "watch": 6,
-    "before_dedup": 238,
-    "total": 209,
-    "skipped_seen": 93,
-    "gn_resolved": 97,
-    "gn_resolve_tried": 108,
-    "dropped_after_resolve": 0,
-    "new": 116,
-    "carried_over": 0,
+    "before_dedup": 232,
+    "total": 203,
+    "skipped_seen": 158,
+    "gn_resolved": 40,
+    "gn_resolve_tried": 44,
+    "dropped_after_resolve": 1,
+    "new": 44,
+    "carried_over": 116,
     "window_start": "2026-12-15T07:46:26+00:00",
-    "publish_run": false,
+    "publish_run": true,
     "vps_trigger": "ok"
   },
   "candidates": [
+    {
+      "title": "Smrť bábätka v Anglicku: Štyria Slováci zostávajú naďalej vo väzbe - Roma Television",
+      "url": "https://romatv.sk/krimi/smr%C5%A5-b%C3%A1b%C3%A4tka-v-anglicku-%C5%A1tyria-slov%C3%A1ci-zost%C3%A1vaj%C3%BA-na%C4%8Falej-vo-v%C3%A4zbe/1401281",
+      "source": "Roma Television",
+      "snippet": "Smrť bábätka v Anglicku: Štyria Slováci zostávajú naďalej vo väzbe Roma Television",
+      "published": "Tue, 15 Dec 2026 17:44:23 GMT",
+      "lang": "sk",
+      "collected_utc": "2026-12-16T07:43:26+00:00"
+    },
+    {
+      "title": "Druckerovo ministerstvo reaguje na rozhodnutie Súdneho dvora EÚ vo veci diskriminácie rómskych detí - SITA.sk",
+      "url": "https://sita.sk/vskolstve/druckerovo-ministerstvo-reaguje-na-rozhodnutie-sudneho-dvora-eu-vo-veci-diskriminacie-romskych-deti/",
+      "source": "SITA.sk",
+      "snippet": "Druckerovo ministerstvo reaguje na rozhodnutie Súdneho dvora EÚ vo veci diskriminácie rómskych detí SITA.sk",
+      "published": "Tue, 15 Dec 2026 20:30:05 GMT",
+      "lang": "sk",
+      "collected_utc": "2026-12-16T07:43:26+00:00"
+    },
+    {
+      "title": "Daško: Neprimerané zaraďovanie rómskych detí si vyžaduje zmeny - TERAZ.sk",
+      "url": "https://www.teraz.sk/najnovsie/dasko-neprimerane-zaradovanie-romsk/1015750-clanok.html",
+      "source": "TERAZ.sk",
+      "snippet": "Daško: Neprimerané zaraďovanie rómskych detí si vyžaduje zmeny TERAZ.sk",
+      "published": "Tue, 15 Dec 2026 16:15:00 GMT",
+      "lang": "sk",
+      "collected_utc": "2026-12-16T07:43:26+00:00"
+    },
+    {
+      "title": "Slovensko diskriminovalo rómske deti vo vzdelávaní, rozhodli sudcovia v Luxemburgu - SITA.sk",
+      "url": "https://sita.sk/vskolstve/slovensko-diskriminovalo-romske-deti-vo-vzdelavani-rozhodli-sudcovia-v-luxemburgu/",
+      "source": "SITA.sk",
+      "snippet": "Slovensko diskriminovalo rómske deti vo vzdelávaní, rozhodli sudcovia v Luxemburgu SITA.sk",
+      "published": "Tue, 15 Dec 2026 10:47:27 GMT",
+      "lang": "sk",
+      "collected_utc": "2026-12-16T07:43:26+00:00"
+    },
+    {
+      "title": "Portrait: Sad, poor and depressed old woman: Concept pensioner m - Punctul",
+      "url": "https://punctul.ro/zeci-de-mii-de-romani-au-uitat-sa-isi-retraga-banii-de-pensie-privata/portrait-sad-poor-and-depressed-old-woman-concept-pensioner-m/",
+      "source": "Punctul",
+      "snippet": "Portrait: Sad, poor and depressed old woman: Concept pensioner m Punctul",
+      "published": "Tue, 15 Dec 2026 19:57:58 GMT",
+      "lang": "en",
+      "collected_utc": "2026-12-16T07:43:26+00:00"
+    },
+    {
+      "title": "Gazdaság: Elmarasztalta Szlovákiát az EU bírósága a roma gyerekek diszkriminálása miatt - | hvg.hu",
+      "url": "https://hvg.hu/gazdasag/20261215_szlovakia-eu-birosag-itelet-roma-gyerekek-diszkriminalasa",
+      "source": "| hvg.hu",
+      "snippet": "Gazdaság: Elmarasztalta Szlovákiát az EU bírósága a roma gyerekek diszkriminálása miatt | hvg.hu",
+      "published": "Tue, 15 Dec 2026 12:03:21 GMT",
+      "lang": "hu",
+      "collected_utc": "2026-12-16T07:43:26+00:00"
+    },
+    {
+      "title": "Hiába lenne munka, sokaknak esélyük sincs eljutni odáig - HR Portál",
+      "url": "https://www.hrportal.hu/c/hiaba-lenne-munka-sokaknak-eselyuk-sincs-eljutni-odaig-20261215.html",
+      "source": "HR Portál",
+      "snippet": "Hiába lenne munka, sokaknak esélyük sincs eljutni odáig HR Portál",
+      "published": "Wed, 16 Dec 2026 06:07:30 GMT",
+      "lang": "hu",
+      "collected_utc": "2026-12-16T07:43:26+00:00"
+    },
+    {
+      "title": "AUR-os bizottsági elnök: a nők nem alkalmasak „magas szintű vezetői pozíciók betöltésére” (VIDEÓ) - Maszol",
+      "url": "https://maszol.ro/belfold/AUR-os-bizottsagi-elnok-a-nok-nem-alkalmasak-magas-szintu-vezetoi-poziciok-betoltesere-VIDEO",
+      "source": "Maszol",
+      "snippet": "AUR-os bizottsági elnök: a nők nem alkalmasak „magas szintű vezetői pozíciók betöltésére” (VIDEÓ) Maszol",
+      "published": "Tue, 15 Dec 2026 13:19:00 GMT",
+      "lang": "hu",
+      "collected_utc": "2026-12-16T07:43:26+00:00"
+    },
+    {
+      "title": "Hamad Medjedovic - Martín Landaluce Related Videos: Live Tenis Updates - Eurosport",
+      "url": "https://www.eurosport.ro/tenis/internazionali-bnl-d-italia-2/2026/hamad-medjedovic-martin-landaluce_mtc21865164/live-videos.shtml",
+      "source": "Eurosport",
+      "snippet": "Hamad Medjedovic - Martín Landaluce Related Videos: Live Tenis Updates Eurosport",
+      "published": "Tue, 15 Dec 2026 03:51:38 GMT",
+      "lang": "ro",
+      "collected_utc": "2026-12-16T07:43:26+00:00"
+    },
+    {
+      "title": "AS Roma - CFR Cluj 5-0. Noapte de coșmar pe Stadio Olimpico. Formația lui Dan Petrescu, la cea mai drastică înfrângere din cupele europene - Prosport",
+      "url": "https://www.prosport.ro/poze/as-roma-cfr-cluj-live-video-online-grupe-europa-league-19135863?pic=9",
+      "source": "Prosport",
+      "snippet": "AS Roma - CFR Cluj 5-0. Noapte de coșmar pe Stadio Olimpico. Formația lui Dan Petrescu, la cea mai drastică înfrângere din cupele europene Prosport",
+      "published": "Mon, 14 Dec 2026 22:42:14 GMT",
+      "lang": "ro",
+      "collected_utc": "2026-12-16T07:43:26+00:00"
+    },
+    {
+      "title": "119981433_10223710572094216_7778991036482232533_n - Punctul",
+      "url": "https://punctul.ro/harti-orale-din-prezent-la-164-de-ani-de-la-abolirea-sclaviei-romilor/119981433_10223710572094216_7778991036482232533_n/",
+      "source": "Punctul",
+      "snippet": "119981433_10223710572094216_7778991036482232533_n Punctul",
+      "published": "Tue, 15 Dec 2026 15:09:23 GMT",
+      "lang": "ro",
+      "collected_utc": "2026-12-16T07:43:26+00:00"
+    },
+    {
+      "title": "Papa este îngrijorat de integrarea inteligenței artificiale în sistemele de arme nucleare. - Vietnam.vn",
+      "url": "https://www.vietnam.vn/ro/giao-hoang-lo-ngai-ai-duoc-tich-hop-vao-he-thong-vu-khi-hat-nhan",
+      "source": "Vietnam.vn",
+      "snippet": "Papa este îngrijorat de integrarea inteligenței artificiale în sistemele de arme nucleare. Vietnam.vn",
+      "published": "Wed, 16 Dec 2026 01:12:44 GMT",
+      "lang": "ro",
+      "collected_utc": "2026-12-16T07:43:26+00:00"
+    },
+    {
+      "title": "629292030_1457469106378605_7283066320182223104_n - Punctul",
+      "url": "https://punctul.ro/la-sincai-romanii-maghiarii-si-romii-sarbatoresc-impreuna-farsangul/629292030_1457469106378605_7283066320182223104_n/",
+      "source": "Punctul",
+      "snippet": "629292030_1457469106378605_7283066320182223104_n Punctul",
+      "published": "Tue, 15 Dec 2026 09:59:20 GMT",
+      "lang": "ro",
+      "collected_utc": "2026-12-16T07:43:26+00:00"
+    },
+    {
+      "title": "Grindeanu solicită demisia urgentă a lui Lavric din funcția de președinte al Comisiei pentru cultură a Senatului - Agerpres",
+      "url": "https://agerpres.ro/viata-parlamentara/2026/12/15/grindeanu-solicita-demisia-urgenta-a-lui-lavric-din-functia-de-presedinte-al-comisiei-pentru-cultura--1622785",
+      "source": "Agerpres",
+      "snippet": "Grindeanu solicită demisia urgentă a lui Lavric din funcția de președinte al Comisiei pentru cultură a Senatului Agerpres",
+      "published": "Tue, 15 Dec 2026 20:20:48 GMT",
+      "lang": "ro",
+      "collected_utc": "2026-12-16T07:43:26+00:00"
+    },
+    {
+      "title": "Un entierro en Pontevedra acaba en una batalla campal entre clanes gitanos rivales - Diario de Pontevedra",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPWXZoVmZlU04xSFBBZGtVYWVON2g3dzNQYzRlTmpiWDllVkU3djlxXzlSTUlrdWthNUM3VWxHRl9GbncxWGhCRnZuU3JELUZZR2NmUGtjTnREQVUxdkwtcGRRN3dNWUttaVMweExlaGR0R2tBY0VZeDFydWEydnh3YWgzWEZibUF3Wm9scGZqZUZ6aTBDUWhfaGZnNks4aHNDcEVyNHNXb2E3eFZFUzNnbGNHV0Z6MHBKRlF1RUVYZkxmM1VHQzNNTVhTeEhVTDJLSmJOV2o2VC3SAd4BQVVfeXFMUEc2YVBNZ2gzOHdxVF9GLVIxdTd2aFp4R0YwZHBGOS16WGZCQ2ZpT3hjQUFTemVOenh6dmtrLWZDRjZycmRSclZMTGxnWGFjQzZIWnYweVpjLXNGUFY5OEJqNFZINnlILW1sNDI4N2Z3ZnFqOUc4VEF1UTdpRnViMkhWek92QWhhUzhFSS11SS1CRGdBWDJ2YXdKVTJWQjBtVEhkYnlhZ25rcUlvaU9nbGt2NzVrV3pjRHZEWlpjVDZnNDRvR3BfMk1LY002UE11S01iaXh5eEhsUGxueVJR?oc=5",
+      "source": "Diario de Pontevedra",
+      "snippet": "Un entierro en Pontevedra acaba en una batalla campal entre clanes gitanos rivales Diario de Pontevedra",
+      "published": "Tue, 15 Dec 2026 20:56:57 GMT",
+      "lang": "es",
+      "collected_utc": "2026-12-16T07:43:26+00:00"
+    },
+    {
+      "title": "La Asociación de Mujeres Gitanas Romi Camela Nakenar contará con un espacio municipal en Ingenio para impulsar sus proyectos sociales y comunitarios - Ayuntamiento de Ingenio",
+      "url": "https://ingenio.es/la-asociacion-de-mujeres-gitanas-romi-camela-nakenar-contara-con-un-espacio-municipal-en-ingenio-para-impulsar-sus-proyectos-sociales-y-comunitarios/",
+      "source": "Ayuntamiento de Ingenio",
+      "snippet": "La Asociación de Mujeres Gitanas Romi Camela Nakenar contará con un espacio municipal en Ingenio para impulsar sus proyectos sociales y comunitarios Ayuntamiento de Ingenio",
+      "published": "Tue, 15 Dec 2026 14:29:42 GMT",
+      "lang": "es",
+      "collected_utc": "2026-12-16T07:43:26+00:00"
+    },
+    {
+      "title": "La inclusión no empieza en el aula - El Diario de la Educación",
+      "url": "https://eldiariodelaeducacion.com/2026/12/16/participacion-familias-gitanas-escuela-inclusion-educativa/",
+      "source": "El Diario de la Educación",
+      "snippet": "La inclusión no empieza en el aula El Diario de la Educación",
+      "published": "Wed, 16 Dec 2026 01:16:00 GMT",
+      "lang": "es",
+      "collected_utc": "2026-12-16T07:43:26+00:00"
+    },
+    {
+      "title": "El pueblo gitano de Lloret de Mar rinde un emotivo homenaje a sus mujeres mayores en el Día de las Cabezas 2026 - Lloret Gaceta",
+      "url": "https://lloretgaceta.com/el-pueblo-gitano-de-lloret-de-mar-rinde-un-emotivo-homenaje-a-sus-mujeres-mayores-en-el-dia-de-las-cabezas-2026/",
+      "source": "Lloret Gaceta",
+      "snippet": "El pueblo gitano de Lloret de Mar rinde un emotivo homenaje a sus mujeres mayores en el Día de las Cabezas 2026 Lloret Gaceta",
+      "published": "Wed, 16 Dec 2026 00:19:03 GMT",
+      "lang": "es",
+      "collected_utc": "2026-12-16T07:43:26+00:00"
+    },
+    {
+      "title": "La hermandad de los Gitanos celebra los cultos en honor a Nuestra Señora de la Esperanza - Utrera Digital",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPajk3ZHVTbkhSeXllQndrLTF2TUkyUHk5ckljcWt5QmdXRXJrOTBHR21qeE5jenctbEN2ZHMtTm8teE5sQ0tETEg1VnBhdUx4SGpXVGQzTHZabnlRS0NDSUFUVjNRQzhSdDUwQkdPaVJwY1ZWa3BUWElsUXVfS2lKdEJHb2VENU5OZkxEWUxCUTBIODZSeUxfWW80SFBTTFo0NWxqWV9SdElld0pSM2RPRGowNzlqRy1KVVpGbGlRaFI?oc=5",
+      "source": "Utrera Digital",
+      "snippet": "La hermandad de los Gitanos celebra los cultos en honor a Nuestra Señora de la Esperanza Utrera Digital",
+      "published": "Wed, 16 Dec 2026 06:31:48 GMT",
+      "lang": "es",
+      "collected_utc": "2026-12-16T07:43:26+00:00"
+    },
+    {
+      "title": "La Asociación de Mujeres Gitanas Romi Camela Nakenar contará con un espacio municipal en Ingenio - Canarias Informativa",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNODNwb2txUUVEUG45bjU0d3dVLWViWVFTRWw1WWVQUF9VdE1NVGswREpfYUwwRTJKU19wcnBBZ1FXRG5QemxtOXdCQXV2U1pxU1c5U1loUDRHQVZWdEtQTWhZV2RhS2tOcWs4U1BuU0IxWTJRQ2RSQ0ZPR2pzVjhGZUFPQVdaQ1JrcWg2dEU0Ry1HZ3pFaTVhQXMwQUtKY3pPZG95X3U0ZzRRLW00eXZ1ZzNlOEMtcndqcHVCRWRIYUNYdFNmZmhrUA?oc=5",
+      "source": "Canarias Informativa",
+      "snippet": "La Asociación de Mujeres Gitanas Romi Camela Nakenar contará con un espacio municipal en Ingenio Canarias Informativa",
+      "published": "Tue, 15 Dec 2026 21:27:41 GMT",
+      "lang": "es",
+      "collected_utc": "2026-12-16T07:43:26+00:00"
+    },
+    {
+      "title": "El Ayuntamiento constituye el Consejo Local de Participación del Pueblo Gitano, para favorecer su inclusión - www.diariojaen.es",
+      "url": "https://www.diariojaen.es/amp/jaen/el-ayuntamiento-constituye-el-consejo-local-de-participacion-del-pueblo-gitano-para-favorecer-su-inclusion-CA11773265",
+      "source": "www.diariojaen.es",
+      "snippet": "El Ayuntamiento constituye el Consejo Local de Participación del Pueblo Gitano, para favorecer su inclusión www.diariojaen.es",
+      "published": "Mon, 14 Dec 2026 17:24:09 GMT",
+      "lang": "es",
+      "collected_utc": "2026-12-16T07:43:26+00:00"
+    },
+    {
+      "title": "La justicia europea dictamina que Eslovaquia discriminó a los alumnos gitanos - MarketScreener España",
+      "url": "https://es.marketscreener.com/noticias/la-justicia-europea-dictamina-que-eslovaquia-discrimin-a-los-alumnos-gitanos-ce7850ded088f724",
+      "source": "MarketScreener España",
+      "snippet": "La justicia europea dictamina que Eslovaquia discriminó a los alumnos gitanos MarketScreener España",
+      "published": "Tue, 15 Dec 2026 11:13:28 GMT",
+      "lang": "es",
+      "collected_utc": "2026-12-16T07:43:26+00:00"
+    },
+    {
+      "title": "Mobilisation de gens du voyage à Dax : le détenu obtient une permission de sortie pour assister aux obsèques de son père - ici.fr",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOcVR1YU5hU3NZUGd0cjJZemFHNVozRW5FRUZRMXhWSU9TYnpVazVoWXpfc1ltcXRsNVFCVng0UTV6eEFNUV9seUY1X2JNQ21IaWd6cVE5SEdMbjdRMm1Fb2tmbXJYbWJoZVprZk1GNHlCcWE5d1JTQ3d6UTlYYkppaVNtdC1NUlI1Z3NJcVlWNmt3RFB3a1NldklxcldUdnZFdVk5R2lORHNrSzVZX042eWFMdTQ4UldfSDBYUWx6TXB6YUEtMzIwMzZBSzJZcUNhcHpxckFOSTNuUkNjS1pNX2ZRaE1NMTVTckplSlNweXdPdUc5Q2tWVmE3U1drbzlFLVJLU0xaYXg1UQ?oc=5",
+      "source": "ici.fr",
+      "snippet": "Mobilisation de gens du voyage à Dax : le détenu obtient une permission de sortie pour assister aux obsèques de son père ici.fr",
+      "published": "Tue, 15 Dec 2026 17:18:05 GMT",
+      "lang": "fr",
+      "collected_utc": "2026-12-16T07:43:26+00:00"
+    },
+    {
+      "title": "Dans l’agglomération de Lorient, une nouvelle aire pour les gens du voyage à Plouay, celle de Guidel toujours dans les tuyaux - Ouest-France",
+      "url": "https://www.ouest-france.fr/bretagne/plouay-56240/dans-lagglomeration-de-lorient-une-nouvelle-aire-pour-les-gens-du-voyage-a-plouay-celle-de-guidel-toujours-dans-les-tuyaux-729cb22c-f876-11f1-8d3c-6c4c1e8f88a2",
+      "source": "Ouest-France",
+      "snippet": "Dans l’agglomération de Lorient, une nouvelle aire pour les gens du voyage à Plouay, celle de Guidel toujours dans les tuyaux Ouest-France",
+      "published": "Tue, 15 Dec 2026 20:38:47 GMT",
+      "lang": "fr",
+      "collected_utc": "2026-12-16T07:43:26+00:00"
+    },
+    {
+      "title": "Rumeur d’enlèvements d'enfants par des Roms : les ravages d’une intox virale - TF1 Info",
+      "url": "https://www.tf1info.fr/actualite/rumeur-d-enlevements-d-enfants-et-chasse-aux-roms-a-colombes-nanterre-bobigny-ile-de-france-les-ravages-d-une-intox-virale-12328/",
+      "source": "TF1 Info",
+      "snippet": "Rumeur d’enlèvements d'enfants par des Roms : les ravages d’une intox virale TF1 Info",
+      "published": "Tue, 15 Dec 2026 05:20:50 GMT",
+      "lang": "fr",
+      "collected_utc": "2026-12-16T07:43:26+00:00"
+    },
+    {
+      "title": "FGL L'info du 15/12/26 Mécontents qu'un fils détenu ne puisse assister aux obsèques de son père, les gens du voyage ont a Mont de Marsan et à Dax allumés des feux. - Fréquence Grands Lacs",
+      "url": "https://www.frequencegrandslacs.fr/actu-6605-du-15-12-26-Mecontents-qu-un-fils-detenu-ne-puisse-assister-aux-obseques-de-son-pere--les-gens-du-voyage-ont-a-Mont-de-Marsan-et-a-Dax-allumes-des-feux-.html",
+      "source": "Fréquence Grands Lacs",
+      "snippet": "FGL L'info du 15/12/26 Mécontents qu'un fils détenu ne puisse assister aux obsèques de son père, les gens du voyage ont a Mont de Marsan et à Dax allumés des feux. Fréquence Grands Lacs",
+      "published": "Tue, 15 Dec 2026 15:06:46 GMT",
+      "lang": "fr",
+      "collected_utc": "2026-12-16T07:43:26+00:00"
+    },
+    {
+      "title": "18.00 Uhr: Requiem für Auschwitz - Hannover.de",
+      "url": "https://www.hannover.de/Kommunales-Kino/Programm/18.00-Uhr-Requiem-f%C3%BCr-Auschwitz",
+      "source": "Hannover.de",
+      "snippet": "18.00 Uhr: Requiem für Auschwitz Hannover.de",
+      "published": "Wed, 16 Dec 2026 03:45:05 GMT",
+      "lang": "de",
+      "collected_utc": "2026-12-16T07:43:26+00:00"
+    },
+    {
+      "title": "Almanacco | Mercoledì 16 dicembre: accadde oggi, compleanni, santo e proverbio del giorno - PisaToday",
+      "url": "https://www.pisatoday.it/social/almanacco-mercoledi-16-dicembre-2026.html",
+      "source": "PisaToday",
+      "snippet": "Almanacco | Mercoledì 16 dicembre: accadde oggi, compleanni, santo e proverbio del giorno PisaToday",
+      "published": "Wed, 16 Dec 2026 05:16:00 GMT",
+      "lang": "it",
+      "collected_utc": "2026-12-16T07:43:26+00:00"
+    },
+    {
+      "title": "Όταν η καταγωγή γίνεται εμπόδιο στην εκπαίδευση: Το ΔΕΕ καταδικάζει τη Σλοβακία για διακρίσεις εις βάρος παιδιών Ρομά - NOMIKI BIBLIOTHIKI Daily",
+      "url": "https://daily.nb.org/nomothesia-nomologia/nomologia/otan-i-katagogi-ginetai-ebodio-stin-ekpaidefsi-to-dee-katadikazei-ti-slovakia-gia-diakriseis-eis-varos-paidion-roma/",
+      "source": "NOMIKI BIBLIOTHIKI Daily",
+      "snippet": "Όταν η καταγωγή γίνεται εμπόδιο στην εκπαίδευση: Το ΔΕΕ καταδικάζει τη Σλοβακία για διακρίσεις εις βάρος παιδιών Ρομά NOMIKI BIBLIOTHIKI Daily",
+      "published": "Wed, 16 Dec 2026 04:00:00 GMT",
+      "lang": "el",
+      "collected_utc": "2026-12-16T07:43:26+00:00"
+    },
+    {
+      "title": "ΔΕΕ: Η Σλοβακία παραβίασε συστηματικά το δίκαιο της ΕΕ με την τοποθέτηση παιδιών Ρομά σε ειδικά σχολεία - ΚΥΠΕ",
+      "url": "https://www.cna.org.cy/europe/article/11359376/dee-i-slovakia-paraviase-systimatika-to-dikaio-tis-ee-me-tin-topothetisi-paidion-roma-se-eidika-scholeia",
+      "source": "ΚΥΠΕ",
+      "snippet": "ΔΕΕ: Η Σλοβακία παραβίασε συστηματικά το δίκαιο της ΕΕ με την τοποθέτηση παιδιών Ρομά σε ειδικά σχολεία ΚΥΠΕ",
+      "published": "Tue, 15 Dec 2026 11:38:00 GMT",
+      "lang": "el",
+      "collected_utc": "2026-12-16T07:43:26+00:00"
+    },
+    {
+      "title": "Εξαρθρώθηκε σπείρα «μαϊμού» λογιστών που εξαπατούσε ηλικιωμένους - ertnews.gr",
+      "url": "https://www.ertnews.gr/eidiseis/eksarthrothike-speira-maimou-logiston-pou-eksapatouse-ilikiomenous/",
+      "source": "ertnews.gr",
+      "snippet": "Εξαρθρώθηκε σπείρα «μαϊμού» λογιστών που εξαπατούσε ηλικιωμένους ertnews.gr",
+      "published": "Tue, 15 Dec 2026 21:48:00 GMT",
+      "lang": "el",
+      "collected_utc": "2026-12-16T07:43:26+00:00"
+    },
+    {
+      "title": "Πάτρα: «Κάθε χρόνο τα ίδια»- Καταγγελίες για εκσκαφές από ομάδα Ρομά στα Κάτω Συχαινά - THE BEST",
+      "url": "https://www.thebest.gr/amp/article/856362-patra-kathe-chrono-ta-idia-kataggelies-gia-ekskafes-apo-omada-roma-sta-kato-suchaina",
+      "source": "THE BEST",
+      "snippet": "Πάτρα: «Κάθε χρόνο τα ίδια»- Καταγγελίες για εκσκαφές από ομάδα Ρομά στα Κάτω Συχαινά THE BEST",
+      "published": "Mon, 14 Dec 2026 10:57:39 GMT",
+      "lang": "el",
+      "collected_utc": "2026-12-16T07:43:26+00:00"
+    },
+    {
+      "title": "Πανεπιστήμιο Πατρών- ΙΟΑΣ Πάνος Μυλωνάς: Oδηγός με χρήσιμες συμβουλές οδικής ασφάλειας - THE BEST",
+      "url": "https://www.thebest.gr/amp/article/856379-panepistimio-patron-ioas-panos-mulonas-odigos-me-chrisimes-sumboules-odikis-asfaleias",
+      "source": "THE BEST",
+      "snippet": "Πανεπιστήμιο Πατρών- ΙΟΑΣ Πάνος Μυλωνάς: Oδηγός με χρήσιμες συμβουλές οδικής ασφάλειας THE BEST",
+      "published": "Mon, 14 Dec 2026 12:19:24 GMT",
+      "lang": "el",
+      "collected_utc": "2026-12-16T07:43:26+00:00"
+    },
+    {
+      "title": "Παράταση έως τις 7 Ιανουαρίου στις επιδοτήσεις καυσίμων - THE BEST",
+      "url": "https://www.thebest.gr/amp/article/856428-paratasi-eos-tis-7-ianouariou-stis-epidotiseis-kausimon-eos-40-lepta-to-litro-sto-petrelaio-thermansis",
+      "source": "THE BEST",
+      "snippet": "Παράταση έως τις 7 Ιανουαρίου στις επιδοτήσεις καυσίμων THE BEST",
+      "published": "Mon, 14 Dec 2026 17:26:01 GMT",
+      "lang": "el",
+      "collected_utc": "2026-12-16T07:43:26+00:00"
+    },
+    {
+      "title": "Κιάτο: Ενημέρωση και κοινωνική υποστήριξη στον καταυλισμό Ρομά στην «Τουρκογέφυρα» - Ημερησία Κορίνθου",
+      "url": "https://hmerisiakorinthou.gr/%CE%BA%CE%B9%CE%AC%CF%84%CE%BF-%CE%B5%CE%BD%CE%B7%CE%BC%CE%AD%CF%81%CF%89%CF%83%CE%B7-%CE%BA%CE%B1%CE%B9-%CE%BA%CE%BF%CE%B9%CE%BD%CF%89%CE%BD%CE%B9%CE%BA%CE%AE-%CF%85%CF%80%CE%BF%CF%83%CF%84%CE%AE/",
+      "source": "Ημερησία Κορίνθου",
+      "snippet": "Κιάτο: Ενημέρωση και κοινωνική υποστήριξη στον καταυλισμό Ρομά στην «Τουρκογέφυρα» Ημερησία Κορίνθου",
+      "published": "Wed, 16 Dec 2026 05:27:05 GMT",
+      "lang": "el",
+      "collected_utc": "2026-12-16T07:43:26+00:00"
+    },
+    {
+      "title": "Πάτρα: Ευρωπαϊκά κονδύλια 1 εκατ. ευρώ για Κέντρο Ρομά στα Ζαρουχλέικα – Οι παροχές και το χρονοδιάγραμμα - Lawandorder.gr",
+      "url": "https://lawandorder.gr/patra-evropaika-kondylia-1-ekat-evro-gia-kentro-roma-sta-zarouchleika-oi-paroches-kai-to-chronodiagramma/",
+      "source": "Lawandorder.gr",
+      "snippet": "Πάτρα: Ευρωπαϊκά κονδύλια 1 εκατ. ευρώ για Κέντρο Ρομά στα Ζαρουχλέικα – Οι παροχές και το χρονοδιάγραμμα Lawandorder.gr",
+      "published": "Wed, 16 Dec 2026 06:09:29 GMT",
+      "lang": "el",
+      "collected_utc": "2026-12-16T07:43:26+00:00"
+    },
+    {
+      "title": "Don Vasyl urządził swoją willę jak pałac. Tak mieszka król Romów - Gazeta Krakowska",
+      "url": "https://gazetakrakowska.pl/don-vasyl-urzadzil-swoja-wille-jak-palac-tak-mieszka-krol-romow/ar/c13p2-29605113",
+      "source": "Gazeta Krakowska",
+      "snippet": "Don Vasyl urządził swoją willę jak pałac. Tak mieszka król Romów Gazeta Krakowska",
+      "published": "Tue, 15 Dec 2026 06:22:52 GMT",
+      "lang": "pl",
+      "collected_utc": "2026-12-16T07:43:26+00:00"
+    },
+    {
+      "title": "Tak luksusowo mieszka Don Vasyl. Zobacz bogate wnętrza domu artysty! - GP24",
+      "url": "https://gp24.pl/zloto-krysztaly-i-cyganska-dusza-tak-wyglada-luksusowa-rezydencja-dona-vasyla-16-12-2026/ar/c9p2-29417133",
+      "source": "GP24",
+      "snippet": "Tak luksusowo mieszka Don Vasyl. Zobacz bogate wnętrza domu artysty! GP24",
+      "published": "Wed, 16 Dec 2026 06:42:36 GMT",
+      "lang": "pl",
+      "collected_utc": "2026-12-16T07:43:26+00:00"
+    },
+    {
+      "title": "Polsko-romska wigilia w Lublinie. Wspólne świętowanie bez uprzedzeń - TVP Lublin",
+      "url": "https://lublin.tvp.pl/97041211/polsko-romska-wigilia-w-lublinie-wspolne-swietowanie-bez-uprzedzen",
+      "source": "TVP Lublin",
+      "snippet": "Polsko-romska wigilia w Lublinie. Wspólne świętowanie bez uprzedzeń TVP Lublin",
+      "published": "Mon, 14 Dec 2026 20:00:00 GMT",
+      "lang": "pl",
+      "collected_utc": "2026-12-16T07:43:26+00:00"
+    },
+    {
+      "title": "Kraków po zamachu. Rynek, na którym wciąż działania prowadzą policjanci, został częściowo otwarty - Gazeta Krakowska",
+      "url": "https://gazetakrakowska.pl/zamach-w-krakowie-niedziela-po-wielkiej-tragedii-rynek-pozostaje-zamkniety-w-jakim-stanie-sa-ranni-policjanci/gh/c1p2-29508159/7",
+      "source": "Gazeta Krakowska",
+      "snippet": "Kraków po zamachu. Rynek, na którym wciąż działania prowadzą policjanci, został częściowo otwarty Gazeta Krakowska",
+      "published": "Tue, 15 Dec 2026 04:32:50 GMT",
+      "lang": "pl",
+      "collected_utc": "2026-12-16T07:43:26+00:00"
+    },
+    {
+      "title": "A ave fedorenta da Amazônia que remonta à era dos dinossauros - Aventuras na História",
+      "url": "https://aventurasnahistoria.com.br/noticias/reportagem-2/a-ave-fedorenta-da-amazonia-que-remonta-a-era-dos-dinossauros.phtml",
+      "source": "Aventuras na História",
+      "snippet": "A ave fedorenta da Amazônia que remonta à era dos dinossauros Aventuras na História",
+      "published": "Tue, 15 Dec 2026 21:00:55 GMT",
+      "lang": "pt",
+      "collected_utc": "2026-12-16T07:43:26+00:00"
+    },
+    {
+      "title": "Baralho cigano: veja as previsões para os 12 signos de 14 a 20 de dezembro de 2026 - O POVO",
+      "url": "https://www.opovo.com.br/agencia/edicase/2026/12/14/baralho-cigano-veja-as-previsoes-para-os-12-signos-de-14-a-20-de-dezembro-de-2026.html",
+      "source": "O POVO",
+      "snippet": "Baralho cigano: veja as previsões para os 12 signos de 14 a 20 de dezembro de 2026 O POVO",
+      "published": "Mon, 14 Dec 2026 13:09:35 GMT",
+      "lang": "pt",
+      "collected_utc": "2026-12-16T07:43:26+00:00"
+    },
+    {
+      "title": "PEC do terceiro mandato pode fazer Adeilza Soares quebrar acordo com Cigano e disputar novamente a Prefeitura de São Domingos em 2028 - Blog do Fabio Kamoto",
+      "url": "https://fabiokamoto.com.br/pec-do-terceiro-mandato-pode-fazer-adeilza-soares-quebrar-acordo-com-cigano-e-disputar-novamente-a-prefeitura-de-sao-domingos-em-2028/",
+      "source": "Blog do Fabio Kamoto",
+      "snippet": "PEC do terceiro mandato pode fazer Adeilza Soares quebrar acordo com Cigano e disputar novamente a Prefeitura de São Domingos em 2028 Blog do Fabio Kamoto",
+      "published": "Wed, 16 Dec 2026 03:27:26 GMT",
+      "lang": "pt",
+      "collected_utc": "2026-12-16T07:43:26+00:00"
+    },
+    {
+      "title": "Serie A 26 / 27 ( 16 ): AS Roma - JUVENTUS FC",
+      "url": "https://forum.juvepoland.com/viewtopic.php?p=1044992",
+      "source": "forum.juvepoland.com",
+      "snippet": "",
+      "published": "20261216T053000Z",
+      "lang": "Polish",
+      "collected_utc": "2026-12-16T07:43:26+00:00"
+    },
     {
       "title": "Condemned",
       "url": "https://rroma.org/condemned-7/?utm_source=rss&utm_medium=rss&utm_campaign=condemned-7",
