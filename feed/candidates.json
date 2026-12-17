@@ -1,9 +1,9 @@
 {
-  "generated_utc": "2026-12-17T01:56:55+00:00",
-  "count": 96,
+  "generated_utc": "2026-12-17T07:42:42+00:00",
+  "count": 113,
   "sources": {
     "profile": "world",
-    "google_news": 208,
+    "google_news": 207,
     "google_news_status": "ok",
     "gdelt": 11,
     "gdelt_status": "ok",
@@ -12,19 +12,172 @@
     "sections": 2,
     "news_feeds": 0,
     "watch": 5,
-    "before_dedup": 251,
-    "total": 218,
-    "skipped_seen": 122,
-    "gn_resolved": 81,
-    "gn_resolve_tried": 86,
+    "before_dedup": 249,
+    "total": 216,
+    "skipped_seen": 199,
+    "gn_resolved": 17,
+    "gn_resolve_tried": 17,
     "dropped_after_resolve": 0,
-    "new": 96,
-    "carried_over": 0,
+    "new": 17,
+    "carried_over": 96,
     "window_start": "2026-12-16T07:43:26+00:00",
-    "publish_run": false,
+    "publish_run": true,
     "vps_trigger": "ok"
   },
   "candidates": [
+    {
+      "title": "Zlom v Kolačkove. Štát našiel miesto na presťahovanie osady - Roma Television",
+      "url": "https://romatv.sk/slovensko/zlom-v-kola%C4%8Dkove-%C5%A1t%C3%A1t-na%C5%A1iel-miesto-na-pres%C5%A5ahovanie-osady/1401284",
+      "source": "Roma Television",
+      "snippet": "Zlom v Kolačkove. Štát našiel miesto na presťahovanie osady Roma Television",
+      "published": "Wed, 16 Dec 2026 17:57:04 GMT",
+      "lang": "sk",
+      "collected_utc": "2026-12-17T07:42:42+00:00"
+    },
+    {
+      "title": "Slovensko môže prísť o milióny. Odborník vysvetľuje, prečo sa diskrimináciu rómskych detí nedarí zastaviť - Aktuality",
+      "url": "https://www.aktuality.sk/clanok/4ACp47l/slovensko-moze-prist-o-miliony-odbornik-vysvetluje-preco-sa-diskriminaciu-romskych-deti-nedari-zastavit/",
+      "source": "Aktuality",
+      "snippet": "Slovensko môže prísť o milióny. Odborník vysvetľuje, prečo sa diskrimináciu rómskych detí nedarí zastaviť Aktuality",
+      "published": "Thu, 17 Dec 2026 06:30:00 GMT",
+      "lang": "sk",
+      "collected_utc": "2026-12-17T07:42:42+00:00"
+    },
+    {
+      "title": "Slovensko prehralo na Súdnom dvore EÚ. Rómske deti diskriminovalo vo vzdelávaní - Domáce - Správy - Pravda",
+      "url": "https://www.pravda.sk/spravy/domace/clanok/2098457-slovensko-prehralo-na-sudnom-dvore-eu-romske-deti-diskriminovalo-vo-vzdelavani",
+      "source": "Pravda",
+      "snippet": "Slovensko prehralo na Súdnom dvore EÚ. Rómske deti diskriminovalo vo vzdelávaní - Domáce - Správy Pravda",
+      "published": "Tue, 15 Dec 2026 09:00:00 GMT",
+      "lang": "sk",
+      "collected_utc": "2026-12-17T07:42:42+00:00"
+    },
+    {
+      "title": "Slovensko môže prísť o milióny. Odborník vysvetľuje, prečo sa diskrimináciu rómskych detí nedarí zastaviť - fotogaléria 2 - Aktuality",
+      "url": "https://www.aktuality.sk/fotogaleria/4ACp47l/slovensko-moze-prist-o-miliony-odbornik-vysvetluje-preco-sa-diskriminaciu-romskych-deti-nedari-zastavit/2/",
+      "source": "Aktuality",
+      "snippet": "Slovensko môže prísť o milióny. Odborník vysvetľuje, prečo sa diskrimináciu rómskych detí nedarí zastaviť - fotogaléria 2 Aktuality",
+      "published": "Thu, 17 Dec 2026 06:37:06 GMT",
+      "lang": "sk",
+      "collected_utc": "2026-12-17T07:42:42+00:00"
+    },
+    {
+      "title": "Abric Romaní: ancient site, map and history - Ancient Origins",
+      "url": "https://www.ancient-origins.net/ancient-sites/abric-romani",
+      "source": "Ancient Origins",
+      "snippet": "Abric Romaní: ancient site, map and history Ancient Origins",
+      "published": "Wed, 16 Dec 2026 09:16:22 GMT",
+      "lang": "en",
+      "collected_utc": "2026-12-17T07:42:42+00:00"
+    },
+    {
+      "title": "A cigányság helye az aláírási íven - Mérce",
+      "url": "https://merce.hu/2026/12/17/a-ciganysag-helye-az-alairasi-iven/",
+      "source": "Mérce",
+      "snippet": "A cigányság helye az aláírási íven Mérce",
+      "published": "Thu, 17 Dec 2026 05:00:29 GMT",
+      "lang": "hu",
+      "collected_utc": "2026-12-17T07:42:42+00:00"
+    },
+    {
+      "title": "Megemlékezés a Nemzetközi Roma Napról - Nyíregyházi Egyházmegye",
+      "url": "https://www.nyirgorkat.hu/?q=hir&id=8941&l=szeretettel/1000",
+      "source": "Nyíregyházi Egyházmegye",
+      "snippet": "Megemlékezés a Nemzetközi Roma Napról Nyíregyházi Egyházmegye",
+      "published": "Wed, 16 Dec 2026 08:44:28 GMT",
+      "lang": "hu",
+      "collected_utc": "2026-12-17T07:42:42+00:00"
+    },
+    {
+      "title": "Nagyrőcén helyeznék el a Kolačkovból érkező családokat, a város ellenzi a tervet - Rimava.sk - správy - Rimavská Sobota a okolie",
+      "url": "https://www.rimava.sk/hu/regionalis-hirek/nagyrocen-helyeznek-el-a-kolackovbol-erkezo-csaladokat-a-varos-ellenzi-a-tervet/",
+      "source": "Rimava.sk - správy - Rimavská Sobota a okolie",
+      "snippet": "Nagyrőcén helyeznék el a Kolačkovból érkező családokat, a város ellenzi a tervet Rimava.sk - správy - Rimavská Sobota a okolie",
+      "published": "Wed, 16 Dec 2026 07:56:38 GMT",
+      "lang": "hu",
+      "collected_utc": "2026-12-17T07:42:42+00:00"
+    },
+    {
+      "title": "„AMENȚA” – despre noi și copiii noștri: un nou podcast dedicat sănătății și bunăstării copiilor din comunitățile rome - Unicef",
+      "url": "https://www.unicef.org/moldova/comunicate-de-pres%C4%83/%E2%80%9Eamen%C8%9Ba-despre-noi-%C8%99i-copiii-no%C8%99tri-un-nou-podcast-dedicat-s%C4%83n%C4%83t%C4%83%C8%9Bii-%C8%99i",
+      "source": "Unicef",
+      "snippet": "„AMENȚA” – despre noi și copiii noștri: un nou podcast dedicat sănătății și bunăstării copiilor din comunitățile rome Unicef",
+      "published": "Thu, 17 Dec 2026 07:22:10 GMT",
+      "lang": "ro",
+      "collected_utc": "2026-12-17T07:42:42+00:00"
+    },
+    {
+      "title": "17 decembrie 1016 © George Popescu - Punctul",
+      "url": "https://punctul.ro/studiu-peste-100-000-de-romi-vorbitori-de-limba-maghiara-traiesc-in-transilvania/17-decembrie-1016-george-popescu/",
+      "source": "Punctul",
+      "snippet": "17 decembrie 1016 © George Popescu Punctul",
+      "published": "Wed, 16 Dec 2026 14:25:53 GMT",
+      "lang": "ro",
+      "collected_utc": "2026-12-17T07:42:42+00:00"
+    },
+    {
+      "title": "El periódico Nevipens Romaní cumple 40 años y estrena su edición digital - El Mundo Financiero",
+      "url": "https://www.elmundofinanciero.com/noticia/130460/sociedad/el-periodico-nevipens-romani-cumple-40-anos-y-estrena-su-edicion-digital.html",
+      "source": "El Mundo Financiero",
+      "snippet": "El periódico Nevipens Romaní cumple 40 años y estrena su edición digital El Mundo Financiero",
+      "published": "Thu, 17 Dec 2026 06:56:29 GMT",
+      "lang": "es",
+      "collected_utc": "2026-12-17T07:42:42+00:00"
+    },
+    {
+      "title": "À Quimper les gens du voyage demandent « une centaine de places supplémentaires », l’agglomération est d’accord pour en créer quelques-unes - Ouest-France",
+      "url": "https://www.ouest-france.fr/bretagne/quimper-29000/a-quimper-les-gens-du-voyage-demandent-une-centaine-de-places-supplementaires-lagglomeration-est-daccord-pour-en-creer-quelques-unes-e85bb1d6-f93c-11f1-8d3c-6c4c1e8f88a2",
+      "source": "Ouest-France",
+      "snippet": "À Quimper les gens du voyage demandent « une centaine de places supplémentaires », l’agglomération est d’accord pour en créer quelques-unes Ouest-France",
+      "published": "Thu, 17 Dec 2026 06:00:35 GMT",
+      "lang": "fr",
+      "collected_utc": "2026-12-17T07:42:42+00:00"
+    },
+    {
+      "title": "Meurtre d’Angela Rostas, femme rom enceinte de sept mois (2/3) : de la Roumanie à la Haute-Savoie, la quête discrète d’une vie meilleure - Libération",
+      "url": "https://www.liberation.fr/societe/police-justice/meurtre-dangela-rostas-femme-rom-enceinte-de-sept-mois-23-de-la-roumanie-a-la-haute-savoie-la-quete-discrete-dune-vie-meilleure-20261217_6DXTMROVBZEUXEDRKNMA6TJ4CQ/",
+      "source": "Libération",
+      "snippet": "Meurtre d’Angela Rostas, femme rom enceinte de sept mois (2/3) : de la Roumanie à la Haute-Savoie, la quête discrète d’une vie meilleure Libération",
+      "published": "Thu, 17 Dec 2026 05:33:42 GMT",
+      "lang": "fr",
+      "collected_utc": "2026-12-17T07:42:42+00:00"
+    },
+    {
+      "title": "Ολοκληρώθηκε με επιτυχία ο δωρεάν προληπτικός μαστογραφικός έλεγχος στον Έμπωνα από τον δήμο Ρόδου και την Ελληνική Αντικαρκινική Εταιρεία - Η ΡΟΔΙΑΚΗ",
+      "url": "https://rodiaki.gr/article/558613/oloklhrwthhke-me-epityxia-o-dwrean-prolhptikos-mastografikos-elegxos-ston-empwna-apo-ton-dhmo-rodoy-kai-thn-ellhnikh-antikarkinikh-etaireia",
+      "source": "Η ΡΟΔΙΑΚΗ",
+      "snippet": "Ολοκληρώθηκε με επιτυχία ο δωρεάν προληπτικός μαστογραφικός έλεγχος στον Έμπωνα από τον δήμο Ρόδου και την Ελληνική Αντικαρκινική Εταιρεία Η ΡΟΔΙΑΚΗ",
+      "published": "Wed, 16 Dec 2026 09:30:06 GMT",
+      "lang": "el",
+      "collected_utc": "2026-12-17T07:42:42+00:00"
+    },
+    {
+      "title": "Επίδομα έως 1.500 ευρώ: Ρομά μεταξύ των δικαιούχων γέμισαν καρότσια στα σούπερ μάρκετ – Τα βίντεο που προκάλεσαν αντιδράσεις (εικόνες και βίντεο) - Lawandorder.gr",
+      "url": "https://lawandorder.gr/epidoma-eos-1-500-evro-roma-metaxy-ton-dikaiouchon-gemisan-karotsia-sta-souper-market-ta-vinteo-pou-prokalesan-antidraseis-eikones-kai-vinteo/",
+      "source": "Lawandorder.gr",
+      "snippet": "Επίδομα έως 1.500 ευρώ: Ρομά μεταξύ των δικαιούχων γέμισαν καρότσια στα σούπερ μάρκετ – Τα βίντεο που προκάλεσαν αντιδράσεις (εικόνες και βίντεο) Lawandorder.gr",
+      "published": "Thu, 17 Dec 2026 07:17:09 GMT",
+      "lang": "el",
+      "collected_utc": "2026-12-17T07:42:42+00:00"
+    },
+    {
+      "title": "Tak żyje i mieszka Don Vasyl. Król Romów urządził swoją niezwykłą wille w pałacowym stylu. Jest dużo złota i czerwieni - Gazeta Krakowska",
+      "url": "https://gazetakrakowska.pl/don-vasyl-urzadzil-swoja-wille-jak-palac-tak-mieszka-krol-romow/gh/c13p2-29605113/9",
+      "source": "Gazeta Krakowska",
+      "snippet": "Tak żyje i mieszka Don Vasyl. Król Romów urządził swoją niezwykłą wille w pałacowym stylu. Jest dużo złota i czerwieni Gazeta Krakowska",
+      "published": "Wed, 16 Dec 2026 01:17:17 GMT",
+      "lang": "pl",
+      "collected_utc": "2026-12-17T07:42:42+00:00"
+    },
+    {
+      "title": "Program tv dla Kobieta na krańcu świata , sezon 13, odc. 1/7 - Pilot WP",
+      "url": "https://pilot.wp.pl/program-tv/serial/kobieta-na-krancu-swiata-ad84879e74a150ce5c97c7d4ad403980",
+      "source": "Pilot WP",
+      "snippet": "Program tv dla Kobieta na krańcu świata , sezon 13, odc. 1/7 Pilot WP",
+      "published": "Thu, 17 Dec 2026 03:08:36 GMT",
+      "lang": "pl",
+      "collected_utc": "2026-12-17T07:42:42+00:00"
+    },
     {
       "title": "Remora Project",
       "url": "https://rroma.org/remora-project/?utm_source=rss&utm_medium=rss&utm_campaign=remora-project",
