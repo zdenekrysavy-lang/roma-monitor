@@ -1,30 +1,318 @@
 {
-  "generated_utc": "2026-12-18T01:00:11+00:00",
-  "count": 122,
+  "generated_utc": "2026-12-18T07:45:48+00:00",
+  "count": 154,
   "sources": {
     "profile": "world",
-    "google_news": 195,
+    "google_news": 198,
     "google_news_status": "ok",
-    "gdelt": 11,
-    "gdelt_status": "ok",
-    "gdelt_note": "",
-    "feeds": 32,
+    "gdelt": 0,
+    "gdelt_status": "rate_limited",
+    "gdelt_note": "HTTP 429 (rate-limit)",
+    "feeds": 33,
     "sections": 2,
     "news_feeds": 0,
-    "watch": 5,
-    "before_dedup": 243,
-    "total": 213,
-    "skipped_seen": 91,
-    "gn_resolved": 101,
-    "gn_resolve_tried": 106,
+    "watch": 4,
+    "before_dedup": 234,
+    "total": 200,
+    "skipped_seen": 168,
+    "gn_resolved": 31,
+    "gn_resolve_tried": 31,
     "dropped_after_resolve": 0,
-    "new": 122,
-    "carried_over": 0,
+    "new": 32,
+    "carried_over": 122,
     "window_start": "2026-12-17T07:42:42+00:00",
-    "publish_run": false,
+    "publish_run": true,
     "vps_trigger": "ok"
   },
   "candidates": [
+    {
+      "title": "Михаил Мишев получи специален приз „Активист на годината“ на наградите „Човек на годината“",
+      "url": "https://romalo.bg/mihail-mishev-poluchi-specyalen-priz-aktivist-na-godinata-na-nagradite-chovek-na-godinata/",
+      "source": "https://romalo.bg/feed/",
+      "snippet": "На 10 декември, Международния ден на правата на човека, Българският хелзинкски комитет връчи за деветнадесети път своите правозащитни награди „Човек на годината“. В категорията „Активист на годината“ журито отличи Михаил Мишев – главен редактор на Ромало, журналист, политолог и правозащитник. Nаград",
+      "published": "Fri, 18 Dec 2026 06:21:42 +0000",
+      "lang": "bg",
+      "collected_utc": "2026-12-18T07:45:48+00:00"
+    },
+    {
+      "title": "Pápež František zdraví veriacich na sídlisku Luník IX. - tnlive.sk",
+      "url": "https://tnlive.sk/domace/galeria/11514-obrazom-papez-frantisek-na-luniku-ix-romovia-sa-ho-nevedeli-dockat/fb66e5ed-452f-4bae-85a5-bffe1022e6ea?back_url=https%3A%2F%2Ftnlive.sk%2Fdomace%2Fclanok%2F138018-obrazom-papez-frantisek-na-luniku-ix-romovia-sa-ho-nevedeli-dockat",
+      "source": "tnlive.sk",
+      "snippet": "Pápež František zdraví veriacich na sídlisku Luník IX. tnlive.sk",
+      "published": "Thu, 17 Dec 2026 20:07:11 GMT",
+      "lang": "sk",
+      "collected_utc": "2026-12-18T07:45:48+00:00"
+    },
+    {
+      "title": "Kolačkov má riešenie na presun obyvateľov, ktorých ohrozoval zosuv pôdy. Úrady posúdili vhodné lokality – VIDEO - 24HOD.sk",
+      "url": "https://www.24hod.sk/kolackov-ma-riesenie-na-presun-obyvatelov-ktorych-ohrozoval-zosuv-pody-urady-posudili-vhodne-lokality-video-cl835960.html",
+      "source": "24HOD.sk",
+      "snippet": "Kolačkov má riešenie na presun obyvateľov, ktorých ohrozoval zosuv pôdy. Úrady posúdili vhodné lokality – VIDEO 24HOD.sk",
+      "published": "Wed, 16 Dec 2026 15:36:51 GMT",
+      "lang": "sk",
+      "collected_utc": "2026-12-18T07:45:48+00:00"
+    },
+    {
+      "title": "The Face Reality Clear Skin Method Empowers Licensed Skin Care Professionals and Their Clients - WWD",
+      "url": "https://wwd.com/business-news/business-features/face-reality-clear-skin-method-acne-treatment-1239035662/",
+      "source": "WWD",
+      "snippet": "The Face Reality Clear Skin Method Empowers Licensed Skin Care Professionals and Their Clients WWD",
+      "published": "Thu, 17 Dec 2026 16:54:17 GMT",
+      "lang": "en",
+      "collected_utc": "2026-12-18T07:45:48+00:00"
+    },
+    {
+      "title": "Brazilian airline Gol secures guarantee to unlock $470 million BNDES loan - WNWN-FM",
+      "url": "https://wincountry.com/2026/12/17/brazilian-airline-gol-secures-guarantee-to-unlock-470-million-bndes-loan/",
+      "source": "WNWN-FM",
+      "snippet": "Brazilian airline Gol secures guarantee to unlock $470 million BNDES loan WNWN-FM",
+      "published": "Fri, 18 Dec 2026 01:06:56 GMT",
+      "lang": "en",
+      "collected_utc": "2026-12-18T07:45:48+00:00"
+    },
+    {
+      "title": "Brazil’s Senate approves bill expanding watchdog powers to oversee Big Tech - WTAQ",
+      "url": "https://wtaq.com/2026/12/16/brazils-senate-approves-bill-expanding-watchdog-powers-to-oversee-big-tech/",
+      "source": "WTAQ",
+      "snippet": "Brazil’s Senate approves bill expanding watchdog powers to oversee Big Tech WTAQ",
+      "published": "Wed, 16 Dec 2026 22:23:35 GMT",
+      "lang": "en",
+      "collected_utc": "2026-12-18T07:45:48+00:00"
+    },
+    {
+      "title": "Gipsy Kings Clearwater tickets on sale at Ruth Eckerd Hall - TicketNews",
+      "url": "https://www.ticketnews.com/2026/11/gipsy-kings-clearwater-tickets-on-sale-at-ruth-eckerd-hall/",
+      "source": "TicketNews",
+      "snippet": "Gipsy Kings Clearwater tickets on sale at Ruth Eckerd Hall TicketNews",
+      "published": "Thu, 17 Dec 2026 01:15:51 GMT",
+      "lang": "en",
+      "collected_utc": "2026-12-18T07:45:48+00:00"
+    },
+    {
+      "title": "Dayoo – Biashara Ft. Kontawa | Music Legal Download - TrendyHipHop",
+      "url": "https://www2.trendyhiphop.com/songs/dayoo-biashara-ft-kontawa/",
+      "source": "TrendyHipHop",
+      "snippet": "Dayoo – Biashara Ft. Kontawa | Music Legal Download TrendyHipHop",
+      "published": "Thu, 17 Dec 2026 00:00:00 GMT",
+      "lang": "en",
+      "collected_utc": "2026-12-18T07:45:48+00:00"
+    },
+    {
+      "title": "Toroczkai kikérte magának a végrehajtói maffiázást a Bűnvadászok nevében - Telex",
+      "url": "https://telex.hu/belfold/2026/12/16/toroczkai-kikerte-maganak-a-vegrehajtoi-maffiazast-a-bunvadaszok-neveben",
+      "source": "Telex",
+      "snippet": "Toroczkai kikérte magának a végrehajtói maffiázást a Bűnvadászok nevében Telex",
+      "published": "Wed, 16 Dec 2026 16:29:19 GMT",
+      "lang": "hu",
+      "collected_utc": "2026-12-18T07:45:48+00:00"
+    },
+    {
+      "title": "Amnesty: A durván jogsértő rendelkezések eltörlésével nem kéne megvárni az alkotmányozást - Klubrádió",
+      "url": "https://www.klubradio.hu/adasok/amnesty-a-durvan-jogserto-rendelkezesek-eltorlesevel-nem-kene-megvarni-az-alkotmanyozast-166476",
+      "source": "Klubrádió",
+      "snippet": "Amnesty: A durván jogsértő rendelkezések eltörlésével nem kéne megvárni az alkotmányozást Klubrádió",
+      "published": "Wed, 16 Dec 2026 15:18:19 GMT",
+      "lang": "hu",
+      "collected_utc": "2026-12-18T07:45:48+00:00"
+    },
+    {
+      "title": "18 decembrie 2026 – Ziua Minorităților Naționale din România. Partida Romilor „Pro-Europa” și Pakiv România: Să sărbătorim diversitatea care ne unește - Ziarul Unirea",
+      "url": "https://ziarulunirea.ro/18-decembrie-2026-ziua-minoritatilor-nationale-din-romania-partida-romilor-pro-europa-si-pakiv-romania-sa-sarbatorim-diversitatea-care-ne-uneste-1024802/",
+      "source": "Ziarul Unirea",
+      "snippet": "18 decembrie 2026 – Ziua Minorităților Naționale din România. Partida Romilor „Pro-Europa” și Pakiv România: Să sărbătorim diversitatea care ne unește Ziarul Unirea",
+      "published": "Fri, 18 Dec 2026 06:25:30 GMT",
+      "lang": "ro",
+      "collected_utc": "2026-12-18T07:45:48+00:00"
+    },
+    {
+      "title": "masini-scoala-romi-cale-mires - Graiul Maramuresului",
+      "url": "https://www.graiul.ro/2026/12/17/extindere-de-gaz-la-somcuta-mare-inclusiv-in-deal/masini-scoala-romi-cale-mires-4/",
+      "source": "Graiul Maramuresului",
+      "snippet": "masini-scoala-romi-cale-mires Graiul Maramuresului",
+      "published": "Fri, 18 Dec 2026 04:16:32 GMT",
+      "lang": "ro",
+      "collected_utc": "2026-12-18T07:45:48+00:00"
+    },
+    {
+      "title": "José 'El Gitano' mató de 37 puñaladas a su ex Verónica en Bullas por celos: ya ha sido trasladado desde Cantabria a la cárcel de Murcia - La Opinión de Murcia",
+      "url": "https://www.laopiniondemurcia.es/sucesos/2026/12/18/jose-gitano-mato-37-punaladas-veronica-casa-bullas-137605123.html",
+      "source": "La Opinión de Murcia",
+      "snippet": "José 'El Gitano' mató de 37 puñaladas a su ex Verónica en Bullas por celos: ya ha sido trasladado desde Cantabria a la cárcel de Murcia La Opinión de Murcia",
+      "published": "Fri, 18 Dec 2026 05:01:27 GMT",
+      "lang": "es",
+      "collected_utc": "2026-12-18T07:45:48+00:00"
+    },
+    {
+      "title": "Morbihan : des gens du voyage bloquent une route nationale et prennent pour cible une brigade de gendarmerie après le placement d'un enfant - Le Figaro",
+      "url": "https://www.lefigaro.fr/faits-divers/morbihan-des-gens-du-voyage-bloquent-une-route-nationale-et-prennent-pour-cible-une-brigade-de-gendarmerie-apres-le-placement-d-un-enfant-20261218",
+      "source": "Le Figaro",
+      "snippet": "Morbihan : des gens du voyage bloquent une route nationale et prennent pour cible une brigade de gendarmerie après le placement d'un enfant Le Figaro",
+      "published": "Fri, 18 Dec 2026 06:50:15 GMT",
+      "lang": "fr",
+      "collected_utc": "2026-12-18T07:45:48+00:00"
+    },
+    {
+      "title": "Blocage de la RN 24 par les gens du voyage dans le Morbihan jeudi soir : la RN 24 évacuée mais reste fermée à la circulation ce vendredi - Ouest-France",
+      "url": "https://www.ouest-france.fr/societe/faits-divers/blocage-de-la-rn-24-par-les-gens-du-voyage-dans-le-morbihan-jeudi-soir-la-rn-24-evacuee-mais-reste-fermee-a-la-circulation-ce-vendredi-8ab32fc2-faaa-11f1-ac39-07ca3283b1bc",
+      "source": "Ouest-France",
+      "snippet": "Blocage de la RN 24 par les gens du voyage dans le Morbihan jeudi soir : la RN 24 évacuée mais reste fermée à la circulation ce vendredi Ouest-France",
+      "published": "Fri, 18 Dec 2026 06:34:12 GMT",
+      "lang": "fr",
+      "collected_utc": "2026-12-18T07:45:48+00:00"
+    },
+    {
+      "title": "Direct Route fermée par les gens du voyage, bouchon : la circulation dans le Morbihan avant les vacances scolaires - Actu.fr",
+      "url": "https://actu.fr/bretagne/lorient_56121/route-fermee-par-les-gens-du-voyage-bouchon-la-circulation-dans-le-morbihan-avant-les-vacances-scolaires_65196445.html",
+      "source": "Actu.fr",
+      "snippet": "Direct Route fermée par les gens du voyage, bouchon : la circulation dans le Morbihan avant les vacances scolaires Actu.fr",
+      "published": "Fri, 18 Dec 2026 07:15:27 GMT",
+      "lang": "fr",
+      "collected_utc": "2026-12-18T07:45:48+00:00"
+    },
+    {
+      "title": "« Je vais tout casser » : comment tout a dérapé avec les gens du voyage à la gendarmerie de Baud - Le Télégramme",
+      "url": "https://www.letelegramme.fr/bretagne/toutes-les-infos/je-vais-tout-casser-comment-tout-a-derape-avec-les-gens-du-voyage-a-la-gendarmerie-de-baud-7182248.php",
+      "source": "Le Télégramme",
+      "snippet": "« Je vais tout casser » : comment tout a dérapé avec les gens du voyage à la gendarmerie de Baud Le Télégramme",
+      "published": "Fri, 18 Dec 2026 05:00:04 GMT",
+      "lang": "fr",
+      "collected_utc": "2026-12-18T07:45:48+00:00"
+    },
+    {
+      "title": "Un an et demi après avoir acheté un terrain, cette famille des gens du voyage se trouve dans l'illégalité et doit évacuer sa propriété située dans le Lot - ladepeche.fr",
+      "url": "https://www.ladepeche.fr/2026/12/18/un-an-et-demi-apres-avoir-achete-un-terrain-cette-famille-des-gens-du-voyage-se-trouve-dans-lillegalite-et-doit-evacuer-sa-propriete-situee-dans-le-13706421.php",
+      "source": "ladepeche.fr",
+      "snippet": "Un an et demi après avoir acheté un terrain, cette famille des gens du voyage se trouve dans l'illégalité et doit évacuer sa propriété située dans le Lot ladepeche.fr",
+      "published": "Fri, 18 Dec 2026 05:00:00 GMT",
+      "lang": "fr",
+      "collected_utc": "2026-12-18T07:45:48+00:00"
+    },
+    {
+      "title": "Baud : la brigade de gendarmerie prise pour cible, un gendarme blessé - Hit West",
+      "url": "https://hitwest.ouest-france.fr/baud-la-brigade-de-gendarmerie-prise-pour-cible-un-gendarme-blesse",
+      "source": "Hit West",
+      "snippet": "Baud : la brigade de gendarmerie prise pour cible, un gendarme blessé Hit West",
+      "published": "Fri, 18 Dec 2026 05:34:18 GMT",
+      "lang": "fr",
+      "collected_utc": "2026-12-18T07:45:48+00:00"
+    },
+    {
+      "title": "Sinti und Roma im Norden: So gehen sie mit Diskriminierungen um - NDR.de",
+      "url": "https://www.ndr.de/nachrichten/info/sinti-und-roma-im-norden-so-gehen-sie-mit-diskriminierungen-um,sinti-und-roma-134.html",
+      "source": "NDR.de",
+      "snippet": "Sinti und Roma im Norden: So gehen sie mit Diskriminierungen um NDR.de",
+      "published": "Fri, 18 Dec 2026 05:00:00 GMT",
+      "lang": "de",
+      "collected_utc": "2026-12-18T07:45:48+00:00"
+    },
+    {
+      "title": "Θεσσαλονίκη: Άγρια συμπλοκή με αφορμή απόπειρα αρπαγής ανήλικης έξω από το Ιπποκράτειο Νοσοκομείο – Βίντεο - ΤΑ ΝΕΑ",
+      "url": "https://www.tanea.gr/2026/12/18/greece/thessaloniki-agria-symploki-me-aformi-apopeira-arpagis-anilikis-ekso-apo-to-ippokrateio-nosokomeio/",
+      "source": "ΤΑ ΝΕΑ",
+      "snippet": "Θεσσαλονίκη: Άγρια συμπλοκή με αφορμή απόπειρα αρπαγής ανήλικης έξω από το Ιπποκράτειο Νοσοκομείο – Βίντεο ΤΑ ΝΕΑ",
+      "published": "Fri, 18 Dec 2026 06:52:08 GMT",
+      "lang": "el",
+      "collected_utc": "2026-12-18T07:45:48+00:00"
+    },
+    {
+      "title": "Στις Αποκαλύψεις μιλάει παρολίγον θύμα των Ρομά που υποδύονταν τους υπαλλήλους του ΔΕΔΔΗΕ - ANT1 TV",
+      "url": "https://www.antenna.gr/embed/oy9abqwof23s0ps79eg2d71w",
+      "source": "ANT1 TV",
+      "snippet": "Στις Αποκαλύψεις μιλάει παρολίγον θύμα των Ρομά που υποδύονταν τους υπαλλήλους του ΔΕΔΔΗΕ ANT1 TV",
+      "published": "Fri, 18 Dec 2026 00:17:45 GMT",
+      "lang": "el",
+      "collected_utc": "2026-12-18T07:45:48+00:00"
+    },
+    {
+      "title": "Αιματηρή συμπλοκή στο “Ιπποκράτειο”: Ρομά προσπάθησαν ν΄ αρπάξουν ανήλικη (ΒΙΝΤΕΟ-ΝΤΟΚΟΥΜΕΝΤΟ) - Best City",
+      "url": "https://bestcity.gr/aimatiri-simploki-sto-ippokrateio/",
+      "source": "Best City",
+      "snippet": "Αιματηρή συμπλοκή στο “Ιπποκράτειο”: Ρομά προσπάθησαν ν΄ αρπάξουν ανήλικη (ΒΙΝΤΕΟ-ΝΤΟΚΟΥΜΕΝΤΟ) Best City",
+      "published": "Fri, 18 Dec 2026 05:22:21 GMT",
+      "lang": "el",
+      "collected_utc": "2026-12-18T07:45:48+00:00"
+    },
+    {
+      "title": "Χάρη σε αστυνομικό εκτός υπηρεσίας σε περιοχή της Λάρισας έπιασαν τους δύο Ρομά που διέπρατταν απάτες – Το μπλόκο και τα συγχαρητήρια - onlarissa.gr",
+      "url": "https://www.onlarissa.gr/2026/12/18/chari-se-astynomiko-ektos-ypiresias-se-periochi-tis-larisas-epiasan-tous-dyo-roma-pou-dieprattan-apates-to-bloko-kai-ta-syncharitiria/",
+      "source": "onlarissa.gr",
+      "snippet": "Χάρη σε αστυνομικό εκτός υπηρεσίας σε περιοχή της Λάρισας έπιασαν τους δύο Ρομά που διέπρατταν απάτες – Το μπλόκο και τα συγχαρητήρια onlarissa.gr",
+      "published": "Fri, 18 Dec 2026 06:46:00 GMT",
+      "lang": "el",
+      "collected_utc": "2026-12-18T07:45:48+00:00"
+    },
+    {
+      "title": "Σάλος στο TikTok με τα γεμάτα καρότσια των Ρομά και τα «ευχαριστώ» στο Μητσοτάκη - Europost.gr",
+      "url": "https://europost.gr/salos-sto-tiktok-me-ta-gemata-karotsia-ton-roma-kai-ta-eycharisto-sto-mitsotaki/",
+      "source": "Europost.gr",
+      "snippet": "Σάλος στο TikTok με τα γεμάτα καρότσια των Ρομά και τα «ευχαριστώ» στο Μητσοτάκη Europost.gr",
+      "published": "Thu, 17 Dec 2026 13:58:02 GMT",
+      "lang": "el",
+      "collected_utc": "2026-12-18T07:45:48+00:00"
+    },
+    {
+      "title": "Don Vasyl urządził swoją willę jak pałac. Tak mieszka król Romów. Wnętrza zachwycają - Nowy Sącz Nasze Miasto",
+      "url": "https://nowysacz.naszemiasto.pl/don-vasyl-urzadzil-swoja-wille-jak-palac-tak-mieszka-krol-romow-wnetrza-zachwycaja/ar/c13p2-29605113",
+      "source": "Nowy Sącz Nasze Miasto",
+      "snippet": "Don Vasyl urządził swoją willę jak pałac. Tak mieszka król Romów. Wnętrza zachwycają Nowy Sącz Nasze Miasto",
+      "published": "Thu, 17 Dec 2026 20:32:08 GMT",
+      "lang": "pl",
+      "collected_utc": "2026-12-18T07:45:48+00:00"
+    },
+    {
+      "title": "Tak luksusowo mieszka Don Vasyl. Zobacz bogate wnętrza domu artysty! - GP24",
+      "url": "https://gp24.pl/zloto-krysztaly-i-cyganska-dusza-tak-wyglada-luksusowa-rezydencja-dona-vasyla-18-12-2026/ar/c9p2-29417133",
+      "source": "GP24",
+      "snippet": "Tak luksusowo mieszka Don Vasyl. Zobacz bogate wnętrza domu artysty! GP24",
+      "published": "Fri, 18 Dec 2026 06:53:36 GMT",
+      "lang": "pl",
+      "collected_utc": "2026-12-18T07:45:48+00:00"
+    },
+    {
+      "title": "O ziemiańskiej konspiracji słów kilka. Wystawę „Uprawa” – „Tarcza” – „Opieka” w Muzeum Armii Krajowej już można podziwiać - Gazeta Krakowska",
+      "url": "https://gazetakrakowska.pl/o-ziemianskiej-konspiracji-slow-kilka-wystawe-uprawa-tarcza-opieka-w-muzeum-armii-krajowej-juz-mozna-podziwiac/gh/c1p2-29590963/2",
+      "source": "Gazeta Krakowska",
+      "snippet": "O ziemiańskiej konspiracji słów kilka. Wystawę „Uprawa” – „Tarcza” – „Opieka” w Muzeum Armii Krajowej już można podziwiać Gazeta Krakowska",
+      "published": "Thu, 17 Dec 2026 09:36:55 GMT",
+      "lang": "pl",
+      "collected_utc": "2026-12-18T07:45:48+00:00"
+    },
+    {
+      "title": "Budżet Krakowa na ponad 10 mld zł uchwalony. Budżet kryzysowy - Gazeta Krakowska",
+      "url": "https://gazetakrakowska.pl/budzet-krakowa-na-2027-rok-uchwalony-w-srodku-nocy-zapadly-tez-decyzje-o-oplatach-w-sct-biletach-i-obecnosci-w-organizacjach-turystycznych/gh/c3p2-29619213/2",
+      "source": "Gazeta Krakowska",
+      "snippet": "Budżet Krakowa na ponad 10 mld zł uchwalony. Budżet kryzysowy Gazeta Krakowska",
+      "published": "Thu, 17 Dec 2026 10:02:14 GMT",
+      "lang": "pl",
+      "collected_utc": "2026-12-18T07:45:48+00:00"
+    },
+    {
+      "title": "Wojciech Cejrowski - boso przez świat, Odcinek 89 - Pilot WP",
+      "url": "https://pilot.wp.pl/vod/kanaly-tv,34/zoom,8409/2026-12-19/wojciech-cejrowski---boso-przez-swiat,10237135",
+      "source": "Pilot WP",
+      "snippet": "Wojciech Cejrowski - boso przez świat, Odcinek 89 Pilot WP",
+      "published": "Thu, 17 Dec 2026 19:27:53 GMT",
+      "lang": "pl",
+      "collected_utc": "2026-12-18T07:45:48+00:00"
+    },
+    {
+      "title": "Magia cigana: 8 elementos para atrair prosperidade em 2027 - O POVO",
+      "url": "https://www.opovo.com.br/agencia/edicase/2026/12/17/magia-cigana-8-elementos-para-atrair-prosperidade-em-2027.html",
+      "source": "O POVO",
+      "snippet": "Magia cigana: 8 elementos para atrair prosperidade em 2027 O POVO",
+      "published": "Thu, 17 Dec 2026 20:04:48 GMT",
+      "lang": "pt",
+      "collected_utc": "2026-12-18T07:45:48+00:00"
+    },
+    {
+      "title": "Detta är två riktigt bra konstinvesteringar för Göteborg - Göteborgs-Posten",
+      "url": "https://www.gp.se/kultur/konst/recension-the-9th-wave-av-tarek-atoui-och-romanoparken-sang-om-en-plats-av-knutte-wester.1eff3108-a1bf-5140-9147-e20c8d36b3ad",
+      "source": "Göteborgs-Posten",
+      "snippet": "Detta är två riktigt bra konstinvesteringar för Göteborg Göteborgs-Posten",
+      "published": "Thu, 17 Dec 2026 16:39:07 GMT",
+      "lang": "sv",
+      "collected_utc": "2026-12-18T07:45:48+00:00"
+    },
     {
       "title": "Via da Salone",
       "url": "https://rroma.org/via-da-salone/?utm_source=rss&utm_medium=rss&utm_campaign=via-da-salone",
