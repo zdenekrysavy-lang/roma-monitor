@@ -1,30 +1,228 @@
 {
-  "generated_utc": "2026-12-20T00:04:33+00:00",
-  "count": 81,
+  "generated_utc": "2026-12-20T07:45:50+00:00",
+  "count": 103,
   "sources": {
     "profile": "world",
-    "google_news": 182,
+    "google_news": 177,
     "google_news_status": "ok",
     "gdelt": 0,
     "gdelt_status": "rate_limited",
     "gdelt_note": "HTTP 429 (rate-limit)",
-    "feeds": 35,
+    "feeds": 31,
     "sections": 1,
     "news_feeds": 0,
     "watch": 5,
-    "before_dedup": 217,
-    "total": 189,
-    "skipped_seen": 108,
-    "gn_resolved": 73,
-    "gn_resolve_tried": 73,
+    "before_dedup": 207,
+    "total": 178,
+    "skipped_seen": 156,
+    "gn_resolved": 20,
+    "gn_resolve_tried": 22,
     "dropped_after_resolve": 0,
-    "new": 81,
-    "carried_over": 0,
+    "new": 22,
+    "carried_over": 81,
     "window_start": "2026-12-19T07:45:42+00:00",
-    "publish_run": false,
+    "publish_run": true,
     "vps_trigger": "ok"
   },
   "candidates": [
+    {
+      "title": "Rozumiem, že sa ľudia boja prijať rómske dieťa, ja to však vnímam opačne, hovorí Adela Vinczeová: Po konci v televízii prehovorila aj o druhej adopcii - Diva.sk",
+      "url": "https://diva.aktuality.sk/fotogaleria/KnpncQ9/rozumiem-ze-sa-ludia-boja-prijat-romske-dieta-ja-to-vsak-vnimam-opacne-hovori-adela-vinczeova-po-konci-v-televizii-prehovorila-aj-o-druhej-adopcii/13/detail/",
+      "source": "Diva.sk",
+      "snippet": "Rozumiem, že sa ľudia boja prijať rómske dieťa, ja to však vnímam opačne, hovorí Adela Vinczeová: Po konci v televízii prehovorila aj o druhej adopcii Diva.sk",
+      "published": "Sat, 19 Dec 2026 16:38:12 GMT",
+      "lang": "sk",
+      "collected_utc": "2026-12-20T07:45:50+00:00"
+    },
+    {
+      "title": "Romani IT specialist mentors young Roma - DW.com",
+      "url": "https://www.dw.com/en/romani-it-specialist-mentors-young-roma/video-74633885",
+      "source": "DW.com",
+      "snippet": "Romani IT specialist mentors young Roma DW.com",
+      "published": "Sun, 20 Dec 2026 00:06:15 GMT",
+      "lang": "en",
+      "collected_utc": "2026-12-20T07:45:50+00:00"
+    },
+    {
+      "title": "Lula expected to name Audo Faleiro as Brazil’s foreign minister, sources say - WTVB",
+      "url": "https://wtvbam.com/2026/12/18/lula-expected-to-name-audo-faleiro-as-brazils-foreign-minister-sources-say/",
+      "source": "WTVB",
+      "snippet": "Lula expected to name Audo Faleiro as Brazil’s foreign minister, sources say WTVB",
+      "published": "Fri, 18 Dec 2026 19:34:40 GMT",
+      "lang": "en",
+      "collected_utc": "2026-12-20T07:45:50+00:00"
+    },
+    {
+      "title": "AS Roma - Juventus 0-3 / AC Milan - Como 1-1. Spectacol în Serie A! Toate rezultatele - Digi Sport",
+      "url": "https://www.digisport.ro/fotbal/serie-a/as-roma-juventus-0-3-ac-milan-como-1-1-spectacol-in-serie-a-toate-rezultatele-4670253",
+      "source": "Digi Sport",
+      "snippet": "AS Roma - Juventus 0-3 / AC Milan - Como 1-1. Spectacol în Serie A! Toate rezultatele Digi Sport",
+      "published": "Sat, 19 Dec 2026 21:30:00 GMT",
+      "lang": "ro",
+      "collected_utc": "2026-12-20T07:45:50+00:00"
+    },
+    {
+      "title": "Luminile Crăciunului, „cea mai democratică formă de bucurie”. Roma se pregătește de sărbători cu program gratuit de concerte, transport în comun și activități sportive - Ziarul de Iaşi",
+      "url": "https://www.ziaruldeiasi.ro/stiri/luminile-craciunului-cea-mai-democratica-forma-de-bucurie-roma-se-pregateste-de-sarbatori-cu-program-gratuit-de-concerte-transport-in-comun-si-activitati-sportive--1920898.html",
+      "source": "Ziarul de Iaşi",
+      "snippet": "Luminile Crăciunului, „cea mai democratică formă de bucurie”. Roma se pregătește de sărbători cu program gratuit de concerte, transport în comun și activități sportive Ziarul de Iaşi",
+      "published": "Sun, 20 Dec 2026 02:04:00 GMT",
+      "lang": "ro",
+      "collected_utc": "2026-12-20T07:45:50+00:00"
+    },
+    {
+      "title": "Peste o sută de elevi și studenți de etnie romă beneficiază de burse de merit - noi.md",
+      "url": "https://noi.md/md/societate/peste-o-suta-de-elevi-si-studenti-de-etnie-roma-beneficiaza-de-burse-de-merit?prev=1&mibextid=tejx2t&utm_medium=organic&utm_source=yandexsmartcamera",
+      "source": "noi.md",
+      "snippet": "Peste o sută de elevi și studenți de etnie romă beneficiază de burse de merit noi.md",
+      "published": "Sat, 19 Dec 2026 19:24:19 GMT",
+      "lang": "ro",
+      "collected_utc": "2026-12-20T07:45:50+00:00"
+    },
+    {
+      "title": "La Noche de las Candelas en Almería - WEEKY",
+      "url": "https://www.weeky.es/agenda-pirata/la-noche-de-las-candelas-3/",
+      "source": "WEEKY",
+      "snippet": "La Noche de las Candelas en Almería WEEKY",
+      "published": "Sat, 19 Dec 2026 13:49:53 GMT",
+      "lang": "es",
+      "collected_utc": "2026-12-20T07:45:50+00:00"
+    },
+    {
+      "title": "Kamarr presentó “Mi Destino”, la historia gitana de libertad, identidad y pasión que llevará al Corsódromo - R2820",
+      "url": "https://www.r2820.com/noticias/2026/12/19/124297-kamarr-presento-mi-destino-la-historia-gitana-de-libertad-identidad-y-pasion-que-llevara-al-corsodromo",
+      "source": "R2820",
+      "snippet": "Kamarr presentó “Mi Destino”, la historia gitana de libertad, identidad y pasión que llevará al Corsódromo R2820",
+      "published": "Sat, 19 Dec 2026 23:02:51 GMT",
+      "lang": "es",
+      "collected_utc": "2026-12-20T07:45:50+00:00"
+    },
+    {
+      "title": "La Fundación Antonio Menchaca entrega sus premios solidarios 2026 - Diócesis de Bilbao",
+      "url": "https://bizkeliza.org/noticia/la-fundacion-antonio-menchaca-entrega-sus-premios-solidarios-2026/",
+      "source": "Diócesis de Bilbao",
+      "snippet": "La Fundación Antonio Menchaca entrega sus premios solidarios 2026 Diócesis de Bilbao",
+      "published": "Fri, 18 Dec 2026 10:17:00 GMT",
+      "lang": "es",
+      "collected_utc": "2026-12-20T07:45:50+00:00"
+    },
+    {
+      "title": "Morbihan: colère des gens du voyage après le placement par la justice d'un enfant de leur communauté - RMC",
+      "url": "https://rmc.bfmtv.com/actualites/societe/video-morbihan-colere-des-gens-du-voyage-apres-le-placement-par-la-justice-d-un-enfant-de-leur-communaute_VN-202612200067.html",
+      "source": "RMC",
+      "snippet": "Morbihan: colère des gens du voyage après le placement par la justice d'un enfant de leur communauté RMC",
+      "published": "Sun, 20 Dec 2026 06:21:05 GMT",
+      "lang": "fr",
+      "collected_utc": "2026-12-20T07:45:50+00:00"
+    },
+    {
+      "title": "VIDEO. 1 h 54, les forces de l'ordre chargent, les gens du voyage évacués de la RN165 à Vannes - Ouest-France",
+      "url": "https://www.ouest-france.fr/bretagne/vannes-56000/video-1-h-54-les-forces-de-l-ordre-chargent-les-gens-du-voyage-evacues-de-la-rn165-a-vannes-4640d4bd-4be8-3af9-b6f6-e71713c88060",
+      "source": "Ouest-France",
+      "snippet": "VIDEO. 1 h 54, les forces de l'ordre chargent, les gens du voyage évacués de la RN165 à Vannes Ouest-France",
+      "published": "Sun, 20 Dec 2026 03:00:35 GMT",
+      "lang": "fr",
+      "collected_utc": "2026-12-20T07:45:50+00:00"
+    },
+    {
+      "title": "Placement contesté d’un enfant : nouvelle nuit de mobilisation des gens du voyage du Morbihan, la RN 165 bloquée au niveau de Vannes - maville.com",
+      "url": "https://pontivy.maville.com/actu/actudet_-placement-conteste-d-un-enfant-nouvelle-nuit-de-mobilisation-des-gens-du-voyage-du-morbihan-la-rn-165-bloquee-au-niveau-de-vannes_fil-7620567_actu.Htm",
+      "source": "maville.com",
+      "snippet": "Placement contesté d’un enfant : nouvelle nuit de mobilisation des gens du voyage du Morbihan, la RN 165 bloquée au niveau de Vannes maville.com",
+      "published": "Sun, 20 Dec 2026 00:53:00 GMT",
+      "lang": "fr",
+      "collected_utc": "2026-12-20T07:45:50+00:00"
+    },
+    {
+      "title": "\"On veut voir notre enfant\" : une gendarmerie ciblée par des gens du voyage après le placement d’un petit garçon - TF1 Info",
+      "url": "https://www.tf1info.fr/justice-faits-divers/reportage-video-on-veut-voir-notre-enfant-une-gendarmerie-ciblee-par-des-gens-du-voyage-apres-le-placement-d-un-petit-garcon-2483691.html",
+      "source": "TF1 Info",
+      "snippet": "\"On veut voir notre enfant\" : une gendarmerie ciblée par des gens du voyage après le placement d’un petit garçon TF1 Info",
+      "published": "Sat, 19 Dec 2026 20:31:05 GMT",
+      "lang": "fr",
+      "collected_utc": "2026-12-20T07:45:50+00:00"
+    },
+    {
+      "title": "Après les blocages de gens du voyage en Centre-Bretagne, un collectif compte manifester dimanche malgré l’interdiction du préfet - Ouest-France",
+      "url": "https://www.ouest-france.fr/societe/manifestation/apres-les-blocages-de-gens-du-voyage-en-centre-bretagne-un-collectif-compte-manifester-dimanche-malgre-linterdiction-du-prefet-cb94b108-fbd8-11f1-a606-fb5dc38b9a4b",
+      "source": "Ouest-France",
+      "snippet": "Après les blocages de gens du voyage en Centre-Bretagne, un collectif compte manifester dimanche malgré l’interdiction du préfet Ouest-France",
+      "published": "Sat, 19 Dec 2026 20:41:51 GMT",
+      "lang": "fr",
+      "collected_utc": "2026-12-20T07:45:50+00:00"
+    },
+    {
+      "title": "Pourquoi les élus de Saint-Quentin-Lamotte ont-ils voté contre le projet d’aire d’accueil des gens du voyage ? - Actu.fr",
+      "url": "https://actu.fr/hauts-de-france/saint-quentin-la-motte-croix-au-bailly_80714/pourquoi-les-elus-de-saint-quentin-lamotte-ont-ils-vote-contre-le-projet-daire-daccueil-des-gens-du-voyage_65199477.html",
+      "source": "Actu.fr",
+      "snippet": "Pourquoi les élus de Saint-Quentin-Lamotte ont-ils voté contre le projet d’aire d’accueil des gens du voyage ? Actu.fr",
+      "published": "Sun, 20 Dec 2026 05:16:01 GMT",
+      "lang": "fr",
+      "collected_utc": "2026-12-20T07:45:50+00:00"
+    },
+    {
+      "title": "VIDÉO. La RN165 coupée cette nuit à la hauteur de Vannes par une manifestation des gens du voyage - Ouest-France",
+      "url": "https://www.ouest-france.fr/bretagne/vannes-56000/video-la-rn165-coupee-cette-nuit-a-la-hauteur-de-vannes-par-une-manifestation-des-gens-du-voyage-1f0320b0-e531-49f4-b5a7-1890a1018235",
+      "source": "Ouest-France",
+      "snippet": "VIDÉO. La RN165 coupée cette nuit à la hauteur de Vannes par une manifestation des gens du voyage Ouest-France",
+      "published": "Sun, 20 Dec 2026 00:09:00 GMT",
+      "lang": "fr",
+      "collected_utc": "2026-12-20T07:45:50+00:00"
+    },
+    {
+      "title": "Почина ген. Красимир Петров - skandal.bg",
+      "url": "https://skandal.bg/news/17977479527125/pochina-gen-krasimir-petrov",
+      "source": "skandal.bg",
+      "snippet": "Почина ген. Красимир Петров skandal.bg",
+      "published": "Sun, 20 Dec 2026 06:28:20 GMT",
+      "lang": "bg",
+      "collected_utc": "2026-12-20T07:45:50+00:00"
+    },
+    {
+      "title": "Βελόπουλος ξεφτιλίζει Μητσοτάκη και δημοσιογράφους: «Δώσατε 400 εκατ. € σε ρομά για να σας ψηφίσουν» -(VIDEO) - HappenedNow.gr",
+      "url": "https://happenednow.gr/velopoulos-xeftilizei-mitsotaki-kai-dimosiografous-dosate-400-ekat-e-se-roma-gia-na-sas-psifisoun-video365296/",
+      "source": "HappenedNow.gr",
+      "snippet": "Βελόπουλος ξεφτιλίζει Μητσοτάκη και δημοσιογράφους: «Δώσατε 400 εκατ. € σε ρομά για να σας ψηφίσουν» -(VIDEO) HappenedNow.gr",
+      "published": "Sat, 19 Dec 2026 17:21:00 GMT",
+      "lang": "el",
+      "collected_utc": "2026-12-20T07:45:50+00:00"
+    },
+    {
+      "title": "Program tv dla Małe światy według Marzeny Rogalskiej 2 - Pilot WP",
+      "url": "https://pilot.wp.pl/program-tv/program/male-swiaty-wedlug-marzeny-rogalskiej-2-311b3317b59edf4f93cf07eed894d7f1",
+      "source": "Pilot WP",
+      "snippet": "Program tv dla Małe światy według Marzeny Rogalskiej 2 Pilot WP",
+      "published": "Sun, 20 Dec 2026 03:10:06 GMT",
+      "lang": "pl",
+      "collected_utc": "2026-12-20T07:45:50+00:00"
+    },
+    {
+      "title": "Sfilata di Carnevale dell'Egetmann | Termeno sulla Strada del Vino - Dolomiti.it",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMENCRW54QUhYYVN2UWI5TzdVX19pNnUtSDdmbEhSemhsSXlsUzlOV293dUEzNjRIMjVfQnc1WVR2dnU5TVFfbFdoRmRIN25PZWVpSzRUd2RRclpsS0g4dHV1LTJMeERDc0lYN3FfS3F1R2VzeE4wcG1IQ3h0a0dZZlBpT2E0ZWVyR0lac0RSVThEanBHR2ljdE1QdlhsTnd2ejNma3VR?oc=5",
+      "source": "Dolomiti.it",
+      "snippet": "Sfilata di Carnevale dell'Egetmann | Termeno sulla Strada del Vino Dolomiti.it",
+      "published": "Sat, 19 Dec 2026 17:04:57 GMT",
+      "lang": "pl",
+      "collected_utc": "2026-12-20T07:45:50+00:00"
+    },
+    {
+      "title": "Prefeito Rodrigo Cunha entrega escadaria aguardada há 45 anos por moradores da Grota do Cigano - Prefeitura de Maceió",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxONWExTDZsalZETllwRkVLaGpmX01VSm1YcEFjdmpPbDI3ZGh4S3BJVTRsLXk2LUdRWExtYTdLdF9QbHlxaXY3TDA0NWxjMzlkQkhjWjVVdTV3UmxxZ2VoU210VFFENlJkV09vNkhQQXdLLW9BOFUtcGZWMHphWG0zWjd4dnZwbzMzTm1EaHFUTFBvaUszSnRZU1QtVkQ0X29YVUt3dDgzUk15TDhWRGM2S1R0eFFtamwwRG91MEs0RGx2LWJhMEg1c2xkTQ?oc=5",
+      "source": "Prefeitura de Maceió",
+      "snippet": "Prefeito Rodrigo Cunha entrega escadaria aguardada há 45 anos por moradores da Grota do Cigano Prefeitura de Maceió",
+      "published": "Sat, 19 Dec 2026 21:21:00 GMT",
+      "lang": "pt",
+      "collected_utc": "2026-12-20T07:45:50+00:00"
+    },
+    {
+      "title": "MACEIÓ - Após 45 Anos de Espera, Grota do Cigano Celebra Nova Rampa de Acessibilidade e Melhorias Urbanas - Repórter Maceió",
+      "url": "https://reportermaceio.com.br/maceio-apos-45-anos-de-espera-grota-do-cigano-celebra-nova-rampa-de-acessibilidade-e-melhorias-urbanas/",
+      "source": "Repórter Maceió",
+      "snippet": "MACEIÓ - Após 45 Anos de Espera, Grota do Cigano Celebra Nova Rampa de Acessibilidade e Melhorias Urbanas Repórter Maceió",
+      "published": "Sat, 19 Dec 2026 22:57:00 GMT",
+      "lang": "pt",
+      "collected_utc": "2026-12-20T07:45:50+00:00"
+    },
     {
       "title": "Roma in Serbia",
       "url": "https://rroma.org/roma-in-serbia-14/?utm_source=rss&utm_medium=rss&utm_campaign=roma-in-serbia-14",
