@@ -1,236 +1,164 @@
 {
-  "generated_utc": "2026-12-19T07:46:39+00:00",
-  "count": 23,
+  "generated_utc": "2026-12-20T00:09:44+00:00",
+  "count": 15,
   "sources": {
     "profile": "cz",
-    "google_news": 113,
+    "google_news": 118,
     "google_news_status": "ok",
     "gdelt": 0,
     "gdelt_status": "disabled",
     "gdelt_note": "GDELT je v tomto profilu vypnutý",
-    "feeds": 5,
+    "feeds": 3,
     "sections": 0,
-    "news_feeds": 8,
+    "news_feeds": 9,
     "watch": 3,
-    "before_dedup": 88,
-    "total": 69,
-    "skipped_seen": 62,
-    "gn_resolved": 6,
-    "gn_resolve_tried": 6,
-    "dropped_after_resolve": 1,
-    "new": 6,
-    "carried_over": 17,
-    "window_start": "2026-12-18T07:46:54+00:00",
-    "publish_run": true,
+    "before_dedup": 79,
+    "total": 63,
+    "skipped_seen": 48,
+    "gn_resolved": 14,
+    "gn_resolve_tried": 14,
+    "dropped_after_resolve": 0,
+    "new": 15,
+    "carried_over": 0,
+    "window_start": "2026-12-19T07:46:39+00:00",
+    "publish_run": false,
     "vps_trigger": "ok"
   },
   "candidates": [
     {
-      "title": "Pět kroků blíže k Rusku. Babišova vláda naplňuje zásady z učebnic sovětské KGB",
-      "url": "https://hlidacipes.org/pet-kroku-blize-k-rusku-babisova-vlada-naplnuje-zasady-z-ucebnic-sovetske-kgb/",
-      "source": "https://hlidacipes.org/feed/",
-      "snippet": "ANALÝZA. Na kroky vlády ideově variabilního Andreje Babiše s extremisty z SPD a jurodivými Motoristy se obvykle nahlíží jako na postupnou českou cestu k ficovskému Slovensku či orbánovskému Maďarsku. Zjevné je, že tato vláda postupně naplňuje pět klíčových fází ruské strategie zpravodajského a vlivo",
-      "published": "Sat, 19 Dec 2026 06:30:46 +0000",
+      "title": "Oblíbený nápoj z vánočních trhů mění název. Je prý rasistický",
+      "url": "https://www.denik.cz/evropa/salcburk-vanocni-trhy-napoj-lumumba-rasisticky-nazev/?utm_source=rss&utm_medium=feed-vse&utm_campaign=www.denik.cz&utm_content=evropa",
+      "source": "https://www.denik.cz/rss/zpravy.html",
+      "snippet": "Na vánočních trzích v rakouském Salcburku změnili název jednoho z tradičních nápojů. Lumumba, tedy horká čokoláda s panákem rumu, má podle některých lidí rasistické pojmenování. Odkazuje totiž na konžského bojovníka za svobodu a prvního premiéra po získání nezávislosti Demokratické republiky Kongo (",
+      "published": "Sat, 19 Dec 2026 13:45:18 +0100",
       "lang": "cs",
-      "collected_utc": "2026-12-19T07:46:39+00:00"
+      "collected_utc": "2026-12-20T00:09:44+00:00"
     },
     {
-      "title": "Ministryně Zuzana Mrázová v Dublinu jednala o dostupném bydlení. Česko představilo FinHub i zkušenos - Ministerstvo pro místní rozvoj",
-      "url": "https://mmr.gov.cz/cs/ostatni/web/novinky/ministryne-zuzana-mrazova-v-dublinu-jednala-o-dost?feed=AllPageFefed",
-      "source": "Ministerstvo pro místní rozvoj",
-      "snippet": "Ministryně Zuzana Mrázová v Dublinu jednala o dostupném bydlení. Česko představilo FinHub i zkušenos Ministerstvo pro místní rozvoj",
-      "published": "Fri, 18 Dec 2026 05:01:20 GMT",
+      "title": "Shrnutí a obsazení 3 dny v Quiberonu Dramatický film 1h52 - CANAL+",
+      "url": "https://www.canalplus.com/cz/cs/filmy/3-dny-v-quiberonu/h/40466095_55667/shrnut%C3%AD-obsazen%C3%AD/",
+      "source": "CANAL+",
+      "snippet": "Shrnutí a obsazení 3 dny v Quiberonu Dramatický film 1h52 CANAL+",
+      "published": "Sat, 19 Dec 2026 01:04:55 GMT",
       "lang": "cs",
-      "collected_utc": "2026-12-19T07:46:39+00:00"
+      "collected_utc": "2026-12-20T00:09:44+00:00"
     },
     {
-      "title": "Oblíbený vánoční nápoj mění název. Je prý rasistický - TN.cz",
-      "url": "https://tn.nova.cz/zpravodajstvi/clanek/663902-oblibeny-vanocni-napoj-meni-nazev-je-pry-rasisticky",
-      "source": "TN.cz",
-      "snippet": "Oblíbený vánoční nápoj mění název. Je prý rasistický TN.cz",
-      "published": "Sat, 19 Dec 2026 04:55:00 GMT",
+      "title": "Festivalu Zažij Indii - 18. prosince - Sousedé - Česká televize",
+      "url": "https://www.ceskatelevize.cz/porady/11690334848-sousede/426236100111012/cast/1226429/",
+      "source": "Česká televize",
+      "snippet": "Festivalu Zažij Indii - 18. prosince - Sousedé Česká televize",
+      "published": "Fri, 18 Dec 2026 13:41:56 GMT",
       "lang": "cs",
-      "collected_utc": "2026-12-19T07:46:39+00:00"
+      "collected_utc": "2026-12-20T00:09:44+00:00"
     },
     {
-      "title": "Tragédie v Alpách. 11letý chlapec se při lyžování zřítil ze 70 metrů a zemřel - TN.cz",
-      "url": "https://tn.nova.cz/zpravodajstvi/clanek/663855-tragedie-v-alpach-11lety-chlapec-se-pri-lyzovani-zritil-ze-70-metru-a-zemrel",
-      "source": "TN.cz",
-      "snippet": "Tragédie v Alpách. 11letý chlapec se při lyžování zřítil ze 70 metrů a zemřel TN.cz",
-      "published": "Wed, 16 Dec 2026 18:27:00 GMT",
+      "title": "Shrnutí a obsazení To musí být nebe Komedie 1h50 - CANAL+",
+      "url": "https://www.canalplus.com/cz/cs/filmy/to-musi-byt-nebe/h/47478314_55245/shrnut%C3%AD-obsazen%C3%AD/",
+      "source": "CANAL+",
+      "snippet": "Shrnutí a obsazení To musí být nebe Komedie 1h50 CANAL+",
+      "published": "Sat, 19 Dec 2026 14:29:24 GMT",
       "lang": "cs",
-      "collected_utc": "2026-12-19T07:46:39+00:00"
+      "collected_utc": "2026-12-20T00:09:44+00:00"
     },
     {
-      "title": "Delphica Society pořádala luxusní večírky. Pak zmizel její web - Blesk.cz",
-      "url": "https://www.blesk.cz/clanek/zpravy-svet/855143/tajny-klub-americke-pravice-luxusni-vecirky-a-vazby-na-trumpovy-spojence.html",
+      "title": "Žádný alkohol a rasistické nadávky, v deset na kutě. Na lodi Hermes pro bezdomovce platí přísná pravidla - Blesk.cz",
+      "url": "https://www.blesk.cz/galerie/regiony-praha/721086/zadny-alkohol-a-rasisticke-nadavky-v-deset-na-kute-na-lodi-hermes-pro-bezdomovce-plati-prisna-pravidla?foto=24",
       "source": "Blesk.cz",
-      "snippet": "Delphica Society pořádala luxusní večírky. Pak zmizel její web Blesk.cz",
-      "published": "Sat, 19 Dec 2026 04:00:00 GMT",
+      "snippet": "Žádný alkohol a rasistické nadávky, v deset na kutě. Na lodi Hermes pro bezdomovce platí přísná pravidla Blesk.cz",
+      "published": "Sat, 19 Dec 2026 00:07:06 GMT",
       "lang": "cs",
-      "collected_utc": "2026-12-19T07:46:39+00:00"
+      "collected_utc": "2026-12-20T00:09:44+00:00"
     },
     {
-      "title": "Poslechněte si všechny páteční komentáře s Petrem Schwarzem - Český rozhlas Plus",
-      "url": "https://plus.rozhlas.cz/poslechnete-si-vsechny-patecni-komentare-s-petrem-schwarzem-9664046",
-      "source": "Český rozhlas Plus",
-      "snippet": "Poslechněte si všechny páteční komentáře s Petrem Schwarzem Český rozhlas Plus",
-      "published": "Fri, 18 Dec 2026 13:47:56 GMT",
+      "title": "Podle izraelských médií v Tel Avivu protestovaly tisíce lidí proti nové vládě - Deník.cz",
+      "url": "https://www.denik.cz/svet/podle-izraelskych-medii-v-tel-avivu-protestovaly-tisice-lidi-proti-nove-vlade/",
+      "source": "Deník.cz",
+      "snippet": "Podle izraelských médií v Tel Avivu protestovaly tisíce lidí proti nové vládě Deník.cz",
+      "published": "Sat, 19 Dec 2026 21:28:30 GMT",
       "lang": "cs",
-      "collected_utc": "2026-12-19T07:46:39+00:00"
+      "collected_utc": "2026-12-20T00:09:44+00:00"
     },
     {
-      "title": "PRVNÍ TŘI ROKY ŽIVOTA NESLYŠEL. DÍKY CENTRU PRO RODIČE S DĚTMI DNES OBJEVUJE SVĚT ZVUKŮ I RADOST Z HUDBY",
-      "url": "https://iqrs.cz/prvni-tri-roky-zivota-neslysel/",
-      "source": "https://iqrs.cz/feed/",
-      "snippet": "Byl tichý, klidný a všichni si pochvalovali, jak je hodný. Nikdo ale netušil, že malý chlapec neslyší. Přitom už v porodnici lékaři zaznamenali závažný problém s jeho sluchem. Maminku na něj podle Martinova vyprávění neupozornili, pouze jej uvedli do zdravotnické dokumentace odborným jazykem, kterém",
-      "published": "Fri, 18 Dec 2026 14:05:37 +0000",
+      "title": "„Vlastizrádkyně!“ Merkelová se zastala uprchlíků, lidé ji vypískali - Blesk.cz",
+      "url": "https://www.blesk.cz/galerie/zpravy-svet/438166/vlastizradkyne-merkelova-se-zastala-uprchliku-lide-ji-vypiskali?foto=7",
+      "source": "Blesk.cz",
+      "snippet": "„Vlastizrádkyně!“ Merkelová se zastala uprchlíků, lidé ji vypískali Blesk.cz",
+      "published": "Sat, 19 Dec 2026 02:03:37 GMT",
       "lang": "cs",
-      "collected_utc": "2026-12-19T00:56:15+00:00"
+      "collected_utc": "2026-12-20T00:09:44+00:00"
     },
     {
-      "title": "Přežila Auschwitz, nemohla vystát krajní pravici. Navzdory odporu přišli na její pohřeb lepenovci",
-      "url": "https://denikn.cz/2294190/prezila-auschwitz-nemohla-vystat-krajni-pravici-navzdory-odporu-prisli-na-jeji-pohreb-lepenovci/",
-      "source": "https://denikn.cz/feed/",
-      "snippet": "Zemřela jedna z posledních francouzských přeživších holokaustu Ginette Kolinka, která až do samého konce svého života neúnavně vyprávěla o hrozbách rasismu a extremismu.",
-      "published": "Fri, 18 Dec 2026 16:13:39 +0000",
+      "title": "Kosovo HLC odsoudilo útok na aktivistu LGBTI+ komunity v Prištině - KoSSev",
+      "url": "https://kossev.info/cs/fhp-kosovo-osudio-napad-na-lenda-mustafu-u-pristini/",
+      "source": "KoSSev",
+      "snippet": "Kosovo HLC odsoudilo útok na aktivistu LGBTI+ komunity v Prištině KoSSev",
+      "published": "Sat, 19 Dec 2026 17:00:00 GMT",
       "lang": "cs",
-      "collected_utc": "2026-12-19T00:56:15+00:00"
+      "collected_utc": "2026-12-20T00:09:44+00:00"
     },
     {
-      "title": "Učební texty – obor specializace č. 63 - Vláda České republiky",
-      "url": "https://vlada.gov.cz/assets/Statni_sluzba/urednicka_zkouska/materialy_k_uz/zkusebni-otazky-a-odborna-literatura/UT_63-Organizacni_veci_a_pravni_pomery_SZ_-_20261210.pdf",
-      "source": "Vláda České republiky",
-      "snippet": "Učební texty – obor specializace č. 63 Vláda České republiky",
-      "published": "Fri, 18 Dec 2026 21:32:30 GMT",
+      "title": "Zazděné průchody, uřezané lavičky, zrušená hřiště. Duch Chanova obchází už i centrum Mostu - Hospodářské noviny",
+      "url": "https://domaci.hn.cz/c1-67975070-zazdene-pruchody-urezane-lavicky-zrusena-hriste-duch-chanova-obchazi-uz-i-centrum-mostu",
+      "source": "Hospodářské noviny",
+      "snippet": "Zazděné průchody, uřezané lavičky, zrušená hřiště. Duch Chanova obchází už i centrum Mostu Hospodářské noviny",
+      "published": "Fri, 18 Dec 2026 12:54:00 GMT",
       "lang": "cs",
-      "collected_utc": "2026-12-19T00:56:15+00:00"
+      "collected_utc": "2026-12-20T00:09:44+00:00"
     },
     {
-      "title": "SDEU: Slovensko porušilo unijní právo při umisťování Romů do speciálních škol - Advokátní deník",
-      "url": "https://advokatnidenik.cz/2026/12/16/sdeu-slovensko-porusilo-unijni-pravo-pri-umistovani-romu-do-specialnich-skol/",
-      "source": "Advokátní deník",
-      "snippet": "SDEU: Slovensko porušilo unijní právo při umisťování Romů do speciálních škol Advokátní deník",
-      "published": "Wed, 16 Dec 2026 09:20:55 GMT",
-      "lang": "cs",
-      "collected_utc": "2026-12-19T00:56:15+00:00"
-    },
-    {
-      "title": "Císařovna Sissi: spor s arcivévodkyní Žofií na TF1 Séries Films - Sortir à Paris",
-      "url": "https://www.sortiraparis.com/cs/konicky/festival-serie-kina/articles/361538-cisarovna-sissi-na-tf1-romy-schneiderova-v-soukoli-dvorskeho-protokolu",
-      "source": "Sortir à Paris",
-      "snippet": "Císařovna Sissi: spor s arcivévodkyní Žofií na TF1 Séries Films Sortir à Paris",
-      "published": "Fri, 18 Dec 2026 12:26:41 GMT",
-      "lang": "cs",
-      "collected_utc": "2026-12-19T00:56:15+00:00"
-    },
-    {
-      "title": "Politolog: Konec zprávy o extremismu je problematický. Nejde jen o vágní pojem, ale o hrozbu pro demokracii - Český rozhlas Plus",
-      "url": "https://plus.rozhlas.cz/politolog-konec-zpravy-o-extremismu-je-problematicky-nejde-jen-o-vagni-pojem-ale-9664164",
-      "source": "Český rozhlas Plus",
-      "snippet": "Politolog: Konec zprávy o extremismu je problematický. Nejde jen o vágní pojem, ale o hrozbu pro demokracii Český rozhlas Plus",
-      "published": "Fri, 18 Dec 2026 12:09:41 GMT",
-      "lang": "cs",
-      "collected_utc": "2026-12-19T00:56:15+00:00"
-    },
-    {
-      "title": "Vojtěch Petrů: Kdo jiný by měl hájit Eduarda Stehlíka než tato vláda? - Deník Referendum",
-      "url": "https://denikreferendum.cz/clanek/239728-kdo-jiny-by-mel-hajit-eduarda-stehlika-nez-tato-vlada",
-      "source": "Deník Referendum",
-      "snippet": "Vojtěch Petrů: Kdo jiný by měl hájit Eduarda Stehlíka než tato vláda? Deník Referendum",
-      "published": "Fri, 18 Dec 2026 11:08:14 GMT",
-      "lang": "cs",
-      "collected_utc": "2026-12-19T00:56:15+00:00"
-    },
-    {
-      "title": "Sparta spojila síly s mobilním operátorem v boji proti internetové nenávisti. Chtějí změnit chování Čechů na sítích - Extra.cz",
-      "url": "https://www.extra.cz/sparta-a-t-mobile-vytahly-do-boje-proti-internetove-nenavisti-chteji-zmenit-chovani-cechu-na-sitich-cb918",
-      "source": "Extra.cz",
-      "snippet": "Sparta spojila síly s mobilním operátorem v boji proti internetové nenávisti. Chtějí změnit chování Čechů na sítích Extra.cz",
-      "published": "Fri, 18 Dec 2026 10:50:02 GMT",
-      "lang": "cs",
-      "collected_utc": "2026-12-19T00:56:15+00:00"
-    },
-    {
-      "title": "Steven Spielberg horory jen netočí, ale sám je zažívá: Osvalený stalker měsíc sledoval jeho dům a spřádal šílený plán - Lifee.cz",
-      "url": "https://www.lifee.cz/steven-spielberg-slavi-80-horory-nejen-nataci-ale-i-proziva-cdbea",
-      "source": "Lifee.cz",
-      "snippet": "Steven Spielberg horory jen netočí, ale sám je zažívá: Osvalený stalker měsíc sledoval jeho dům a spřádal šílený plán Lifee.cz",
-      "published": "Fri, 18 Dec 2026 15:01:00 GMT",
-      "lang": "cs",
-      "collected_utc": "2026-12-19T00:56:15+00:00"
-    },
-    {
-      "title": "Kateřina Smejkalová: Průšvih jménem superdávka - Český rozhlas Plus",
-      "url": "https://plus.rozhlas.cz/katerina-smejkalova-prusvih-jmenem-superdavka-9664045",
-      "source": "Český rozhlas Plus",
-      "snippet": "Kateřina Smejkalová: Průšvih jménem superdávka Český rozhlas Plus",
-      "published": "Fri, 18 Dec 2026 13:42:05 GMT",
-      "lang": "cs",
-      "collected_utc": "2026-12-19T00:56:15+00:00"
-    },
-    {
-      "title": "Jak „absolutní shit“ a „paskvil“ jménem superdávka ohrožuje lidi - RESPEKT",
-      "url": "https://www.respekt.cz/cesko/jak-absolutni-shit-a-paskvil-jmenem-superdavka-ohrozuje-lidi-na-okraji",
+      "title": "I já jsem viděla film NAZA - RESPEKT",
+      "url": "https://www.respekt.cz/komentare/i-ja-jsem-videla-film-naza",
       "source": "RESPEKT",
-      "snippet": "Jak „absolutní shit“ a „paskvil“ jménem superdávka ohrožuje lidi RESPEKT",
-      "published": "Fri, 18 Dec 2026 16:19:54 GMT",
+      "snippet": "I já jsem viděla film NAZA RESPEKT",
+      "published": "Thu, 17 Dec 2026 14:41:11 GMT",
       "lang": "cs",
-      "collected_utc": "2026-12-19T00:56:15+00:00"
+      "collected_utc": "2026-12-20T00:09:44+00:00"
     },
     {
-      "title": "Rána pro Čechy v nouzi: Superdávka vzala některým 9 měsíců podpory a stát nic nedoplatí - Centrum.cz",
-      "url": "https://www.centrum.cz/clanek/rana-pro-cechy-v-nouzi-superdavka-vzala-nekterym-9-mesicu-podpory-a-stat-nic-nedoplati-367023",
-      "source": "Centrum.cz",
-      "snippet": "Rána pro Čechy v nouzi: Superdávka vzala některým 9 měsíců podpory a stát nic nedoplatí Centrum.cz",
-      "published": "Wed, 16 Dec 2026 21:50:00 GMT",
-      "lang": "cs",
-      "collected_utc": "2026-12-19T00:56:15+00:00"
-    },
-    {
-      "title": "Poslechněte si všechny páteční komentáře s Petrem Schwarzem - mujRozhlas",
-      "url": "https://www.mujrozhlas.cz/nazory-argumenty/poslechnete-si-vsechny-patecni-komentare-s-petrem-schwarzem-3723815",
-      "source": "mujRozhlas",
-      "snippet": "Poslechněte si všechny páteční komentáře s Petrem Schwarzem mujRozhlas",
-      "published": "Fri, 18 Dec 2026 12:55:17 GMT",
-      "lang": "cs",
-      "collected_utc": "2026-12-19T00:56:15+00:00"
-    },
-    {
-      "title": "Ukrajina otevřela poslední vyjednávací kapitoly v jednáních s EU - RESPEKT",
-      "url": "https://www.respekt.cz/informacni-servis/ukrajina-otevrela-posledni-vyjednavaci-kapitoly-v-jednanich-s-eu-2026-12-18-12-27",
+      "title": "Ján Markoš: Jak se vymanit z toxického vztahu (s premiérem) - RESPEKT",
+      "url": "https://www.respekt.cz/komentare/jan-markos-jak-se-vymanit-z-toxickeho-vztahu-s-premierem",
       "source": "RESPEKT",
-      "snippet": "Ukrajina otevřela poslední vyjednávací kapitoly v jednáních s EU RESPEKT",
-      "published": "Fri, 18 Dec 2026 11:34:28 GMT",
+      "snippet": "Ján Markoš: Jak se vymanit z toxického vztahu (s premiérem) RESPEKT",
+      "published": "Thu, 17 Dec 2026 10:41:46 GMT",
       "lang": "cs",
-      "collected_utc": "2026-12-19T00:56:15+00:00"
+      "collected_utc": "2026-12-20T00:09:44+00:00"
     },
     {
-      "title": "Na přestavbu bývalé ubytovny Neptun na byty získal Jablonec dotaci - Jablonecký deník",
-      "url": "https://jablonecky.denik.cz/zpravy-region/na-prestavbu-byvale-ubytovny-neptun-na-byty-ziskal-jablonec-dotaci/",
-      "source": "Jablonecký deník",
-      "snippet": "Na přestavbu bývalé ubytovny Neptun na byty získal Jablonec dotaci Jablonecký deník",
-      "published": "Thu, 17 Dec 2026 14:09:41 GMT",
+      "title": "Trump a Si zápasí s přírodními zákony - RESPEKT",
+      "url": "https://www.respekt.cz/tydenik/2026/40/trump-a-si-zapasi-s-prirodnimi-zakony?respekt_app_banner=1&page=2",
+      "source": "RESPEKT",
+      "snippet": "Trump a Si zápasí s přírodními zákony RESPEKT",
+      "published": "Sat, 19 Dec 2026 02:17:27 GMT",
       "lang": "cs",
-      "collected_utc": "2026-12-19T00:56:15+00:00"
+      "collected_utc": "2026-12-20T00:09:44+00:00"
     },
     {
-      "title": "Úspěšnost žalob proti diskriminaci roste, oběti získají jen malé odškodnění - Advokátní deník",
-      "url": "https://advokatnidenik.cz/2026/12/18/uspesnost-zalob-proti-diskriminaci-roste-obeti-ziskaji-jen-male-odskodneni/",
-      "source": "Advokátní deník",
-      "snippet": "Úspěšnost žalob proti diskriminaci roste, oběti získají jen malé odškodnění Advokátní deník",
-      "published": "Fri, 18 Dec 2026 08:04:39 GMT",
+      "title": "Postel přistála na stromě a křeslo plavalo v řece. U strakonické ubytovny se někdo zbavoval nábytku opravdu nevšedním způsobem – fotogalerie - Budějcká Drbna",
+      "url": "https://budejcka.drbna.cz/galerie/clanek/499003-postel-pristala-na-strome-a-kreslo-plavalo-v-rece-u-strakonicke-ubytovny-se-nekdo-zbavoval-nabytku-opravdu-nevsednim-zpusobem.html",
+      "source": "Budějcká Drbna",
+      "snippet": "Postel přistála na stromě a křeslo plavalo v řece. U strakonické ubytovny se někdo zbavoval nábytku opravdu nevšedním způsobem – fotogalerie Budějcká Drbna",
+      "published": "Sat, 19 Dec 2026 10:57:12 GMT",
       "lang": "cs",
-      "collected_utc": "2026-12-19T00:56:15+00:00"
+      "collected_utc": "2026-12-20T00:09:44+00:00"
     },
     {
-      "title": "‚Útok na všechny.‘ Stovky lidí v New Yorku truchlily za čínského kuchaře, jehož ubili mladíci v metru - iROZHLAS",
-      "url": "https://www.irozhlas.cz/zpravy-svet/utok-na-vsechny-stovky-lidi-v-new-yorku-truchlily-za-cinskeho-kuchare-jehoz_2612182248_jor",
-      "source": "iROZHLAS",
-      "snippet": "‚Útok na všechny.‘ Stovky lidí v New Yorku truchlily za čínského kuchaře, jehož ubili mladíci v metru iROZHLAS",
-      "published": "Fri, 18 Dec 2026 21:48:00 GMT",
+      "title": "Lidi ve vazbě mají málo soukromí a spodního prádla, zjistil ombudsman – fotogalerie - Budějcká Drbna",
+      "url": "https://budejcka.drbna.cz/galerie/clanek/491807-lidi-ve-vazbe-maji-malo-soukromi-a-spodniho-pradla-zjistil-ombudsman.html",
+      "source": "Budějcká Drbna",
+      "snippet": "Lidi ve vazbě mají málo soukromí a spodního prádla, zjistil ombudsman – fotogalerie Budějcká Drbna",
+      "published": "Sat, 19 Dec 2026 10:59:32 GMT",
       "lang": "cs",
-      "collected_utc": "2026-12-19T00:56:15+00:00"
+      "collected_utc": "2026-12-20T00:09:44+00:00"
+    },
+    {
+      "title": "Kriminalisté už řeší zrušené tábory pro děti z dětských domovů - ČT24",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/kriminaliste-uz-resi-zrusene-tabory-pro-deti-z-detskych-domovu-375235",
+      "source": "ČT24",
+      "snippet": "Kriminalisté už řeší zrušené tábory pro děti z dětských domovů ČT24",
+      "published": "Thu, 17 Dec 2026 08:00:00 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-20T00:09:44+00:00"
     }
   ]
 }
