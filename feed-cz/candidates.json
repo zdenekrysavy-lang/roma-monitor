@@ -1,38 +1,110 @@
 {
-  "generated_utc": "2026-12-21T00:47:39+00:00",
-  "count": 21,
+  "generated_utc": "2026-12-21T07:46:58+00:00",
+  "count": 27,
   "sources": {
     "profile": "cz",
-    "google_news": 140,
+    "google_news": 139,
     "google_news_status": "ok",
     "gdelt": 0,
     "gdelt_status": "disabled",
     "gdelt_note": "GDELT je v tomto profilu vypnutý",
     "feeds": 1,
     "sections": 0,
-    "news_feeds": 7,
-    "watch": 2,
-    "before_dedup": 76,
-    "total": 61,
-    "skipped_seen": 40,
-    "gn_resolved": 20,
-    "gn_resolve_tried": 20,
-    "dropped_after_resolve": 0,
-    "new": 21,
-    "carried_over": 0,
+    "news_feeds": 2,
+    "watch": 1,
+    "before_dedup": 66,
+    "total": 54,
+    "skipped_seen": 44,
+    "gn_resolved": 10,
+    "gn_resolve_tried": 10,
+    "dropped_after_resolve": 1,
+    "new": 9,
+    "carried_over": 18,
     "window_start": "2026-12-20T07:46:46+00:00",
-    "publish_run": false,
+    "publish_run": true,
     "vps_trigger": "ok"
   },
   "candidates": [
     {
-      "title": "V Salcburku přejmenují tradiční vánoční nápoj. Jeho název je prý rasistický",
-      "url": "https://www.novinky.cz/clanek/zahranicni-evropa-v-salcburku-prejmenuji-tradicni-vanocni-napoj-jeho-nazev-je-pry-rasisticky-40614815",
-      "source": "https://www.novinky.cz/rss",
-      "snippet": "Návštěvníci vánočních trhů v rakouském Salcburku si už nebudou moci objednat horké kakao s rumem pod tradičním názvem Lumumba. Organizátoři trhů se rozhodli od označení upustit poté, co městský úřad pro boj proti diskriminaci upozornil na jeho problematický původ.",
-      "published": "Sun, 20 Dec 2026 15:33:50 +0100",
+      "title": "11 let od trestu pro žháře z Vítkova: Čtveřice neonacistů hodila do domu zápalnou láhev, Natálka (13) trpí dodnes - Blesk.cz",
+      "url": "https://www.blesk.cz/galerie/zpravy-krimi/1087223/11-let-od-trestu-pro-zhare-z-vitkova-ctverice-neonacistu-hodila-do-domu-zapalnou-lahev-natalka-13-trpi-dodnes?foto=36",
+      "source": "Blesk.cz",
+      "snippet": "11 let od trestu pro žháře z Vítkova: Čtveřice neonacistů hodila do domu zápalnou láhev, Natálka (13) trpí dodnes Blesk.cz",
+      "published": "Mon, 21 Dec 2026 00:56:38 GMT",
       "lang": "cs",
-      "collected_utc": "2026-12-21T00:47:39+00:00"
+      "collected_utc": "2026-12-21T07:46:58+00:00"
+    },
+    {
+      "title": "V Salcburku přejmenují tradiční vánoční nápoj. Jeho název je prý rasistický - Novinky",
+      "url": "https://www.novinky.cz/clanek/zahranicni-evropa-v-salcburku-prejmenuji-tradicni-vanocni-napoj-jeho-nazev-je-pry-rasisticky-40614815",
+      "source": "Novinky",
+      "snippet": "V Salcburku přejmenují tradiční vánoční nápoj. Jeho název je prý rasistický Novinky",
+      "published": "Sun, 20 Dec 2026 14:33:50 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-21T07:46:58+00:00"
+    },
+    {
+      "title": "Debakl předchozích vítězů a nástup krajní pravice. Co čekat od evropských voleb – fotogalerie - Budějcká Drbna",
+      "url": "https://budejcka.drbna.cz/galerie/clanek/496315-debakl-predchozich-vitezu-a-nastup-krajni-pravice-co-cekat-od-evropskych-voleb.html?zpet=%2Fzpravy%2F40986-debakl-predchozich-vitezu-a-nastup-krajni-pravice-co-cekat-od-evropskych-voleb.html",
+      "source": "Budějcká Drbna",
+      "snippet": "Debakl předchozích vítězů a nástup krajní pravice. Co čekat od evropských voleb – fotogalerie Budějcká Drbna",
+      "published": "Sun, 20 Dec 2026 14:39:34 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-21T07:46:58+00:00"
+    },
+    {
+      "title": "„Vlastizrádkyně!“ Merkelová se zastala uprchlíků, lidé ji vypískali - Blesk.cz",
+      "url": "https://www.blesk.cz/galerie/zpravy-svet/438166/vlastizradkyne-merkelova-se-zastala-uprchliku-lide-ji-vypiskali?foto=2",
+      "source": "Blesk.cz",
+      "snippet": "„Vlastizrádkyně!“ Merkelová se zastala uprchlíků, lidé ji vypískali Blesk.cz",
+      "published": "Sun, 20 Dec 2026 20:23:26 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-21T07:46:58+00:00"
+    },
+    {
+      "title": "Na přestavbu bývalé ubytovny Neptun na byty získal Jablonec dotaci - Liberecká Drbna",
+      "url": "https://liberecka.drbna.cz/spolecnost/909018-na-prestavbu-byvale-ubytovny-neptun-na-byty-ziskal-jablonec-nad-nisou.html",
+      "source": "Liberecká Drbna",
+      "snippet": "Na přestavbu bývalé ubytovny Neptun na byty získal Jablonec dotaci Liberecká Drbna",
+      "published": "Mon, 21 Dec 2026 05:51:00 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-21T07:46:58+00:00"
+    },
+    {
+      "title": "Požár ubytovny likvidovalo přes 40 hasičských vozů: Dávno tam neměla stát! Kdo zaplatí nákladný zásah? - Blesk.cz",
+      "url": "https://www.blesk.cz/galerie/regiony-praha/1471156/pozar-ubytovny-likvidovalo-pres-40-hasicskych-vozu-davno-tam-nemela-stat-kdo-zaplati-nakladny-zasah?foto=14",
+      "source": "Blesk.cz",
+      "snippet": "Požár ubytovny likvidovalo přes 40 hasičských vozů: Dávno tam neměla stát! Kdo zaplatí nákladný zásah? Blesk.cz",
+      "published": "Mon, 21 Dec 2026 01:54:17 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-21T07:46:58+00:00"
+    },
+    {
+      "title": "Dětský ombudsman Martin Beneš: miliony na ochranu práv, nebo na nečinnost? - ParlamentniListy.cz",
+      "url": "https://www.parlamentnilisty.cz/profily/clanek.aspx?id=148611",
+      "source": "ParlamentniListy.cz",
+      "snippet": "Dětský ombudsman Martin Beneš: miliony na ochranu práv, nebo na nečinnost? ParlamentniListy.cz",
+      "published": "Mon, 21 Dec 2026 06:45:00 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-21T07:46:58+00:00"
+    },
+    {
+      "title": "Ombudsman Blesku: Chybný klik ji stál 150 000! Poslala peníze na cizí účet, jeho majitel byl v dluzích - Blesk.cz",
+      "url": "https://www.blesk.cz/galerie/radce-pravni-poradna/375868/ombudsman-blesku-chybny-klik-ji-stal-150-000-poslala-penize-na-cizi-ucet-jeho-majitel-byl-v-dluzich?foto=2",
+      "source": "Blesk.cz",
+      "snippet": "Ombudsman Blesku: Chybný klik ji stál 150 000! Poslala peníze na cizí účet, jeho majitel byl v dluzích Blesk.cz",
+      "published": "Sun, 20 Dec 2026 16:11:29 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-21T07:46:58+00:00"
+    },
+    {
+      "title": "Jiří (87) tvrdě naletěl podvodníkům i věštkyni! Takhle poznáte falešné dopisy, popsal Ombudsman Blesku - Blesk.cz",
+      "url": "https://www.blesk.cz/galerie/radce-pravni-poradna/946374/jiri-87-tvrde-naletel-podvodnikum-i-vestkyni-takhle-poznate-falesne-dopisy-popsal-ombudsman-blesku?foto=3",
+      "source": "Blesk.cz",
+      "snippet": "Jiří (87) tvrdě naletěl podvodníkům i věštkyni! Takhle poznáte falešné dopisy, popsal Ombudsman Blesku Blesk.cz",
+      "published": "Sun, 20 Dec 2026 10:02:32 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-21T07:46:58+00:00"
     },
     {
       "title": "Polovinu dětí v kojeneckých ústavech tvoří Romové, důvod je hlavně sociální – fotogalerie - Jihlavská Drbna",
@@ -40,15 +112,6 @@
       "source": "Jihlavská Drbna",
       "snippet": "Polovinu dětí v kojeneckých ústavech tvoří Romové, důvod je hlavně sociální – fotogalerie Jihlavská Drbna",
       "published": "Fri, 18 Dec 2026 01:03:18 GMT",
-      "lang": "cs",
-      "collected_utc": "2026-12-21T00:47:39+00:00"
-    },
-    {
-      "title": "11 let od trestu pro žháře z Vítkova: Čtveřice neonacistů hodila do domu zápalnou láhev, Natálka (13) trpí dodnes - Blesk.cz",
-      "url": "https://www.blesk.cz/galerie/zpravy-krimi/1087223/11-let-od-trestu-pro-zhare-z-vitkova-ctverice-neonacistu-hodila-do-domu-zapalnou-lahev-natalka-13-trpi-dodnes?foto=10",
-      "source": "Blesk.cz",
-      "snippet": "11 let od trestu pro žháře z Vítkova: Čtveřice neonacistů hodila do domu zápalnou láhev, Natálka (13) trpí dodnes Blesk.cz",
-      "published": "Sun, 20 Dec 2026 16:08:26 GMT",
       "lang": "cs",
       "collected_utc": "2026-12-21T00:47:39+00:00"
     },
@@ -202,15 +265,6 @@
       "source": "Blesk.cz",
       "snippet": "Vladimíra (70) podvedli přes inzerát: Za sbírkové kousky o Jawě nedostal ani korunu! Co radí Ombudsman? Blesk.cz",
       "published": "Sat, 19 Dec 2026 14:08:21 GMT",
-      "lang": "cs",
-      "collected_utc": "2026-12-21T00:47:39+00:00"
-    },
-    {
-      "title": "Jiří (87) tvrdě naletěl podvodníkům i věštkyni! Takhle poznáte falešné dopisy, popsal Ombudsman Blesku - Blesk.cz",
-      "url": "https://www.blesk.cz/galerie/radce-pravni-poradna/946374/jiri-87-tvrde-naletel-podvodnikum-i-vestkyni-takhle-poznate-falesne-dopisy-popsal-ombudsman-blesku?foto=9",
-      "source": "Blesk.cz",
-      "snippet": "Jiří (87) tvrdě naletěl podvodníkům i věštkyni! Takhle poznáte falešné dopisy, popsal Ombudsman Blesku Blesk.cz",
-      "published": "Sat, 19 Dec 2026 15:13:37 GMT",
       "lang": "cs",
       "collected_utc": "2026-12-21T00:47:39+00:00"
     }
