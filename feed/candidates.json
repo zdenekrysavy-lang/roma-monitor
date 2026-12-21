@@ -1,30 +1,273 @@
 {
-  "generated_utc": "2026-12-21T00:43:56+00:00",
-  "count": 95,
+  "generated_utc": "2026-12-21T07:45:41+00:00",
+  "count": 120,
   "sources": {
     "profile": "world",
-    "google_news": 139,
+    "google_news": 132,
     "google_news_status": "ok",
-    "gdelt": 8,
+    "gdelt": 9,
     "gdelt_status": "ok",
     "gdelt_note": "",
-    "feeds": 31,
+    "feeds": 0,
     "sections": 0,
     "news_feeds": 0,
     "watch": 4,
-    "before_dedup": 176,
-    "total": 153,
-    "skipped_seen": 56,
-    "gn_resolved": 82,
-    "gn_resolve_tried": 83,
+    "before_dedup": 140,
+    "total": 135,
+    "skipped_seen": 106,
+    "gn_resolved": 28,
+    "gn_resolve_tried": 28,
     "dropped_after_resolve": 2,
-    "new": 95,
-    "carried_over": 0,
+    "new": 27,
+    "carried_over": 93,
     "window_start": "2026-12-20T07:45:50+00:00",
-    "publish_run": false,
+    "publish_run": true,
     "vps_trigger": "ok"
   },
   "candidates": [
+    {
+      "title": "Spomínate si na Vierku Berkyovú zo SuperStar? Dnes káže v cirkvi považovanej za sektu. Spoznáte ju? - Emma.sk",
+      "url": "https://emma.pluska.sk/celebs/spominate-si-na-vierku-berkyovu-zo-superstar-dnes-kaze-v-cirkvi-povazovanej-za-sektu-spoznate-ju",
+      "source": "Emma.sk",
+      "snippet": "Spomínate si na Vierku Berkyovú zo SuperStar? Dnes káže v cirkvi považovanej za sektu. Spoznáte ju? Emma.sk",
+      "published": "Sat, 19 Dec 2026 16:43:02 GMT",
+      "lang": "sk",
+      "collected_utc": "2026-12-21T07:45:41+00:00"
+    },
+    {
+      "title": "Prílepkári sa odtrhli z reťaze. Drucker chce znížiť informovaný súhlas rodičov - Marker.sk",
+      "url": "https://marker.sk/clanky/2344/prilepkari-sa-odtrhli-z-retaze-drucker-chce-znizit-informovany-suhlas-rodicov",
+      "source": "Marker.sk",
+      "snippet": "Prílepkári sa odtrhli z reťaze. Drucker chce znížiť informovaný súhlas rodičov Marker.sk",
+      "published": "Sun, 20 Dec 2026 09:21:12 GMT",
+      "lang": "sk",
+      "collected_utc": "2026-12-21T07:45:41+00:00"
+    },
+    {
+      "title": "Flacăra Păcii pentru FOTE Brașov 2027 va fi aprinsă luni la Roma. Papa Leon al… - Mediafax",
+      "url": "https://www.mediafax.ro/sport/flacara-pacii-pentru-fote-brasov-2027-va-fi-aprinsa-luni-la-roma-papa-leon-al-xiv-lea-a-salutat-delegatia-romaniei-23863665",
+      "source": "Mediafax",
+      "snippet": "Flacăra Păcii pentru FOTE Brașov 2027 va fi aprinsă luni la Roma. Papa Leon al… Mediafax",
+      "published": "Mon, 21 Dec 2026 05:49:10 GMT",
+      "lang": "ro",
+      "collected_utc": "2026-12-21T07:45:41+00:00"
+    },
+    {
+      "title": "Cândva, tata mă ducea în călătorii. Acum aș vrea să descopăr Roma împreună cu el, în ritmul lui - Republica",
+      "url": "https://republica.ro/candva-tata-ma-ducea-in-calatorii-acum-as-vrea-sa-descopar-roma-impreuna-cu-el-in-ritmul-lui",
+      "source": "Republica",
+      "snippet": "Cândva, tata mă ducea în călătorii. Acum aș vrea să descopăr Roma împreună cu el, în ritmul lui Republica",
+      "published": "Sun, 20 Dec 2026 19:20:00 GMT",
+      "lang": "ro",
+      "collected_utc": "2026-12-21T07:45:41+00:00"
+    },
+    {
+      "title": "Arhiva video - Pagina 7533 - Stirile ProTV",
+      "url": "https://stirileprotv.ro/video/arhiva/?page=7533",
+      "source": "Stirile ProTV",
+      "snippet": "Arhiva video - Pagina 7533 Stirile ProTV",
+      "published": "Sun, 20 Dec 2026 18:06:23 GMT",
+      "lang": "ro",
+      "collected_utc": "2026-12-21T07:45:41+00:00"
+    },
+    {
+      "title": "Abandonul școlar, prevenit printr-un proiect de trei ani destinat copiilor romi - noi.md",
+      "url": "https://noi.md/md/societate/abandonul-scolar-prevenit-printr-un-proiect-de-trei-ani-destinat-copiilor-romi?prev=1&%3Bysclid=l2ub40xk3t",
+      "source": "noi.md",
+      "snippet": "Abandonul școlar, prevenit printr-un proiect de trei ani destinat copiilor romi noi.md",
+      "published": "Sun, 20 Dec 2026 10:07:26 GMT",
+      "lang": "ro",
+      "collected_utc": "2026-12-21T07:45:41+00:00"
+    },
+    {
+      "title": "La revancha que podría sacudir al mundo del boxeo en 2027 - Olé",
+      "url": "https://www.ole.com.ar/boxeo/revancha-sacudir-mundo-boxeo-2027-tyson-fury-anthony-joshua_0_CSRmU3ECWV.html",
+      "source": "Olé",
+      "snippet": "La revancha que podría sacudir al mundo del boxeo en 2027 Olé",
+      "published": "Sat, 19 Dec 2026 18:54:44 GMT",
+      "lang": "es",
+      "collected_utc": "2026-12-21T07:45:41+00:00"
+    },
+    {
+      "title": "Hija de Perla Ilich sorprende con transformación para el Miss 17: “Es parte de la magia del maquillaje” - Canal 13",
+      "url": "https://www.13.cl/ar13/noticias/hija-de-perla-ilich-sorprende-con-transformacion-para-el-miss-17-es-parte-de-la-magia",
+      "source": "Canal 13",
+      "snippet": "Hija de Perla Ilich sorprende con transformación para el Miss 17: “Es parte de la magia del maquillaje” Canal 13",
+      "published": "Sun, 20 Dec 2026 23:12:23 GMT",
+      "lang": "es",
+      "collected_utc": "2026-12-21T07:45:41+00:00"
+    },
+    {
+      "title": "La columna de Luis Rodríguez | Crisis de atención - lavozdelsur.es",
+      "url": "https://www.lavozdelsur.es/opinion/crisis-de-atencion.html",
+      "source": "lavozdelsur.es",
+      "snippet": "La columna de Luis Rodríguez | Crisis de atención lavozdelsur.es",
+      "published": "Mon, 21 Dec 2026 06:58:25 GMT",
+      "lang": "es",
+      "collected_utc": "2026-12-21T07:45:41+00:00"
+    },
+    {
+      "title": "\"L'enfant doit nous être rendu\" : les gens du voyage ulcérés - RMC",
+      "url": "https://rmc.bfmtv.com/actualites/societe/video-l-enfant-doit-nous-etre-rendu-les-gens-du-voyage-ulceres_VN-202612210094.html",
+      "source": "RMC",
+      "snippet": "\"L'enfant doit nous être rendu\" : les gens du voyage ulcérés RMC",
+      "published": "Mon, 21 Dec 2026 06:18:46 GMT",
+      "lang": "fr",
+      "collected_utc": "2026-12-21T07:45:41+00:00"
+    },
+    {
+      "title": "Boulonnais : l’aire de grand passage pour les gens du voyage toujours au point mort - Nord Littoral",
+      "url": "https://www.nordlittoral.fr/307432/article/2026-12-21/boulonnais-l-aire-de-grand-passage-pour-les-gens-du-voyage-toujours-au-point",
+      "source": "Nord Littoral",
+      "snippet": "Boulonnais : l’aire de grand passage pour les gens du voyage toujours au point mort Nord Littoral",
+      "published": "Mon, 21 Dec 2026 06:07:00 GMT",
+      "lang": "fr",
+      "collected_utc": "2026-12-21T07:45:41+00:00"
+    },
+    {
+      "title": "Blocage des gens du voyage, défaite du RCV, Gwenn Ha du à la Star Ac… Bonjour Vannes ! - Le Télégramme",
+      "url": "https://www.letelegramme.fr/morbihan/vannes-56000/blocage-des-gens-du-voyage-defaite-du-rcv-gwenn-ha-du-a-la-star-ac-bonjour-vannes-7184078.php",
+      "source": "Le Télégramme",
+      "snippet": "Blocage des gens du voyage, défaite du RCV, Gwenn Ha du à la Star Ac… Bonjour Vannes ! Le Télégramme",
+      "published": "Mon, 21 Dec 2026 07:10:02 GMT",
+      "lang": "fr",
+      "collected_utc": "2026-12-21T07:45:41+00:00"
+    },
+    {
+      "title": "Des violences urbaines dans le Morbihan après le placement d'un enfant de la communauté des gens du voyage - BFM",
+      "url": "https://www.bfmtv.com/police-justice/video-des-violences-urbaines-dans-le-morbihan-apres-le-placement-d-un-enfant-de-la-communaute-des-gens-du-voyage_VN-202612210040.html",
+      "source": "BFM",
+      "snippet": "Des violences urbaines dans le Morbihan après le placement d'un enfant de la communauté des gens du voyage BFM",
+      "published": "Mon, 21 Dec 2026 05:04:18 GMT",
+      "lang": "fr",
+      "collected_utc": "2026-12-21T07:45:41+00:00"
+    },
+    {
+      "title": "La mobilisation des gens du voyage se poursuit, Noël sous le signe de l’inflation, une locataire dénonce l’humidité de son logement… Bonjour Lorient - Le Télégramme",
+      "url": "https://www.letelegramme.fr/morbihan/lorient-56100/la-mobilisation-des-gens-du-voyage-se-poursuit-noel-sous-le-signe-de-linflation-une-locataire-denonce-lhumidite-de-son-logement-bonjour-lorient-7184077.php",
+      "source": "Le Télégramme",
+      "snippet": "La mobilisation des gens du voyage se poursuit, Noël sous le signe de l’inflation, une locataire dénonce l’humidité de son logement… Bonjour Lorient Le Télégramme",
+      "published": "Mon, 21 Dec 2026 07:00:10 GMT",
+      "lang": "fr",
+      "collected_utc": "2026-12-21T07:45:41+00:00"
+    },
+    {
+      "title": "Le parti pris : Violences après le placement d'un enfant de la communauté des gens du voyage, \"on exige que l'enfant soit rendu\" - 21/12 - RMC",
+      "url": "https://rmc.bfmtv.com/replay-emissions/apolline-matin/video-le-parti-pris-violences-apres-le-placement-d-un-enfant-de-la-communaute-des-gens-du-voyage-on-exige-que-l-enfant-soit-rendu-21-12_VN-202612210109.html",
+      "source": "RMC",
+      "snippet": "Le parti pris : Violences après le placement d'un enfant de la communauté des gens du voyage, \"on exige que l'enfant soit rendu\" - 21/12 RMC",
+      "published": "Mon, 21 Dec 2026 06:29:11 GMT",
+      "lang": "fr",
+      "collected_utc": "2026-12-21T07:45:41+00:00"
+    },
+    {
+      "title": "Светлина има дори в мазето, ама манталитетът е „Е*и му майката“ - 24rodopi - лидерът на новините в Родопите",
+      "url": "https://24rodopi.bg/svetlina-ima-dori-v-mazeto-ama-mantalitetat-e-e-i-mu-majkata/",
+      "source": "24rodopi - лидерът на новините в Родопите",
+      "snippet": "Светлина има дори в мазето, ама манталитетът е „Е*и му майката“ 24rodopi - лидерът на новините в Родопите",
+      "published": "Sun, 20 Dec 2026 15:05:18 GMT",
+      "lang": "bg",
+      "collected_utc": "2026-12-21T07:45:41+00:00"
+    },
+    {
+      "title": "Δημοκρατία – Πρωτοσέλιδο 21 Δεκεμβρίου 2026 - frontpages.gr",
+      "url": "https://www.frontpages.gr/protoselida/20261221/34/%CE%94%CE%B7%CE%BC%CE%BF%CE%BA%CF%81%CE%B1%CF%84%CE%AF%CE%B1",
+      "source": "frontpages.gr",
+      "snippet": "Δημοκρατία – Πρωτοσέλιδο 21 Δεκεμβρίου 2026 frontpages.gr",
+      "published": "Mon, 21 Dec 2026 05:14:59 GMT",
+      "lang": "el",
+      "collected_utc": "2026-12-21T07:45:41+00:00"
+    },
+    {
+      "title": "Τα Market Pass των Ρομά δώρο από τον Μητσοτάκη! - εφημερίδα δημοκρατία",
+      "url": "https://www.dimokratia.gr/i-thesi-mas/779513/ta-market-pass-ton-roma-doro-apo-ton-mitsotaki/",
+      "source": "εφημερίδα δημοκρατία",
+      "snippet": "Τα Market Pass των Ρομά δώρο από τον Μητσοτάκη! εφημερίδα δημοκρατία",
+      "published": "Mon, 21 Dec 2026 05:31:54 GMT",
+      "lang": "el",
+      "collected_utc": "2026-12-21T07:45:41+00:00"
+    },
+    {
+      "title": "Χαμός στο TikTok με τα... γεμάτα καρότσια των Ρομά στα σούπερ μάρκετ: Τι απαντά η Δόμνα Μιχαηλίδου - Metrosport",
+      "url": "https://www.metrosport.gr/domna-michailidoy-ti-apantise-gia-ta-vinteo-sto-tiktok-me-ta-voucher-toy-evys-1337737",
+      "source": "Metrosport",
+      "snippet": "Χαμός στο TikTok με τα... γεμάτα καρότσια των Ρομά στα σούπερ μάρκετ: Τι απαντά η Δόμνα Μιχαηλίδου Metrosport",
+      "published": "Mon, 21 Dec 2026 05:50:00 GMT",
+      "lang": "el",
+      "collected_utc": "2026-12-21T07:45:41+00:00"
+    },
+    {
+      "title": "Μαυραγάνη στριμώχνει Δόμνα για τα επιδόματα των Ρομά: «Κρύβουν εισοδήματα! -Αφού τα δικαιούνται!» - (VIDEO) - HappenedNow.gr",
+      "url": "https://happenednow.gr/mavragani-strimochnei-domna-gia-ta-epidomata-ton-roma-kryvoun-eisodimata-afou-ta-dikaiountai-video/",
+      "source": "HappenedNow.gr",
+      "snippet": "Μαυραγάνη στριμώχνει Δόμνα για τα επιδόματα των Ρομά: «Κρύβουν εισοδήματα! -Αφού τα δικαιούνται!» - (VIDEO) HappenedNow.gr",
+      "published": "Mon, 21 Dec 2026 06:58:00 GMT",
+      "lang": "el",
+      "collected_utc": "2026-12-21T07:45:41+00:00"
+    },
+    {
+      "title": "Tak wygląda syn Don Vasyla. Dziani, artysta z duszą to prawdziwy „łamacz kobiecych serc” - Nowości Dziennik Toruński",
+      "url": "https://nowosci.com.pl/tak-wyglada-syn-don-vasyla-dziani-artysta-z-dusza-to-prawdziwy-lamacz-kobiecych-serc/ar/c1p2-29515517",
+      "source": "Nowości Dziennik Toruński",
+      "snippet": "Tak wygląda syn Don Vasyla. Dziani, artysta z duszą to prawdziwy „łamacz kobiecych serc” Nowości Dziennik Toruński",
+      "published": "Mon, 21 Dec 2026 06:03:12 GMT",
+      "lang": "pl",
+      "collected_utc": "2026-12-21T07:45:41+00:00"
+    },
+    {
+      "title": "Ponad 25 gitar i akordeon bez klawiszy. Nietypowy problem zakopiańskich strażników miejskich - Radio Kraków",
+      "url": "https://radiokrakow.pl/wiadomosci/zakopane/ponad-25-gitar-i-akordeon-bez-klawiszy-nietypowy-problem-zakopianskich-straznikow-miejskich/189219",
+      "source": "Radio Kraków",
+      "snippet": "Ponad 25 gitar i akordeon bez klawiszy. Nietypowy problem zakopiańskich strażników miejskich Radio Kraków",
+      "published": "Mon, 21 Dec 2026 06:17:55 GMT",
+      "lang": "pl",
+      "collected_utc": "2026-12-21T07:45:41+00:00"
+    },
+    {
+      "title": "Tak luksusowo mieszka Don Vasyl. Zobacz bogate wnętrza domu artysty! - GP24",
+      "url": "https://gp24.pl/zloto-krysztaly-i-cyganska-dusza-tak-wyglada-luksusowa-rezydencja-dona-vasyla-20-12-2026/ar/c9p2-29417133",
+      "source": "GP24",
+      "snippet": "Tak luksusowo mieszka Don Vasyl. Zobacz bogate wnętrza domu artysty! GP24",
+      "published": "Sun, 20 Dec 2026 07:27:25 GMT",
+      "lang": "pl",
+      "collected_utc": "2026-12-21T07:45:41+00:00"
+    },
+    {
+      "title": "Tak wygląda teraz syn Don Vasyla. Dziani, artysta z duszą i „łamacz kobiecych serc” - Nowości Dziennik Toruński",
+      "url": "https://nowosci.com.pl/tak-wyglada-teraz-syn-don-vasyla-dziani-artysta-z-dusza-i-lamacz-kobiecych-serc/ar/c1p2-29515517",
+      "source": "Nowości Dziennik Toruński",
+      "snippet": "Tak wygląda teraz syn Don Vasyla. Dziani, artysta z duszą i „łamacz kobiecych serc” Nowości Dziennik Toruński",
+      "published": "Sun, 20 Dec 2026 07:28:05 GMT",
+      "lang": "pl",
+      "collected_utc": "2026-12-21T07:45:41+00:00"
+    },
+    {
+      "title": "Don Vasyl i Gwiazdy Cygańskiej Pieśni: Don Vasyl z Zespołem - 55-lecie — Słupsk, 21 kwietnia - Kaszuby24",
+      "url": "https://kaszuby24.pl/wydarzenie/don-vasyl-z-zespolem-55-lecie-3/",
+      "source": "Kaszuby24",
+      "snippet": "Don Vasyl i Gwiazdy Cygańskiej Pieśni: Don Vasyl z Zespołem - 55-lecie — Słupsk, 21 kwietnia Kaszuby24",
+      "published": "Mon, 21 Dec 2026 05:17:30 GMT",
+      "lang": "pl",
+      "collected_utc": "2026-12-21T07:45:41+00:00"
+    },
+    {
+      "title": "Vad är egentligen problemet? - TV4 Nyheterna",
+      "url": "https://www.tv4.se/artikel/4fbfc02404bf725194006854/vad-ar-egentligen-problemet",
+      "source": "TV4 Nyheterna",
+      "snippet": "Vad är egentligen problemet? TV4 Nyheterna",
+      "published": "Sat, 19 Dec 2026 19:05:15 GMT",
+      "lang": "sv",
+      "collected_utc": "2026-12-21T07:45:41+00:00"
+    },
+    {
+      "title": "Woltemade i Kolo Muani . Juventus znalazł duet na lata ? ",
+      "url": "https://juvepoland.com/2026/12/21/juventus-znalazl-duet-na-lata-woltemade-i-kolo-muani-zachwycaja-ale-jest-jeden-problem/",
+      "source": "juvepoland.com",
+      "snippet": "",
+      "published": "20261221T061500Z",
+      "lang": "Polish",
+      "collected_utc": "2026-12-21T07:45:41+00:00"
+    },
     {
       "title": "Kolačkov",
       "url": "https://rroma.org/kolackov-5/?utm_source=rss&utm_medium=rss&utm_campaign=kolackov-5",
@@ -197,15 +440,6 @@
       "collected_utc": "2026-12-21T00:43:56+00:00"
     },
     {
-      "title": "Arhiva video - Pagina 12054 - Stirile ProTV",
-      "url": "https://stirileprotv.ro/video/arhiva/?page=12054",
-      "source": "Stirile ProTV",
-      "snippet": "Arhiva video - Pagina 12054 Stirile ProTV",
-      "published": "Sun, 20 Dec 2026 16:05:29 GMT",
-      "lang": "ro",
-      "collected_utc": "2026-12-21T00:43:56+00:00"
-    },
-    {
       "title": "500 de zâmbete, de Crăciun - Ziarul Lumina",
       "url": "https://ziarullumina.ro/amp/500-de-zambete-de-craciun-211575.html",
       "source": "Ziarul Lumina",
@@ -220,15 +454,6 @@
       "source": "Basilica.ro",
       "snippet": "Arhiepiscopia Clujului oferă 700 de pachete cu alimente neperisabile persoanelor din medii vulnerabile Basilica.ro",
       "published": "Sat, 19 Dec 2026 16:47:14 GMT",
-      "lang": "ro",
-      "collected_utc": "2026-12-21T00:43:56+00:00"
-    },
-    {
-      "title": "Abandonul școlar, prevenit printr-un proiect de trei ani destinat copiilor romi - noi.md",
-      "url": "https://noi.md/md/societate/abandonul-scolar-prevenit-printr-un-proiect-de-trei-ani-destinat-copiilor-romi?fbclid=IwAR0Y8Pz7KIosWC_cV2-Rt-DyOEFIEjI95Z0fl7P2Yc23zU1JC6V_h0wm46U&prev=1&utm_source=chatgpt.com",
-      "source": "noi.md",
-      "snippet": "Abandonul școlar, prevenit printr-un proiect de trei ani destinat copiilor romi noi.md",
-      "published": "Sun, 20 Dec 2026 01:25:41 GMT",
       "lang": "ro",
       "collected_utc": "2026-12-21T00:43:56+00:00"
     },
