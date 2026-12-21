@@ -1,99 +1,87 @@
-# Kandidáti — 2026-12-20T07:46:46+00:00 (24 položek)
+# Kandidáti — 2026-12-21T00:47:39+00:00 (21 položek)
 
-_Zdroje: Google News 136 · GDELT 0 (disabled) · feedy 4 · watch 3_
+_Zdroje: Google News 140 · GDELT 0 (disabled) · feedy 1 · watch 2_
 
-1. **Vánoční trhy mění název oblíbeného nápoje. Je prý rasistický** — https://www.aktualne.cz/rss/ [cs]
-   https://zpravy.aktualne.cz/zahranici/vanocni-trhy-meni-nazev-oblibeneho-napoje-je-pry-rasisticky/r~aaa29ac5afb9949fd90f52f1771a4fc2/
-   Vánoční trhy v rakouském Salcburku přestanou používat označení „Lumumba“ pro horké kakao s rumem. Název podle kritiků nese rasistický podtext, protože má odkazovat na konžského politika a bojovníka za
+1. **V Salcburku přejmenují tradiční vánoční nápoj. Jeho název je prý rasistický** — https://www.novinky.cz/rss [cs]
+   https://www.novinky.cz/clanek/zahranicni-evropa-v-salcburku-prejmenuji-tradicni-vanocni-napoj-jeho-nazev-je-pry-rasisticky-40614815
+   Návštěvníci vánočních trhů v rakouském Salcburku si už nebudou moci objednat horké kakao s rumem pod tradičním názvem Lumumba. Organizátoři trhů se rozhodli od označení upustit poté, co městský úřad p
 
-2. **11 let od trestu pro žháře z Vítkova: Čtveřice neonacistů hodila do domu zápalnou láhev, Natálka (13) trpí dodnes - Blesk.cz** — Blesk.cz [cs]
-   https://www.blesk.cz/galerie/zpravy-krimi/1087223/11-let-od-trestu-pro-zhare-z-vitkova-ctverice-neonacistu-hodila-do-domu-zapalnou-lahev-natalka-13-trpi-dodnes?foto=43
+2. **Polovinu dětí v kojeneckých ústavech tvoří Romové, důvod je hlavně sociální – fotogalerie - Jihlavská Drbna** — Jihlavská Drbna [cs]
+   https://jihlavska.drbna.cz/galerie/clanek/739047-polovinu-deti-v-kojeneckych-ustavech-tvori-romove-duvod-je-hlavne-socialni.html
+   Polovinu dětí v kojeneckých ústavech tvoří Romové, důvod je hlavně sociální – fotogalerie Jihlavská Drbna
+
+3. **11 let od trestu pro žháře z Vítkova: Čtveřice neonacistů hodila do domu zápalnou láhev, Natálka (13) trpí dodnes - Blesk.cz** — Blesk.cz [cs]
+   https://www.blesk.cz/galerie/zpravy-krimi/1087223/11-let-od-trestu-pro-zhare-z-vitkova-ctverice-neonacistu-hodila-do-domu-zapalnou-lahev-natalka-13-trpi-dodnes?foto=10
    11 let od trestu pro žháře z Vítkova: Čtveřice neonacistů hodila do domu zápalnou láhev, Natálka (13) trpí dodnes Blesk.cz
 
-3. **Apu ze Simpsonových asi padáka nedostane. Tvůrce se ohradil proti řečem, že Ind zmizí kvůli rasismu - Blesk.cz** — Blesk.cz [cs]
-   https://www.blesk.cz/galerie/celebrity-serialy-filmy-kino-a-tv/810019/apu-ze-simpsonovych-asi-padaka-nedostane-tvurce-se-ohradil-proti-recem-ze-ind-zmizi-kvuli-rasismu?foto=26
-   Apu ze Simpsonových asi padáka nedostane. Tvůrce se ohradil proti řečem, že Ind zmizí kvůli rasismu Blesk.cz
+4. **Na pětici Romek podezřelých z krádeže upozornil telefonát – fotogalerie - Budějcká Drbna** — Budějcká Drbna [cs]
+   https://budejcka.drbna.cz/galerie/clanek/458035-na-petici-romek-podezrelych-z-kradeze-upozornil-telefonat.html?zpet=%2Fkrimi%2F1139-na-petici-romek-podezrelych-z-kradeze-upozornil-telefonat.html
+   Na pětici Romek podezřelých z krádeže upozornil telefonát – fotogalerie Budějcká Drbna
 
-4. **Obří úleva pro české seniory v nájmu. Stát může páru v Praze doplácet i 11 270 Kč měsíčně - UdalostiExtra.cz** — UdalostiExtra.cz [cs]
-   https://udalostiextra.cz/magazin/obri-uleva-pro-ceske-seniory-v-najmu-stat-muze-paru-v-praze-doplacet-i-11-270-kc-mesicne/54371/
-   Obří úleva pro české seniory v nájmu. Stát může páru v Praze doplácet i 11 270 Kč měsíčně UdalostiExtra.cz
+5. **Honza Bendig a Eliška Mrázová natočili společnou sváteční desku. Vedle "Purpury" si na ní střihli i romský "Vánoční čardáš" - musicserver.cz** — musicserver.cz [cs]
+   https://musicserver.cz/clanek/80615/honza-bendig-a-eliska-mrazova-natocili-spolecnou-svatecni-desku-vedle-purpury-si-na-ni-strihli-i-romsky-vanocni-cardas
+   Honza Bendig a Eliška Mrázová natočili společnou sváteční desku. Vedle "Purpury" si na ní střihli i romský "Vánoční čardáš" musicserver.cz
 
-5. **Zdražují vám energie od ledna? Výpověď bez sankce odešlete do 22. prosince - i60** — i60 [cs]
-   https://www.i60.cz/clanek/detail/39756/zdrazuji-vam-energie-od-ledna-vypoved-bez-sankce-odeslete-do-22-prosince
-   Zdražují vám energie od ledna? Výpověď bez sankce odešlete do 22. prosince i60
+6. **Vepřín v Letech, který stál v místě romského koncentračního tábora, je zbouraný – fotogalerie - Budějcká Drbna** — Budějcká Drbna [cs]
+   https://budejcka.drbna.cz/galerie/clanek/492242-veprin-v-letech-ktery-stal-v-miste-romskeho-koncentracniho-tabora-je-zbourany.html?zpet=%2Fz-kraje%2F37065-veprin-v-letech-ktery-stal-v-miste-romskeho-koncentracniho-tabora-je-zbourany.html
+   Vepřín v Letech, který stál v místě romského koncentračního tábora, je zbouraný – fotogalerie Budějcká Drbna
 
-6. **Šance na dostupné bydlení v Polance nad Odrou. Obec buduje vlastní byty, celkem jich bude 14 - mujRozhlas** — mujRozhlas [cs]
-   https://www.mujrozhlas.cz/zpravy-cro-ostrava/sance-na-dostupne-bydleni-v-polance-nad-odrou-obec-buduje-vlastni-byty-celkem
-   Šance na dostupné bydlení v Polance nad Odrou. Obec buduje vlastní byty, celkem jich bude 14 mujRozhlas
+7. **Tak změna! Karlos Benda reaguje na přání romské komunity - MMA Shorties** — MMA Shorties [cs]
+   https://mmashorties.cz/tak-zmena-karlos-benda-reaguje-na-prani-romske-komunity/
+   Tak změna! Karlos Benda reaguje na přání romské komunity MMA Shorties
 
-7. **Bistronomie v živom streamovaní a opakovaní na CANAL+ - CANAL+** — CANAL+ [cs]
-   https://www.canalplus.com/sk/sk/serialy/bistronomie/h/48095433_55067
-   Bistronomie v živom streamovaní a opakovaní na CANAL+ CANAL+
+8. **V centru Olomouce se uskutečnila tradiční romská pouť – fotogalerie - Hanácká Drbna** — Hanácká Drbna [cs]
+   https://hanacka.drbna.cz/galerie/clanek/640268-v-centru-olomouce-se-uskutecnila-tradicni-romska-pout.html?zpet=%2Fspolecnost%2F20112-v-centru-olomouce-se-uskutecnila-tradicni-romska-pout.html
+   V centru Olomouce se uskutečnila tradiční romská pouť – fotogalerie Hanácká Drbna
 
-8. **Levný plyn je vyšel pěkně draho: Senioři naletěli »lákavé« nabídce dealerů! Co radí Ombudsman Blesku? - Blesk.cz** — Blesk.cz [cs]
-   https://www.blesk.cz/galerie/radce-pravni-poradna/1057260/levny-plyn-je-vysel-pekne-draho-seniori-naleteli-lakave-nabidce-dealeru-co-radi-ombudsman-blesku?foto=1
-   Levný plyn je vyšel pěkně draho: Senioři naletěli »lákavé« nabídce dealerů! Co radí Ombudsman Blesku? Blesk.cz
+9. **Vánoční trhy mění název oblíbeného nápoje. Je prý rasistický - Aktuálně.cz** — Aktuálně.cz [cs]
+   https://zpravy.aktualne.cz/zahranici/vanocni-trhy-meni-nazev-oblibeneho-napoje-je-pry-rasisticky/r~aaa29ac5afb9949fd90f52f1771a4fc2/
+   Vánoční trhy mění název oblíbeného nápoje. Je prý rasistický Aktuálně.cz
 
-9. **Miroslav Koubek (64) doplatil na velkorysost vůči kamarádovi! Exekutoři mu sebrali auto! Co na to Ombudsman Blesku? - Blesk.cz** — Blesk.cz [cs]
-   https://www.blesk.cz/galerie/radce-pravni-poradna/797984/miroslav-koubek-64-doplatil-na-velkorysost-vuci-kamaradovi-exekutori-mu-sebrali-auto-co-na-to-ombudsman-blesku
-   Miroslav Koubek (64) doplatil na velkorysost vůči kamarádovi! Exekutoři mu sebrali auto! Co na to Ombudsman Blesku? Blesk.cz
+10. **Oblíbený nápoj z vánočních trhů mění název. Je prý rasistický - Deník.cz** — Deník.cz [cs]
+   https://www.denik.cz/evropa/salcburk-vanocni-trhy-napoj-lumumba-rasisticky-nazev/
+   Oblíbený nápoj z vánočních trhů mění název. Je prý rasistický Deník.cz
 
-10. **Oblíbený nápoj z vánočních trhů mění název. Je prý rasistický** — https://www.denik.cz/rss/zpravy.html [cs]
-   https://www.denik.cz/evropa/salcburk-vanocni-trhy-napoj-lumumba-rasisticky-nazev/?utm_source=rss&utm_medium=feed-vse&utm_campaign=www.denik.cz&utm_content=evropa
-   Na vánočních trzích v rakouském Salcburku změnili název jednoho z tradičních nápojů. Lumumba, tedy horká čokoláda s panákem rumu, má podle některých lidí rasistické pojmenování. Odkazuje totiž na konž
+11. **Odposlouchává mě tajná služba, tvrdí šéfka AfD - Novinky** — Novinky [cs]
+   https://www.novinky.cz/clanek/zahranicni-evropa-odposlouchava-me-tajna-sluzba-tvrdi-sefka-afd-40614583
+   Odposlouchává mě tajná služba, tvrdí šéfka AfD Novinky
 
-11. **Shrnutí a obsazení 3 dny v Quiberonu Dramatický film 1h52 - CANAL+** — CANAL+ [cs]
-   https://www.canalplus.com/cz/cs/filmy/3-dny-v-quiberonu/h/40466095_55667/shrnut%C3%AD-obsazen%C3%AD/
-   Shrnutí a obsazení 3 dny v Quiberonu Dramatický film 1h52 CANAL+
+12. **Antisemitismus mění svou tvář. Nová zpráva odhaluje znepokojivé trendy v české společnosti - Konzervativní noviny** — Konzervativní noviny [cs]
+   https://www.konzervativninoviny.cz/antisemitismus-meni-svou-tvar-nova-zprava-odhaluje-znepokojive-trendy-v-ceske-spolecnosti/
+   Antisemitismus mění svou tvář. Nová zpráva odhaluje znepokojivé trendy v české společnosti Konzervativní noviny
 
-12. **Festivalu Zažij Indii - 18. prosince - Sousedé - Česká televize** — Česká televize [cs]
-   https://www.ceskatelevize.cz/porady/11690334848-sousede/426236100111012/cast/1226429/
-   Festivalu Zažij Indii - 18. prosince - Sousedé Česká televize
-
-13. **Shrnutí a obsazení To musí být nebe Komedie 1h50 - CANAL+** — CANAL+ [cs]
-   https://www.canalplus.com/cz/cs/filmy/to-musi-byt-nebe/h/47478314_55245/shrnut%C3%AD-obsazen%C3%AD/
-   Shrnutí a obsazení To musí být nebe Komedie 1h50 CANAL+
-
-14. **Žádný alkohol a rasistické nadávky, v deset na kutě. Na lodi Hermes pro bezdomovce platí přísná pravidla - Blesk.cz** — Blesk.cz [cs]
-   https://www.blesk.cz/galerie/regiony-praha/721086/zadny-alkohol-a-rasisticke-nadavky-v-deset-na-kute-na-lodi-hermes-pro-bezdomovce-plati-prisna-pravidla?foto=24
-   Žádný alkohol a rasistické nadávky, v deset na kutě. Na lodi Hermes pro bezdomovce platí přísná pravidla Blesk.cz
-
-15. **Podle izraelských médií v Tel Avivu protestovaly tisíce lidí proti nové vládě - Deník.cz** — Deník.cz [cs]
-   https://www.denik.cz/svet/podle-izraelskych-medii-v-tel-avivu-protestovaly-tisice-lidi-proti-nove-vlade/
-   Podle izraelských médií v Tel Avivu protestovaly tisíce lidí proti nové vládě Deník.cz
-
-16. **„Vlastizrádkyně!“ Merkelová se zastala uprchlíků, lidé ji vypískali - Blesk.cz** — Blesk.cz [cs]
-   https://www.blesk.cz/galerie/zpravy-svet/438166/vlastizradkyne-merkelova-se-zastala-uprchliku-lide-ji-vypiskali?foto=7
-   „Vlastizrádkyně!“ Merkelová se zastala uprchlíků, lidé ji vypískali Blesk.cz
-
-17. **Kosovo HLC odsoudilo útok na aktivistu LGBTI+ komunity v Prištině - KoSSev** — KoSSev [cs]
-   https://kossev.info/cs/fhp-kosovo-osudio-napad-na-lenda-mustafu-u-pristini/
-   Kosovo HLC odsoudilo útok na aktivistu LGBTI+ komunity v Prištině KoSSev
-
-18. **Zazděné průchody, uřezané lavičky, zrušená hřiště. Duch Chanova obchází už i centrum Mostu - Hospodářské noviny** — Hospodářské noviny [cs]
-   https://domaci.hn.cz/c1-67975070-zazdene-pruchody-urezane-lavicky-zrusena-hriste-duch-chanova-obchazi-uz-i-centrum-mostu
+13. **Zazděné průchody, uřezané lavičky, zrušená hřiště. Duch Chanova obchází už i centrum Mostu - Hospodářské noviny** — Hospodářské noviny [cs]
+   https://archiv.hn.cz/c1-67975070-zazdene-pruchody-urezane-lavicky-zrusena-hriste-duch-chanova-obchazi-uz-i-centrum-mostu
    Zazděné průchody, uřezané lavičky, zrušená hřiště. Duch Chanova obchází už i centrum Mostu Hospodářské noviny
 
-19. **I já jsem viděla film NAZA - RESPEKT** — RESPEKT [cs]
-   https://www.respekt.cz/komentare/i-ja-jsem-videla-film-naza
-   I já jsem viděla film NAZA RESPEKT
+14. **Chtěli byste ušetřit? Získejte příspěvek na bydlení! – fotogalerie - Budějcká Drbna** — Budějcká Drbna [cs]
+   https://budejcka.drbna.cz/galerie/clanek/456943-chteli-byste-usetrit-ziskejte-prispevek-na-bydleni.html?zpet=%2Fzivot-a-styl%2F6691-chteli-byste-usetrit-ziskejte-prispevek-na-bydleni.html
+   Chtěli byste ušetřit? Získejte příspěvek na bydlení! – fotogalerie Budějcká Drbna
 
-20. **Ján Markoš: Jak se vymanit z toxického vztahu (s premiérem) - RESPEKT** — RESPEKT [cs]
-   https://www.respekt.cz/komentare/jan-markos-jak-se-vymanit-z-toxickeho-vztahu-s-premierem
-   Ján Markoš: Jak se vymanit z toxického vztahu (s premiérem) RESPEKT
+15. **„Budu šťastná, když se budu mýlit.“ Konečná se pustila do vlády za ústupky - ParlamentniListy.cz** — ParlamentniListy.cz [cs]
+   https://www.parlamentnilisty.cz/arena/rozhovory/-Budu-stastna-kdyz-se-budu-mylit-Konecna-se-pustila-do-vlady-za-ustupky-801046
+   „Budu šťastná, když se budu mýlit.“ Konečná se pustila do vlády za ústupky ParlamentniListy.cz
 
-21. **Trump a Si zápasí s přírodními zákony - RESPEKT** — RESPEKT [cs]
-   https://www.respekt.cz/tydenik/2026/40/trump-a-si-zapasi-s-prirodnimi-zakony?respekt_app_banner=1&page=2
-   Trump a Si zápasí s přírodními zákony RESPEKT
+16. **Manželé v důchodu mohou dostávat od státu tisíce korun na bydlení. Při společné penzi 33 500 Kč mohou získat 11 270 Kč - TVGURU.cz** — TVGURU.cz [cs]
+   https://www.tvguru.cz/manzele-v-duchodu-mohou-dostavat-od-statu-tisice-korun/
+   Manželé v důchodu mohou dostávat od státu tisíce korun na bydlení. Při společné penzi 33 500 Kč mohou získat 11 270 Kč TVGURU.cz
 
-22. **Postel přistála na stromě a křeslo plavalo v řece. U strakonické ubytovny se někdo zbavoval nábytku opravdu nevšedním způsobem – fotogalerie - Budějcká Drbna** — Budějcká Drbna [cs]
-   https://budejcka.drbna.cz/galerie/clanek/499003-postel-pristala-na-strome-a-kreslo-plavalo-v-rece-u-strakonicke-ubytovny-se-nekdo-zbavoval-nabytku-opravdu-nevsednim-zpusobem.html
-   Postel přistála na stromě a křeslo plavalo v řece. U strakonické ubytovny se někdo zbavoval nábytku opravdu nevšedním způsobem – fotogalerie Budějcká Drbna
+17. **Na poště za 400 korun, přes internet úplně zdarma. Důchodci přesto míří osobně k přepážkám - TVGURU.cz** — TVGURU.cz [cs]
+   https://www.tvguru.cz/na-poste-za-400-korun-pres-internet-uplne-zdarma/
+   Na poště za 400 korun, přes internet úplně zdarma. Důchodci přesto míří osobně k přepážkám TVGURU.cz
 
-23. **Lidi ve vazbě mají málo soukromí a spodního prádla, zjistil ombudsman – fotogalerie - Budějcká Drbna** — Budějcká Drbna [cs]
-   https://budejcka.drbna.cz/galerie/clanek/491807-lidi-ve-vazbe-maji-malo-soukromi-a-spodniho-pradla-zjistil-ombudsman.html
-   Lidi ve vazbě mají málo soukromí a spodního prádla, zjistil ombudsman – fotogalerie Budějcká Drbna
+18. **V zítřejším tištěném vydání Deníku N si můžete přečíst: - Deník N** — Deník N [cs]
+   https://denikn.cz/minuta/2529582/
+   V zítřejším tištěném vydání Deníku N si můžete přečíst: Deník N
 
-24. **Kriminalisté už řeší zrušené tábory pro děti z dětských domovů - ČT24** — ČT24 [cs]
-   https://ct24.ceskatelevize.cz/clanek/domaci/kriminaliste-uz-resi-zrusene-tabory-pro-deti-z-detskych-domovu-375235
-   Kriminalisté už řeší zrušené tábory pro děti z dětských domovů ČT24
+19. **Zákon pomůže rodině, ale dluhy vzrostou, varuje prezidentka exekutorské komory a ombudsmanka Blesku - Blesk.cz** — Blesk.cz [cs]
+   https://www.blesk.cz/galerie/radce-pravni-poradna/406781/zakon-pomuze-rodine-ale-dluhy-vzrostou-varuje-prezidentka-exekutorske-komory-a-ombudsmanka-blesku?foto=4
+   Zákon pomůže rodině, ale dluhy vzrostou, varuje prezidentka exekutorské komory a ombudsmanka Blesku Blesk.cz
+
+20. **Vladimíra (70) podvedli přes inzerát: Za sbírkové kousky o Jawě nedostal ani korunu! Co radí Ombudsman? - Blesk.cz** — Blesk.cz [cs]
+   https://www.blesk.cz/galerie/radce-pravni-poradna/1212702/vladimira-70-podvedli-pres-inzerat-za-sbirkove-kousky-o-jawe-nedostal-ani-korunu-co-radi-ombudsman?foto=5
+   Vladimíra (70) podvedli přes inzerát: Za sbírkové kousky o Jawě nedostal ani korunu! Co radí Ombudsman? Blesk.cz
+
+21. **Jiří (87) tvrdě naletěl podvodníkům i věštkyni! Takhle poznáte falešné dopisy, popsal Ombudsman Blesku - Blesk.cz** — Blesk.cz [cs]
+   https://www.blesk.cz/galerie/radce-pravni-poradna/946374/jiri-87-tvrde-naletel-podvodnikum-i-vestkyni-takhle-poznate-falesne-dopisy-popsal-ombudsman-blesku?foto=9
+   Jiří (87) tvrdě naletěl podvodníkům i věštkyni! Takhle poznáte falešné dopisy, popsal Ombudsman Blesku Blesk.cz

@@ -1,245 +1,218 @@
 {
-  "generated_utc": "2026-12-20T07:46:46+00:00",
-  "count": 24,
+  "generated_utc": "2026-12-21T00:47:39+00:00",
+  "count": 21,
   "sources": {
     "profile": "cz",
-    "google_news": 136,
+    "google_news": 140,
     "google_news_status": "ok",
     "gdelt": 0,
     "gdelt_status": "disabled",
     "gdelt_note": "GDELT je v tomto profilu vypnutý",
-    "feeds": 4,
+    "feeds": 1,
     "sections": 0,
-    "news_feeds": 10,
-    "watch": 3,
-    "before_dedup": 87,
-    "total": 69,
-    "skipped_seen": 59,
-    "gn_resolved": 9,
-    "gn_resolve_tried": 9,
-    "dropped_after_resolve": 1,
-    "new": 9,
-    "carried_over": 15,
-    "window_start": "2026-12-19T07:46:39+00:00",
-    "publish_run": true,
+    "news_feeds": 7,
+    "watch": 2,
+    "before_dedup": 76,
+    "total": 61,
+    "skipped_seen": 40,
+    "gn_resolved": 20,
+    "gn_resolve_tried": 20,
+    "dropped_after_resolve": 0,
+    "new": 21,
+    "carried_over": 0,
+    "window_start": "2026-12-20T07:46:46+00:00",
+    "publish_run": false,
     "vps_trigger": "ok"
   },
   "candidates": [
     {
-      "title": "Vánoční trhy mění název oblíbeného nápoje. Je prý rasistický",
-      "url": "https://zpravy.aktualne.cz/zahranici/vanocni-trhy-meni-nazev-oblibeneho-napoje-je-pry-rasisticky/r~aaa29ac5afb9949fd90f52f1771a4fc2/",
-      "source": "https://www.aktualne.cz/rss/",
-      "snippet": "Vánoční trhy v rakouském Salcburku přestanou používat označení „Lumumba“ pro horké kakao s rumem. Název podle kritiků nese rasistický podtext, protože má odkazovat na konžského politika a bojovníka za nezávislost Patrice Lumumbu.",
-      "published": "Sun, 20 Dec 2026 07:50:00 +0100",
+      "title": "V Salcburku přejmenují tradiční vánoční nápoj. Jeho název je prý rasistický",
+      "url": "https://www.novinky.cz/clanek/zahranicni-evropa-v-salcburku-prejmenuji-tradicni-vanocni-napoj-jeho-nazev-je-pry-rasisticky-40614815",
+      "source": "https://www.novinky.cz/rss",
+      "snippet": "Návštěvníci vánočních trhů v rakouském Salcburku si už nebudou moci objednat horké kakao s rumem pod tradičním názvem Lumumba. Organizátoři trhů se rozhodli od označení upustit poté, co městský úřad pro boj proti diskriminaci upozornil na jeho problematický původ.",
+      "published": "Sun, 20 Dec 2026 15:33:50 +0100",
       "lang": "cs",
-      "collected_utc": "2026-12-20T07:46:46+00:00"
+      "collected_utc": "2026-12-21T00:47:39+00:00"
+    },
+    {
+      "title": "Polovinu dětí v kojeneckých ústavech tvoří Romové, důvod je hlavně sociální – fotogalerie - Jihlavská Drbna",
+      "url": "https://jihlavska.drbna.cz/galerie/clanek/739047-polovinu-deti-v-kojeneckych-ustavech-tvori-romove-duvod-je-hlavne-socialni.html",
+      "source": "Jihlavská Drbna",
+      "snippet": "Polovinu dětí v kojeneckých ústavech tvoří Romové, důvod je hlavně sociální – fotogalerie Jihlavská Drbna",
+      "published": "Fri, 18 Dec 2026 01:03:18 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-21T00:47:39+00:00"
     },
     {
       "title": "11 let od trestu pro žháře z Vítkova: Čtveřice neonacistů hodila do domu zápalnou láhev, Natálka (13) trpí dodnes - Blesk.cz",
-      "url": "https://www.blesk.cz/galerie/zpravy-krimi/1087223/11-let-od-trestu-pro-zhare-z-vitkova-ctverice-neonacistu-hodila-do-domu-zapalnou-lahev-natalka-13-trpi-dodnes?foto=43",
+      "url": "https://www.blesk.cz/galerie/zpravy-krimi/1087223/11-let-od-trestu-pro-zhare-z-vitkova-ctverice-neonacistu-hodila-do-domu-zapalnou-lahev-natalka-13-trpi-dodnes?foto=10",
       "source": "Blesk.cz",
       "snippet": "11 let od trestu pro žháře z Vítkova: Čtveřice neonacistů hodila do domu zápalnou láhev, Natálka (13) trpí dodnes Blesk.cz",
-      "published": "Sat, 19 Dec 2026 08:04:51 GMT",
+      "published": "Sun, 20 Dec 2026 16:08:26 GMT",
       "lang": "cs",
-      "collected_utc": "2026-12-20T07:46:46+00:00"
+      "collected_utc": "2026-12-21T00:47:39+00:00"
     },
     {
-      "title": "Apu ze Simpsonových asi padáka nedostane. Tvůrce se ohradil proti řečem, že Ind zmizí kvůli rasismu - Blesk.cz",
-      "url": "https://www.blesk.cz/galerie/celebrity-serialy-filmy-kino-a-tv/810019/apu-ze-simpsonovych-asi-padaka-nedostane-tvurce-se-ohradil-proti-recem-ze-ind-zmizi-kvuli-rasismu?foto=26",
-      "source": "Blesk.cz",
-      "snippet": "Apu ze Simpsonových asi padáka nedostane. Tvůrce se ohradil proti řečem, že Ind zmizí kvůli rasismu Blesk.cz",
-      "published": "Sun, 20 Dec 2026 01:25:08 GMT",
+      "title": "Na pětici Romek podezřelých z krádeže upozornil telefonát – fotogalerie - Budějcká Drbna",
+      "url": "https://budejcka.drbna.cz/galerie/clanek/458035-na-petici-romek-podezrelych-z-kradeze-upozornil-telefonat.html?zpet=%2Fkrimi%2F1139-na-petici-romek-podezrelych-z-kradeze-upozornil-telefonat.html",
+      "source": "Budějcká Drbna",
+      "snippet": "Na pětici Romek podezřelých z krádeže upozornil telefonát – fotogalerie Budějcká Drbna",
+      "published": "Sat, 19 Dec 2026 08:19:13 GMT",
       "lang": "cs",
-      "collected_utc": "2026-12-20T07:46:46+00:00"
+      "collected_utc": "2026-12-21T00:47:39+00:00"
     },
     {
-      "title": "Obří úleva pro české seniory v nájmu. Stát může páru v Praze doplácet i 11 270 Kč měsíčně - UdalostiExtra.cz",
-      "url": "https://udalostiextra.cz/magazin/obri-uleva-pro-ceske-seniory-v-najmu-stat-muze-paru-v-praze-doplacet-i-11-270-kc-mesicne/54371/",
-      "source": "UdalostiExtra.cz",
-      "snippet": "Obří úleva pro české seniory v nájmu. Stát může páru v Praze doplácet i 11 270 Kč měsíčně UdalostiExtra.cz",
-      "published": "Sun, 20 Dec 2026 05:30:25 GMT",
+      "title": "Honza Bendig a Eliška Mrázová natočili společnou sváteční desku. Vedle \"Purpury\" si na ní střihli i romský \"Vánoční čardáš\" - musicserver.cz",
+      "url": "https://musicserver.cz/clanek/80615/honza-bendig-a-eliska-mrazova-natocili-spolecnou-svatecni-desku-vedle-purpury-si-na-ni-strihli-i-romsky-vanocni-cardas",
+      "source": "musicserver.cz",
+      "snippet": "Honza Bendig a Eliška Mrázová natočili společnou sváteční desku. Vedle \"Purpury\" si na ní střihli i romský \"Vánoční čardáš\" musicserver.cz",
+      "published": "Sun, 20 Dec 2026 12:30:00 GMT",
       "lang": "cs",
-      "collected_utc": "2026-12-20T07:46:46+00:00"
+      "collected_utc": "2026-12-21T00:47:39+00:00"
     },
     {
-      "title": "Zdražují vám energie od ledna? Výpověď bez sankce odešlete do 22. prosince - i60",
-      "url": "https://www.i60.cz/clanek/detail/39756/zdrazuji-vam-energie-od-ledna-vypoved-bez-sankce-odeslete-do-22-prosince",
-      "source": "i60",
-      "snippet": "Zdražují vám energie od ledna? Výpověď bez sankce odešlete do 22. prosince i60",
-      "published": "Fri, 18 Dec 2026 05:09:56 GMT",
+      "title": "Vepřín v Letech, který stál v místě romského koncentračního tábora, je zbouraný – fotogalerie - Budějcká Drbna",
+      "url": "https://budejcka.drbna.cz/galerie/clanek/492242-veprin-v-letech-ktery-stal-v-miste-romskeho-koncentracniho-tabora-je-zbourany.html?zpet=%2Fz-kraje%2F37065-veprin-v-letech-ktery-stal-v-miste-romskeho-koncentracniho-tabora-je-zbourany.html",
+      "source": "Budějcká Drbna",
+      "snippet": "Vepřín v Letech, který stál v místě romského koncentračního tábora, je zbouraný – fotogalerie Budějcká Drbna",
+      "published": "Sun, 20 Dec 2026 12:29:07 GMT",
       "lang": "cs",
-      "collected_utc": "2026-12-20T07:46:46+00:00"
+      "collected_utc": "2026-12-21T00:47:39+00:00"
     },
     {
-      "title": "Šance na dostupné bydlení v Polance nad Odrou. Obec buduje vlastní byty, celkem jich bude 14 - mujRozhlas",
-      "url": "https://www.mujrozhlas.cz/zpravy-cro-ostrava/sance-na-dostupne-bydleni-v-polance-nad-odrou-obec-buduje-vlastni-byty-celkem",
-      "source": "mujRozhlas",
-      "snippet": "Šance na dostupné bydlení v Polance nad Odrou. Obec buduje vlastní byty, celkem jich bude 14 mujRozhlas",
-      "published": "Sat, 19 Dec 2026 10:40:14 GMT",
+      "title": "Tak změna! Karlos Benda reaguje na přání romské komunity - MMA Shorties",
+      "url": "https://mmashorties.cz/tak-zmena-karlos-benda-reaguje-na-prani-romske-komunity/",
+      "source": "MMA Shorties",
+      "snippet": "Tak změna! Karlos Benda reaguje na přání romské komunity MMA Shorties",
+      "published": "Sun, 20 Dec 2026 16:10:00 GMT",
       "lang": "cs",
-      "collected_utc": "2026-12-20T07:46:46+00:00"
+      "collected_utc": "2026-12-21T00:47:39+00:00"
     },
     {
-      "title": "Bistronomie v živom streamovaní a opakovaní na CANAL+ - CANAL+",
-      "url": "https://www.canalplus.com/sk/sk/serialy/bistronomie/h/48095433_55067",
-      "source": "CANAL+",
-      "snippet": "Bistronomie v živom streamovaní a opakovaní na CANAL+ CANAL+",
-      "published": "Sat, 19 Dec 2026 14:24:29 GMT",
+      "title": "V centru Olomouce se uskutečnila tradiční romská pouť – fotogalerie - Hanácká Drbna",
+      "url": "https://hanacka.drbna.cz/galerie/clanek/640268-v-centru-olomouce-se-uskutecnila-tradicni-romska-pout.html?zpet=%2Fspolecnost%2F20112-v-centru-olomouce-se-uskutecnila-tradicni-romska-pout.html",
+      "source": "Hanácká Drbna",
+      "snippet": "V centru Olomouce se uskutečnila tradiční romská pouť – fotogalerie Hanácká Drbna",
+      "published": "Sat, 19 Dec 2026 19:46:24 GMT",
       "lang": "cs",
-      "collected_utc": "2026-12-20T07:46:46+00:00"
+      "collected_utc": "2026-12-21T00:47:39+00:00"
     },
     {
-      "title": "Levný plyn je vyšel pěkně draho: Senioři naletěli »lákavé« nabídce dealerů! Co radí Ombudsman Blesku? - Blesk.cz",
-      "url": "https://www.blesk.cz/galerie/radce-pravni-poradna/1057260/levny-plyn-je-vysel-pekne-draho-seniori-naleteli-lakave-nabidce-dealeru-co-radi-ombudsman-blesku?foto=1",
-      "source": "Blesk.cz",
-      "snippet": "Levný plyn je vyšel pěkně draho: Senioři naletěli »lákavé« nabídce dealerů! Co radí Ombudsman Blesku? Blesk.cz",
-      "published": "Sat, 19 Dec 2026 12:20:48 GMT",
+      "title": "Vánoční trhy mění název oblíbeného nápoje. Je prý rasistický - Aktuálně.cz",
+      "url": "https://zpravy.aktualne.cz/zahranici/vanocni-trhy-meni-nazev-oblibeneho-napoje-je-pry-rasisticky/r~aaa29ac5afb9949fd90f52f1771a4fc2/",
+      "source": "Aktuálně.cz",
+      "snippet": "Vánoční trhy mění název oblíbeného nápoje. Je prý rasistický Aktuálně.cz",
+      "published": "Sun, 20 Dec 2026 06:50:00 GMT",
       "lang": "cs",
-      "collected_utc": "2026-12-20T07:46:46+00:00"
+      "collected_utc": "2026-12-21T00:47:39+00:00"
     },
     {
-      "title": "Miroslav Koubek (64) doplatil na velkorysost vůči kamarádovi! Exekutoři mu sebrali auto! Co na to Ombudsman Blesku? - Blesk.cz",
-      "url": "https://www.blesk.cz/galerie/radce-pravni-poradna/797984/miroslav-koubek-64-doplatil-na-velkorysost-vuci-kamaradovi-exekutori-mu-sebrali-auto-co-na-to-ombudsman-blesku",
-      "source": "Blesk.cz",
-      "snippet": "Miroslav Koubek (64) doplatil na velkorysost vůči kamarádovi! Exekutoři mu sebrali auto! Co na to Ombudsman Blesku? Blesk.cz",
-      "published": "Sat, 19 Dec 2026 13:12:26 GMT",
-      "lang": "cs",
-      "collected_utc": "2026-12-20T07:46:46+00:00"
-    },
-    {
-      "title": "Oblíbený nápoj z vánočních trhů mění název. Je prý rasistický",
-      "url": "https://www.denik.cz/evropa/salcburk-vanocni-trhy-napoj-lumumba-rasisticky-nazev/?utm_source=rss&utm_medium=feed-vse&utm_campaign=www.denik.cz&utm_content=evropa",
-      "source": "https://www.denik.cz/rss/zpravy.html",
-      "snippet": "Na vánočních trzích v rakouském Salcburku změnili název jednoho z tradičních nápojů. Lumumba, tedy horká čokoláda s panákem rumu, má podle některých lidí rasistické pojmenování. Odkazuje totiž na konžského bojovníka za svobodu a prvního premiéra po získání nezávislosti Demokratické republiky Kongo (",
-      "published": "Sat, 19 Dec 2026 13:45:18 +0100",
-      "lang": "cs",
-      "collected_utc": "2026-12-20T00:09:44+00:00"
-    },
-    {
-      "title": "Shrnutí a obsazení 3 dny v Quiberonu Dramatický film 1h52 - CANAL+",
-      "url": "https://www.canalplus.com/cz/cs/filmy/3-dny-v-quiberonu/h/40466095_55667/shrnut%C3%AD-obsazen%C3%AD/",
-      "source": "CANAL+",
-      "snippet": "Shrnutí a obsazení 3 dny v Quiberonu Dramatický film 1h52 CANAL+",
-      "published": "Sat, 19 Dec 2026 01:04:55 GMT",
-      "lang": "cs",
-      "collected_utc": "2026-12-20T00:09:44+00:00"
-    },
-    {
-      "title": "Festivalu Zažij Indii - 18. prosince - Sousedé - Česká televize",
-      "url": "https://www.ceskatelevize.cz/porady/11690334848-sousede/426236100111012/cast/1226429/",
-      "source": "Česká televize",
-      "snippet": "Festivalu Zažij Indii - 18. prosince - Sousedé Česká televize",
-      "published": "Fri, 18 Dec 2026 13:41:56 GMT",
-      "lang": "cs",
-      "collected_utc": "2026-12-20T00:09:44+00:00"
-    },
-    {
-      "title": "Shrnutí a obsazení To musí být nebe Komedie 1h50 - CANAL+",
-      "url": "https://www.canalplus.com/cz/cs/filmy/to-musi-byt-nebe/h/47478314_55245/shrnut%C3%AD-obsazen%C3%AD/",
-      "source": "CANAL+",
-      "snippet": "Shrnutí a obsazení To musí být nebe Komedie 1h50 CANAL+",
-      "published": "Sat, 19 Dec 2026 14:29:24 GMT",
-      "lang": "cs",
-      "collected_utc": "2026-12-20T00:09:44+00:00"
-    },
-    {
-      "title": "Žádný alkohol a rasistické nadávky, v deset na kutě. Na lodi Hermes pro bezdomovce platí přísná pravidla - Blesk.cz",
-      "url": "https://www.blesk.cz/galerie/regiony-praha/721086/zadny-alkohol-a-rasisticke-nadavky-v-deset-na-kute-na-lodi-hermes-pro-bezdomovce-plati-prisna-pravidla?foto=24",
-      "source": "Blesk.cz",
-      "snippet": "Žádný alkohol a rasistické nadávky, v deset na kutě. Na lodi Hermes pro bezdomovce platí přísná pravidla Blesk.cz",
-      "published": "Sat, 19 Dec 2026 00:07:06 GMT",
-      "lang": "cs",
-      "collected_utc": "2026-12-20T00:09:44+00:00"
-    },
-    {
-      "title": "Podle izraelských médií v Tel Avivu protestovaly tisíce lidí proti nové vládě - Deník.cz",
-      "url": "https://www.denik.cz/svet/podle-izraelskych-medii-v-tel-avivu-protestovaly-tisice-lidi-proti-nove-vlade/",
+      "title": "Oblíbený nápoj z vánočních trhů mění název. Je prý rasistický - Deník.cz",
+      "url": "https://www.denik.cz/evropa/salcburk-vanocni-trhy-napoj-lumumba-rasisticky-nazev/",
       "source": "Deník.cz",
-      "snippet": "Podle izraelských médií v Tel Avivu protestovaly tisíce lidí proti nové vládě Deník.cz",
-      "published": "Sat, 19 Dec 2026 21:28:30 GMT",
+      "snippet": "Oblíbený nápoj z vánočních trhů mění název. Je prý rasistický Deník.cz",
+      "published": "Sat, 19 Dec 2026 12:45:27 GMT",
       "lang": "cs",
-      "collected_utc": "2026-12-20T00:09:44+00:00"
+      "collected_utc": "2026-12-21T00:47:39+00:00"
     },
     {
-      "title": "„Vlastizrádkyně!“ Merkelová se zastala uprchlíků, lidé ji vypískali - Blesk.cz",
-      "url": "https://www.blesk.cz/galerie/zpravy-svet/438166/vlastizradkyne-merkelova-se-zastala-uprchliku-lide-ji-vypiskali?foto=7",
-      "source": "Blesk.cz",
-      "snippet": "„Vlastizrádkyně!“ Merkelová se zastala uprchlíků, lidé ji vypískali Blesk.cz",
-      "published": "Sat, 19 Dec 2026 02:03:37 GMT",
+      "title": "Odposlouchává mě tajná služba, tvrdí šéfka AfD - Novinky",
+      "url": "https://www.novinky.cz/clanek/zahranicni-evropa-odposlouchava-me-tajna-sluzba-tvrdi-sefka-afd-40614583",
+      "source": "Novinky",
+      "snippet": "Odposlouchává mě tajná služba, tvrdí šéfka AfD Novinky",
+      "published": "Fri, 18 Dec 2026 10:41:12 GMT",
       "lang": "cs",
-      "collected_utc": "2026-12-20T00:09:44+00:00"
+      "collected_utc": "2026-12-21T00:47:39+00:00"
     },
     {
-      "title": "Kosovo HLC odsoudilo útok na aktivistu LGBTI+ komunity v Prištině - KoSSev",
-      "url": "https://kossev.info/cs/fhp-kosovo-osudio-napad-na-lenda-mustafu-u-pristini/",
-      "source": "KoSSev",
-      "snippet": "Kosovo HLC odsoudilo útok na aktivistu LGBTI+ komunity v Prištině KoSSev",
-      "published": "Sat, 19 Dec 2026 17:00:00 GMT",
+      "title": "Antisemitismus mění svou tvář. Nová zpráva odhaluje znepokojivé trendy v české společnosti - Konzervativní noviny",
+      "url": "https://www.konzervativninoviny.cz/antisemitismus-meni-svou-tvar-nova-zprava-odhaluje-znepokojive-trendy-v-ceske-spolecnosti/",
+      "source": "Konzervativní noviny",
+      "snippet": "Antisemitismus mění svou tvář. Nová zpráva odhaluje znepokojivé trendy v české společnosti Konzervativní noviny",
+      "published": "Fri, 18 Dec 2026 09:53:13 GMT",
       "lang": "cs",
-      "collected_utc": "2026-12-20T00:09:44+00:00"
+      "collected_utc": "2026-12-21T00:47:39+00:00"
     },
     {
       "title": "Zazděné průchody, uřezané lavičky, zrušená hřiště. Duch Chanova obchází už i centrum Mostu - Hospodářské noviny",
-      "url": "https://domaci.hn.cz/c1-67975070-zazdene-pruchody-urezane-lavicky-zrusena-hriste-duch-chanova-obchazi-uz-i-centrum-mostu",
+      "url": "https://archiv.hn.cz/c1-67975070-zazdene-pruchody-urezane-lavicky-zrusena-hriste-duch-chanova-obchazi-uz-i-centrum-mostu",
       "source": "Hospodářské noviny",
       "snippet": "Zazděné průchody, uřezané lavičky, zrušená hřiště. Duch Chanova obchází už i centrum Mostu Hospodářské noviny",
-      "published": "Fri, 18 Dec 2026 12:54:00 GMT",
+      "published": "Sun, 20 Dec 2026 16:56:24 GMT",
       "lang": "cs",
-      "collected_utc": "2026-12-20T00:09:44+00:00"
+      "collected_utc": "2026-12-21T00:47:39+00:00"
     },
     {
-      "title": "I já jsem viděla film NAZA - RESPEKT",
-      "url": "https://www.respekt.cz/komentare/i-ja-jsem-videla-film-naza",
-      "source": "RESPEKT",
-      "snippet": "I já jsem viděla film NAZA RESPEKT",
-      "published": "Thu, 17 Dec 2026 14:41:11 GMT",
-      "lang": "cs",
-      "collected_utc": "2026-12-20T00:09:44+00:00"
-    },
-    {
-      "title": "Ján Markoš: Jak se vymanit z toxického vztahu (s premiérem) - RESPEKT",
-      "url": "https://www.respekt.cz/komentare/jan-markos-jak-se-vymanit-z-toxickeho-vztahu-s-premierem",
-      "source": "RESPEKT",
-      "snippet": "Ján Markoš: Jak se vymanit z toxického vztahu (s premiérem) RESPEKT",
-      "published": "Thu, 17 Dec 2026 10:41:46 GMT",
-      "lang": "cs",
-      "collected_utc": "2026-12-20T00:09:44+00:00"
-    },
-    {
-      "title": "Trump a Si zápasí s přírodními zákony - RESPEKT",
-      "url": "https://www.respekt.cz/tydenik/2026/40/trump-a-si-zapasi-s-prirodnimi-zakony?respekt_app_banner=1&page=2",
-      "source": "RESPEKT",
-      "snippet": "Trump a Si zápasí s přírodními zákony RESPEKT",
-      "published": "Sat, 19 Dec 2026 02:17:27 GMT",
-      "lang": "cs",
-      "collected_utc": "2026-12-20T00:09:44+00:00"
-    },
-    {
-      "title": "Postel přistála na stromě a křeslo plavalo v řece. U strakonické ubytovny se někdo zbavoval nábytku opravdu nevšedním způsobem – fotogalerie - Budějcká Drbna",
-      "url": "https://budejcka.drbna.cz/galerie/clanek/499003-postel-pristala-na-strome-a-kreslo-plavalo-v-rece-u-strakonicke-ubytovny-se-nekdo-zbavoval-nabytku-opravdu-nevsednim-zpusobem.html",
+      "title": "Chtěli byste ušetřit? Získejte příspěvek na bydlení! – fotogalerie - Budějcká Drbna",
+      "url": "https://budejcka.drbna.cz/galerie/clanek/456943-chteli-byste-usetrit-ziskejte-prispevek-na-bydleni.html?zpet=%2Fzivot-a-styl%2F6691-chteli-byste-usetrit-ziskejte-prispevek-na-bydleni.html",
       "source": "Budějcká Drbna",
-      "snippet": "Postel přistála na stromě a křeslo plavalo v řece. U strakonické ubytovny se někdo zbavoval nábytku opravdu nevšedním způsobem – fotogalerie Budějcká Drbna",
-      "published": "Sat, 19 Dec 2026 10:57:12 GMT",
+      "snippet": "Chtěli byste ušetřit? Získejte příspěvek na bydlení! – fotogalerie Budějcká Drbna",
+      "published": "Sun, 20 Dec 2026 11:27:01 GMT",
       "lang": "cs",
-      "collected_utc": "2026-12-20T00:09:44+00:00"
+      "collected_utc": "2026-12-21T00:47:39+00:00"
     },
     {
-      "title": "Lidi ve vazbě mají málo soukromí a spodního prádla, zjistil ombudsman – fotogalerie - Budějcká Drbna",
-      "url": "https://budejcka.drbna.cz/galerie/clanek/491807-lidi-ve-vazbe-maji-malo-soukromi-a-spodniho-pradla-zjistil-ombudsman.html",
-      "source": "Budějcká Drbna",
-      "snippet": "Lidi ve vazbě mají málo soukromí a spodního prádla, zjistil ombudsman – fotogalerie Budějcká Drbna",
-      "published": "Sat, 19 Dec 2026 10:59:32 GMT",
+      "title": "„Budu šťastná, když se budu mýlit.“ Konečná se pustila do vlády za ústupky - ParlamentniListy.cz",
+      "url": "https://www.parlamentnilisty.cz/arena/rozhovory/-Budu-stastna-kdyz-se-budu-mylit-Konecna-se-pustila-do-vlady-za-ustupky-801046",
+      "source": "ParlamentniListy.cz",
+      "snippet": "„Budu šťastná, když se budu mýlit.“ Konečná se pustila do vlády za ústupky ParlamentniListy.cz",
+      "published": "Sun, 20 Dec 2026 18:49:00 GMT",
       "lang": "cs",
-      "collected_utc": "2026-12-20T00:09:44+00:00"
+      "collected_utc": "2026-12-21T00:47:39+00:00"
     },
     {
-      "title": "Kriminalisté už řeší zrušené tábory pro děti z dětských domovů - ČT24",
-      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/kriminaliste-uz-resi-zrusene-tabory-pro-deti-z-detskych-domovu-375235",
-      "source": "ČT24",
-      "snippet": "Kriminalisté už řeší zrušené tábory pro děti z dětských domovů ČT24",
-      "published": "Thu, 17 Dec 2026 08:00:00 GMT",
+      "title": "Manželé v důchodu mohou dostávat od státu tisíce korun na bydlení. Při společné penzi 33 500 Kč mohou získat 11 270 Kč - TVGURU.cz",
+      "url": "https://www.tvguru.cz/manzele-v-duchodu-mohou-dostavat-od-statu-tisice-korun/",
+      "source": "TVGURU.cz",
+      "snippet": "Manželé v důchodu mohou dostávat od státu tisíce korun na bydlení. Při společné penzi 33 500 Kč mohou získat 11 270 Kč TVGURU.cz",
+      "published": "Sat, 19 Dec 2026 17:08:14 GMT",
       "lang": "cs",
-      "collected_utc": "2026-12-20T00:09:44+00:00"
+      "collected_utc": "2026-12-21T00:47:39+00:00"
+    },
+    {
+      "title": "Na poště za 400 korun, přes internet úplně zdarma. Důchodci přesto míří osobně k přepážkám - TVGURU.cz",
+      "url": "https://www.tvguru.cz/na-poste-za-400-korun-pres-internet-uplne-zdarma/",
+      "source": "TVGURU.cz",
+      "snippet": "Na poště za 400 korun, přes internet úplně zdarma. Důchodci přesto míří osobně k přepážkám TVGURU.cz",
+      "published": "Sun, 20 Dec 2026 03:08:05 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-21T00:47:39+00:00"
+    },
+    {
+      "title": "V zítřejším tištěném vydání Deníku N si můžete přečíst: - Deník N",
+      "url": "https://denikn.cz/minuta/2529582/",
+      "source": "Deník N",
+      "snippet": "V zítřejším tištěném vydání Deníku N si můžete přečíst: Deník N",
+      "published": "Sun, 20 Dec 2026 16:12:17 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-21T00:47:39+00:00"
+    },
+    {
+      "title": "Zákon pomůže rodině, ale dluhy vzrostou, varuje prezidentka exekutorské komory a ombudsmanka Blesku - Blesk.cz",
+      "url": "https://www.blesk.cz/galerie/radce-pravni-poradna/406781/zakon-pomuze-rodine-ale-dluhy-vzrostou-varuje-prezidentka-exekutorske-komory-a-ombudsmanka-blesku?foto=4",
+      "source": "Blesk.cz",
+      "snippet": "Zákon pomůže rodině, ale dluhy vzrostou, varuje prezidentka exekutorské komory a ombudsmanka Blesku Blesk.cz",
+      "published": "Sun, 20 Dec 2026 18:39:40 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-21T00:47:39+00:00"
+    },
+    {
+      "title": "Vladimíra (70) podvedli přes inzerát: Za sbírkové kousky o Jawě nedostal ani korunu! Co radí Ombudsman? - Blesk.cz",
+      "url": "https://www.blesk.cz/galerie/radce-pravni-poradna/1212702/vladimira-70-podvedli-pres-inzerat-za-sbirkove-kousky-o-jawe-nedostal-ani-korunu-co-radi-ombudsman?foto=5",
+      "source": "Blesk.cz",
+      "snippet": "Vladimíra (70) podvedli přes inzerát: Za sbírkové kousky o Jawě nedostal ani korunu! Co radí Ombudsman? Blesk.cz",
+      "published": "Sat, 19 Dec 2026 14:08:21 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-21T00:47:39+00:00"
+    },
+    {
+      "title": "Jiří (87) tvrdě naletěl podvodníkům i věštkyni! Takhle poznáte falešné dopisy, popsal Ombudsman Blesku - Blesk.cz",
+      "url": "https://www.blesk.cz/galerie/radce-pravni-poradna/946374/jiri-87-tvrde-naletel-podvodnikum-i-vestkyni-takhle-poznate-falesne-dopisy-popsal-ombudsman-blesku?foto=9",
+      "source": "Blesk.cz",
+      "snippet": "Jiří (87) tvrdě naletěl podvodníkům i věštkyni! Takhle poznáte falešné dopisy, popsal Ombudsman Blesku Blesk.cz",
+      "published": "Sat, 19 Dec 2026 15:13:37 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-21T00:47:39+00:00"
     }
   ]
 }
