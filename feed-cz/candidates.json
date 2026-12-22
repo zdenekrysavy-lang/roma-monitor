@@ -1,30 +1,120 @@
 {
-  "generated_utc": "2026-12-22T02:55:05+00:00",
-  "count": 27,
+  "generated_utc": "2026-12-22T07:46:51+00:00",
+  "count": 36,
   "sources": {
     "profile": "cz",
-    "google_news": 143,
+    "google_news": 150,
     "google_news_status": "ok",
     "gdelt": 0,
     "gdelt_status": "disabled",
     "gdelt_note": "GDELT je v tomto profilu vypnutý",
     "feeds": 1,
     "sections": 0,
-    "news_feeds": 1,
+    "news_feeds": 0,
     "watch": 5,
-    "before_dedup": 70,
-    "total": 62,
-    "skipped_seen": 33,
-    "gn_resolved": 26,
-    "gn_resolve_tried": 28,
-    "dropped_after_resolve": 2,
-    "new": 27,
-    "carried_over": 0,
+    "before_dedup": 74,
+    "total": 65,
+    "skipped_seen": 52,
+    "gn_resolved": 13,
+    "gn_resolve_tried": 13,
+    "dropped_after_resolve": 3,
+    "new": 10,
+    "carried_over": 26,
     "window_start": "2026-12-21T07:46:58+00:00",
-    "publish_run": false,
+    "publish_run": true,
     "vps_trigger": "ok"
   },
   "candidates": [
+    {
+      "title": "Řečtí neonacisté vtrhli na trh a ničili stánky cizinců - iDNES.tv",
+      "url": "https://tv.idnes.cz/recti-neonaciste-vtrhli-na-trh-a-nicili-stanky-cizincu.A120908_201126_ln-video_sk/foto/nahledy",
+      "source": "iDNES.tv",
+      "snippet": "Řečtí neonacisté vtrhli na trh a ničili stánky cizinců iDNES.tv",
+      "published": "Mon, 21 Dec 2026 12:18:11 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-22T07:46:51+00:00"
+    },
+    {
+      "title": "Kdo má rodit budoucí Evropany? Jak krajní pravice využívá ochranu žen k omezování jejich práv - Page Not Found",
+      "url": "https://pagenotfound.cz/clanek/kdo-ma-rodit-budouci-evropany-jak-krajni-pravice-vyuziva-ochranu-zen-k-omezovani-jejich-prav",
+      "source": "Page Not Found",
+      "snippet": "Kdo má rodit budoucí Evropany? Jak krajní pravice využívá ochranu žen k omezování jejich práv Page Not Found",
+      "published": "Tue, 22 Dec 2026 05:01:23 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-22T07:46:51+00:00"
+    },
+    {
+      "title": "Řev, bitky i domov bez nábytku: Expertka popsala covidové peklo tisíců dětí. A prosí o pomoc rodiče - Blesk.cz",
+      "url": "https://www.blesk.cz/galerie/zpravy-domaci/1026162/rev-bitky-i-domov-bez-nabytku-expertka-popsala-covidove-peklo-tisicu-deti-a-prosi-o-pomoc-rodice?foto=18",
+      "source": "Blesk.cz",
+      "snippet": "Řev, bitky i domov bez nábytku: Expertka popsala covidové peklo tisíců dětí. A prosí o pomoc rodiče Blesk.cz",
+      "published": "Mon, 21 Dec 2026 11:47:53 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-22T07:46:51+00:00"
+    },
+    {
+      "title": "Máte nárok na víc? Stát překopal normativy pro superdávku - Penize.cz",
+      "url": "https://www.penize.cz/davka-statni-socialni-pomoci-superdavka/501813-superdavka-normativy-bydleni-2027",
+      "source": "Penize.cz",
+      "snippet": "Máte nárok na víc? Stát překopal normativy pro superdávku Penize.cz",
+      "published": "Tue, 22 Dec 2026 04:05:00 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-22T07:46:51+00:00"
+    },
+    {
+      "title": "Požár ubytovny likvidovalo přes 40 hasičských vozů: Dávno tam neměla stát! Kdo zaplatí nákladný zásah? - Blesk.cz",
+      "url": "https://www.blesk.cz/galerie/regiony-praha/1471156/pozar-ubytovny-likvidovalo-pres-40-hasicskych-vozu-davno-tam-nemela-stat-kdo-zaplati-nakladny-zasah?foto=11",
+      "source": "Blesk.cz",
+      "snippet": "Požár ubytovny likvidovalo přes 40 hasičských vozů: Dávno tam neměla stát! Kdo zaplatí nákladný zásah? Blesk.cz",
+      "published": "Sun, 20 Dec 2026 23:52:32 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-22T07:46:51+00:00"
+    },
+    {
+      "title": "Kriminalisté z NCOZ obvinili skupinu, která měla v Čechách obchodovat s lidmi formou pracovního vykořisťování - Týdeník Policie",
+      "url": "https://tydenikpolicie.cz/kriminaliste-z-ncoz-obvinili-skupinu-ktera-mela-v-cechach-obchodovat-s-lidmi-formou-pracovniho-vykoristovani/",
+      "source": "Týdeník Policie",
+      "snippet": "Kriminalisté z NCOZ obvinili skupinu, která měla v Čechách obchodovat s lidmi formou pracovního vykořisťování Týdeník Policie",
+      "published": "Mon, 21 Dec 2026 09:44:54 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-22T07:46:51+00:00"
+    },
+    {
+      "title": "Robert Plaga získal chválu za komunikaci. Rozpočet ale kritizují - Blesk.cz",
+      "url": "https://www.blesk.cz/clanek/zpravy-politika/855450/babisuv-slabsi-ministr-plagu-odbornici-ocenuji-za-komunikaci-kritizuji-za-penize-na-skolstvi.html",
+      "source": "Blesk.cz",
+      "snippet": "Robert Plaga získal chválu za komunikaci. Rozpočet ale kritizují Blesk.cz",
+      "published": "Tue, 22 Dec 2026 06:15:00 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-22T07:46:51+00:00"
+    },
+    {
+      "title": "Novela má rozšířit pravomoci ombudsmana v oblasti rovného zacházení - Epoch Times",
+      "url": "https://www.epochtimes.cz/ceska-republika/novela-ma-rozsirit-pravomoci-ombudsmana-v-oblasti-rovneho-zachazeni-a314053.html",
+      "source": "Epoch Times",
+      "snippet": "Novela má rozšířit pravomoci ombudsmana v oblasti rovného zacházení Epoch Times",
+      "published": "Mon, 21 Dec 2026 09:14:33 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-22T07:46:51+00:00"
+    },
+    {
+      "title": "Starosta si sám povolil pokácet smrk na Vánoce. Možný střet zájmů, varuje ombudsmanka - Česká justice",
+      "url": "https://www.ceska-justice.cz/2026/12/ombudsmanka-kaceni-smrku-kryry/",
+      "source": "Česká justice",
+      "snippet": "Starosta si sám povolil pokácet smrk na Vánoce. Možný střet zájmů, varuje ombudsmanka Česká justice",
+      "published": "Mon, 21 Dec 2026 15:38:41 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-22T07:46:51+00:00"
+    },
+    {
+      "title": "Zákon pomůže rodině, ale dluhy vzrostou, varuje prezidentka exekutorské komory a ombudsmanka Blesku - Blesk.cz",
+      "url": "https://www.blesk.cz/galerie/radce-pravni-poradna/406781/zakon-pomuze-rodine-ale-dluhy-vzrostou-varuje-prezidentka-exekutorske-komory-a-ombudsmanka-blesku?foto=3",
+      "source": "Blesk.cz",
+      "snippet": "Zákon pomůže rodině, ale dluhy vzrostou, varuje prezidentka exekutorské komory a ombudsmanka Blesku Blesk.cz",
+      "published": "Mon, 21 Dec 2026 19:15:33 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-22T07:46:51+00:00"
+    },
     {
       "title": "Nadace OSF rozdělí přes 7,2 milionu eur na posílení demokracie a lidských práv. Podporu získá 69 projektů",
       "url": "https://osf.cz/2026/12/21/nadace-osf-rozdeli-pres-72-milionu-eur-na-posileni-demokracie-a-lidskych-prav/",
@@ -238,15 +328,6 @@
       "source": "Blesk.cz",
       "snippet": "„Diskriminace“ dětí končí. Pošta jim vydá balík i bez doprovodu rodičů Blesk.cz",
       "published": "Mon, 21 Dec 2026 06:58:45 GMT",
-      "lang": "cs",
-      "collected_utc": "2026-12-22T02:55:05+00:00"
-    },
-    {
-      "title": "Novela má rozšířit pravomoci ombudsmana v oblasti rovného zacházení - www.epochtimes.cz",
-      "url": "https://www.epochtimes.cz/ceska-republika/novela-ma-rozsirit-pravomoci-ombudsmana-v-oblasti-rovneho-zachazeni-a314053.html?ea_src=frontpage&ea_pos=col-top&ea_elmt=latest-news&ea_cnt=1",
-      "source": "www.epochtimes.cz",
-      "snippet": "Novela má rozšířit pravomoci ombudsmana v oblasti rovného zacházení www.epochtimes.cz",
-      "published": "Mon, 21 Dec 2026 09:14:44 GMT",
       "lang": "cs",
       "collected_utc": "2026-12-22T02:55:05+00:00"
     },
