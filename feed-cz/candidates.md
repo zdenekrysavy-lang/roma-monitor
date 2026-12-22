@@ -1,111 +1,111 @@
-# Kandidáti — 2026-12-21T07:46:58+00:00 (27 položek)
+# Kandidáti — 2026-12-22T02:55:05+00:00 (27 položek)
 
-_Zdroje: Google News 139 · GDELT 0 (disabled) · feedy 1 · watch 1_
+_Zdroje: Google News 143 · GDELT 0 (disabled) · feedy 1 · watch 5_
 
-1. **11 let od trestu pro žháře z Vítkova: Čtveřice neonacistů hodila do domu zápalnou láhev, Natálka (13) trpí dodnes - Blesk.cz** — Blesk.cz [cs]
-   https://www.blesk.cz/galerie/zpravy-krimi/1087223/11-let-od-trestu-pro-zhare-z-vitkova-ctverice-neonacistu-hodila-do-domu-zapalnou-lahev-natalka-13-trpi-dodnes?foto=36
-   11 let od trestu pro žháře z Vítkova: Čtveřice neonacistů hodila do domu zápalnou láhev, Natálka (13) trpí dodnes Blesk.cz
+1. **Nadace OSF rozdělí přes 7,2 milionu eur na posílení demokracie a lidských práv. Podporu získá 69 projektů** — https://osf.cz/feed/ [cs]
+   https://osf.cz/2026/12/21/nadace-osf-rozdeli-pres-72-milionu-eur-na-posileni-demokracie-a-lidskych-prav/
+   Více než pět set žádostí dorazilo do projektové a systémové výzvy programu Civil Society Fund. Hodnotící komise vybraly celkem 69 projektů organizací z celého Česka, které v příštích letech pomohou ro
 
-2. **V Salcburku přejmenují tradiční vánoční nápoj. Jeho název je prý rasistický - Novinky** — Novinky [cs]
-   https://www.novinky.cz/clanek/zahranicni-evropa-v-salcburku-prejmenuji-tradicni-vanocni-napoj-jeho-nazev-je-pry-rasisticky-40614815
-   V Salcburku přejmenují tradiční vánoční nápoj. Jeho název je prý rasistický Novinky
+2. **Na řešení důsledků kybernetického útoku na systémy státu se budou podílet i armádní specialisté, rozhodla vláda - Vláda České republiky** — Vláda České republiky [cs]
+   https://vlada.gov.cz/cz/media-centrum/aktualne/na-reseni-dusledku-kybernetickeho-utoku-na-systemy-statu-se-budou-podilet-i-armadni-specialiste--rozhodla-vlada-230827/
+   Na řešení důsledků kybernetického útoku na systémy státu se budou podílet i armádní specialisté, rozhodla vláda Vláda České republiky
 
-3. **Debakl předchozích vítězů a nástup krajní pravice. Co čekat od evropských voleb – fotogalerie - Budějcká Drbna** — Budějcká Drbna [cs]
-   https://budejcka.drbna.cz/galerie/clanek/496315-debakl-predchozich-vitezu-a-nastup-krajni-pravice-co-cekat-od-evropskych-voleb.html?zpet=%2Fzpravy%2F40986-debakl-predchozich-vitezu-a-nastup-krajni-pravice-co-cekat-od-evropskych-voleb.html
-   Debakl předchozích vítězů a nástup krajní pravice. Co čekat od evropských voleb – fotogalerie Budějcká Drbna
+3. **Factsheet k čtvrtletce 3. Q - Veřejný ochránce práv | Ombudsman** — Veřejný ochránce práv | Ombudsman [cs]
+   https://www.ochrance.cz/assets/f91528637fe6-2026-iii-q-shrnuti-vop.pdf
+   Factsheet k čtvrtletce 3. Q Veřejný ochránce práv | Ombudsman
 
-4. **„Vlastizrádkyně!“ Merkelová se zastala uprchlíků, lidé ji vypískali - Blesk.cz** — Blesk.cz [cs]
-   https://www.blesk.cz/galerie/zpravy-svet/438166/vlastizradkyne-merkelova-se-zastala-uprchliku-lide-ji-vypiskali?foto=2
-   „Vlastizrádkyně!“ Merkelová se zastala uprchlíků, lidé ji vypískali Blesk.cz
+4. **Jak si Česko stojí v zaměstnávání Ukrajinců? - Člověk v tísni** — Člověk v tísni [cs]
+   https://www.clovekvtisni.cz/srovnani-zamestnavani-ukrajinskych-uprchliku-13935gp
+   Jak si Česko stojí v zaměstnávání Ukrajinců? Člověk v tísni
 
-5. **Na přestavbu bývalé ubytovny Neptun na byty získal Jablonec dotaci - Liberecká Drbna** — Liberecká Drbna [cs]
-   https://liberecka.drbna.cz/spolecnost/909018-na-prestavbu-byvale-ubytovny-neptun-na-byty-ziskal-jablonec-nad-nisou.html
-   Na přestavbu bývalé ubytovny Neptun na byty získal Jablonec dotaci Liberecká Drbna
+5. **Benda proti Cavalimu rukavice s romskou vlajkou nevezme. Zápas ale chce - Top-Fight.cz** — Top-Fight.cz [cs]
+   https://www.top-fight.cz/benda-cavali-rukavice-romska-vlajka/
+   Benda proti Cavalimu rukavice s romskou vlajkou nevezme. Zápas ale chce Top-Fight.cz
 
-6. **Požár ubytovny likvidovalo přes 40 hasičských vozů: Dávno tam neměla stát! Kdo zaplatí nákladný zásah? - Blesk.cz** — Blesk.cz [cs]
-   https://www.blesk.cz/galerie/regiony-praha/1471156/pozar-ubytovny-likvidovalo-pres-40-hasicskych-vozu-davno-tam-nemela-stat-kdo-zaplati-nakladny-zasah?foto=14
-   Požár ubytovny likvidovalo přes 40 hasičských vozů: Dávno tam neměla stát! Kdo zaplatí nákladný zásah? Blesk.cz
+6. **Oto Bunda a Songs of Roma vydávají nostalgickou vánoční píseň v romštině „Karačoňa“ - Pro kulturu** — Pro kulturu [cs]
+   https://www.pro-kulturu.cz/oto-bunda-a-songs-of-roma-vydavaji-nostalgickou-vanocni-pisen-v-romstine-karacona/
+   Oto Bunda a Songs of Roma vydávají nostalgickou vánoční píseň v romštině „Karačoňa“ Pro kulturu
 
-7. **Dětský ombudsman Martin Beneš: miliony na ochranu práv, nebo na nečinnost? - ParlamentniListy.cz** — ParlamentniListy.cz [cs]
-   https://www.parlamentnilisty.cz/profily/clanek.aspx?id=148611
+7. **Noční hromadná rvačka na náměstí, dva muži skončili v nemocnici - Krimi Plzeň** — Krimi Plzeň [cs]
+   https://krimi-plzen.cz/a/rokycany-2026-12-20-164212/
+   Noční hromadná rvačka na náměstí, dva muži skončili v nemocnici Krimi Plzeň
+
+8. **V Lužicích se hrálo na počest zesnulého Igora Zímy. Triumfoval Real Madrid - Hodonínský deník** — Hodonínský deník [cs]
+   https://hodoninsky.denik.cz/fotbal-kraj/vanocni-turnaj-luzice-igor-zima-real-madrid-zahorska-nova-ves/
+   V Lužicích se hrálo na počest zesnulého Igora Zímy. Triumfoval Real Madrid Hodonínský deník
+
+9. **Vytváření inkluzivních a spravedlivých komunit - Intercultural Networks Group (ING)** — Intercultural Networks Group (ING) [cs]
+   https://ing.org/cs/events/creating-inclusive-and-equitable-communities-8/
+   Vytváření inkluzivních a spravedlivých komunit Intercultural Networks Group (ING)
+
+10. **Nic nebude! Karlos Benda vysvětluje, proč ruší vyhrocený souboj s Cavalim - MMA Shorties** — MMA Shorties [cs]
+   https://mmashorties.cz/nic-nebude-karlos-benda-vysvetluje-proc-rusi-vyhroceny-souboj-s-cavalim/
+   Nic nebude! Karlos Benda vysvětluje, proč ruší vyhrocený souboj s Cavalim MMA Shorties
+
+11. **Apu ze Simpsonových asi padáka nedostane. Tvůrce se ohradil proti řečem, že Ind zmizí kvůli rasismu - Blesk.cz** — Blesk.cz [cs]
+   https://www.blesk.cz/galerie/celebrity-serialy-filmy-kino-a-tv/810019/apu-ze-simpsonovych-asi-padaka-nedostane-tvurce-se-ohradil-proti-recem-ze-ind-zmizi-kvuli-rasismu?foto=16
+   Apu ze Simpsonových asi padáka nedostane. Tvůrce se ohradil proti řečem, že Ind zmizí kvůli rasismu Blesk.cz
+
+12. **Vnitro porušilo práva SPD zařazením do zprávy o extremismu za rok 2022, rozhodl soud - ČT24** — ČT24 [cs]
+   https://ct24.ceskatelevize.cz/clanek/domaci/vnitro-porusilo-prava-spd-zarazenim-do-zpravy-o-extremismu-za-rok-2022-rozhodl-soud-374995
+   Vnitro porušilo práva SPD zařazením do zprávy o extremismu za rok 2022, rozhodl soud ČT24
+
+13. **Le Penová slibuje Ukrajině další zbraně a výcvik, ne však peníze navíc - iDNES.cz** — iDNES.cz [cs]
+   https://www.idnes.cz/zpravy/zahranicni/le-penova-slibuje-ukrajine-dalsi-zbrane-a-vycvik-ne-vsak-penize-navic.A261221_103932_zahranicni_ijan
+   Le Penová slibuje Ukrajině další zbraně a výcvik, ne však peníze navíc iDNES.cz
+
+14. **Řev, bitky i domov bez nábytku: Expertka popsala covidové peklo tisíců dětí. A prosí o pomoc rodiče - Blesk.cz** — Blesk.cz [cs]
+   https://news.google.com/rss/articles/CBMi6gFBVV95cUxQY00xWFFxYkpzZnJXV2t4WXZEVENMUW13RFFtMWpLTW5Pc1RqNlB5bjE0bE8wQ054a1dVeUxxakswVXQ4MUppbF9kaTdfMFprUmhjZ2RELUdweWJ2b0RFcGxvSGw1alQ0MWVqSklKdDZQTUszM2ZLQkVRb2ZzenBmZDJvdzJWOGotVEZseDdSQ2U4V20taHAtOHFfNHhVWmtneWtHd1JhUkVhNm83YUtvclRiclZraWprdVhJUEExb3pBNWtCWW1WalFDdmxuUTJnMFg5bDVYWmJqQmhLSnRyeFZfd1VlemdkNWc?oc=5
+   Řev, bitky i domov bez nábytku: Expertka popsala covidové peklo tisíců dětí. A prosí o pomoc rodiče Blesk.cz
+
+15. **Zpožděná superdávka způsobuje lidem existenční problémy. Mohou přijít o střechu nad hlavou - iROZHLAS** — iROZHLAS [cs]
+   https://www.irozhlas.cz/zpravy-domov/zpozdena-superdavka-zpusobuje-lidem-existencni-problemy-mohou-prijit-o-strechu_2612211151_eml
+   Zpožděná superdávka způsobuje lidem existenční problémy. Mohou přijít o střechu nad hlavou iROZHLAS
+
+16. **Superdávka: Stát zveřejnil nové normativy na bydlení pro rok 2027 - Finance.cz** — Finance.cz [cs]
+   https://www.finance.cz/aktuality/superdavka-stat-zverejnil-nove-normativy-na-bydleni-pro-rok-2027/
+   Superdávka: Stát zveřejnil nové normativy na bydlení pro rok 2027 Finance.cz
+
+17. **Superdávka (ilustrační foto) | iROZHLAS - spolehlivé zprávy - iROZHLAS** — iROZHLAS [cs]
+   https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ybkcxSXpJamUtVmhHTG05cDd3UmgwUENJNzBGTWd1ZFVNZkIzazF0TUd0UkxQUDZiNXRnWkNEc19UUGFad2VaclRJdDZ6V2NwLWY2Y1YxS2tlbkNrbkNCWUtaNEU0MHc?oc=5
+   Superdávka (ilustrační foto) | iROZHLAS - spolehlivé zprávy iROZHLAS
+
+18. **Ústavní soud chce rozšířit okruh osob, které dosáhnou na příspěvek pro pořízení auta - Finance.cz** — Finance.cz [cs]
+   https://www.finance.cz/clanky/ustavni-soud-chce-rozsirit-okruh-osob-ktere-dosahnou-na-prispevek-pro-porizeni-auta/
+   Ústavní soud chce rozšířit okruh osob, které dosáhnou na příspěvek pro pořízení auta Finance.cz
+
+19. **Pastuchová (ANO): Dnes je Jurečka jedním z nejhlasitějších kritiků. Ale vina jde za ním - ParlamentniListy.cz** — ParlamentniListy.cz [cs]
+   https://www.parlamentnilisty.cz/politika/politici-volicum/Pastuchova-ANO-Dnes-je-Jurecka-jednim-z-nejhlasitejsich-kritiku-Ale-vina-jde-za-nim-801151
+   Pastuchová (ANO): Dnes je Jurečka jedním z nejhlasitějších kritiků. Ale vina jde za ním ParlamentniListy.cz
+
+20. **mBank zvýšila úroky na termínovaných vkladech. Nabízí až 4,30 % ročně - Finance.cz** — Finance.cz [cs]
+   https://www.finance.cz/aktuality/mbank-zvysila-uroky-na-terminovanych-vkladech-nabizi-az-4-30-rocne/
+   mBank zvýšila úroky na termínovaných vkladech. Nabízí až 4,30 % ročně Finance.cz
+
+21. **Mračková Vildumetzová: Lidovci. Napřed seniorům berou, pak jim kážou - ParlamentniListy.cz** — ParlamentniListy.cz [cs]
+   https://www.parlamentnilisty.cz/politika/politici-volicum/Mrackova-Vildumetzova-Lidovci-Napred-seniorum-berou-pak-jim-kazou-801161
+   Mračková Vildumetzová: Lidovci. Napřed seniorům berou, pak jim kážou ParlamentniListy.cz
+
+22. **bEDUin 43/2026: Co nás čeká ve vzdělávání v roce 2027? - EDUin** — EDUin [cs]
+   https://www.eduin.cz/clanky/beduin-43-2026/
+   bEDUin 43/2026: Co nás čeká ve vzdělávání v roce 2027? EDUin
+
+23. **Silnější zbraň proti diskriminaci: Novela má rozšířit pravomoci ombudsmana - Česká justice** — Česká justice [cs]
+   https://www.ceska-justice.cz/2026/12/silnejsi-zbran-diskriminace-ombudsman-pravomoci/
+   Silnější zbraň proti diskriminaci: Novela má rozšířit pravomoci ombudsmana Česká justice
+
+24. **„Diskriminace“ dětí končí. Pošta jim vydá balík i bez doprovodu rodičů - Blesk.cz** — Blesk.cz [cs]
+   https://www.blesk.cz/galerie/zpravy-domaci/473146/diskriminace-deti-konci-posta-jim-vyda-balik-i-bez-doprovodu-rodicu
+   „Diskriminace“ dětí končí. Pošta jim vydá balík i bez doprovodu rodičů Blesk.cz
+
+25. **Novela má rozšířit pravomoci ombudsmana v oblasti rovného zacházení - www.epochtimes.cz** — www.epochtimes.cz [cs]
+   https://www.epochtimes.cz/ceska-republika/novela-ma-rozsirit-pravomoci-ombudsmana-v-oblasti-rovneho-zachazeni-a314053.html?ea_src=frontpage&ea_pos=col-top&ea_elmt=latest-news&ea_cnt=1
+   Novela má rozšířit pravomoci ombudsmana v oblasti rovného zacházení www.epochtimes.cz
+
+26. **Spor o vánoční strom. Žena bránila smrk, starosta si vydal povolení a pokácel ho - iDNES.cz** — iDNES.cz [cs]
+   https://www.idnes.cz/usti/zpravy/kryry-vanocni-strom-smrk-kaceni-ombudsman-rozhodnuti.A261221_120026_usti-zpravy_grr
+   Spor o vánoční strom. Žena bránila smrk, starosta si vydal povolení a pokácel ho iDNES.cz
+
+27. **Dětský ombudsman Martin Beneš: miliony na ochranu práv, nebo na nečinnost? - ParlamentniListy.cz** — ParlamentniListy.cz [cs]
+   https://www.parlamentnilisty.cz/profily/Rostislav-Kotrc-108332/clanek/Detsky-ombudsman-Martin-Benes-miliony-na-ochranu-prav-nebo-na-necinnost-148611
    Dětský ombudsman Martin Beneš: miliony na ochranu práv, nebo na nečinnost? ParlamentniListy.cz
-
-8. **Ombudsman Blesku: Chybný klik ji stál 150 000! Poslala peníze na cizí účet, jeho majitel byl v dluzích - Blesk.cz** — Blesk.cz [cs]
-   https://www.blesk.cz/galerie/radce-pravni-poradna/375868/ombudsman-blesku-chybny-klik-ji-stal-150-000-poslala-penize-na-cizi-ucet-jeho-majitel-byl-v-dluzich?foto=2
-   Ombudsman Blesku: Chybný klik ji stál 150 000! Poslala peníze na cizí účet, jeho majitel byl v dluzích Blesk.cz
-
-9. **Jiří (87) tvrdě naletěl podvodníkům i věštkyni! Takhle poznáte falešné dopisy, popsal Ombudsman Blesku - Blesk.cz** — Blesk.cz [cs]
-   https://www.blesk.cz/galerie/radce-pravni-poradna/946374/jiri-87-tvrde-naletel-podvodnikum-i-vestkyni-takhle-poznate-falesne-dopisy-popsal-ombudsman-blesku?foto=3
-   Jiří (87) tvrdě naletěl podvodníkům i věštkyni! Takhle poznáte falešné dopisy, popsal Ombudsman Blesku Blesk.cz
-
-10. **Polovinu dětí v kojeneckých ústavech tvoří Romové, důvod je hlavně sociální – fotogalerie - Jihlavská Drbna** — Jihlavská Drbna [cs]
-   https://jihlavska.drbna.cz/galerie/clanek/739047-polovinu-deti-v-kojeneckych-ustavech-tvori-romove-duvod-je-hlavne-socialni.html
-   Polovinu dětí v kojeneckých ústavech tvoří Romové, důvod je hlavně sociální – fotogalerie Jihlavská Drbna
-
-11. **Na pětici Romek podezřelých z krádeže upozornil telefonát – fotogalerie - Budějcká Drbna** — Budějcká Drbna [cs]
-   https://budejcka.drbna.cz/galerie/clanek/458035-na-petici-romek-podezrelych-z-kradeze-upozornil-telefonat.html?zpet=%2Fkrimi%2F1139-na-petici-romek-podezrelych-z-kradeze-upozornil-telefonat.html
-   Na pětici Romek podezřelých z krádeže upozornil telefonát – fotogalerie Budějcká Drbna
-
-12. **Honza Bendig a Eliška Mrázová natočili společnou sváteční desku. Vedle "Purpury" si na ní střihli i romský "Vánoční čardáš" - musicserver.cz** — musicserver.cz [cs]
-   https://musicserver.cz/clanek/80615/honza-bendig-a-eliska-mrazova-natocili-spolecnou-svatecni-desku-vedle-purpury-si-na-ni-strihli-i-romsky-vanocni-cardas
-   Honza Bendig a Eliška Mrázová natočili společnou sváteční desku. Vedle "Purpury" si na ní střihli i romský "Vánoční čardáš" musicserver.cz
-
-13. **Vepřín v Letech, který stál v místě romského koncentračního tábora, je zbouraný – fotogalerie - Budějcká Drbna** — Budějcká Drbna [cs]
-   https://budejcka.drbna.cz/galerie/clanek/492242-veprin-v-letech-ktery-stal-v-miste-romskeho-koncentracniho-tabora-je-zbourany.html?zpet=%2Fz-kraje%2F37065-veprin-v-letech-ktery-stal-v-miste-romskeho-koncentracniho-tabora-je-zbourany.html
-   Vepřín v Letech, který stál v místě romského koncentračního tábora, je zbouraný – fotogalerie Budějcká Drbna
-
-14. **Tak změna! Karlos Benda reaguje na přání romské komunity - MMA Shorties** — MMA Shorties [cs]
-   https://mmashorties.cz/tak-zmena-karlos-benda-reaguje-na-prani-romske-komunity/
-   Tak změna! Karlos Benda reaguje na přání romské komunity MMA Shorties
-
-15. **V centru Olomouce se uskutečnila tradiční romská pouť – fotogalerie - Hanácká Drbna** — Hanácká Drbna [cs]
-   https://hanacka.drbna.cz/galerie/clanek/640268-v-centru-olomouce-se-uskutecnila-tradicni-romska-pout.html?zpet=%2Fspolecnost%2F20112-v-centru-olomouce-se-uskutecnila-tradicni-romska-pout.html
-   V centru Olomouce se uskutečnila tradiční romská pouť – fotogalerie Hanácká Drbna
-
-16. **Vánoční trhy mění název oblíbeného nápoje. Je prý rasistický - Aktuálně.cz** — Aktuálně.cz [cs]
-   https://zpravy.aktualne.cz/zahranici/vanocni-trhy-meni-nazev-oblibeneho-napoje-je-pry-rasisticky/r~aaa29ac5afb9949fd90f52f1771a4fc2/
-   Vánoční trhy mění název oblíbeného nápoje. Je prý rasistický Aktuálně.cz
-
-17. **Oblíbený nápoj z vánočních trhů mění název. Je prý rasistický - Deník.cz** — Deník.cz [cs]
-   https://www.denik.cz/evropa/salcburk-vanocni-trhy-napoj-lumumba-rasisticky-nazev/
-   Oblíbený nápoj z vánočních trhů mění název. Je prý rasistický Deník.cz
-
-18. **Odposlouchává mě tajná služba, tvrdí šéfka AfD - Novinky** — Novinky [cs]
-   https://www.novinky.cz/clanek/zahranicni-evropa-odposlouchava-me-tajna-sluzba-tvrdi-sefka-afd-40614583
-   Odposlouchává mě tajná služba, tvrdí šéfka AfD Novinky
-
-19. **Antisemitismus mění svou tvář. Nová zpráva odhaluje znepokojivé trendy v české společnosti - Konzervativní noviny** — Konzervativní noviny [cs]
-   https://www.konzervativninoviny.cz/antisemitismus-meni-svou-tvar-nova-zprava-odhaluje-znepokojive-trendy-v-ceske-spolecnosti/
-   Antisemitismus mění svou tvář. Nová zpráva odhaluje znepokojivé trendy v české společnosti Konzervativní noviny
-
-20. **Zazděné průchody, uřezané lavičky, zrušená hřiště. Duch Chanova obchází už i centrum Mostu - Hospodářské noviny** — Hospodářské noviny [cs]
-   https://archiv.hn.cz/c1-67975070-zazdene-pruchody-urezane-lavicky-zrusena-hriste-duch-chanova-obchazi-uz-i-centrum-mostu
-   Zazděné průchody, uřezané lavičky, zrušená hřiště. Duch Chanova obchází už i centrum Mostu Hospodářské noviny
-
-21. **Chtěli byste ušetřit? Získejte příspěvek na bydlení! – fotogalerie - Budějcká Drbna** — Budějcká Drbna [cs]
-   https://budejcka.drbna.cz/galerie/clanek/456943-chteli-byste-usetrit-ziskejte-prispevek-na-bydleni.html?zpet=%2Fzivot-a-styl%2F6691-chteli-byste-usetrit-ziskejte-prispevek-na-bydleni.html
-   Chtěli byste ušetřit? Získejte příspěvek na bydlení! – fotogalerie Budějcká Drbna
-
-22. **„Budu šťastná, když se budu mýlit.“ Konečná se pustila do vlády za ústupky - ParlamentniListy.cz** — ParlamentniListy.cz [cs]
-   https://www.parlamentnilisty.cz/arena/rozhovory/-Budu-stastna-kdyz-se-budu-mylit-Konecna-se-pustila-do-vlady-za-ustupky-801046
-   „Budu šťastná, když se budu mýlit.“ Konečná se pustila do vlády za ústupky ParlamentniListy.cz
-
-23. **Manželé v důchodu mohou dostávat od státu tisíce korun na bydlení. Při společné penzi 33 500 Kč mohou získat 11 270 Kč - TVGURU.cz** — TVGURU.cz [cs]
-   https://www.tvguru.cz/manzele-v-duchodu-mohou-dostavat-od-statu-tisice-korun/
-   Manželé v důchodu mohou dostávat od státu tisíce korun na bydlení. Při společné penzi 33 500 Kč mohou získat 11 270 Kč TVGURU.cz
-
-24. **Na poště za 400 korun, přes internet úplně zdarma. Důchodci přesto míří osobně k přepážkám - TVGURU.cz** — TVGURU.cz [cs]
-   https://www.tvguru.cz/na-poste-za-400-korun-pres-internet-uplne-zdarma/
-   Na poště za 400 korun, přes internet úplně zdarma. Důchodci přesto míří osobně k přepážkám TVGURU.cz
-
-25. **V zítřejším tištěném vydání Deníku N si můžete přečíst: - Deník N** — Deník N [cs]
-   https://denikn.cz/minuta/2529582/
-   V zítřejším tištěném vydání Deníku N si můžete přečíst: Deník N
-
-26. **Zákon pomůže rodině, ale dluhy vzrostou, varuje prezidentka exekutorské komory a ombudsmanka Blesku - Blesk.cz** — Blesk.cz [cs]
-   https://www.blesk.cz/galerie/radce-pravni-poradna/406781/zakon-pomuze-rodine-ale-dluhy-vzrostou-varuje-prezidentka-exekutorske-komory-a-ombudsmanka-blesku?foto=4
-   Zákon pomůže rodině, ale dluhy vzrostou, varuje prezidentka exekutorské komory a ombudsmanka Blesku Blesk.cz
-
-27. **Vladimíra (70) podvedli přes inzerát: Za sbírkové kousky o Jawě nedostal ani korunu! Co radí Ombudsman? - Blesk.cz** — Blesk.cz [cs]
-   https://www.blesk.cz/galerie/radce-pravni-poradna/1212702/vladimira-70-podvedli-pres-inzerat-za-sbirkove-kousky-o-jawe-nedostal-ani-korunu-co-radi-ombudsman?foto=5
-   Vladimíra (70) podvedli přes inzerát: Za sbírkové kousky o Jawě nedostal ani korunu! Co radí Ombudsman? Blesk.cz
