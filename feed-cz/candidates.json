@@ -1,353 +1,218 @@
 {
-  "generated_utc": "2026-12-22T07:46:51+00:00",
-  "count": 36,
+  "generated_utc": "2026-12-23T01:50:02+00:00",
+  "count": 21,
   "sources": {
     "profile": "cz",
-    "google_news": 150,
+    "google_news": 154,
     "google_news_status": "ok",
     "gdelt": 0,
     "gdelt_status": "disabled",
     "gdelt_note": "GDELT je v tomto profilu vypnutý",
-    "feeds": 1,
+    "feeds": 2,
     "sections": 0,
-    "news_feeds": 0,
-    "watch": 5,
+    "news_feeds": 5,
+    "watch": 4,
     "before_dedup": 74,
-    "total": 65,
-    "skipped_seen": 52,
-    "gn_resolved": 13,
-    "gn_resolve_tried": 13,
-    "dropped_after_resolve": 3,
-    "new": 10,
-    "carried_over": 26,
-    "window_start": "2026-12-21T07:46:58+00:00",
-    "publish_run": true,
+    "total": 64,
+    "skipped_seen": 38,
+    "gn_resolved": 20,
+    "gn_resolve_tried": 20,
+    "dropped_after_resolve": 5,
+    "new": 21,
+    "carried_over": 0,
+    "window_start": "2026-12-22T07:46:51+00:00",
+    "publish_run": false,
     "vps_trigger": "ok"
   },
   "candidates": [
     {
-      "title": "Řečtí neonacisté vtrhli na trh a ničili stánky cizinců - iDNES.tv",
-      "url": "https://tv.idnes.cz/recti-neonaciste-vtrhli-na-trh-a-nicili-stanky-cizincu.A120908_201126_ln-video_sk/foto/nahledy",
-      "source": "iDNES.tv",
-      "snippet": "Řečtí neonacisté vtrhli na trh a ničili stánky cizinců iDNES.tv",
-      "published": "Mon, 21 Dec 2026 12:18:11 GMT",
+      "title": "ZA NATÁLČINÝM VZTEKEM BYL STRACH. PĚSTOUNKA HLEDALA CESTU, JAK JÍ BÝT NABLÍZKU.",
+      "url": "https://iqrs.cz/rozhovor-katka-natalka/",
+      "source": "https://iqrs.cz/feed/",
+      "snippet": "Když si pěstounka vzala Natálku do péče, chtěla jí dát místo, kde se bude cítit v bezpečí. Natálka si ale z prostředí, ve kterém vyrůstala, nesla trauma, které v ní zanechalo hodně strachu. S nástupem do první třídy se její obavy začaly projevovat silněji. Těžko hledala cestu ke spolužákům a v napja",
+      "published": "Tue, 22 Dec 2026 12:07:11 +0000",
       "lang": "cs",
-      "collected_utc": "2026-12-22T07:46:51+00:00"
+      "collected_utc": "2026-12-23T01:50:02+00:00"
     },
     {
-      "title": "Kdo má rodit budoucí Evropany? Jak krajní pravice využívá ochranu žen k omezování jejich práv - Page Not Found",
-      "url": "https://pagenotfound.cz/clanek/kdo-ma-rodit-budouci-evropany-jak-krajni-pravice-vyuziva-ochranu-zen-k-omezovani-jejich-prav",
-      "source": "Page Not Found",
-      "snippet": "Kdo má rodit budoucí Evropany? Jak krajní pravice využívá ochranu žen k omezování jejich práv Page Not Found",
-      "published": "Tue, 22 Dec 2026 05:01:23 GMT",
+      "title": "Juchelka odvolal ředitele Úřadu práce Chlopčíka",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/juchelka-odvolal-reditele-uradu-prace-chlopcika-380676",
+      "source": "https://ct24.ceskatelevize.cz/rss/hlavni-zpravy",
+      "snippet": "Ministr práce a sociálních věcí Aleš Juchelka (ANO) odvolal ředitele Úřadu práce ČR Romana Chlopčíka. Ve funkci byl od letošního února. Končí po dohodě s ministrem, rozhodnutí souvisí se zaváděním takzvané superdávky, sdělil resort. Ministerstvo uvedlo, že chce zefektivnit fungování úřadu, lépe využ",
+      "published": "Tue, 22 Dec 2026 08:01:54 GMT",
       "lang": "cs",
-      "collected_utc": "2026-12-22T07:46:51+00:00"
+      "collected_utc": "2026-12-23T01:50:02+00:00"
     },
     {
-      "title": "Řev, bitky i domov bez nábytku: Expertka popsala covidové peklo tisíců dětí. A prosí o pomoc rodiče - Blesk.cz",
-      "url": "https://www.blesk.cz/galerie/zpravy-domaci/1026162/rev-bitky-i-domov-bez-nabytku-expertka-popsala-covidove-peklo-tisicu-deti-a-prosi-o-pomoc-rodice?foto=18",
-      "source": "Blesk.cz",
-      "snippet": "Řev, bitky i domov bez nábytku: Expertka popsala covidové peklo tisíců dětí. A prosí o pomoc rodiče Blesk.cz",
-      "published": "Mon, 21 Dec 2026 11:47:53 GMT",
+      "title": "Jak krajní pravice ovládla stranu, která měla být alternativou k ODS",
+      "url": "https://denikn.cz/2293717/jak-krajni-pravice-ovladla-stranu-ktera-mela-byt-alternativou-k-ods/",
+      "source": "https://denikn.cz/feed/",
+      "snippet": "Svobodní mají v dolní komoře jediného poslance, přesto strana příklonem k extremistům budí velký rozruch. Kdy stranu plnou pravicových intelektuálů a libertariánů ovládli lidé, kteří místo ekonomických témat hovoří čím dál častěji o národu?",
+      "published": "Tue, 22 Dec 2026 08:26:02 +0000",
       "lang": "cs",
-      "collected_utc": "2026-12-22T07:46:51+00:00"
+      "collected_utc": "2026-12-23T01:50:02+00:00"
     },
     {
-      "title": "Máte nárok na víc? Stát překopal normativy pro superdávku - Penize.cz",
-      "url": "https://www.penize.cz/davka-statni-socialni-pomoci-superdavka/501813-superdavka-normativy-bydleni-2027",
-      "source": "Penize.cz",
-      "snippet": "Máte nárok na víc? Stát překopal normativy pro superdávku Penize.cz",
-      "published": "Tue, 22 Dec 2026 04:05:00 GMT",
+      "title": "„Když vláda něco zmrví, odnese to někdo jiný.“ Opozice se pustila do Juchelky",
+      "url": "https://www.forum24.cz/kdyz-vlada-neco-zmrvi-odnese-to-nekdo-jiny-opozice-se-pustila-do-juchelky",
+      "source": "https://www.forum24.cz/feed/",
+      "snippet": "Po pouhých deseti měsících končí v čele Úřadu práce Roman Chlopčík, kterého do funkce jmenoval ministr práce a sociálních věcí Aleš Juchelka (ANO). Ministerstvo jeho odchod spojuje se zaváděním problematické superdávky. Opozice viní z potíží samotného ministra. Zaznívají i výzvy k jeho odvolání. V ú",
+      "published": "Tue, 22 Dec 2026 12:28:43 +0100",
       "lang": "cs",
-      "collected_utc": "2026-12-22T07:46:51+00:00"
+      "collected_utc": "2026-12-23T01:50:02+00:00"
     },
     {
-      "title": "Požár ubytovny likvidovalo přes 40 hasičských vozů: Dávno tam neměla stát! Kdo zaplatí nákladný zásah? - Blesk.cz",
-      "url": "https://www.blesk.cz/galerie/regiony-praha/1471156/pozar-ubytovny-likvidovalo-pres-40-hasicskych-vozu-davno-tam-nemela-stat-kdo-zaplati-nakladny-zasah?foto=11",
-      "source": "Blesk.cz",
-      "snippet": "Požár ubytovny likvidovalo přes 40 hasičských vozů: Dávno tam neměla stát! Kdo zaplatí nákladný zásah? Blesk.cz",
-      "published": "Sun, 20 Dec 2026 23:52:32 GMT",
+      "title": "Chlopčíkův konec: Juchelka odvolal ředitele Úřadu práce",
+      "url": "https://www.blesk.cz/clanek/zpravy-politika/855453/chlopcikuv-konec-juchelka-odvolal-reditele-uradu-prace.html",
+      "source": "https://www.blesk.cz/rss",
+      "snippet": "Ministr práce a sociálních věcí Aleš Juchelka (ANO) odvolal ředitele Úřadu práce ČR Romana Chlopčíka. V čele úřadu končí po dohodě s ministrem, rozhodnutí souvisí se zaváděním nové dávky státní sociální pomoci, takzvané superdávky, sdělilo dnes ministerstvo ČTK. Ministerstvo chce podle svého vyjádře",
+      "published": "Tue, 22 Dec 2026 12:44:00 +0100",
       "lang": "cs",
-      "collected_utc": "2026-12-22T07:46:51+00:00"
+      "collected_utc": "2026-12-23T01:50:02+00:00"
     },
     {
-      "title": "Kriminalisté z NCOZ obvinili skupinu, která měla v Čechách obchodovat s lidmi formou pracovního vykořisťování - Týdeník Policie",
-      "url": "https://tydenikpolicie.cz/kriminaliste-z-ncoz-obvinili-skupinu-ktera-mela-v-cechach-obchodovat-s-lidmi-formou-pracovniho-vykoristovani/",
-      "source": "Týdeník Policie",
-      "snippet": "Kriminalisté z NCOZ obvinili skupinu, která měla v Čechách obchodovat s lidmi formou pracovního vykořisťování Týdeník Policie",
-      "published": "Mon, 21 Dec 2026 09:44:54 GMT",
+      "title": "Superdávka má první personální důsledky. Juchelka odvolal šéfa Úřadu práce",
+      "url": "https://www.e15.cz/domaci/politika/superdavka-ma-prvni-personalni-dusledky-juchelka-odvolal-sefa-uradu-prace-1438339",
+      "source": "https://www.e15.cz/rss",
+      "snippet": "Ministr práce Aleš Juchelka odvolal generálního ředitele Úřadu práce Romana Chlopčíka. Rozhodnutí souvisí se zaváděním superdávky, kterou provázejí problémy s vyplácením. Úřad dočasně povede Martina Beránková, dosavadní ředitelka středočeské pobočky.",
+      "published": "Tue, 22 Dec 2026 09:45:00 +0100",
       "lang": "cs",
-      "collected_utc": "2026-12-22T07:46:51+00:00"
+      "collected_utc": "2026-12-23T01:50:02+00:00"
     },
     {
-      "title": "Robert Plaga získal chválu za komunikaci. Rozpočet ale kritizují - Blesk.cz",
-      "url": "https://www.blesk.cz/clanek/zpravy-politika/855450/babisuv-slabsi-ministr-plagu-odbornici-ocenuji-za-komunikaci-kritizuji-za-penize-na-skolstvi.html",
-      "source": "Blesk.cz",
-      "snippet": "Robert Plaga získal chválu za komunikaci. Rozpočet ale kritizují Blesk.cz",
-      "published": "Tue, 22 Dec 2026 06:15:00 GMT",
+      "title": "Hodonín u Kunštátu stále láká lyžaře. Na sjezdovce je až 80 centimetrů sněhu - Blanenský deník",
+      "url": "https://blanensky.denik.cz/zpravy-region/hodonin-u-kunstatu-lyzari-skiareal-blanensko-provoz-lyzovani-aktualni-jizni-morava-olesnice/",
+      "source": "Blanenský deník",
+      "snippet": "Hodonín u Kunštátu stále láká lyžaře. Na sjezdovce je až 80 centimetrů sněhu Blanenský deník",
+      "published": "Tue, 22 Dec 2026 11:57:23 GMT",
       "lang": "cs",
-      "collected_utc": "2026-12-22T07:46:51+00:00"
-    },
-    {
-      "title": "Novela má rozšířit pravomoci ombudsmana v oblasti rovného zacházení - Epoch Times",
-      "url": "https://www.epochtimes.cz/ceska-republika/novela-ma-rozsirit-pravomoci-ombudsmana-v-oblasti-rovneho-zachazeni-a314053.html",
-      "source": "Epoch Times",
-      "snippet": "Novela má rozšířit pravomoci ombudsmana v oblasti rovného zacházení Epoch Times",
-      "published": "Mon, 21 Dec 2026 09:14:33 GMT",
-      "lang": "cs",
-      "collected_utc": "2026-12-22T07:46:51+00:00"
-    },
-    {
-      "title": "Starosta si sám povolil pokácet smrk na Vánoce. Možný střet zájmů, varuje ombudsmanka - Česká justice",
-      "url": "https://www.ceska-justice.cz/2026/12/ombudsmanka-kaceni-smrku-kryry/",
-      "source": "Česká justice",
-      "snippet": "Starosta si sám povolil pokácet smrk na Vánoce. Možný střet zájmů, varuje ombudsmanka Česká justice",
-      "published": "Mon, 21 Dec 2026 15:38:41 GMT",
-      "lang": "cs",
-      "collected_utc": "2026-12-22T07:46:51+00:00"
-    },
-    {
-      "title": "Zákon pomůže rodině, ale dluhy vzrostou, varuje prezidentka exekutorské komory a ombudsmanka Blesku - Blesk.cz",
-      "url": "https://www.blesk.cz/galerie/radce-pravni-poradna/406781/zakon-pomuze-rodine-ale-dluhy-vzrostou-varuje-prezidentka-exekutorske-komory-a-ombudsmanka-blesku?foto=3",
-      "source": "Blesk.cz",
-      "snippet": "Zákon pomůže rodině, ale dluhy vzrostou, varuje prezidentka exekutorské komory a ombudsmanka Blesku Blesk.cz",
-      "published": "Mon, 21 Dec 2026 19:15:33 GMT",
-      "lang": "cs",
-      "collected_utc": "2026-12-22T07:46:51+00:00"
-    },
-    {
-      "title": "Nadace OSF rozdělí přes 7,2 milionu eur na posílení demokracie a lidských práv. Podporu získá 69 projektů",
-      "url": "https://osf.cz/2026/12/21/nadace-osf-rozdeli-pres-72-milionu-eur-na-posileni-demokracie-a-lidskych-prav/",
-      "source": "https://osf.cz/feed/",
-      "snippet": "Více než pět set žádostí dorazilo do projektové a systémové výzvy programu Civil Society Fund. Hodnotící komise vybraly celkem 69 projektů organizací z celého Česka, které v příštích letech pomohou rozvíjet občanskou společnost, bránit práva zranitelných skupin ... Celý článek",
-      "published": "Mon, 21 Dec 2026 13:00:54 +0000",
-      "lang": "cs",
-      "collected_utc": "2026-12-22T02:55:05+00:00"
-    },
-    {
-      "title": "Na řešení důsledků kybernetického útoku na systémy státu se budou podílet i armádní specialisté, rozhodla vláda - Vláda České republiky",
-      "url": "https://vlada.gov.cz/cz/media-centrum/aktualne/na-reseni-dusledku-kybernetickeho-utoku-na-systemy-statu-se-budou-podilet-i-armadni-specialiste--rozhodla-vlada-230827/",
-      "source": "Vláda České republiky",
-      "snippet": "Na řešení důsledků kybernetického útoku na systémy státu se budou podílet i armádní specialisté, rozhodla vláda Vláda České republiky",
-      "published": "Mon, 21 Dec 2026 17:13:00 GMT",
-      "lang": "cs",
-      "collected_utc": "2026-12-22T02:55:05+00:00"
-    },
-    {
-      "title": "Factsheet k čtvrtletce 3. Q - Veřejný ochránce práv | Ombudsman",
-      "url": "https://www.ochrance.cz/assets/f91528637fe6-2026-iii-q-shrnuti-vop.pdf",
-      "source": "Veřejný ochránce práv | Ombudsman",
-      "snippet": "Factsheet k čtvrtletce 3. Q Veřejný ochránce práv | Ombudsman",
-      "published": "Sun, 20 Dec 2026 15:58:06 GMT",
-      "lang": "cs",
-      "collected_utc": "2026-12-22T02:55:05+00:00"
-    },
-    {
-      "title": "Jak si Česko stojí v zaměstnávání Ukrajinců? - Člověk v tísni",
-      "url": "https://www.clovekvtisni.cz/srovnani-zamestnavani-ukrajinskych-uprchliku-13935gp",
-      "source": "Člověk v tísni",
-      "snippet": "Jak si Česko stojí v zaměstnávání Ukrajinců? Člověk v tísni",
-      "published": "Mon, 21 Dec 2026 09:03:00 GMT",
-      "lang": "cs",
-      "collected_utc": "2026-12-22T02:55:05+00:00"
-    },
-    {
-      "title": "Benda proti Cavalimu rukavice s romskou vlajkou nevezme. Zápas ale chce - Top-Fight.cz",
-      "url": "https://www.top-fight.cz/benda-cavali-rukavice-romska-vlajka/",
-      "source": "Top-Fight.cz",
-      "snippet": "Benda proti Cavalimu rukavice s romskou vlajkou nevezme. Zápas ale chce Top-Fight.cz",
-      "published": "Mon, 21 Dec 2026 13:08:00 GMT",
-      "lang": "cs",
-      "collected_utc": "2026-12-22T02:55:05+00:00"
-    },
-    {
-      "title": "Oto Bunda a Songs of Roma vydávají nostalgickou vánoční píseň v romštině „Karačoňa“ - Pro kulturu",
-      "url": "https://www.pro-kulturu.cz/oto-bunda-a-songs-of-roma-vydavaji-nostalgickou-vanocni-pisen-v-romstine-karacona/",
-      "source": "Pro kulturu",
-      "snippet": "Oto Bunda a Songs of Roma vydávají nostalgickou vánoční píseň v romštině „Karačoňa“ Pro kulturu",
-      "published": "Mon, 21 Dec 2026 06:00:00 GMT",
-      "lang": "cs",
-      "collected_utc": "2026-12-22T02:55:05+00:00"
+      "collected_utc": "2026-12-23T01:50:02+00:00"
     },
     {
       "title": "Noční hromadná rvačka na náměstí, dva muži skončili v nemocnici - Krimi Plzeň",
-      "url": "https://krimi-plzen.cz/a/rokycany-2026-12-20-164212/",
+      "url": "https://www.krimi-plzen.cz/a/rokycany-2026-12-20-164212/",
       "source": "Krimi Plzeň",
       "snippet": "Noční hromadná rvačka na náměstí, dva muži skončili v nemocnici Krimi Plzeň",
       "published": "Sun, 20 Dec 2026 08:00:00 GMT",
       "lang": "cs",
-      "collected_utc": "2026-12-22T02:55:05+00:00"
+      "collected_utc": "2026-12-23T01:50:02+00:00"
     },
     {
-      "title": "V Lužicích se hrálo na počest zesnulého Igora Zímy. Triumfoval Real Madrid - Hodonínský deník",
-      "url": "https://hodoninsky.denik.cz/fotbal-kraj/vanocni-turnaj-luzice-igor-zima-real-madrid-zahorska-nova-ves/",
-      "source": "Hodonínský deník",
-      "snippet": "V Lužicích se hrálo na počest zesnulého Igora Zímy. Triumfoval Real Madrid Hodonínský deník",
-      "published": "Mon, 21 Dec 2026 12:40:59 GMT",
-      "lang": "cs",
-      "collected_utc": "2026-12-22T02:55:05+00:00"
-    },
-    {
-      "title": "Vytváření inkluzivních a spravedlivých komunit - Intercultural Networks Group (ING)",
-      "url": "https://ing.org/cs/events/creating-inclusive-and-equitable-communities-8/",
-      "source": "Intercultural Networks Group (ING)",
-      "snippet": "Vytváření inkluzivních a spravedlivých komunit Intercultural Networks Group (ING)",
-      "published": "Mon, 21 Dec 2026 15:27:46 GMT",
-      "lang": "cs",
-      "collected_utc": "2026-12-22T02:55:05+00:00"
-    },
-    {
-      "title": "Nic nebude! Karlos Benda vysvětluje, proč ruší vyhrocený souboj s Cavalim - MMA Shorties",
-      "url": "https://mmashorties.cz/nic-nebude-karlos-benda-vysvetluje-proc-rusi-vyhroceny-souboj-s-cavalim/",
-      "source": "MMA Shorties",
-      "snippet": "Nic nebude! Karlos Benda vysvětluje, proč ruší vyhrocený souboj s Cavalim MMA Shorties",
-      "published": "Mon, 21 Dec 2026 16:29:49 GMT",
-      "lang": "cs",
-      "collected_utc": "2026-12-22T02:55:05+00:00"
-    },
-    {
-      "title": "Apu ze Simpsonových asi padáka nedostane. Tvůrce se ohradil proti řečem, že Ind zmizí kvůli rasismu - Blesk.cz",
-      "url": "https://www.blesk.cz/galerie/celebrity-serialy-filmy-kino-a-tv/810019/apu-ze-simpsonovych-asi-padaka-nedostane-tvurce-se-ohradil-proti-recem-ze-ind-zmizi-kvuli-rasismu?foto=16",
-      "source": "Blesk.cz",
-      "snippet": "Apu ze Simpsonových asi padáka nedostane. Tvůrce se ohradil proti řečem, že Ind zmizí kvůli rasismu Blesk.cz",
-      "published": "Mon, 21 Dec 2026 14:27:36 GMT",
-      "lang": "cs",
-      "collected_utc": "2026-12-22T02:55:05+00:00"
-    },
-    {
-      "title": "Vnitro porušilo práva SPD zařazením do zprávy o extremismu za rok 2022, rozhodl soud - ČT24",
-      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/vnitro-porusilo-prava-spd-zarazenim-do-zpravy-o-extremismu-za-rok-2022-rozhodl-soud-374995",
+      "title": "Evropu čeká volební superrok. Krajní pravice může otřást základy EU - ČT24",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/evropu-ceka-volebni-superrok-krajni-pravice-muze-otrast-zaklady-eu-380587",
       "source": "ČT24",
-      "snippet": "Vnitro porušilo práva SPD zařazením do zprávy o extremismu za rok 2022, rozhodl soud ČT24",
-      "published": "Sat, 19 Dec 2026 08:00:00 GMT",
+      "snippet": "Evropu čeká volební superrok. Krajní pravice může otřást základy EU ČT24",
+      "published": "Tue, 22 Dec 2026 05:00:00 GMT",
       "lang": "cs",
-      "collected_utc": "2026-12-22T02:55:05+00:00"
+      "collected_utc": "2026-12-23T01:50:02+00:00"
     },
     {
-      "title": "Le Penová slibuje Ukrajině další zbraně a výcvik, ne však peníze navíc - iDNES.cz",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/le-penova-slibuje-ukrajine-dalsi-zbrane-a-vycvik-ne-vsak-penize-navic.A261221_103932_zahranicni_ijan",
+      "title": "Zakázat AfD? Merz odmítl jít touto cestou - Newstream",
+      "url": "https://www.newstream.cz/politika/zakazat-afd-merz-odmitl-jit-touto-cestou",
+      "source": "Newstream",
+      "snippet": "Zakázat AfD? Merz odmítl jít touto cestou Newstream",
+      "published": "Tue, 22 Dec 2026 08:27:08 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-23T01:50:02+00:00"
+    },
+    {
+      "title": "Superdávka na bydlení se zvýší. V těchto městech si lidé polepší nejvíc - iDNES.cz",
+      "url": "https://www.idnes.cz/ekonomika/domaci/superdavka-na-bydleni-se-zvysi-v-techto-mestech-si-lide-polepsi-nejvic.A261222_083222_ekonomika_pzak",
       "source": "iDNES.cz",
-      "snippet": "Le Penová slibuje Ukrajině další zbraně a výcvik, ne však peníze navíc iDNES.cz",
-      "published": "Mon, 21 Dec 2026 09:47:00 GMT",
+      "snippet": "Superdávka na bydlení se zvýší. V těchto městech si lidé polepší nejvíc iDNES.cz",
+      "published": "Tue, 22 Dec 2026 13:17:00 GMT",
       "lang": "cs",
-      "collected_utc": "2026-12-22T02:55:05+00:00"
+      "collected_utc": "2026-12-23T01:50:02+00:00"
     },
     {
-      "title": "Řev, bitky i domov bez nábytku: Expertka popsala covidové peklo tisíců dětí. A prosí o pomoc rodiče - Blesk.cz",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQY00xWFFxYkpzZnJXV2t4WXZEVENMUW13RFFtMWpLTW5Pc1RqNlB5bjE0bE8wQ054a1dVeUxxakswVXQ4MUppbF9kaTdfMFprUmhjZ2RELUdweWJ2b0RFcGxvSGw1alQ0MWVqSklKdDZQTUszM2ZLQkVRb2ZzenBmZDJvdzJWOGotVEZseDdSQ2U4V20taHAtOHFfNHhVWmtneWtHd1JhUkVhNm83YUtvclRiclZraWprdVhJUEExb3pBNWtCWW1WalFDdmxuUTJnMFg5bDVYWmJqQmhLSnRyeFZfd1VlemdkNWc?oc=5",
+      "title": "Juchelka ukázal na dalšího „viníka“ zpožděné superdávky: před lednovým náporem vyhodil i šéfa Úřadu práce - Hospodářské noviny",
+      "url": "https://archiv.hn.cz/c1-67977060-juchelka-ukazal-na-dalsiho-bdquo-vinika-ldquo-zpozdene-superdavky-pred-lednovym-naporem-vyhodil-i-sefa-uradu-prace",
+      "source": "Hospodářské noviny",
+      "snippet": "Juchelka ukázal na dalšího „viníka“ zpožděné superdávky: před lednovým náporem vyhodil i šéfa Úřadu práce Hospodářské noviny",
+      "published": "Tue, 22 Dec 2026 17:58:00 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-23T01:50:02+00:00"
+    },
+    {
+      "title": "Juchelka odvolal ředitele Úřadu práce ČR Romana Chlopčíka. Kvůli superdávce - Deník.cz",
+      "url": "https://www.denik.cz/cesko/juchelka-odvolal-reditele-uradu-prace-cr-romana-chlopcika-kvuli-superdavce/",
+      "source": "Deník.cz",
+      "snippet": "Juchelka odvolal ředitele Úřadu práce ČR Romana Chlopčíka. Kvůli superdávce Deník.cz",
+      "published": "Tue, 22 Dec 2026 08:15:17 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-23T01:50:02+00:00"
+    },
+    {
+      "title": "Další odchod kvůli superdávce. Šéf Úřadu práce vydržel ve funkci jen deset měsíců - REFRESHER.cz",
+      "url": "https://news.refresher.cz/218932-Dalsi-odchod-kvuli-superdavce-Sef-Uradu-prace-vydrzel-ve-funkci-jen-deset-mesicu",
+      "source": "REFRESHER.cz",
+      "snippet": "Další odchod kvůli superdávce. Šéf Úřadu práce vydržel ve funkci jen deset měsíců REFRESHER.cz",
+      "published": "Tue, 22 Dec 2026 08:30:00 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-23T01:50:02+00:00"
+    },
+    {
+      "title": "Lidé dál zůstávají bez dávek a nemocenské. Rodinám hrozí vážné finanční problémy - TN.cz",
+      "url": "https://tn.nova.cz/zpravodajstvi/clanek/664265-lide-dal-zustavaji-bez-davek-a-nemocenske-rodinam-hrozi-vazne-financni-problemy",
+      "source": "TN.cz",
+      "snippet": "Lidé dál zůstávají bez dávek a nemocenské. Rodinám hrozí vážné finanční problémy TN.cz",
+      "published": "Tue, 22 Dec 2026 19:30:00 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-23T01:50:02+00:00"
+    },
+    {
+      "title": "Kvůli problémům s výplatou dávek končí šéf Úřadu práce ČR - Penize.cz",
+      "url": "https://www.penize.cz/davka-statni-socialni-pomoci-superdavka/501833-kvuli-problemum-s-vyplatou-davek-konci-sef-uradu-prace-cr",
+      "source": "Penize.cz",
+      "snippet": "Kvůli problémům s výplatou dávek končí šéf Úřadu práce ČR Penize.cz",
+      "published": "Tue, 22 Dec 2026 08:25:00 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-23T01:50:02+00:00"
+    },
+    {
+      "title": "Končí šéf Úřadu práce ČR Chlopčík - Novinky",
+      "url": "https://www.novinky.cz/clanek/domaci-konci-sef-uradu-prace-cr-40615086",
+      "source": "Novinky",
+      "snippet": "Končí šéf Úřadu práce ČR Chlopčík Novinky",
+      "published": "Tue, 22 Dec 2026 08:00:23 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-23T01:50:02+00:00"
+    },
+    {
+      "title": "Rok 2026 u Pirátů: Konkrétní výsledky z opozice a plán pro budoucnost Česka - Pirátská strana",
+      "url": "https://www.pirati.cz/jak-pirati-pracuji/rok-2026-u-piratu-konkretni-vysledky-z-opozice-a-plan-pro-budoucnost-ceska/",
+      "source": "Pirátská strana",
+      "snippet": "Rok 2026 u Pirátů: Konkrétní výsledky z opozice a plán pro budoucnost Česka Pirátská strana",
+      "published": "Mon, 21 Dec 2026 13:59:00 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-23T01:50:02+00:00"
+    },
+    {
+      "title": "Spor o vánoční strom. Radnice si nemůže kácet, jak se jí zlíbí, upozornila ombudsmanka - Novinky",
+      "url": "https://www.novinky.cz/clanek/domaci-zpravy-jihomoravsky-kraj-spor-o-vanocni-strom-radnice-si-nemuze-kacet-jak-se-ji-zlibi-upozornila-ombudsmanka-40614966",
+      "source": "Novinky",
+      "snippet": "Spor o vánoční strom. Radnice si nemůže kácet, jak se jí zlíbí, upozornila ombudsmanka Novinky",
+      "published": "Tue, 22 Dec 2026 13:48:22 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-23T01:50:02+00:00"
+    },
+    {
+      "title": "Organizace se obávají změn pravidel ve školních jídelnách. Ministři kroky hájí - ČT24",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/organizace-se-obavaji-zmen-pravidel-ve-skolnich-jidelnach-plaga-i-stastny-kroky-haji-379518",
+      "source": "ČT24",
+      "snippet": "Organizace se obávají změn pravidel ve školních jídelnách. Ministři kroky hájí ČT24",
+      "published": "Sun, 20 Dec 2026 08:00:00 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-23T01:50:02+00:00"
+    },
+    {
+      "title": "Ombudsman Blesku: Zranění páteře překazilo jejich dovolenou snů. Pojišťovna odmítá proplatit storno poplatky - Blesk.cz",
+      "url": "https://www.blesk.cz/galerie/radce-pravni-poradna/439129/ombudsman-blesku-zraneni-patere-prekazilo-jejich-dovolenou-snu-pojistovna-odmita-proplatit-storno-poplatky?foto=3",
       "source": "Blesk.cz",
-      "snippet": "Řev, bitky i domov bez nábytku: Expertka popsala covidové peklo tisíců dětí. A prosí o pomoc rodiče Blesk.cz",
-      "published": "Sun, 20 Dec 2026 16:26:29 GMT",
+      "snippet": "Ombudsman Blesku: Zranění páteře překazilo jejich dovolenou snů. Pojišťovna odmítá proplatit storno poplatky Blesk.cz",
+      "published": "Mon, 21 Dec 2026 22:54:17 GMT",
       "lang": "cs",
-      "collected_utc": "2026-12-22T02:55:05+00:00"
-    },
-    {
-      "title": "Zpožděná superdávka způsobuje lidem existenční problémy. Mohou přijít o střechu nad hlavou - iROZHLAS",
-      "url": "https://www.irozhlas.cz/zpravy-domov/zpozdena-superdavka-zpusobuje-lidem-existencni-problemy-mohou-prijit-o-strechu_2612211151_eml",
-      "source": "iROZHLAS",
-      "snippet": "Zpožděná superdávka způsobuje lidem existenční problémy. Mohou přijít o střechu nad hlavou iROZHLAS",
-      "published": "Mon, 21 Dec 2026 10:51:00 GMT",
-      "lang": "cs",
-      "collected_utc": "2026-12-22T02:55:05+00:00"
-    },
-    {
-      "title": "Superdávka: Stát zveřejnil nové normativy na bydlení pro rok 2027 - Finance.cz",
-      "url": "https://www.finance.cz/aktuality/superdavka-stat-zverejnil-nove-normativy-na-bydleni-pro-rok-2027/",
-      "source": "Finance.cz",
-      "snippet": "Superdávka: Stát zveřejnil nové normativy na bydlení pro rok 2027 Finance.cz",
-      "published": "Mon, 21 Dec 2026 12:07:49 GMT",
-      "lang": "cs",
-      "collected_utc": "2026-12-22T02:55:05+00:00"
-    },
-    {
-      "title": "Superdávka (ilustrační foto) | iROZHLAS - spolehlivé zprávy - iROZHLAS",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ybkcxSXpJamUtVmhHTG05cDd3UmgwUENJNzBGTWd1ZFVNZkIzazF0TUd0UkxQUDZiNXRnWkNEc19UUGFad2VaclRJdDZ6V2NwLWY2Y1YxS2tlbkNrbkNCWUtaNEU0MHc?oc=5",
-      "source": "iROZHLAS",
-      "snippet": "Superdávka (ilustrační foto) | iROZHLAS - spolehlivé zprávy iROZHLAS",
-      "published": "Mon, 21 Dec 2026 11:01:44 GMT",
-      "lang": "cs",
-      "collected_utc": "2026-12-22T02:55:05+00:00"
-    },
-    {
-      "title": "Ústavní soud chce rozšířit okruh osob, které dosáhnou na příspěvek pro pořízení auta - Finance.cz",
-      "url": "https://www.finance.cz/clanky/ustavni-soud-chce-rozsirit-okruh-osob-ktere-dosahnou-na-prispevek-pro-porizeni-auta/",
-      "source": "Finance.cz",
-      "snippet": "Ústavní soud chce rozšířit okruh osob, které dosáhnou na příspěvek pro pořízení auta Finance.cz",
-      "published": "Mon, 21 Dec 2026 23:04:44 GMT",
-      "lang": "cs",
-      "collected_utc": "2026-12-22T02:55:05+00:00"
-    },
-    {
-      "title": "Pastuchová (ANO): Dnes je Jurečka jedním z nejhlasitějších kritiků. Ale vina jde za ním - ParlamentniListy.cz",
-      "url": "https://www.parlamentnilisty.cz/politika/politici-volicum/Pastuchova-ANO-Dnes-je-Jurecka-jednim-z-nejhlasitejsich-kritiku-Ale-vina-jde-za-nim-801151",
-      "source": "ParlamentniListy.cz",
-      "snippet": "Pastuchová (ANO): Dnes je Jurečka jedním z nejhlasitějších kritiků. Ale vina jde za ním ParlamentniListy.cz",
-      "published": "Mon, 21 Dec 2026 13:01:00 GMT",
-      "lang": "cs",
-      "collected_utc": "2026-12-22T02:55:05+00:00"
-    },
-    {
-      "title": "mBank zvýšila úroky na termínovaných vkladech. Nabízí až 4,30 % ročně - Finance.cz",
-      "url": "https://www.finance.cz/aktuality/mbank-zvysila-uroky-na-terminovanych-vkladech-nabizi-az-4-30-rocne/",
-      "source": "Finance.cz",
-      "snippet": "mBank zvýšila úroky na termínovaných vkladech. Nabízí až 4,30 % ročně Finance.cz",
-      "published": "Mon, 21 Dec 2026 12:47:41 GMT",
-      "lang": "cs",
-      "collected_utc": "2026-12-22T02:55:05+00:00"
-    },
-    {
-      "title": "Mračková Vildumetzová: Lidovci. Napřed seniorům berou, pak jim kážou - ParlamentniListy.cz",
-      "url": "https://www.parlamentnilisty.cz/politika/politici-volicum/Mrackova-Vildumetzova-Lidovci-Napred-seniorum-berou-pak-jim-kazou-801161",
-      "source": "ParlamentniListy.cz",
-      "snippet": "Mračková Vildumetzová: Lidovci. Napřed seniorům berou, pak jim kážou ParlamentniListy.cz",
-      "published": "Mon, 21 Dec 2026 20:02:00 GMT",
-      "lang": "cs",
-      "collected_utc": "2026-12-22T02:55:05+00:00"
-    },
-    {
-      "title": "bEDUin 43/2026: Co nás čeká ve vzdělávání v roce 2027? - EDUin",
-      "url": "https://www.eduin.cz/clanky/beduin-43-2026/",
-      "source": "EDUin",
-      "snippet": "bEDUin 43/2026: Co nás čeká ve vzdělávání v roce 2027? EDUin",
-      "published": "Mon, 21 Dec 2026 11:05:28 GMT",
-      "lang": "cs",
-      "collected_utc": "2026-12-22T02:55:05+00:00"
-    },
-    {
-      "title": "Silnější zbraň proti diskriminaci: Novela má rozšířit pravomoci ombudsmana - Česká justice",
-      "url": "https://www.ceska-justice.cz/2026/12/silnejsi-zbran-diskriminace-ombudsman-pravomoci/",
-      "source": "Česká justice",
-      "snippet": "Silnější zbraň proti diskriminaci: Novela má rozšířit pravomoci ombudsmana Česká justice",
-      "published": "Mon, 21 Dec 2026 09:43:39 GMT",
-      "lang": "cs",
-      "collected_utc": "2026-12-22T02:55:05+00:00"
-    },
-    {
-      "title": "„Diskriminace“ dětí končí. Pošta jim vydá balík i bez doprovodu rodičů - Blesk.cz",
-      "url": "https://www.blesk.cz/galerie/zpravy-domaci/473146/diskriminace-deti-konci-posta-jim-vyda-balik-i-bez-doprovodu-rodicu",
-      "source": "Blesk.cz",
-      "snippet": "„Diskriminace“ dětí končí. Pošta jim vydá balík i bez doprovodu rodičů Blesk.cz",
-      "published": "Mon, 21 Dec 2026 06:58:45 GMT",
-      "lang": "cs",
-      "collected_utc": "2026-12-22T02:55:05+00:00"
-    },
-    {
-      "title": "Spor o vánoční strom. Žena bránila smrk, starosta si vydal povolení a pokácel ho - iDNES.cz",
-      "url": "https://www.idnes.cz/usti/zpravy/kryry-vanocni-strom-smrk-kaceni-ombudsman-rozhodnuti.A261221_120026_usti-zpravy_grr",
-      "source": "iDNES.cz",
-      "snippet": "Spor o vánoční strom. Žena bránila smrk, starosta si vydal povolení a pokácel ho iDNES.cz",
-      "published": "Mon, 21 Dec 2026 11:14:00 GMT",
-      "lang": "cs",
-      "collected_utc": "2026-12-22T02:55:05+00:00"
-    },
-    {
-      "title": "Dětský ombudsman Martin Beneš: miliony na ochranu práv, nebo na nečinnost? - ParlamentniListy.cz",
-      "url": "https://www.parlamentnilisty.cz/profily/Rostislav-Kotrc-108332/clanek/Detsky-ombudsman-Martin-Benes-miliony-na-ochranu-prav-nebo-na-necinnost-148611",
-      "source": "ParlamentniListy.cz",
-      "snippet": "Dětský ombudsman Martin Beneš: miliony na ochranu práv, nebo na nečinnost? ParlamentniListy.cz",
-      "published": "Mon, 21 Dec 2026 06:45:00 GMT",
-      "lang": "cs",
-      "collected_utc": "2026-12-22T02:55:05+00:00"
+      "collected_utc": "2026-12-23T01:50:02+00:00"
     }
   ]
 }
