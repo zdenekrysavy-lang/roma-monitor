@@ -1,30 +1,210 @@
 {
-  "generated_utc": "2026-12-24T01:52:29+00:00",
-  "count": 109,
+  "generated_utc": "2026-12-24T07:45:18+00:00",
+  "count": 128,
   "sources": {
     "profile": "world",
-    "google_news": 163,
+    "google_news": 158,
     "google_news_status": "ok",
-    "gdelt": 20,
-    "gdelt_status": "ok",
-    "gdelt_note": "",
+    "gdelt": 0,
+    "gdelt_status": "rate_limited",
+    "gdelt_note": "HTTP 429 (rate-limit)",
     "feeds": 42,
-    "sections": 3,
+    "sections": 2,
     "news_feeds": 0,
-    "watch": 6,
-    "before_dedup": 227,
-    "total": 203,
-    "skipped_seen": 94,
-    "gn_resolved": 86,
-    "gn_resolve_tried": 88,
+    "watch": 8,
+    "before_dedup": 205,
+    "total": 185,
+    "skipped_seen": 165,
+    "gn_resolved": 20,
+    "gn_resolve_tried": 20,
     "dropped_after_resolve": 0,
-    "new": 109,
-    "carried_over": 0,
+    "new": 20,
+    "carried_over": 108,
     "window_start": "2026-12-23T07:44:03+00:00",
-    "publish_run": false,
+    "publish_run": true,
     "vps_trigger": "ok"
   },
   "candidates": [
+    {
+      "title": "Ján Hero: Ježiša neprijali, podobne ako mnohých Rómov - Roma Television",
+      "url": "https://romatv.sk/zaujimavosti/j%C3%A1n-hero-je%C5%BEi%C5%A1a-neprijali-podobne-ako-mnoh%C3%BDch-r%C3%B3mov/1401303",
+      "source": "Roma Television",
+      "snippet": "Ján Hero: Ježiša neprijali, podobne ako mnohých Rómov Roma Television",
+      "published": "Thu, 24 Dec 2026 05:44:00 GMT",
+      "lang": "sk",
+      "collected_utc": "2026-12-24T07:45:18+00:00"
+    },
+    {
+      "title": "Silvester v Bratislave 2026: Centrum ožije koncertmi, no aj tento rok bude bez ohňostroja - Metropola-online - Metropola-online",
+      "url": "https://casopismetropola.sk/silvester-v-bratislave-2026-centrum-ozije-koncertmi-no-aj-tento-rok-bude-bez-ohnostroja/",
+      "source": "Metropola-online",
+      "snippet": "Silvester v Bratislave 2026: Centrum ožije koncertmi, no aj tento rok bude bez ohňostroja - Metropola-online Metropola-online",
+      "published": "Wed, 23 Dec 2026 14:38:43 GMT",
+      "lang": "sk",
+      "collected_utc": "2026-12-24T07:45:18+00:00"
+    },
+    {
+      "title": "Hrozí, že segregáciu v bežných školách priznáme, ale nebudeme ju odstraňovať, píše v komentári Vlado Rafael - Denník N",
+      "url": "https://dennikn.sk/minuta/6460497/",
+      "source": "Denník N",
+      "snippet": "Hrozí, že segregáciu v bežných školách priznáme, ale nebudeme ju odstraňovať, píše v komentári Vlado Rafael Denník N",
+      "published": "Tue, 22 Dec 2026 14:14:50 GMT",
+      "lang": "sk",
+      "collected_utc": "2026-12-24T07:45:18+00:00"
+    },
+    {
+      "title": "Pozrite si program Slovenského rozhlasu - STVR",
+      "url": "https://www.stvr.sk/radio/program/11400/2944585",
+      "source": "STVR",
+      "snippet": "Pozrite si program Slovenského rozhlasu STVR",
+      "published": "Tue, 22 Dec 2026 22:01:35 GMT",
+      "lang": "sk",
+      "collected_utc": "2026-12-24T07:45:18+00:00"
+    },
+    {
+      "title": "Abandonul școlar, prevenit printr-un proiect de trei ani destinat copiilor romi - noi.md",
+      "url": "https://noi.md/md/societate/abandonul-scolar-prevenit-printr-un-proiect-de-trei-ani-destinat-copiilor-romi?prev=1&%3B%3Bfbclid=IwAR1PPyXitSblDqzbQ9imFjA5DStHWuV6f7HbD6RM-FKceQJKIT8a7Tw2uQY",
+      "source": "noi.md",
+      "snippet": "Abandonul școlar, prevenit printr-un proiect de trei ani destinat copiilor romi noi.md",
+      "published": "Wed, 23 Dec 2026 21:46:27 GMT",
+      "lang": "ro",
+      "collected_utc": "2026-12-24T07:45:18+00:00"
+    },
+    {
+      "title": "Romanul, în sărbătoarea diversității etnice și culturale - Roman TV",
+      "url": "https://romantv.ro/2026/12/23/romanul-in-sarbatoarea-diversitatii-etnice-si-culturale/",
+      "source": "Roman TV",
+      "snippet": "Romanul, în sărbătoarea diversității etnice și culturale Roman TV",
+      "published": "Wed, 23 Dec 2026 16:11:39 GMT",
+      "lang": "ro",
+      "collected_utc": "2026-12-24T07:45:18+00:00"
+    },
+    {
+      "title": "Sute de mii de grauri au invadat Roma și îi înnebunesc pe locuitori - noi.md",
+      "url": "https://noi.md/md/stiinta-si-it/sute-de-mii-de-grauri-au-invadat-roma-si-ii-innebunesc-pe-locuitori?prev=1&%3Bfbclid=IwAR30veptFxYg4oBzYz07CfF80Yoc3dxKC_IYRSoB_cb0cqBQ0HSAvepWXzg",
+      "source": "noi.md",
+      "snippet": "Sute de mii de grauri au invadat Roma și îi înnebunesc pe locuitori noi.md",
+      "published": "Wed, 23 Dec 2026 20:03:45 GMT",
+      "lang": "ro",
+      "collected_utc": "2026-12-24T07:45:18+00:00"
+    },
+    {
+      "title": "Lorena Rosa: «Hay cosas recreadas basadas en sus vidas, pero yo no le llamaría ficción» - La Voz de Galicia",
+      "url": "https://www.lavozdegalicia.es/noticia/pontevedra/2026/12/24/lorena-rosa-recreadas-basadas-vidas-llamaria-ficcion/0003_202612P24C4993.htm",
+      "source": "La Voz de Galicia",
+      "snippet": "Lorena Rosa: «Hay cosas recreadas basadas en sus vidas, pero yo no le llamaría ficción» La Voz de Galicia",
+      "published": "Thu, 24 Dec 2026 04:01:14 GMT",
+      "lang": "es",
+      "collected_utc": "2026-12-24T07:45:18+00:00"
+    },
+    {
+      "title": "Placement d’un enfant des gens du voyage: Denzel pourra passer Noël \"dans sa famille\" - BFM",
+      "url": "https://www.bfmtv.com/police-justice/placement-d-un-enfant-des-gens-du-voyage-denzel-pourra-passer-noel-dans-sa-famille_AD-202612240078.html",
+      "source": "BFM",
+      "snippet": "Placement d’un enfant des gens du voyage: Denzel pourra passer Noël \"dans sa famille\" BFM",
+      "published": "Thu, 24 Dec 2026 06:18:11 GMT",
+      "lang": "fr",
+      "collected_utc": "2026-12-24T07:45:18+00:00"
+    },
+    {
+      "title": "Gens du voyage : Denzel, l'enfant placé, va retrouver sa famille ce jeudi pour passer Noël chez sa tante - France 3 Régions",
+      "url": "https://france3-regions.franceinfo.fr/bretagne/morbihan/pontivy/gens-du-voyage-denzel-l-enfant-place-va-retrouver-sa-famille-ce-jeudi-pour-passer-noel-chez-sa-tante-3470972.html",
+      "source": "France 3 Régions",
+      "snippet": "Gens du voyage : Denzel, l'enfant placé, va retrouver sa famille ce jeudi pour passer Noël chez sa tante France 3 Régions",
+      "published": "Thu, 24 Dec 2026 06:57:48 GMT",
+      "lang": "fr",
+      "collected_utc": "2026-12-24T07:45:18+00:00"
+    },
+    {
+      "title": "Gens du voyage : « J’ai essayé de vivre en appartement… mais j’étouffais », des terrains familiaux plébiscités mais encore trop rares en Gironde - Sud Ouest",
+      "url": "https://www.sudouest.fr/gironde/gens-du-voyage-j-ai-essaye-de-vivre-en-appartement-mais-j-etouffais-des-terrains-familiaux-plebiscites-mais-encore-trop-rares-en-gironde-31913392.php",
+      "source": "Sud Ouest",
+      "snippet": "Gens du voyage : « J’ai essayé de vivre en appartement… mais j’étouffais », des terrains familiaux plébiscités mais encore trop rares en Gironde Sud Ouest",
+      "published": "Thu, 24 Dec 2026 06:30:00 GMT",
+      "lang": "fr",
+      "collected_utc": "2026-12-24T07:45:18+00:00"
+    },
+    {
+      "title": "Les gens du voyage et les enfants de l’État - Breizh-info.com",
+      "url": "https://www.breizh-info.com/2026/12/24/266506/les-gens-du-voyage-et-les-enfants-de-letat/",
+      "source": "Breizh-info.com",
+      "snippet": "Les gens du voyage et les enfants de l’État Breizh-info.com",
+      "published": "Thu, 24 Dec 2026 06:53:29 GMT",
+      "lang": "fr",
+      "collected_utc": "2026-12-24T07:45:18+00:00"
+    },
+    {
+      "title": "Morbihan : Denzel, 9 ans, va finalement être hébergé chez sa tante après des tensions dans la communauté des gens du voyage - La Montagne",
+      "url": "https://www.lamontagne.fr/lorient-56100/faits-divers/morbihan-denzel-9ans-va-finalement-etre-heberge-chez-sa-tante-apres-des-tensions-dans-la-communaute-des-gens-du-voyage_15117316/",
+      "source": "La Montagne",
+      "snippet": "Morbihan : Denzel, 9 ans, va finalement être hébergé chez sa tante après des tensions dans la communauté des gens du voyage La Montagne",
+      "published": "Thu, 24 Dec 2026 06:55:00 GMT",
+      "lang": "fr",
+      "collected_utc": "2026-12-24T07:45:18+00:00"
+    },
+    {
+      "title": "ORROLI - \"Ho visto anche degli zingari felici\", una serata dedicata a Claudio Lolli e alla vera canzone d'autore - Newsarde.it",
+      "url": "https://www.newsarde.it/dai-comuni/%F0%9F%86%95orroli-ho-visto-anche-degli-zingari-felici-una-serata-dedicata-a-claudio-lolli-e-alla-vera-canzone-dautore/",
+      "source": "Newsarde.it",
+      "snippet": "ORROLI - \"Ho visto anche degli zingari felici\", una serata dedicata a Claudio Lolli e alla vera canzone d'autore Newsarde.it",
+      "published": "Thu, 24 Dec 2026 06:33:18 GMT",
+      "lang": "it",
+      "collected_utc": "2026-12-24T07:45:18+00:00"
+    },
+    {
+      "title": "«Δώστε λεφτά για να μην κλέβουμε»: Επανέρχονται οι συνδικαλιστές Ρομά - Thita News",
+      "url": "https://www.thitanews.gr/doste-lefta-gia-na-min-klevoume-epanerchontai-oi-syndikalistes-roma/",
+      "source": "Thita News",
+      "snippet": "«Δώστε λεφτά για να μην κλέβουμε»: Επανέρχονται οι συνδικαλιστές Ρομά Thita News",
+      "published": "Wed, 23 Dec 2026 14:14:09 GMT",
+      "lang": "el",
+      "collected_utc": "2026-12-24T07:45:18+00:00"
+    },
+    {
+      "title": "Tak luksusowo mieszka Don Vasyl. Zobacz bogate wnętrza domu artysty! - GP24",
+      "url": "https://gp24.pl/zloto-krysztaly-i-cyganska-dusza-tak-wyglada-luksusowa-rezydencja-dona-vasyla-24-12-2026/ar/c9p2-29417133",
+      "source": "GP24",
+      "snippet": "Tak luksusowo mieszka Don Vasyl. Zobacz bogate wnętrza domu artysty! GP24",
+      "published": "Thu, 24 Dec 2026 05:14:19 GMT",
+      "lang": "pl",
+      "collected_utc": "2026-12-24T07:45:18+00:00"
+    },
+    {
+      "title": "Borys Szyc mieszka w warszawskiej willi wartej miliony. Na ekranie jest twardzielem, a w życiu prywatnym? - Gazeta Krakowska",
+      "url": "https://gazetakrakowska.pl/borys-szyc-mieszka-w-warszawskiej-willi-wartej-miliony-na-ekranie-jest-twardzielem-a-w-zyciu-prywatnym/ar/c1p2-29624395",
+      "source": "Gazeta Krakowska",
+      "snippet": "Borys Szyc mieszka w warszawskiej willi wartej miliony. Na ekranie jest twardzielem, a w życiu prywatnym? Gazeta Krakowska",
+      "published": "Wed, 23 Dec 2026 07:46:30 GMT",
+      "lang": "pl",
+      "collected_utc": "2026-12-24T07:45:18+00:00"
+    },
+    {
+      "title": "Liga 40-latków. Galeria Jurajska Team z awansem na fotel lidera - wCzestochowie.pl",
+      "url": "https://wczestochowie.pl/liga-40-latkow-galeria-jurajska-team-z-awansem-na-fotel-lidera/",
+      "source": "wCzestochowie.pl",
+      "snippet": "Liga 40-latków. Galeria Jurajska Team z awansem na fotel lidera wCzestochowie.pl",
+      "published": "Tue, 22 Dec 2026 12:06:30 GMT",
+      "lang": "pl",
+      "collected_utc": "2026-12-24T07:45:18+00:00"
+    },
+    {
+      "title": "Oto wyliczenia brutto i netto emerytur po waloryzacji 2027 - Gazeta Pomorska",
+      "url": "https://pomorska.pl/ile-wyniosa-emerytury-i-renty-w-2027-takie-sa-aktualne-prognozy-marcowej-waloryzacji-23-12-2026/gh/c1p2-29616445/3",
+      "source": "Gazeta Pomorska",
+      "snippet": "Oto wyliczenia brutto i netto emerytur po waloryzacji 2027 Gazeta Pomorska",
+      "published": "Tue, 22 Dec 2026 21:47:35 GMT",
+      "lang": "pl",
+      "collected_utc": "2026-12-24T07:45:18+00:00"
+    },
+    {
+      "title": "Emerytury 2026 - tabela netto. Tyle na konto przeleje ZUS - wyliczenia - Gazeta Pomorska",
+      "url": "https://pomorska.pl/co-oznacza-15-emerytura-w-grudniu-2026-tabela-wyliczen-netto-i-terminy-wyplat-23-12-2026/gh/c1p2-29621683/3",
+      "source": "Gazeta Pomorska",
+      "snippet": "Emerytury 2026 - tabela netto. Tyle na konto przeleje ZUS - wyliczenia Gazeta Pomorska",
+      "published": "Tue, 22 Dec 2026 21:47:38 GMT",
+      "lang": "pl",
+      "collected_utc": "2026-12-24T07:45:18+00:00"
+    },
     {
       "title": "Romani Literature",
       "url": "https://rroma.org/romani-literature-2/?utm_source=rss&utm_medium=rss&utm_campaign=romani-literature-2",
@@ -355,15 +535,6 @@
       "source": "Eurosport",
       "snippet": "#VOCE De la Roma la Londra. Pe ce stadioane se fac cele mai multe schimbări din cauza accidentărilor Eurosport",
       "published": "Wed, 23 Dec 2026 07:49:00 GMT",
-      "lang": "ro",
-      "collected_utc": "2026-12-24T01:52:29+00:00"
-    },
-    {
-      "title": "Abandonul școlar, prevenit printr-un proiect de trei ani destinat copiilor romi - noi.md",
-      "url": "https://noi.md/md/societate/abandonul-scolar-prevenit-printr-un-proiect-de-trei-ani-destinat-copiilor-romi?%3Bfbclid=IwAR0LC__Iq-GmwdxOsvdyUlz062NAintZof2EwH7vZrzK42KSJ7dvKykbkK0_aem_Aeyq7JrUq_mVLNiNjBQwN6pCrolhUJJ9_qDd7qZTw_Sy_THoYDw8GG4AcO-iiMbXRegoS2YOym6R78dmFxJPfZJLKQaJ4U4_XdWiTKP6PA6bng&prev=1&utm_source=chatgpt.com",
-      "source": "noi.md",
-      "snippet": "Abandonul școlar, prevenit printr-un proiect de trei ani destinat copiilor romi noi.md",
-      "published": "Wed, 23 Dec 2026 14:26:15 GMT",
       "lang": "ro",
       "collected_utc": "2026-12-24T01:52:29+00:00"
     },
