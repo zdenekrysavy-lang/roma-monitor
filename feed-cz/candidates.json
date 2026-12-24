@@ -1,30 +1,93 @@
 {
-  "generated_utc": "2026-12-24T02:00:13+00:00",
-  "count": 24,
+  "generated_utc": "2026-12-24T07:46:40+00:00",
+  "count": 30,
   "sources": {
     "profile": "cz",
-    "google_news": 153,
+    "google_news": 148,
     "google_news_status": "ok",
     "gdelt": 0,
     "gdelt_status": "disabled",
     "gdelt_note": "GDELT je v tomto profilu vypnutý",
     "feeds": 3,
     "sections": 0,
-    "news_feeds": 5,
-    "watch": 4,
-    "before_dedup": 73,
-    "total": 65,
-    "skipped_seen": 41,
-    "gn_resolved": 20,
-    "gn_resolve_tried": 20,
-    "dropped_after_resolve": 0,
-    "new": 24,
-    "carried_over": 0,
+    "news_feeds": 4,
+    "watch": 3,
+    "before_dedup": 67,
+    "total": 61,
+    "skipped_seen": 53,
+    "gn_resolved": 8,
+    "gn_resolve_tried": 8,
+    "dropped_after_resolve": 1,
+    "new": 7,
+    "carried_over": 23,
     "window_start": "2026-12-23T07:46:38+00:00",
-    "publish_run": false,
+    "publish_run": true,
     "vps_trigger": "ok"
   },
   "candidates": [
+    {
+      "title": "Ajťák z Brna se přestěhoval do romské osady a začal tam pomáhat. Díky AI může odejít z IT a dělat to naplno - CzechCrunch",
+      "url": "https://cc.cz/ajtak-z-brna-se-prestehoval-do-romske-osady-a-zacal-tam-pomahat-diky-ai-muze-odejit-z-it-a-delat-to-naplno/",
+      "source": "CzechCrunch",
+      "snippet": "Ajťák z Brna se přestěhoval do romské osady a začal tam pomáhat. Díky AI může odejít z IT a dělat to naplno CzechCrunch",
+      "published": "Thu, 24 Dec 2026 06:03:09 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-24T07:46:40+00:00"
+    },
+    {
+      "title": "„Ku*vy, táhněte!“ Neonacisté číhali na pochod Prague Pride s nadávkami a vejci - Blesk.cz",
+      "url": "https://www.blesk.cz/galerie/regiony-praha/674095/ku-vy-tahnete-neonaciste-cihali-na-pochod-prague-pride-s-nadavkami-a-vejci?foto=17",
+      "source": "Blesk.cz",
+      "snippet": "„Ku*vy, táhněte!“ Neonacisté číhali na pochod Prague Pride s nadávkami a vejci Blesk.cz",
+      "published": "Wed, 23 Dec 2026 13:14:18 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-24T07:46:40+00:00"
+    },
+    {
+      "title": "Nezvládnutá superdávka. Ministr Juchelka odvolal ředitele Úřadu práce Chlopčíka - Echo24",
+      "url": "https://www.echo24.cz/a/H4Csf/zpravy-domov-nezvladl-superdavku-ministr-juchelka-odvolal-reditele-uradu-prace-chlopcik",
+      "source": "Echo24",
+      "snippet": "Nezvládnutá superdávka. Ministr Juchelka odvolal ředitele Úřadu práce Chlopčíka Echo24",
+      "published": "Tue, 22 Dec 2026 08:23:00 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-24T07:46:40+00:00"
+    },
+    {
+      "title": "Juchelka odvolal ředitele Úřadu práce ČR Romana Chlopčíka - České noviny",
+      "url": "https://www.ceskenoviny.cz/zpravy/2918741",
+      "source": "České noviny",
+      "snippet": "Juchelka odvolal ředitele Úřadu práce ČR Romana Chlopčíka České noviny",
+      "published": "Tue, 22 Dec 2026 07:10:00 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-24T07:46:40+00:00"
+    },
+    {
+      "title": "Požár ubytovny likvidovalo přes 40 hasičských vozů: Dávno tam neměla stát! Kdo zaplatí nákladný zásah? - Blesk.cz",
+      "url": "https://www.blesk.cz/galerie/regiony-praha/1471156/pozar-ubytovny-likvidovalo-pres-40-hasicskych-vozu-davno-tam-nemela-stat-kdo-zaplati-nakladny-zasah?foto=3",
+      "source": "Blesk.cz",
+      "snippet": "Požár ubytovny likvidovalo přes 40 hasičských vozů: Dávno tam neměla stát! Kdo zaplatí nákladný zásah? Blesk.cz",
+      "published": "Wed, 23 Dec 2026 18:28:46 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-24T07:46:40+00:00"
+    },
+    {
+      "title": "Plaga: Nové platové tabulky pro učitele mohou začít platit nejdříve v únoru 2027 - Učitelské noviny",
+      "url": "https://www.ucitelskenoviny.cz/plaga-nove-platove-tabulky-pro-ucitele-mohou-zacit-platit-nejdrive-v-unoru-2027",
+      "source": "Učitelské noviny",
+      "snippet": "Plaga: Nové platové tabulky pro učitele mohou začít platit nejdříve v únoru 2027 Učitelské noviny",
+      "published": "Thu, 24 Dec 2026 06:47:28 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-24T07:46:40+00:00"
+    },
+    {
+      "title": "Svlékání do naha, dřepování, toaleťák jen na požádání: Ombudsmanka Šabatová kritizuje policejní cely - Blesk.cz",
+      "url": "https://www.blesk.cz/galerie/regiony-brno/679376/svlekani-do-naha-drepovani-toaletak-jen-na-pozadani-ombudsmanka-sabatova-kritizuje-policejni-cely?foto=11",
+      "source": "Blesk.cz",
+      "snippet": "Svlékání do naha, dřepování, toaleťák jen na požádání: Ombudsmanka Šabatová kritizuje policejní cely Blesk.cz",
+      "published": "Wed, 23 Dec 2026 15:18:09 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-24T07:46:40+00:00"
+    },
     {
       "title": "Nechceme dělat všechno najednou.",
       "url": "https://iqrs.cz/nechceme-delat-vsechno-najednou/",
@@ -193,15 +256,6 @@
       "source": "CNN Prima NEWS",
       "snippet": "Čekání na peníze ze superdávky CNN Prima NEWS",
       "published": "Tue, 22 Dec 2026 20:35:00 GMT",
-      "lang": "cs",
-      "collected_utc": "2026-12-24T02:00:13+00:00"
-    },
-    {
-      "title": "Požár ubytovny likvidovalo přes 40 hasičských vozů: Dávno tam neměla stát! Kdo zaplatí nákladný zásah? - Blesk.cz",
-      "url": "https://www.blesk.cz/galerie/regiony-praha/1471156/pozar-ubytovny-likvidovalo-pres-40-hasicskych-vozu-davno-tam-nemela-stat-kdo-zaplati-nakladny-zasah?foto=12",
-      "source": "Blesk.cz",
-      "snippet": "Požár ubytovny likvidovalo přes 40 hasičských vozů: Dávno tam neměla stát! Kdo zaplatí nákladný zásah? Blesk.cz",
-      "published": "Wed, 23 Dec 2026 19:21:55 GMT",
       "lang": "cs",
       "collected_utc": "2026-12-24T02:00:13+00:00"
     },
