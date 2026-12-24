@@ -1,484 +1,436 @@
-# Kandidáti — 2026-12-23T07:44:03+00:00 (121 položek)
+# Kandidáti — 2026-12-24T01:52:29+00:00 (109 položek)
 
-_Zdroje: Google News 165 · GDELT 19 (ok) · feedy 33 · watch 7_
+_Zdroje: Google News 163 · GDELT 20 (ok) · feedy 42 · watch 6_
 
-1. **Zlaté stromčeky, svetlá a bankovky! Takto vyzerajú Vianoce u bohatých Rómov - Plus JEDEN DEŇ** — Plus JEDEN DEŇ [sk]
-   https://www1.pluska.sk/regiony/taketo-vianoce-inde-neuvidite-romske-domacnosti-vyrazaju-dych-zlatom-svetlami-a-luxusom
-   Zlaté stromčeky, svetlá a bankovky! Takto vyzerajú Vianoce u bohatých Rómov Plus JEDEN DEŇ
+1. **Romani Literature** — https://rroma.org/feed/ [en]
+   https://rroma.org/romani-literature-2/?utm_source=rss&utm_medium=rss&utm_campaign=romani-literature-2
+   The article introduces Romani literature as a diverse, multilingual tradition that has gained greater international visibility since the 2000s, through […]
 
-2. **V Ružomberku pribudne 36 bytov pre ľudí v náročnej životnej situácii - TERAZ.sk** — TERAZ.sk [sk]
-   https://www.teraz.sk/najnovsie/v-ruzomberku-pribudne-36-bytov-pre-lud/1017291-clanok.html
-   V Ružomberku pribudne 36 bytov pre ľudí v náročnej životnej situácii TERAZ.sk
+2. **Christmas Song** — https://rroma.org/feed/ [en]
+   https://rroma.org/christmas-song/?utm_source=rss&utm_medium=rss&utm_campaign=christmas-song
+   Slovene Roma music group Romano Glauso and singer Nina Brasseur have released a Christmas song titled “Božič je” (“It Is […]
 
-3. **Brazil to grant approval for ​US ambassador, US to restore Brazilian diplomat’s visa - WTVB** — WTVB [en]
-   https://wtvbam.com/2026/12/22/brazil-to-grant-approval-for-us-ambassador-us-to-restore-brazilian-diplomats-visa/
-   Brazil to grant approval for ​US ambassador, US to restore Brazilian diplomat’s visa WTVB
+3. **Greece and Vouchers** — https://rroma.org/feed/ [en]
+   https://rroma.org/greece-and-vouchers/?utm_source=rss&utm_medium=rss&utm_campaign=greece-and-vouchers
+   Greece’s Minister of Social Cohesion and Family, Domna Michailidou, said that Roma make up 6% of beneficiaries of the food-aid […]
 
-4. **Interul lui Chivu a pierdut Supercupa Italiei, scor 1-2 cu Lazio Roma - romania-actualitati.ro** — romania-actualitati.ro [ro]
-   https://www.romania-actualitati.ro/stiri/sport/interul-lui-chivu-a-pierdut-supercupa-italiei-scor-1-2-cu-lazio-roma-id239526.html
-   Interul lui Chivu a pierdut Supercupa Italiei, scor 1-2 cu Lazio Roma romania-actualitati.ro
+4. **Housing** — https://rroma.org/feed/ [en]
+   https://rroma.org/housing/?utm_source=rss&utm_medium=rss&utm_campaign=housing
+   Construction is underway on a two-unit, two-storey residential building in the Gorica Roma settlement in Sarajevo, intended to provide permanent […]
 
-5. **Italian Open (Rome) 2027 – Tenis Masters 1000 Dates, Venue, Points & Results - 懂球帝** — 懂球帝 [ro]
-   https://m.dongqiudi.com/ro/tennis/masters/italian-open
-   Italian Open (Rome) 2027 – Tenis Masters 1000 Dates, Venue, Points & Results 懂球帝
+5. **Šerif Bakić: Romska muzika i igra su naše kulturno blago koje ne smemo da zaboravimo** — https://rominfomedia.rs/feed/ [sr]
+   https://rominfomedia.rs/2026/12/23/serif-bakic-romska-muzika-i-igra-su-nase-kulturno-blago-koje-ne-smemo-da-zaboravimo/
+   Tradicionalna romska muzika, pesma i igra predstavljaju neprocenjiv deo kulturnog identiteta Roma, ali su tokom poslednjih decenija pretrpele velike promene. O značaju očuvanja romskog muzičkog nasleđ
 
-6. **„AMENȚA” – despre noi și copiii noștri: un nou podcast dedicat sănătății și bunăstării copiilor din comunitățile rome - Ministerul Sănătății al Republicii Moldova** — Ministerul Sănătății al Republicii Moldova [ro]
-   https://ms.gov.md/comunicare/amenta-despre-noi-si-copiii-nostri-un-nou-podcast-dedicat-sanatatii-si-bunastarii-copiilor-din-comunitatile-rome/
-   „AMENȚA” – despre noi și copiii noștri: un nou podcast dedicat sănătății și bunăstării copiilor din comunitățile rome Ministerul Sănătății al Republicii Moldova
+6. **Modernizacija pruge kroz Leskovac izazvala brojne primedbe: Ivana Ranđelović upozorava na mogući saobraćajni kolaps** — https://rominfomedia.rs/feed/ [sr]
+   https://rominfomedia.rs/2026/12/23/modernizacija-pruge-kroz-leskovac-izazvala-brojne-primedbe-ivana-randjelovic-upozorava-na-moguci-saobracajni-kolaps/
+   Na Nacrt prostornog plana železničkog koridora od Brestovca do granice sa Severnom Makedonijom pristigle su 84 primedbe građana, javnih preduzeća i institucija. Najviše nezadovoljstva izazvalo je plan
 
-7. **Vestea Nașterii Domnului, adusă de colindători la Centrul Eparhial din Tulcea - Trinitas TV** — Trinitas TV [ro]
-   https://www.trinitas.tv/vestea-nasterii-domnului-adusa-de-colindatori-la-centrul-eparhial-din-tulcea/
-   Vestea Nașterii Domnului, adusă de colindători la Centrul Eparhial din Tulcea Trinitas TV
+7. **LESKOVAC: Predložena reorganizacija mesnih zajednica zbog malog broja birača, inicijativa i za formiranje nove MZ Ohridska** — https://rominfomedia.rs/feed/ [sr]
+   https://rominfomedia.rs/2026/12/23/leskovac-predlozena-reorganizacija-mesnih-zajednica-zbog-malog-broja-biraca-inicijativa-i-za-formiranje-nove-mz-ohridska/
+   Na sednici Gradskog veća Grada Leskovca, održanoj danas, 23. decembra, u Svečanoj sali Skupštine grada, razmatran je predlog pokretanja postupka teritorijalne reorganizacije pojedinih mesnih zajednica
 
-8. **Senatorul american John McCain pledează din nou pentru alegeri libere şi corecte în Moldova - Europa Liberă Moldova** — Europa Liberă Moldova [ro]
-   https://www.europalibera.md/a/1415754.html
-   Senatorul american John McCain pledează din nou pentru alegeri libere şi corecte în Moldova Europa Liberă Moldova
+8. **Isplate iz budžeta Grada Leskovca** — https://rominfomedia.rs/feed/ [sr]
+   https://rominfomedia.rs/2026/12/23/isplate-iz-budzeta-grada-leskovca-125/
+   Iz budžeta Grada Leskovca danas je isplaćeno 9.451.734 dinara. Za sufinansiranje troškova boravka dece u privatnim vrtićima za novembar mesec izdvojeno je: 4.220.391 dinar za PPU Agnes Viktorija 1.902
 
-9. **Sushi Gitano: la joya gastronómica de este 2026 que nació en la zona Sur de Jerez: "Un sueño cumplido" - Diario de Jerez** — Diario de Jerez [es]
-   https://www.diariodejerez.es/que-hacer/sushi-gitano-joya-gastronomica-2026_0_2008799703.html
-   Sushi Gitano: la joya gastronómica de este 2026 que nació en la zona Sur de Jerez: "Un sueño cumplido" Diario de Jerez
+9. **Neviem, či existujú tradičné rómske Vianoce. Tie naše sú aj o duchovne a pomoci druhým** — https://romanoforum.dennikn.sk/feed/ [sk]
+   https://romanoforum.dennikn.sk/neviem-ci-existuju-tradicne-romske-vianoce-tie-nase-su-aj-o-duchovne-a-pomoci-druhym/
+   Niektorí Rómovia vo vylúčených komunitách strádajú na Vianoce rovnako ako počas zvyšku roka.
 
-10. **El corazón flamenco de Jerez prepara una cita navideña única: su propio Belén Viviente Gitanos por Santiago - Diario de Jerez** — Diario de Jerez [es]
-   https://www.diariodejerez.es/que-hacer/corazon-flamenco-jerez-prepara-cita_0_2008802937.html
-   El corazón flamenco de Jerez prepara una cita navideña única: su propio Belén Viviente Gitanos por Santiago Diario de Jerez
+10. **Aj školy s výlučne rómskymi žiakmi odmietajú učiť rómčinu, hoci môže byť mostom k slovenčine, hovorí pedagogička Lenka Goroľová** — https://romanoforum.dennikn.sk/feed/ [sk]
+   https://romanoforum.dennikn.sk/aj-skoly-s-vylucne-romskymi-ziakmi-odmietaju-ucit-romcinu-hoci-moze-byt-mostom-k-slovencine-hovori-pedagogicka-lenka-gorolova/
+   „Nejde len o to, že spojíme rómskych a nerómskych žiakov do jednej triedy. Inklúzia znamená oveľa viac,“ hovorí výskumníčka.
 
-11. **Masterclass sobre la preservación de la documentación de la música y la cultura gitanas - Universitat Autònoma de Barcelona** — Universitat Autònoma de Barcelona [es]
-   https://www.uab.cat/web/detalle-de-noticia/i-masterclass-/i-sobre-la-preservacion-de-la-documentacion-de-la-musica-y-la-cultura-gitanas-1345737668076.html?cid=1345737668076&d=Touch&noticiaid=1346012614341&pagename=ESAGED%2FPage%2FTemplatePageDetallNoticia_RWD
-   Masterclass sobre la preservación de la documentación de la música y la cultura gitanas Universitat Autònoma de Barcelona
+11. **Pomáha kvír Rómom. Niektorí sa necítia byť prijatí ani doma, ani v spoločnosti, ani v LGBTQ+ komunite, hovorí aktivista David Tišer** — https://romanoforum.dennikn.sk/feed/ [sk]
+   https://romanoforum.dennikn.sk/pomaha-kvir-romom-niektori-sa-necitia-byt-prijati-ani-doma-ani-v-spolocnosti-ani-v-lgbtq-komunite-hovori-aktivista-david-tiser/
+   Témy rómskych kvír ľudí otvárame tak, aby sme nenapádali rómsku kultúru, hovorí zakladateľ českého združenia ARA ART.
 
-12. **Marcelo Véliz encabeza la "Fiesta Gitana" este sábado en Santiago - www.terraviva.com.ar** — www.terraviva.com.ar [es]
-   https://www.terraviva.com.ar/noticia/marcelo-vliz-encabeza-la-fiesta-gitana-este-sbado-en-santiago
-   Marcelo Véliz encabeza la "Fiesta Gitana" este sábado en Santiago www.terraviva.com.ar
+12. **Speváčka Gitana: Vytvoriť pekný zvuk v slovenčine je umenie, rómske slová sa dajú krajšie zaobliť** — https://romanoforum.dennikn.sk/feed/ [sk]
+   https://romanoforum.dennikn.sk/spevacka-gitana-vytvorit-pekny-zvuk-v-slovencine-je-umenie-romske-slova-sa-daju-krajsie-zaoblit/
+   V hudbe prerazí najmä to, čo je založené na jednoduchosti a je „nevyčistené“, hovorí hudobná skladateľka Adriana Dráfiová.
 
-13. **Plus d’une centaine de terrains pour gens du voyage vont être créés autour de Rennes : voici où - Le Télégramme** — Le Télégramme [fr]
-   https://www.letelegramme.fr/ille-et-vilaine/rennes-35000/plus-dune-centaine-de-terrains-pour-gens-du-voyage-vont-etre-crees-autour-de-rennes-voici-ou-7185032.php
-   Plus d’une centaine de terrains pour gens du voyage vont être créés autour de Rennes : voici où Le Télégramme
+13. **Tanec sme obmedzili na diskotéky, málokedy sa hýbeme spontánne, hovorí umelkyňa Veronika Kačová** — https://romanoforum.dennikn.sk/feed/ [sk]
+   https://romanoforum.dennikn.sk/tanec-sme-obmedzili-na-diskoteky-malokedy-sa-hybeme-spontanne-hovori-umelkyna-veronika-kacova/
+   „Uvedomujú si muži, že niekedy držia ženy v určitých reťaziach očakávaní?“ pýta sa speváčka a novinárka.
 
-14. **Affaire Denzel : l’enfant de la communauté des gens du voyage devrait être confié à des membres de sa famille avant Noël - L’Écho Républicain** — L’Écho Républicain [fr]
-   https://www.lechorepublicain.fr/france-monde/actualites/affaire-denzel-lenfant-de-la-communaute-des-gens-du-voyage-devrait-etre-confie-a-des-membres-de-sa-famille-avant-noel_15115768/
-   Affaire Denzel : l’enfant de la communauté des gens du voyage devrait être confié à des membres de sa famille avant Noël L’Écho Républicain
+14. **Deti by mali mať možnosť hudbu nielen počúvať, ale aj tvoriť, hovorí klavirista Robert Šarišský** — https://romanoforum.dennikn.sk/feed/ [sk]
+   https://romanoforum.dennikn.sk/deti-by-mali-mat-moznost-hudbu-nielen-pocuvat-ale-aj-tvorit-hovori-klavirista-robert-sarissky/
+   „Za každým vystúpením, ktoré poslucháč vníma ako niekoľko minút hudby, sú hodiny prípravy, opakovania a hľadania správneho výrazu,“ hovorí pedagóg.
 
-15. **Д-р Дияна Кирилова представи книгата си „Смисълът и перспективите в образованието през погледа на някои ромски жени“ в София - БТА** — БТА [bg]
-   https://www.bta.bg/bg/news/bulgaria/1252324-d-r-diyana-kirilova-predstavi-knigata-si-smisalat-i-perspektivite-v-obrazovanie
-   Д-р Дияна Кирилова представи книгата си „Смисълът и перспективите в образованието през погледа на някои ромски жени“ в София БТА
+15. **Rómska hudba nie je len melódia, sú v nej príbehy našich predkov, hovorí pedagogický asistent Milan Bindatsch** — https://romanoforum.dennikn.sk/feed/ [sk]
+   https://romanoforum.dennikn.sk/romska-hudba-nie-je-len-melodia-su-v-nej-pribehy-nasich-predkov-hovori-pedagogicky-asistent-milan-bindatsch/
+   Ako mladý sníval o vystúpení na rómskom festivale, nedávno sa mu s detským súborom Romano Vodi tento sen splnil.
 
-16. **Общинският съвет в Горна Оряховица прие актуализиране на програмата за управление и разпореждане с имоти общинска собственост за 2026 г. - Утро Русе** — Утро Русе [bg]
-   https://utroruse.com/article/1349867/
-   Общинският съвет в Горна Оряховица прие актуализиране на програмата за управление и разпореждане с имоти общинска собственост за 2026 г. Утро Русе
+16. **Tri roky hrali ľuďom v osadách. Prvý koncert vyzeral, akoby tam prišli Beatles, hovoria punkáči z Rozporu** — https://romanoforum.dennikn.sk/feed/ [sk]
+   https://romanoforum.dennikn.sk/tri-roky-hrali-ludom-v-osadach-prvy-koncert-vyzeral-akoby-tam-prisli-beatles-hovoria-punkaci-z-rozporu/
+   „Pred prvým turné som nevedel, čo mám od koncertov čakať, ale keď som videl radosť tých deciek – to bola zverina,“ spomína si spevák Fabko.
 
-17. **Market Pass: Ο Πρόεδρος της Ελλάν Πασσέ καλεί τους Ρομά να κατεβάσουν τα βίντεο με τα γεμάτα καλάθια - ANT1 TV** — ANT1 TV [el]
-   https://www.antenna.gr/news/amp/koinonia/article/4/kqdlfg5prpin89dlf8l1yeln/market-pass-o-proedros-tis-ellan-passe-kalei-toys-roma-na-katevasoyn-ta-vinteo-me-ta-gemata-kalathia
-   Market Pass: Ο Πρόεδρος της Ελλάν Πασσέ καλεί τους Ρομά να κατεβάσουν τα βίντεο με τα γεμάτα καλάθια ANT1 TV
+17. **Andro klasi na kamenas phandle socijaliko grupi, aľe cikne Slovakiji. E Alma andal o Zvolen phandel jekhetanes lačho sikhaďipen la inkluzijaha** — https://romanoforum.dennikn.sk/feed/ [sk]
+   https://romanoforum.dennikn.sk/andro-klasi-na-kamenas-phandle-socijaliko-grupi-ale-cikne-slovakiji-e-alma-andal-o-zvolen-phandel-jekhetanes-lacho-sikhadipen-la-inkluzijaha/
+   „Amen na kamas te ačhel mindig le donorengere lovendar, aľe te sikhavel, so džal mištes the so bi musaj paľis te poťinel o them,“ phenel o Juraj Hipš, savo zathoďa la škola.
 
-18. **Don Vasyl ma troje dzieci. Syn króla Cyganów zwany jest „łamaczem kobiecych serc” [23.12.2026] - Gazeta Pomorska** — Gazeta Pomorska [pl]
-   https://pomorska.pl/don-vasyl-ma-troje-dzieci-syn-krola-cyganow-zwany-jest-lamaczem-kobiecych-serc-23-12-2026/gh/c1p2-29423099
-   Don Vasyl ma troje dzieci. Syn króla Cyganów zwany jest „łamaczem kobiecych serc” [23.12.2026] Gazeta Pomorska
+18. **Ma asan, the o Roma šaj aven buťikane tele voďate, hoj imar len nane zor** — https://romanoforum.dennikn.sk/feed/ [sk]
+   https://romanoforum.dennikn.sk/ma-asan-the-o-roma-saj-aven-butikane-tele-vodate-hoj-imar-len-nane-zor/
+   „Varesave manuša pen ľikeren avka, sar te bi buťakere tele voďate sas thodo ča pedal ole dženen, saven hin “normalno buťi sikhaďipen the dživipen”, irinel e pedagogikaňi asistentka andal o Jarovnice.
 
-19. **Dziani z Katarzyną Cichopek - Gazeta Pomorska** — Gazeta Pomorska [pl]
-   https://pomorska.pl/don-vasyl-ma-troje-dzieci-syn-krola-cyganow-zwany-jest-lamaczem-kobiecych-serc-23-12-2026/gh/c1p2-29423099/2
-   Dziani z Katarzyną Cichopek Gazeta Pomorska
+19. **Vanesa Horáková má novú lásku. Fanúšikov čaká ďalšie prekvapenie - Roma Television** — Roma Television [sk]
+   https://romatv.sk/kultura/vanesa-hor%C3%A1kov%C3%A1-m%C3%A1-nov%C3%BA-l%C3%A1sku-fan%C3%BA%C5%A1ikov-%C4%8Dak%C3%A1-%C4%8Fal%C5%A1ie-prekvapenie/1401300
+   Vanesa Horáková má novú lásku. Fanúšikov čaká ďalšie prekvapenie Roma Television
 
-20. **Jestem Romni. Kobieta między dumą a podwójną dyskryminacją - Dziennik Wałbrzych** — Dziennik Wałbrzych [pl]
-   https://dziennik.walbrzych.pl/jestem-romni-kobieta-miedzy-duma-a-podwojna-dyskryminacja/
-   Jestem Romni. Kobieta między dumą a podwójną dyskryminacją Dziennik Wałbrzych
+20. **Hiri: Rómska firma dáva prácu Rómom. O 24 bytov má záujem až 500 ľudí - Roma Television** — Roma Television [sk]
+   https://romatv.sk/slovensko/hiri-r%C3%B3mska-firma-d%C3%A1va-pr%C3%A1cu-r%C3%B3mom-o-24-bytov-m%C3%A1-z%C3%A1ujem-a%C5%BE-500-%C4%BEud%C3%AD/1401301
+   Hiri: Rómska firma dáva prácu Rómom. O 24 bytov má záujem až 500 ľudí Roma Television
 
-21. **Te archiwalne zdjęcia przywołują wspomnienia i pokazują miasto, którego już nie ma. Tak wyglądała Łódź w latach 60 - Express Ilustrowany** — Express Ilustrowany [pl]
-   https://expressilustrowany.pl/te-archiwalne-zdjecia-przywoluja-wspomnienia-i-pokazuja-miasto-ktorego-juz-nie-ma-tak-wygladala-lodz-w-latach-60/gh/c15-844463/6
-   Te archiwalne zdjęcia przywołują wspomnienia i pokazują miasto, którego już nie ma. Tak wyglądała Łódź w latach 60 Express Ilustrowany
+21. **Razia v Zlatých Klasoch pre korupciu. Starostu vraj odviedli v putách - Roma Television** — Roma Television [sk]
+   https://romatv.sk/krimi/razia-v-zlat%C3%BDch-klasoch-pre-korupciu-starostu-vraj-odviedli-v-put%C3%A1ch/1401302
+   Razia v Zlatých Klasoch pre korupciu. Starostu vraj odviedli v putách Roma Television
 
-22. **We Francji ważne społecznie sprawy załatwia się jednak „na ulicy” - nczas.info** — nczas.info [pl]
-   https://nczas.info/2026/12/23/francja-zamieszki-morbihan-sprawy-na-ulicy/
-   We Francji ważne społecznie sprawy załatwia się jednak „na ulicy” nczas.info
+22. **František Majerský o Kolačkove Veľká časť Rómov sa sťahovať nechce. Pre vás sú to chatrče, ale pre nás domov, odkázali štátu - Postoj** — Postoj [sk]
+   https://www.postoj.sk/205090/velka-cast-romov-sa-stahovat-nechce-pre-vas-su-to-chatrce-ale-pre-nas-domov-odkazali-statu
+   František Majerský o Kolačkove Veľká časť Rómov sa sťahovať nechce. Pre vás sú to chatrče, ale pre nás domov, odkázali štátu Postoj
 
-23. **Сборник « Классика в джазе . Classical in Jazz . Solvejg Song » ( винил ) ** — km.ru [Russian]
-   https://www.km.ru/muzyka/926374-sbornik-klassika-v-dzhaze-classical-jazz-solvejg-s-song-vinil
+23. **Rómske Vianoce nie sú o hlučnej zábave. Najkrajší zvyk nasleduje po štedrej večeri a zaručene vás dojme - Dobré noviny** — Dobré noviny [sk]
+   https://www.dobrenoviny.sk/230831/romske-vianoce-nie-su-o-hlucnej-zabave-najkrajsi-zvyk-nasleduje-po-stedrej-veceri-a-zarucene-vas-dojme
+   Rómske Vianoce nie sú o hlučnej zábave. Najkrajší zvyk nasleduje po štedrej večeri a zaručene vás dojme Dobré noviny
 
-24. **Group Accused of Armed Robbery at Boerum Hill Pizzeria** — bkreader.com [English]
-   https://www.bkreader.com/in-other-brooklyn-news/group-accused-of-armed-robbery-at-boerum-hill-pizzeria-13159007
+24. **Rómovia spúšťajú petíciu a plánujú protest pred Úradom vlády - fotogaléria 1 - Aktuality** — Aktuality [sk]
+   https://www.aktuality.sk/foto/221260/romovia-spustaju-peticiu-a-planuju-protest-pred-uradom-vlady/1/detail/
+   Rómovia spúšťajú petíciu a plánujú protest pred Úradom vlády - fotogaléria 1 Aktuality
 
-25. **Χρυσό Παπούτσι : Στη 10η θέση ανέβηκε ο Βαγγέλης Παυλίδης – Η κατάταξη των κορυφαίων σκόρερ** — inewsgr.com [Greek]
-   https://www.inewsgr.com/227/chryso-papoutsi-sti-10i-thesi-anevike-o-vangelis-pavlidis--i-katataxi-ton-koryfaion-skorer.htm
-
-26. **Vienna Memorial** — https://rroma.org/feed/ [en]
-   https://rroma.org/vienna-memorial-4/?utm_source=rss&utm_medium=rss&utm_campaign=vienna-memorial-4
-   Austria’s National Fund has formed a 17-member jury to oversee an artistic competition for a central memorial in Vienna to […]
-
-27. **SAREK** — https://rroma.org/feed/ [en]
-   https://rroma.org/sarek/?utm_source=rss&utm_medium=rss&utm_campaign=sarek
-   The SAREC international conference in Budapest examined how museums can present Roma culture through genuine collaboration, participation, and self-representation, rather […]
-
-28. **Desecration** — https://rroma.org/feed/ [en]
-   https://rroma.org/desecration/?utm_source=rss&utm_medium=rss&utm_campaign=desecration
-   Threatening messages were painted on the gate of a Muslim prayer house in Bajmok, Serbia, on the Hungarian border, two […]
-
-29. **What a B.S.** — https://rroma.org/feed/ [en]
-   https://rroma.org/what-a-b-s/?utm_source=rss&utm_medium=rss&utm_campaign=what-a-b-s
-   Krzysztof Rutkowski, a self employed detective, has emphasized his close ties to Roma. The millionaire detective claims that the Roma […]
-
-30. **18 godina „Kluba prijateljstva“ leskovačkog Udruženja penzionera grada** — https://rominfomedia.rs/feed/ [sr]
-   https://rominfomedia.rs/2026/12/22/18-godina-kluba-prijateljstva-leskovackog-udruzenja-penzionera-grada/
-   Popodnevnim matineom penzionera u velikoj sali Udruženja penzionera grada Leskovca, tokom dana u utorak, 22. decembra odlazeće 2026. godine, obeležena je 18. godišnjica „Kluba prijateljstva“ starih gr
-
-31. **Čuvanjem romskog jezika čuvamo identitet i budućnost romskog naroda (VIDEO)** — https://rominfomedia.rs/feed/ [sr]
-   https://rominfomedia.rs/2026/12/22/cuvanjem-romskog-jezika-cuvamo-identitet-i-buducnost-romskog-naroda-video/
-   Prevođenje Novog zaveta na romski jezik predstavlja značajan doprinos očuvanju romskog jezika, kulture i identiteta, ali i mogućnost da pripadnici romske zajednice versku literaturu čitaju i razumeju 
-
-32. **Zdravlje žene kroz različite životne faze** — https://rominfomedia.rs/feed/ [sr]
-   https://rominfomedia.rs/2026/12/22/zdravlje-zene-kroz-razlicite-zivotne-faze/
-   Autor: Spec. dr med. Sunčica Rončević Janković Cilj lečenja nije da zaustavimo menopauzu, već da ženi omogućimo da kroz ovaj životni period prođe uz očuvan kvalitet života i zdravlje. Žensko telo prol
-
-33. **Živkovo u sredu bez struje sedam sati zbog radova na elektroenergetskoj mreži** — https://rominfomedia.rs/feed/ [sr]
-   https://rominfomedia.rs/2026/12/22/zivkovo-u-sredu-bez-struje-sedam-sati-zbog-radova-na-elektroenergetskoj-mrezi/
-   Meštani sela Živkovo, na teritoriji grada Leskovca, u sredu, 23. decembra, biće bez električne energije u periodu od 9 do 16 časova, saopšteno je iz Elektrodistribucije Leskovac. Do privremenog prekid
-
-34. **Dve nezgode na području Leskovca, širom Srbije više od 1.200 pijanih vozača** — https://rominfomedia.rs/feed/ [sr]
-   https://rominfomedia.rs/2026/12/22/dve-nezgode-na-podrucju-leskovca-sirom-srbije-vise-od-1-200-pijanih-vozaca/
-   Na području Policijske uprave Leskovac tokom prethodnog dana dogodile su se dve saobraćajne nezgode u kojima je jedna osoba zadobila lakše telesne povrede, saopštila je policija. Istovremeno, završena
-
-35. **Isplate iz budžeta Grada Leskovca** — https://rominfomedia.rs/feed/ [sr]
-   https://rominfomedia.rs/2026/12/22/isplate-iz-budzeta-grada-leskovca-124/
-   Iz budžeta Grada Leskovca danas je isplaćeno ukupno 47.280.830 dinara, a najveći deo sredstava usmeren je za zarade zaposlenih u Predškolskoj ustanovi „Vukica Mitrović“. Za isplatu novembarskih zarada
-
-36. **Speváčka Dominika Novotná: Rusínske dediny postupne miznú, čoskoro sa môžu stať len miestami pre turistov** — https://romanoforum.dennikn.sk/feed/ [sk]
-   https://romanoforum.dennikn.sk/spevacka-dominika-novotna-rusinske-dediny-postupne-miznu-coskoro-sa-mozu-stat-len-miestami-pre-turistov/
-   „My Rusíni nie sme jediný národ na svete, ktorý nemá vlastný štát,“ hovorí vysokoškolská pedagogička.
-
-37. **Keď prídu psy, ožijú aj spomienky. V Kráľovskom Chlmci pomáhajú seniorom aj zachránené šteniatka** — https://romanoforum.dennikn.sk/feed/ [sk]
-   https://romanoforum.dennikn.sk/ked-pridu-psy-oziju-aj-spomienky-v-kralovskom-chlmci-pomahaju-seniorom-aj-zachranene-steniatka/
-   Domov sociálnych služieb organizuje pre seniorov stretnutia s terapeutickým psom, ktorý im pomáha oživovať spomienky, prebúdza emócie a prináša pocit blízkosti.
-
-38. **Boschitscha le flogoskere grupnenca** — https://rss.orf.at/roma.xml [rom]
-   https://volksgruppen.orf.at/roma/stories/3384697/
-   Andi boschitschani cajt o ORF thaneskero schtudijo Burgenland jek pantsch orengeri barikani sendung le anaveha „Boschitscha le flogoskere grupnenca“ khelel. I sendung le kultureli taj tschibtschakere 
-
-39. **Gedenkstätte für Rom:nja und Sinti:zze: Jury startet Arbeit** — ORF Volksgruppen – Roma [de]
-   https://volksgruppen.orf.at/roma/meldungen/stories/3384701/
-   Die Angehörigen der Volksgruppe der Rom:nja und Sinti:zze setzen sich seit Jahren für einen zentralen Ort des Gedenkens an die im Nationalsozialismus verfolgten und ermordeten Angehörigen ihrer Volksg
-
-40. **WALKING ON EGGSHELLS BY MELISA - ERGO Network** — ERGO Network [en]
-   https://ergonetwork.org/2026/12/walking-on-eggshells/
-   WALKING ON EGGSHELLS BY MELISA ERGO Network
-
-41. **The Duality of Being Half-Roma - ERGO Network** — ERGO Network [en]
-   https://ergonetwork.org/2026/12/the-duality-of-being-half-roma/
-   The Duality of Being Half-Roma ERGO Network
-
-42. **Doručovanie zásielok do osád - Roma Television** — Roma Television [sk]
-   https://romatv.sk/topic/doru%C4%8Dovanie-z%C3%A1sielok-do-os%C3%A1d
-   Doručovanie zásielok do osád Roma Television
-
-43. **Kosová varuje. Rodiny v Kolačkove strávia Vianoce v ohrození - Roma Television** — Roma Television [sk]
-   https://romatv.sk/slovensko/kosov%C3%A1-varuje-rodiny-v-kola%C4%8Dkove-str%C3%A1via-vianoce-v-ohrozen%C3%AD/1401299
-   Kosová varuje. Rodiny v Kolačkove strávia Vianoce v ohrození Roma Television
-
-44. **Hrozí, že segregáciu v bežných školách priznáme, ale nebudeme ju odstraňovať - Denník N** — Denník N [sk]
-   https://dennikn.sk/6458341/hrozi-ze-segregaciu-v-beznych-skolach-prizname-ale-nebudeme-ju-odstranovat/
-   Hrozí, že segregáciu v bežných školách priznáme, ale nebudeme ju odstraňovať Denník N
-
-45. **Premiér si len zaväzuje „nevyspytateľný“ klub OĽaNO, Rómov treba na armádu v osadách pripraviť (podcast) - fotogaléria 1 - Aktuality** — Aktuality [sk]
-   https://www.aktuality.sk/foto/779300/premier-si-len-zavazuje-nevyspytatelny-klub-olano-romov-treba-na-armadu-v-osadach-pripravit-podcast/1/detail/
-   Premiér si len zaväzuje „nevyspytateľný“ klub OĽaNO, Rómov treba na armádu v osadách pripraviť (podcast) - fotogaléria 1 Aktuality
-
-46. **Primáška Botošová: Mať hudbu v krvi je stereotyp. Niektorí Slováci chcú Rómov vidieť iba vo farebných krojoch (rozhovor) - fotogaléria 1 - Aktuality** — Aktuality [sk]
-   https://www.aktuality.sk/foto/pdKIklG/primaska-botosova-mat-hudbu-v-krvi-je-stereotyp-niektori-slovaci-chcu-romov-vidiet-iba-vo-farebnych-krojoch-rozhovor/1/detail/
-   Primáška Botošová: Mať hudbu v krvi je stereotyp. Niektorí Slováci chcú Rómov vidieť iba vo farebných krojoch (rozhovor) - fotogaléria 1 Aktuality
-
-47. **Samosprávy získali 12,5 milióna eur na modernizáciu škôl pre rómskych žiakov - fotogaléria 1 - Aktuality** — Aktuality [sk]
-   https://www.aktuality.sk/foto/egGCWYJ/skoly-v-marginalizovanych-romskych-komunitach-ziskaju-dotacie-na-modernizaciu/1/detail/
-   Samosprávy získali 12,5 milióna eur na modernizáciu škôl pre rómskych žiakov - fotogaléria 1 Aktuality
-
-48. **SDEÚ: Slovensko porušilo právo EÚ pre diskrimináciu rómskych detí - Marker.sk** — Marker.sk [sk]
-   https://marker.sk/spravy/8557/sdeu-slovensko-porusilo-pravo-eu-pre-diskriminaciu-romskych-deti
-   SDEÚ: Slovensko porušilo právo EÚ pre diskrimináciu rómskych detí Marker.sk
-
-49. **Brazil to grant approval for ​US ambassador, US to restore Brazilian diplomat’s visa - The Mighty 790 KFGO** — The Mighty 790 KFGO [en]
-   https://kfgo.com/2026/12/22/brazil-to-grant-approval-for-us-ambassador-us-to-restore-brazilian-diplomats-visa/
-   Brazil to grant approval for ​US ambassador, US to restore Brazilian diplomat’s visa The Mighty 790 KFGO
-
-50. **Standing up for the persecuted: Stories of aid to Jews, Roma and Sinti during Nazism - Romea.cz** — Romea.cz [en]
-   https://romea.cz/en/czech-republic/standing-up-for-the-persecuted-stories-of-aid-to-jews-roma-and-sinti-during-nazism/
-   Standing up for the persecuted: Stories of aid to Jews, Roma and Sinti during Nazism Romea.cz
-
-51. **Ki beszél kiről, és kinek a története látható? – Roma kultúra, múzeumi reprezentáció és közös felelősség – gondolatok az ICOM SAREC konferenciája kapcsán - 2. rész - Magyar Múzeumok** — Magyar Múzeumok [hu]
-   https://magyarmuzeumok.hu/cikk/ki-beszel-kirol-es-kinek-a-tortenete-lathato-roma-kultura-muzeumi-reprezentacio-es-kozos-felelosseg-gondolatok-az-icom-sarec-konferenciaja-kapcsan-2-resz
-   Ki beszél kiről, és kinek a története látható? – Roma kultúra, múzeumi reprezentáció és közös felelősség – gondolatok az ICOM SAREC konferenciája kapcsán - 2. rész Magyar Múzeumok
-
-52. **Napunk newsfilter: Maguknak luxusajándék, másoknak karácsony fedél nélkül - Napunk** — Napunk [hu]
-   https://napunk.dennikn.sk/hu/6461123/napunk-newsfilter-maguknak-luxusajandek-masoknak-karacsony-fedel-nelkul/
-   Napunk newsfilter: Maguknak luxusajándék, másoknak karácsony fedél nélkül Napunk
-
-53. **Műtét közben meghalt a beteg, egy hozzátartozó az orvosra támadt a ceglédi kórházban - Hírstart** — Hírstart [hu]
-   https://www.hirstart.hu/hk/20261221_cigany_tombolas_a_cegledi_korhazban_is
-   Műtét közben meghalt a beteg, egy hozzátartozó az orvosra támadt a ceglédi kórházban Hírstart
-
-54. **A város segít kölcsönnel a nemzetiségieknek - Siklósi Hírek** — Siklósi Hírek [hu]
-   https://siklosihirek.hu/a-varos-segit-kolcsonnel-a-nemzetisegieknek/
-   A város segít kölcsönnel a nemzetiségieknek Siklósi Hírek
-
-55. **AMENȚA, un podcast pentru vaccinarea copiilor din comunitățile de romi din Moldova - Europa Liberă Moldova** — Europa Liberă Moldova [ro]
-   https://www.europalibera.md/a/amenta-un-podcast-pentru-vaccinarea-copiilor-din-comunitatile-de-romi-din-moldova/33925697.html
-   AMENȚA, un podcast pentru vaccinarea copiilor din comunitățile de romi din Moldova Europa Liberă Moldova
-
-56. **200 de copii romi din 11 localități au primit vouchere educaționale de 2.500 de lei - AGRO TV Moldova** — AGRO TV Moldova [ro]
-   https://agrotv.md/articol/200-de-copii-romi-din-11-localitati-au-primit-vouchere-educationale-de-2-500-de-lei
-   200 de copii romi din 11 localități au primit vouchere educaționale de 2.500 de lei AGRO TV Moldova
-
-57. **Sprijin pentru educație: 200 de copii romi din R. Moldova au primit vouchere de câte 2.500 de lei - Ziar.MD** — Ziar.MD [ro]
-   https://ziar.md/sprijin-pentru-educatie-200-de-copii-romi-din-r-moldova-au-primit-vouchere-de-cate-2-500-de-lei/
-   Sprijin pentru educație: 200 de copii romi din R. Moldova au primit vouchere de câte 2.500 de lei Ziar.MD
-
-58. **Trailer Blame It on Rome (2027) - Film - Cinemagia** — Cinemagia [ro]
-   https://www.cinemagia.ro/trailer/blame-it-on-rome-46113/
-   Trailer Blame It on Rome (2027) - Film Cinemagia
-
-59. **Vouchere pentru 200 de copii romi din țară: Câți bani au primit și ce pot cumpăra - Realitatea.md** — Realitatea.md [ro]
-   https://realitatea.md/vouchere-pentru-200-de-copii-romi-din-tara-cati-bani-au-primit-si-ce-pot-cumpara/
-   Vouchere pentru 200 de copii romi din țară: Câți bani au primit și ce pot cumpăra Realitatea.md
-
-60. **A fost lansat un podcast dedicat sănătății și bunăstării copiilor din comunitățile rome. Unde poate fi urmărit - Diez.md** — Diez.md [ro]
-   https://diez.md/2026/12/22/a-fost-lansat-un-podcast-dedicat-sanatatii-si-bunastarii-copiilor-din-comunitatile-rome-unde-poate-fi-urmarit/
-   A fost lansat un podcast dedicat sănătății și bunăstării copiilor din comunitățile rome. Unde poate fi urmărit Diez.md
-
-61. **Mohamed ElBaradei cere Iranului să fie mai cooperant cu inspectorii AIEA - Europa Liberă Moldova** — Europa Liberă Moldova [ro]
-   https://news.google.com/rss/articles/CBMiVEFVX3lxTE5GM24xYXdQQzVWN3h1dG9sR1J6aDJlY0dBTlctNGxiVVEzNDVyOHktaVppbVVpS3JGS0gwZC1DdGEwNVoySVNPemN6ZmZZSEFhNzZ5cdIBV0FVX3lxTE9lNVpMc1BKQ1dQTHRrdVVYMXk3aTI2am9PSUF1UDRhUWxYT0Jobkt0dThmbG8zOW5leW1nMEFKVDZ4WTBPMFZIbUFPMVlTRDJiZlpxNTJLMA?oc=5
-   Mohamed ElBaradei cere Iranului să fie mai cooperant cu inspectorii AIEA Europa Liberă Moldova
-
-62. **O peliculă albă misterioasă, pe picturile lui Michelangelo din Capela Sixtină - Curatorial** — Curatorial [ro]
-   https://curatorial.ro/arta/o-pelicula-alba-misterioasa-pe-picturile-lui-michelangelo-din-capela-sixtina/
-   O peliculă albă misterioasă, pe picturile lui Michelangelo din Capela Sixtină Curatorial
-
-63. **Mozaic de mari dimensiuni, descoperit la școala unde Aristotel l-a învățat pe Alexandru cel Mare - Curatorial** — Curatorial [ro]
-   https://news.google.com/rss/articles/CBMixwFBVV95cUxQYjhQeGpmcjFRdkk4dXNXb3Q5NGV2cWtiN2dmM0VXbVVnLTgzb0hfY243QmFXcEVXRkFueUQxYUI0aks5dEhUYlVEa1hrd3dfTno1U0xLRjJiR25WZGFTLXdmeEtjcWM5MllfSlVNeGxILUd6M0hvVThoMWc4TWpBZmtjZWdpREpHSTdSVDdIQ2pZbk5aeWxIeG43RHk5eFRsMEUwRnpHOXZMa0xTY3p1TUY2bTBpZ1M4bzFXNmdGdTZlaG5qajRR?oc=5
-   Mozaic de mari dimensiuni, descoperit la școala unde Aristotel l-a învățat pe Alexandru cel Mare Curatorial
-
-64. **BULETIN 23:00, 21 decembrie - AGRO TV Moldova** — AGRO TV Moldova [ro]
-   https://agrotv.md/articol/buletin-2300-21-decembrie
-   BULETIN 23:00, 21 decembrie AGRO TV Moldova
-
-65. **Arhiva video - Pagina 8968 - Stirile ProTV** — Stirile ProTV [ro]
-   https://stirileprotv.ro/video/arhiva/?page=8968
-   Arhiva video - Pagina 8968 Stirile ProTV
-
-66. **Clausura de los 600 años de la llegada del Pueblo Gitano a la Península Ibérica - Ayuntamiento de Valladolid** — Ayuntamiento de Valladolid [es]
-   https://www.valladolid.es/es/gente/inmigracion-convivencia/utilidad/servicios/clausura-600-anos-llegada-pueblo-gitano-peninsula-iberica
-   Clausura de los 600 años de la llegada del Pueblo Gitano a la Península Ibérica Ayuntamiento de Valladolid
-
-67. **Los Reyes Magos necesitan Pajes Reales - Hermandad de los Gitanos** — Hermandad de los Gitanos [es]
-   https://news.google.com/rss/articles/CBMigwFBVV95cUxOdi1fVG5VVlItYnd0QnFQTFkzZEhYX0hiUmx1a1dxekl3aFB0WmdzS21zbXA3M09qV2x2YkFPWEEyZGdEWUtzNVpYdnZLWnNFaWFfR3lpaENwS2g5S01aZDhSaGV6Zmwtb0xkLW1sQlA5clVCLVhaRlhrZ0ZFNVNaa2xfWQ?oc=5
-   Los Reyes Magos necesitan Pajes Reales Hermandad de los Gitanos
-
-68. **El Teatro Leal acoge ‘Familienqo: El cante de las familias gitanas’, prolegómeno al Festival Flamenco Romí - Ayuntamiento de San Cristóbal de La Laguna** — Ayuntamiento de San Cristóbal de La Laguna [es]
-   https://www.aytolalaguna.es/actualidad/noticias/El-Teatro-Leal-acoge-Familienqo-El-cante-de-las-familias-gitanas-prolegomeno-al-Festival-Flamenco-Romi/
-   El Teatro Leal acoge ‘Familienqo: El cante de las familias gitanas’, prolegómeno al Festival Flamenco Romí Ayuntamiento de San Cristóbal de La Laguna
-
-69. **La Hermandad de Los Gitanos acogerá una campaña de donación de sangre en los últimos días del año - Utrera al día** — Utrera al día [es]
-   https://news.google.com/rss/articles/CBMivwFBVV95cUxOdVRRUzA1Ym41SE9fb19VV2xCZ1VUcHpMLWJOUFFNSEZ5RUVSbjBYUkxSd25ERHBmUnowc2JkbTdRLV9xRUIxcm42SHBzTEhrT1NhdGdGdDJmc0J5ZTlFTFRWcEcwajh5aTlkQlMtV2t4YUppTjA1eEp2d2pKN0xqZ2h1ZU1GNmwwNmR3YkJMbnRPczI5Wlh1bkhNQUhCcVhWMGZSUmtVc1k5TlpYOUxBRFJuYTkxcUlubU5kamd5OA?oc=5
-   La Hermandad de Los Gitanos acogerá una campaña de donación de sangre en los últimos días del año Utrera al día
-
-70. **El potaje gitano reúne a los vecinos de Villanueva de la Fuente en una jornada de tradición y convivencia - Lanza Digital** — Lanza Digital [es]
-   https://news.google.com/rss/articles/CBMi_gFBVV95cUxPcWUxbnF2VXM4eDBlR1A5U2VnNklCazAtM3M2MzlKRk01ZlNSZklyZzVqSXVJcUtnZGExUUZXdTEzVnFBelY3dTMwc01MQ2JzLW9kbklLbHdTRko2V1F4d010T0Q2OHFNTmtUSkFocVFJVW1Cb19GVTNoVU8wY1F6MU9ac3hiZGVwa1l0elJTbGptdzB4djBic2Nwd2UtbDZXd0VfeWJJVDNTZ0hUYWtPTlQwS0dEYXVRTE0yWlUzMEJDTmtLVWJnakxrYWlHQ0kwMjYxcmZyeHRVOWRfWnFnazl0cjAzR1U5N0IzRmdOSHgwMGlmSjlQTUY4NHdid9IBgwJBVV95cUxQbEJxb29LOXpDc1lWRTM5WmJDbTJZVGViaXNkZ3hjc3pXVlh0d0ZSaFhTQmdiOEYxWlFFSUZ0dGlQZ080eXRMQ0w3SU5NNmVXdms3by11S19lTzVVNTI5RmxnMkxjVDZLeDNackgwclZqQ0l4YWZ1eEdXVldvUy1pZVNkQUlndmp1OENwQnliTTFTT2g4cmh6UjAxS2g1Y0NOODBuVy10c1AyMzNZT1lIRlQxZmZtOS1PNzZhMmFESXV2VlZsUnpLdFVvdGFwUlhxVjJ3Sk81X3JrTzZBVXpfOWJxdlQ2UVo2U2xkWjBVdFQwZ01iZDdBaEt6cUwySDdXcnU0?oc=5
-   El potaje gitano reúne a los vecinos de Villanueva de la Fuente en una jornada de tradición y convivencia Lanza Digital
-
-71. **Festival Flamenco Romí La Laguna: Duquende y Guadiana - Canarias en Pleno** — Canarias en Pleno [es]
-   https://www.canariasenpleno.com/festival-flamenco-romi-la-laguna/
-   Festival Flamenco Romí La Laguna: Duquende y Guadiana Canarias en Pleno
-
-72. **Algeciras celebra el nacimiento de Paco de Lucía con la zambomba flamenca ‘Navidad Gitana de la Familia Plantón’ - Ayto. Algeciras** — Ayto. Algeciras [es]
-   https://www.algeciras.es/es/detalle-de-noticia/Algeciras-celebra-el-nacimiento-de-Paco-de-Lucia-con-la-zambomba-flamenca-Navidad-Gitana-de-la-Familia-Planton/
-   Algeciras celebra el nacimiento de Paco de Lucía con la zambomba flamenca ‘Navidad Gitana de la Familia Plantón’ Ayto. Algeciras
-
-73. **El Centro de Interpretación Paco de Lucía acoge la zambomba flamenca «Navidad Gitana de la Familia Plantón - Algecirasalminuto.com** — Algecirasalminuto.com [es]
-   https://news.google.com/rss/articles/CBMi-gFBVV95cUxPak0wcV9nZ3dvdDJiVDhma0pKVUl6U2p2aVhGR0w0SXQ2c0ZKZkpQUUFMR3pnNkg2Sk5SOW90MUl0eHA0eWRrRExGVi0ybjNKYkRMOFNwbGN5SWllN0lVSWNMM3NENzlTZGgtUFEzaktXZk02YTVPWGhZODU2Mm4yWDYxSlJ5VDJ4RXZWdVlRLXB6N1JNOFhfT1o1czlDd05qdEIxR09FQVRwTzIwTEhYX2EwZEJQUFBGcGpfaEF5a1EtbFlQT1poZ1YzRHh0TnBtQmN4Y2NXTW1JbC0tQXNiVkJURXdkbjVnTXZyVVo4NHRqMy1ROURqWGlR?oc=5
-   El Centro de Interpretación Paco de Lucía acoge la zambomba flamenca «Navidad Gitana de la Familia Plantón Algecirasalminuto.com
-
-74. **El 41078 deja el segundo premio de la Lotería de Navidad en Ronda - Diario Ronda** — Diario Ronda [es]
-   https://news.google.com/rss/articles/CBMiqAFBVV95cUxPREc3cVFfLXB1TXdaell2ZEVZeE1ieTQwbDhkNzNaUkNLWlRHdE1BcmRxajVzMzRsMGJZLWhuR3hxN3NjUDNDVFBDN0FPZ0hqak1RUDc2cWVsV1dEU05QNVVsS09zS3lVOXF0bUdHWExUNHhyWXM2MEszVmN6aWd5RUd4N05LNWJERFRpQWtNVTN0VkstTWhDbFBzVFk2X1Zzci1UekFad08?oc=5
-   El 41078 deja el segundo premio de la Lotería de Navidad en Ronda Diario Ronda
-
-75. **El Festival Flamenco Romí abre su XII edición con un homenaje a las familias gitanas - La Voz Canaria** — La Voz Canaria [es]
-   https://lavozcanaria.com/area-metropolitana-tenerife/general/el-festival-flamenco-romi-abre-su-xii-edicion-con-un-homenaje-a-las-familias-gitanas
-   El Festival Flamenco Romí abre su XII edición con un homenaje a las familias gitanas La Voz Canaria
-
-76. **Los martes son de la Gitana: ¡No apuestes sin antes ver el Cronicazo de la suerte! - Crónica** — Crónica [es]
-   https://www.cronica.com.ar/numerosydestino/los-martes-son-de-la-gitana-no-apuestes-sin-antes-ver-el-cronicazo-de-la-suerte/
-   Los martes son de la Gitana: ¡No apuestes sin antes ver el Cronicazo de la suerte! Crónica
-
-77. **Marcelo Véliz encabeza la "Fiesta Gitana" este sábado 26 de diciembre en Santiago del Estero - El Liberal** — El Liberal [es]
-   https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWjVXcERqZ296Y0FqM18weUM0VGRjTXhMbjVqRUo3WjVlYjluQmFaTmVoYWVTMHlqOVgxM2hFeExFbzV4bWlxMGZjcU8yMHFkYUlqSU10VlZyTm5BWDNHUmZFQUdqR1VOUkE3V0VDd3NDUEFQRDc2TkprX0tfNGJQVVFIdTdGQWNGeFQ1TkdDMElIeVJ1S28zd0dpcGlrYlJvbF9Yb3pLcHJGOG51OWRWQ0tmeFJYc3NNTkVCdl9HUmpwNEpIWDcwNTMtTVBYQWRyWGVfY0hR0gHfAUFVX3lxTE9rUmRrUDRNTUNwTnpQUF9VYXZwTkRfaXJBTDdFWDNhdDJTeGhEYVJWTXAtUFZCSG9hTDlRVVJzUG9UOWxWUDJEY2ExSjNwU0NicEdNTndLbjFHSVIza2VRMmVYZDVid2l6T0IwNHQ4OGxzSXJtUndHYkpDS0d5RTlnb0cydjU1NV9OcW9JNDgtZmpZRkJ3MVBHdzJUdDNHb0Q4d3VzbjVZNmd0N0NUQzNiMlY2dHl4OE82Yi1yeFU3SHNHUVRYS2RkbWd2Y1hybVI4VXpiQmNCQnJzXy1jb2c?oc=5
-   Marcelo Véliz encabeza la "Fiesta Gitana" este sábado 26 de diciembre en Santiago del Estero El Liberal
-
-78. **Marcelo Véliz encabeza la «Fiesta Gitana» este sábado 26 en el barrio Los Flores - Nuevo Diario Web** — Nuevo Diario Web [es]
-   https://news.google.com/rss/articles/CBMi3gFBVV95cUxONWNBZmRpYzVFY20zbjZfOWxhSkhWZFJKR2hrcGxOOXZMcnlGS3JpV2JyemVYcC10bmRFcXVVWUg1TTBHWWo4YnBIS1phQWxBM2hFT2M5NVVRX3g2M0RYRkNEdjduZ01ETzFmb2l6bXlPcHZ1YnIyOC1LdWRJOEM1UDFRS0c3bWd3UWdFWHZmVEJQendGU1FyNXMtUTEwVWZ0bnRGbXNrYk0zZDAxenFCenFrRHoya0JTbHZQZ25XbkxuWHByZnFzT0RnTkpKbVlKRlNsX2tfM1pTRVVhZ0E?oc=5
-   Marcelo Véliz encabeza la «Fiesta Gitana» este sábado 26 en el barrio Los Flores Nuevo Diario Web
-
-79. **Morbihan. Tensions avec les gens du voyage : la préfecture reste vigilante - Les Infos du Pays Gallo** — Les Infos du Pays Gallo [fr]
-   https://www.lesinfosdupaysgallo.com/2026/12/22/morbihan-tensions-avec-les-gens-du-voyage-la-prefecture-reste-vigilante/
-   Morbihan. Tensions avec les gens du voyage : la préfecture reste vigilante Les Infos du Pays Gallo
-
-80. **Gens du voyage : l’État impose à Lamballe Terre et Mer de créer de nouvelles aires d’accueil - Le Télégramme** — Le Télégramme [fr]
-   https://www.letelegramme.fr/cotes-d-armor/lamballe-armor-22400/gens-du-voyage-letat-impose-a-lamballe-terre-et-mer-de-creer-de-nouvelles-aires-daccueil-7185060.php
-   Gens du voyage : l’État impose à Lamballe Terre et Mer de créer de nouvelles aires d’accueil Le Télégramme
-
-81. **Après les blocages des gens du voyage dans le Morbihan, des portions de route fermées pour travaux de réparation - Actu.fr** — Actu.fr [fr]
-   https://actu.fr/bretagne/vannes_56260/apres-les-blocages-des-gens-du-voyage-dans-le-morbihan-des-portions-de-route-fermees-pour-travaux-de-reparation_65211784.html
-   Après les blocages des gens du voyage dans le Morbihan, des portions de route fermées pour travaux de réparation Actu.fr
-
-82. **« C’est inadmissible » : après plusieurs jours de violences dans le Morbihan, la communauté des gens du voyage obtient gain de cause - Valeurs actuelles** — Valeurs actuelles [fr]
-   https://valeursactuelles.com/regions/bretagne/morbihan/na/faits-divers/cest-inadmissible-apres-plusieurs-jours-de-violences-dans-le-morbihan-la-communaute-des-gens-du-voyage-obtient-gain-de-cause
-   « C’est inadmissible » : après plusieurs jours de violences dans le Morbihan, la communauté des gens du voyage obtient gain de cause Valeurs actuelles
-
-83. **Affaire Denzel : l’enfant de la communauté des gens du voyage devrait être confié à des membres de sa famille avant Noël - La Montagne** — La Montagne [fr]
-   https://www.lamontagne.fr/france-monde/actualites/affaire-denzel-lenfant-de-la-communaute-des-gens-du-voyage-devrait-etre-confie-a-des-membres-de-sa-famille-avant-noel_15115768/
-   Affaire Denzel : l’enfant de la communauté des gens du voyage devrait être confié à des membres de sa famille avant Noël La Montagne
-
-84. **Enfant de 9 ans issu de la communauté des gens du voyage placé dans le Morbihan : le juge des enfants a été saisi - Ouest-France** — Ouest-France [fr]
-   https://www.ouest-france.fr/societe/faits-divers/enfant-de-9-ans-issu-de-la-communaute-des-gens-du-voyage-place-dans-le-morbihan-le-juge-des-enfants-a-ete-saisi-ad70e622-fde2-11f1-83ca-55352d6cd7ec
-   Enfant de 9 ans issu de la communauté des gens du voyage placé dans le Morbihan : le juge des enfants a été saisi Ouest-France
-
-85. **« La justice fait n’importe quoi ! » : la colère d'un maire face aux gens du voyage - Le Dauphiné Libéré** — Le Dauphiné Libéré [fr]
-   https://www.ledauphine.com/faits-divers-justice/2026/12/22/gens-du-voyage-le-coup-de-gueule-du-maire-la-justice-fait-n-importe-quoi
-   « La justice fait n’importe quoi ! » : la colère d'un maire face aux gens du voyage Le Dauphiné Libéré
-
-86. **"Ils sont au moins 50 désormais" : les gens du voyage s’installent illégalement sur un terrain en Haute-Savoie, le maire se dit "démuni" - Midi Libre** — Midi Libre [fr]
-   https://www.midilibre.fr/2026/12/22/ils-sont-au-moins-50-desormais-branches-a-lelectricite-et-relies-a-leau-les-gens-du-voyage-sinstallent-sur-un-terrain-le-maire-se-dit-demuni-13716203.php
-   "Ils sont au moins 50 désormais" : les gens du voyage s’installent illégalement sur un terrain en Haute-Savoie, le maire se dit "démuni" Midi Libre
-
-87. **"En temps normal, c'est pas aussi rapide" : après la colère des gens du voyage, Denzel, l'enfant placé, pourrait retrouver sa famille avant Noël - France 3 Régions** — France 3 Régions [fr]
-   https://france3-regions.franceinfo.fr/bretagne/morbihan/pontivy/en-temps-normal-c-est-pas-aussi-rapide-apres-la-colere-des-gens-du-voyage-denzel-l-enfant-place-pourrait-retrouver-sa-famille-avant-noel-3470327.html
-   "En temps normal, c'est pas aussi rapide" : après la colère des gens du voyage, Denzel, l'enfant placé, pourrait retrouver sa famille avant Noël France 3 Régions
-
-88. **L'enfant placé de la communauté des gens du voyage doit être confié à des membres de sa famille - tv5monde** — tv5monde [fr]
-   https://information.tv5monde.com/societe/lenfant-place-de-la-communaute-des-gens-du-voyage-doit-etre-confie-des-membres-de-sa-famille-2849993
-   L'enfant placé de la communauté des gens du voyage doit être confié à des membres de sa famille tv5monde
-
-89. **« Prévenir toute reprise des tensions » : les forces de l’ordre maintiennent leur présence dans tout le Morbihan après les événements liés aux gens du voyage - Le Télégramme** — Le Télégramme [fr]
-   https://www.letelegramme.fr/morbihan/lorient-56100/prevenir-toute-reprise-des-tensions-les-forces-de-lordre-maintiennent-leur-presence-dans-tout-le-morbihan-apres-les-evenements-lies-aux-gens-du-voyage-7185181.php
-   « Prévenir toute reprise des tensions » : les forces de l’ordre maintiennent leur présence dans tout le Morbihan après les événements liés aux gens du voyage Le Télégramme
-
-90. **« C’était apocalyptique » : Claire a été coincée plus de 3 h dans le Morbihan avec le blocage des gens du voyage - Actu.fr** — Actu.fr [fr]
-   https://actu.fr/bretagne/baud_56010/cetait-apocalyptique-claire-a-ete-coincee-plus-de-3-h-dans-le-morbihan-avec-le-blocage-des-gens-du-voyage_65213159.html
-   « C’était apocalyptique » : Claire a été coincée plus de 3 h dans le Morbihan avec le blocage des gens du voyage Actu.fr
-
-91. **Gens du voyage dans le Morbihan : l’enfant aurait demandé à être accueilli chez sa tante - Le Télégramme** — Le Télégramme [fr]
-   https://www.letelegramme.fr/morbihan/gens-du-voyage-dans-le-morbihan-lenfant-place-pourrait-etre-accueilli-provisoirement-chez-ses-grands-parents-7184837.php
-   Gens du voyage dans le Morbihan : l’enfant aurait demandé à être accueilli chez sa tante Le Télégramme
-
-92. **Morbihan : l’enfant placé de la communauté des gens du voyage va être confié à des membres de sa famille - Le Monde.fr** — Le Monde.fr [fr]
-   https://www.lemonde.fr/societe/article/2026/12/21/morbihan-l-enfant-place-de-la-communaute-des-gens-du-voyage-va-etre-confie-a-des-membres-de-sa-famille_6824130_3224.html
-   Morbihan : l’enfant placé de la communauté des gens du voyage va être confié à des membres de sa famille Le Monde.fr
-
-93. **La Ville de Puget-sur-Argens va vendre l’ex-aire d’accueil pour gens du voyage à Pizzorno - Nice-Matin** — Nice-Matin [fr]
-   https://www.nicematin.com/societe/urbanisme/la-ville-de-puget-sur-argens-va-vendre-l-ex-aire-d-accueil-pour-gens-du-voyage-a-pizzorno-10777838
-   La Ville de Puget-sur-Argens va vendre l’ex-aire d’accueil pour gens du voyage à Pizzorno Nice-Matin
-
-94. **Familiengo: Flamenco-Gesang in Familien-Tradition im Teatro Leal - Teneriffa News** — Teneriffa News [de]
-   https://www.teneriffa-news.com/termine/termine-teneriffa/familiengo-der-gesang-der-roma-familien
-   Familiengo: Flamenco-Gesang in Familien-Tradition im Teatro Leal Teneriffa News
-
-95. **SEQUESTRATI BENI PER OLTRE 5 MILIONI DI EURO AD INTRIERI ANTONIO E MIGNOLO DOMENICO, AFFILIATI DI SPICCO DELLA COSCA RANGO-ZINGARI - Telemia** — Telemia [it]
-   https://www.telemia.it/sequestrati-beni-oltre-5-milioni-euro-ad-intrieri-antonio-mignolo-domenico-affiliati-spicco-della-cosca-rango-zingari/
-   SEQUESTRATI BENI PER OLTRE 5 MILIONI DI EURO AD INTRIERI ANTONIO E MIGNOLO DOMENICO, AFFILIATI DI SPICCO DELLA COSCA RANGO-ZINGARI Telemia
-
-96. **Общинският съвет в Горна Оряховица прие няколко плана за работата си, за публичните прояви в духовната сфера и за младежта през 2027 г. - Утро Русе** — Утро Русе [bg]
-   https://utroruse.com/article/1349810/
-   Общинският съвет в Горна Оряховица прие няколко плана за работата си, за публичните прояви в духовната сфера и за младежта през 2027 г. Утро Русе
-
-97. **Доброволец от Пловдив отива зад решетките – няма 1000 евро за свободата си - Blitz.bg** — Blitz.bg [bg]
-   https://blitz.bg/regioni/dobrovolec-ot-plovdiv-otiva-zad-reshetkite-nyama-1000-evro-za-svobodata-si_news1188477.html
-   Доброволец от Пловдив отива зад решетките – няма 1000 евро за свободата си Blitz.bg
-
-98. **Δόμνα Μιχαηλίδου: Mόλις το 6% των δικαιούχων του Market Pass είναι Ρομά – «Δεν θα επιτρέψουμε τον στιγματισμό» - Skai.gr** — Skai.gr [el]
-   https://www.skai.gr/news/politics/domna-mixailidou-to-6-ton-dikaiouxon-tou-market-pass-einai-roma
-   Δόμνα Μιχαηλίδου: Mόλις το 6% των δικαιούχων του Market Pass είναι Ρομά – «Δεν θα επιτρέψουμε τον στιγματισμό» Skai.gr
-
-99. **Αθηναϊκό Πρακτορείο Ειδήσεων - Μακεδονικό Πρακτορείο Ειδήσεων: home - Μακεδονικό Πρακτορείο Ειδήσεων** — Μακεδονικό Πρακτορείο Ειδήσεων [el]
-   https://www.amna.gr/home/article/1049042/Michailidou-gia-EBYS-To-6-3-ton-dikaiouchon-einai-Roma--I-koinoniki-politiki-krinetai-apo-ta-pragmatika-stoicheia--ochi-apo-to-TikTok
-   Αθηναϊκό Πρακτορείο Ειδήσεων - Μακεδονικό Πρακτορείο Ειδήσεων: home Μακεδονικό Πρακτορείο Ειδήσεων
-
-100. **Market Pass 2026: Πόσοι Ρομά πήραν τo voucher του ΕΒΥΣ – Τι είπε η Μιχαηλίδου - PowerGame** — PowerGame [el]
-   https://www.powergame.gr/ikonomia/1474742/market-pass-2026-posoi-roma-piran-to-voucher-tou-evys/
-   Market Pass 2026: Πόσοι Ρομά πήραν τo voucher του ΕΒΥΣ – Τι είπε η Μιχαηλίδου PowerGame
-
-101. **Μιχαηλίδου: Το 6,3% των δικαιούχων του ΕΒΥΣ είναι Ρομά – Η κοινωνική πολιτική δεν κρίνεται από το TikTok - NewsIT** — NewsIT [el]
-   https://www.newsit.gr/oikonomia/mixailidou-to-6-3-ton-dikaiouxon-tou-evys-einai-roma-i-koinoniki-politiki-den-krinetai-apo-to-tiktok/4853597/
-   Μιχαηλίδου: Το 6,3% των δικαιούχων του ΕΒΥΣ είναι Ρομά – Η κοινωνική πολιτική δεν κρίνεται από το TikTok NewsIT
-
-102. **Δόμνα Μιχαηλίδου: Το 6,3% των δικαιούχων ΕΒΥΣ είναι Ρομά - BusinessNews.gr** — BusinessNews.gr [el]
-   https://www.businessnews.gr/politiki/item/355964-domna-mixailidou-to-6-3-ton-dikaioyxon-evys-einai-roma
-   Δόμνα Μιχαηλίδου: Το 6,3% των δικαιούχων ΕΒΥΣ είναι Ρομά BusinessNews.gr
-
-103. **Μιχαηλίδου για ΕΒΥΣ: «Το 6,3% των δικαιούχων είναι Ρομά - Η κοινωνική πολιτική δεν κρίνεται από το TikTok - AlfaVita** — AlfaVita [el]
-   https://www.alfavita.gr/politiki/573020_mihailidoy-gia-ebys-63-ton-dikaioyhon-einai-roma-i-koinoniki-politiki-den-krinetai
-   Μιχαηλίδου για ΕΒΥΣ: «Το 6,3% των δικαιούχων είναι Ρομά - Η κοινωνική πολιτική δεν κρίνεται από το TikTok AlfaVita
-
-104. **Μιχαηλίδου για Ρομά: Η κοινωνική πολιτική κρίνεται από τα πραγματικά στοιχεία, όχι από το TikTok - mononews.gr** — mononews.gr [el]
-   https://www.mononews.gr/politics/michailidou-gia-roma-memonomena-ta-vinteo-den-kanoume-koinoniki-politiki-den-ginetai-me-vasi-to-tiktok
-   Μιχαηλίδου για Ρομά: Η κοινωνική πολιτική κρίνεται από τα πραγματικά στοιχεία, όχι από το TikTok mononews.gr
-
-105. **Market Pass - Δόμνα Μιχαηλίδου: Μόνο το 6,3% των δικαιούχων είναι Ρομά – Η απάντηση για τα βίντεο στο TikTok - ANT1 TV** — ANT1 TV [el]
-   https://mobile.antenna.gr/eidiseis/article/4/mo6c2la6w8tetq3ubztj4sa1/market-pass-domna-mixailidoy-mono-to-6-325-ton-dikaioyxon-einai-roma-i-apantisi-gia-ta-binteo-sto-tiktok
+25. **Každá žena je odborníčkou na svoj život, hovorí Tereza Gálová z organizácie Človek v ohrození - Akčné ženy** — Akčné ženy [sk]
+   https://akcnezeny.sk/kazda-zena-je-odbornickou-na-svoj-zivot-hovori-tereza-galova-z-organizacie-clovek-v-ohrozeni/
+   Každá žena je odborníčkou na svoj život, hovorí Tereza Gálová z organizácie Človek v ohrození Akčné ženy
+
+26. **Uprostred noci začala horieť chladnička: Skrat pripravil o strechu nad hlavou 14 ľudí - Plus JEDEN DEŇ** — Plus JEDEN DEŇ [sk]
+   https://www1.pluska.sk/gal/regiony/uprostred-noci-zacala-horiet-chladnicka-skrat-pripravil-o-strechu-nad-hlavou-14-ludi/3
+   Uprostred noci začala horieť chladnička: Skrat pripravil o strechu nad hlavou 14 ľudí Plus JEDEN DEŇ
+
+27. **Montenegro: Second Roma Political School concludes with a focus on democratic participation and combating antigypsyism - www.coe.int** — www.coe.int [en]
+   https://www.coe.int/it/web/roma-and-travellers/-/montenegro-second-roma-political-school-concludes-with-a-focus-on-democratic-participation-and-combating-antigypsyism
+   Montenegro: Second Roma Political School concludes with a focus on democratic participation and combating antigypsyism www.coe.int
+
+28. **Brandon Campbell Trio brings gypsy jazz at Bend’s Commonwealth Pub - Bend Bulletin** — Bend Bulletin [en]
+   https://bendbulletin.com/2026/12/23/brandon-campbell-trio-brings-gypsy-jazz-at-bends-commonwealth-pub/
+   Brandon Campbell Trio brings gypsy jazz at Bend’s Commonwealth Pub Bend Bulletin
+
+29. **Roma Political School in Barcelona concludes its first university-based edition - www.coe.int** — www.coe.int [en]
+   https://www.coe.int/it/web/roma-and-travellers/-/roma-political-school-in-barcelona-concludes-its-first-university-based-edition
+   Roma Political School in Barcelona concludes its first university-based edition www.coe.int
+
+30. **Flaminia Romani Joins The Right Eye Inc: Bringing an Italian-Australian Vision to International Cinema - openPR.com** — openPR.com [en]
+   https://www.openpr.com/news/4723644/flaminia-romani-joins-the-right-eye-inc-bringing-an
+   Flaminia Romani Joins The Right Eye Inc: Bringing an Italian-Australian Vision to International Cinema openPR.com
+
+31. **Milyen a romák karácsonya? - Józsefváros Újság** — Józsefváros Újság [hu]
+   https://jozsefvarosujsag.hu/milyen-a-romak-karacsonya/
+   Milyen a romák karácsonya? Józsefváros Újság
+
+32. **Itthon: 26 éves vagy? Van már férjed? - | hvg.hu** — | hvg.hu [hu]
+   https://hvg.hu/itthon/20261223_itthon-romak-bagazs-civil-szervezet-szegregacio-eselyegyenloseg-bag-dany
+   Itthon: 26 éves vagy? Van már férjed? | hvg.hu
+
+33. **Több helyről is érkezett támogatás - Súgóparti Hírek** — Súgóparti Hírek [hu]
+   https://sugopart.hu/kozelet/tobb-helyrol-is-erkezett-tamogatas
+   Több helyről is érkezett támogatás Súgóparti Hírek
+
+34. **Három autót kötöttek el egyetlen éjszaka – fiatalok ámokfutása - Hírstart** — Hírstart [hu]
+   https://www.hirstart.hu/hk/20261223_harom_autot_kotottek_el_egyetlen_ejszaka_alatt
+   Három autót kötöttek el egyetlen éjszaka – fiatalok ámokfutása Hírstart
+
+35. **Costel Bercuș, numit subsecretar de stat pentru romi la Ministerul Educației - Tribuna Învățământului** — Tribuna Învățământului [ro]
+   https://tribunainvatamantului.ro/costel-bercus-numit-subsecretar-de-stat-pentru-romi-la-ministerul-educatiei/
+   Costel Bercuș, numit subsecretar de stat pentru romi la Ministerul Educației Tribuna Învățământului
+
+36. **Nou subsecretar de stat la Ministerul Educației, după aproape două luni: consultantul în afaceri europene Costel Bercuș, propus de Partida Romilor, în locul lăsat liber prin demisie de Marian Daragiu - Edupedu.ro** — Edupedu.ro [ro]
+   https://www.edupedu.ro/costel-bercus-consilier-partida-romilor-pro-europa-si-fost-presedinte-al-romani-education-fund-a-fost-numit-subsecretar-de-stat-in-ministerul-educatiei-si-cercetarii/
+   Nou subsecretar de stat la Ministerul Educației, după aproape două luni: consultantul în afaceri europene Costel Bercuș, propus de Partida Romilor, în locul lăsat liber prin demisie de Marian Daragiu 
+
+37. **#VOCE De la Roma la Londra. Pe ce stadioane se fac cele mai multe schimbări din cauza accidentărilor - Eurosport** — Eurosport [ro]
+   https://www.eurosport.ro/fotbal/voce-de-la-roma-la-londra.-acestea-sunt-stadioanele-pe-care-se-fac-cele-mai-multe-schimbari-din-cauza-accidentarilor_sto23367140/story.shtml
+   #VOCE De la Roma la Londra. Pe ce stadioane se fac cele mai multe schimbări din cauza accidentărilor Eurosport
+
+38. **Abandonul școlar, prevenit printr-un proiect de trei ani destinat copiilor romi - noi.md** — noi.md [ro]
+   https://noi.md/md/societate/abandonul-scolar-prevenit-printr-un-proiect-de-trei-ani-destinat-copiilor-romi?%3Bfbclid=IwAR0LC__Iq-GmwdxOsvdyUlz062NAintZof2EwH7vZrzK42KSJ7dvKykbkK0_aem_Aeyq7JrUq_mVLNiNjBQwN6pCrolhUJJ9_qDd7qZTw_Sy_THoYDw8GG4AcO-iiMbXRegoS2YOym6R78dmFxJPfZJLKQaJ4U4_XdWiTKP6PA6bng&prev=1&utm_source=chatgpt.com
+   Abandonul școlar, prevenit printr-un proiect de trei ani destinat copiilor romi noi.md
+
+39. **MOȘ CRĂCIUN, LA COMUNITATEA RROMĂ - tvr-craiova.ro** — tvr-craiova.ro [ro]
+   https://tvr-craiova.ro/stiri/mos-craciun-la-comunitatea-rroma/
+   MOȘ CRĂCIUN, LA COMUNITATEA RROMĂ tvr-craiova.ro
+
+40. **„Mâncați cu Dumnezeu!” La o vorbă și o ciorbă cu Luminița Cioabă, prințesa din căruța șatrei - Sibiul in imagini** — Sibiul in imagini [ro]
+   https://sibiulinimagini.ro/mancati-cu-dumnezeu-la-o-vorba-si-o-ciorba-cu-luminita-cioaba-printesa-din-caruta-satrei/
+   „Mâncați cu Dumnezeu!” La o vorbă și o ciorbă cu Luminița Cioabă, prințesa din căruța șatrei Sibiul in imagini
+
+41. **Roma își redefinește oferta turistică: Restricții pentru magazinele cu suveniruri ieftine din centrul orașului - Jurnalul** — Jurnalul [ro]
+   https://jurnalul.ro/stiri/externe/roma-strategie-turistica-centru-istoric-magazine-suveniruri-1052711.html
+   Roma își redefinește oferta turistică: Restricții pentru magazinele cu suveniruri ieftine din centrul orașului Jurnalul
+
+42. **Nașterea Domnului în istorie - Vatican News** — Vatican News [ro]
+   https://www.vaticannews.va/ro/vatican/news/2026-12/nasterea-lui-isus-cristos-in-istorie-editorial-andrea-tornielli.html
+   Nașterea Domnului în istorie Vatican News
+
+43. **Arhiva video - Pagina 9758 - Stirile ProTV** — Stirile ProTV [ro]
+   https://stirileprotv.ro/video/arhiva/?page=9758
+   Arhiva video - Pagina 9758 Stirile ProTV
+
+44. **Școala secretă a gladiatorilor din Roma, redeschisă după secole. Ce ascunde locul în care se pregăteau luptătorii Colosseumului - Digi Life** — Digi Life [ro]
+   https://www.digi-life.tv/stiri/scoala-secreta-a-gladiatorilor-din-roma-redeschisa-dupa-secole-ce-ascunde-locul-in-care-se-pregateau-luptatorii-colosseumului-18199
+   Școala secretă a gladiatorilor din Roma, redeschisă după secole. Ce ascunde locul în care se pregăteau luptătorii Colosseumului Digi Life
+
+45. **Părintele spiritual al Colegiului ”Pio Romeno”, Rinaldo Iacopino, numit exarh apostolic în Grecia - Vatican News** — Vatican News [ro]
+   https://www.vaticannews.va/ro/papa/news/2026-12/rinaldo-iacopino-pio-romeno-numit-exarh-aposotlic-grecia-2026.html
+   Părintele spiritual al Colegiului ”Pio Romeno”, Rinaldo Iacopino, numit exarh apostolic în Grecia Vatican News
+
+46. **La Noche de las Candelas volvió a llenar de flamenco, hogueras, tradición y convivencia la explanada del Mesón Gitano - Ayuntamiento de Almería** — Ayuntamiento de Almería [es]
+   https://almeriaciudad.es/actualidad/la-noche-de-las-candelas-volvio-llenar-de-flamenco-hogueras-tradicion-y-convivencia-la
+   La Noche de las Candelas volvió a llenar de flamenco, hogueras, tradición y convivencia la explanada del Mesón Gitano Ayuntamiento de Almería
+
+47. **El Programa de Comunidad Gitana de Vícar clausura una edición 2026 marcada por el trabajo y la participación - Teleprensa** — Teleprensa [es]
+   https://www.teleprensa.com/almeria/provincia/programa-comunidad-gitana-vicar-clausura-edicion-2026-marcada-trabajo-participacion/202612231402432587728.html
+   El Programa de Comunidad Gitana de Vícar clausura una edición 2026 marcada por el trabajo y la participación Teleprensa
+
+48. **Comunidad Gitana de Vícar clausura su edición 2026 - Noticias de Almería** — Noticias de Almería [es]
+   https://www.noticiasdealmeria.com/noticia/244600/provincia/vicar-clausura-el-programa-de-comunidad-gitana-de-2026.html
+   Comunidad Gitana de Vícar clausura su edición 2026 Noticias de Almería
+
+49. **La Noche de las Candelas reúne a miles de personas en torno al flamenco y las hogueras en el Mesón Gitano de Almería - Europa Press** — Europa Press [es]
+   https://www.europapress.es/andalucia/almeria-00350/noticia-noche-candelas-reune-miles-personas-torno-flamenco-hogueras-meson-gitano-almeria-20261223125729.html
+   La Noche de las Candelas reúne a miles de personas en torno al flamenco y las hogueras en el Mesón Gitano de Almería Europa Press
+
+50. **Nueva campaña de donación de sangre en Utrera del 28 al 31 de diciembre en colaboración con la Hermandad de los Gitanos - Uvitel** — Uvitel [es]
+   https://uvitelonline.com/nueva-campana-donacion-sangre-utrera-28-al-31/
+   Nueva campaña de donación de sangre en Utrera del 28 al 31 de diciembre en colaboración con la Hermandad de los Gitanos Uvitel
+
+51. **La Junta destina tres millones, un 50% más, para la atención de mujeres en riesgo de exclusión social y vulnerables ante la violencia de género - Junta de Andalucía** — Junta de Andalucía [es]
+   https://www.juntadeandalucia.es/organismos/serviciossocialesfamiliaseigualdad/servicios/actualidad/noticias/detalle/702688.html
+   La Junta destina tres millones, un 50% más, para la atención de mujeres en riesgo de exclusión social y vulnerables ante la violencia de género Junta de Andalucía
+
+52. **La Gitana "adelanta" la Navidad con un Cronicazo cargado de números para la Quiniela - Crónica** — Crónica [es]
+   https://www.cronica.com.ar/numerosydestino/la-gitana-adelanta-la-navidad-con-un-cronicazo-cargado-de-numeros-para-la-quiniela/
+   La Gitana "adelanta" la Navidad con un Cronicazo cargado de números para la Quiniela Crónica
+
+53. **Navidad de candelas y compás - Noticias de Almería** — Noticias de Almería [es]
+   https://www.noticiasdealmeria.com/navidad-de-candelas-y-compas
+   Navidad de candelas y compás Noticias de Almería
+
+54. **Las imágenes de la Noche de las Candelas en Almería - Diario de Almería** — Diario de Almería [es]
+   https://www.diariodealmeria.es/ocio/imagenes-noche-candelas-almeria_3_2008803019.html
+   Las imágenes de la Noche de las Candelas en Almería Diario de Almería
+
+55. **El Festival Flamenco Romí une la música cubana y el flamenco en el Teatro Leal de La Laguna - El Espejo Canario** — El Espejo Canario [es]
+   https://www.elespejocanario.es/secciones/el-festival-flamenco-romi-une-la-musica-cubana-y-el-flamenco-en-el-teatro-leal-de-la-laguna/
+   El Festival Flamenco Romí une la música cubana y el flamenco en el Teatro Leal de La Laguna El Espejo Canario
+
+56. **Monténégro : la deuxième École politique rom s’achève en mettant l’accent sur la participation démocratique et la lutte contre l’antitsiganisme - www.coe.int** — www.coe.int [fr]
+   https://www.coe.int/fr/web/roma-and-travellers/-/montenegro-second-roma-political-school-concludes-with-a-focus-on-democratic-participation-and-combating-antigypsyism
+   Monténégro : la deuxième École politique rom s’achève en mettant l’accent sur la participation démocratique et la lutte contre l’antitsiganisme www.coe.int
+
+57. **Morbihan : l'enfant placé de la communauté des gens du voyage hébergé chez sa tante à partir de jeudi - Europe 1** — Europe 1 [fr]
+   https://www.europe1.fr/police-justice/morbihan-lenfant-place-de-la-communaute-des-gens-du-voyage-heberge-chez-sa-tante-a-partir-de-jeudi-1263317
+   Morbihan : l'enfant placé de la communauté des gens du voyage hébergé chez sa tante à partir de jeudi Europe 1
+
+58. **Morbihan : l'enfant placé de la communauté des gens du voyage sera hébergé chez sa tante à partir de jeudi - CNews** — CNews [fr]
+   https://www.cnews.fr/france/2026-12-23/morbihan-lenfant-place-de-la-communaute-des-gens-du-voyage-sera-heberge-chez-sa
+   Morbihan : l'enfant placé de la communauté des gens du voyage sera hébergé chez sa tante à partir de jeudi CNews
+
+59. **Enfant des gens du voyage placé dans le Morbihan : le garçon « va retrouver sa famille pour Noël », une audience prévue fin décembre - Ouest-France** — Ouest-France [fr]
+   https://www.ouest-france.fr/societe/faits-divers/enfant-des-gens-du-voyage-place-dans-le-morbihan-il-va-retrouver-sa-famille-pour-noel-e4dd9ad6-fefc-11f1-941a-fad2d65d6924
+   Enfant des gens du voyage placé dans le Morbihan : le garçon « va retrouver sa famille pour Noël », une audience prévue fin décembre Ouest-France
+
+60. **Placement d’un enfant de la communauté des gens du voyage : Denzel sera confié à sa tante dès demain, pour au moins une semaine - Midi Libre** — Midi Libre [fr]
+   https://www.midilibre.fr/2026/12/23/placement-dun-enfant-de-la-communaute-des-gens-du-voyage-denzel-sera-confie-a-sa-tante-des-demain-pour-au-moins-une-semaine-13717978.php
+   Placement d’un enfant de la communauté des gens du voyage : Denzel sera confié à sa tante dès demain, pour au moins une semaine Midi Libre
+
+61. **Dans le Morbihan, l'enfant placé de la communauté des gens du voyage sera hébergé chez sa tante à partir de jeudi - franceinfo** — franceinfo [fr]
+   https://www.franceinfo.fr/faits-divers/l-enfant-place-de-la-communaute-des-gens-du-voyage-sera-heberge-chez-sa-tante-a-partir-de-jeudi-dans-le-morbihan_8341982.html
+   Dans le Morbihan, l'enfant placé de la communauté des gens du voyage sera hébergé chez sa tante à partir de jeudi franceinfo
+
+62. **Gens du voyage dans le Morbihan : le garçon chez sa tante dès jeudi pour Noël - Le Télégramme** — Le Télégramme [fr]
+   https://www.letelegramme.fr/bretagne/toutes-les-infos/gens-du-voyage-dans-le-morbihan-une-audience-le-30-decembre-pour-statuer-sur-le-placement-de-lenfant-7185616.php
+   Gens du voyage dans le Morbihan : le garçon chez sa tante dès jeudi pour Noël Le Télégramme
+
+63. **Lorraine. Des gens du voyage s'installent illégalement dans une ancienne caserne de pompiers : 30 CRS les expulsent - Actu.fr** — Actu.fr [fr]
+   https://actu.fr/grand-est/tomblaine_54526/lorraine-des-gens-du-voyage-s-installent-illegalement-dans-une-ancienne-caserne-de-pompiers-30-crs-les-expulsent_65217445.html
+   Lorraine. Des gens du voyage s'installent illégalement dans une ancienne caserne de pompiers : 30 CRS les expulsent Actu.fr
+
+64. **Valdahon. Deux terrains locatifs pour les gens du voyage - Hebdo25** — Hebdo25 [fr]
+   https://hebdo25.net/valdahon-deux-terrains-familiaux-locatifs-pour-offrir-un-habitat-aux-gens-du-voyage/
+   Valdahon. Deux terrains locatifs pour les gens du voyage Hebdo25
+
+65. **Denzel, le petit garçon de la communauté des gens du voyage, va pouvoir passer Noël en famille, dans le Morbihan - ici.fr** — ici.fr [fr]
+   https://www.ici.fr/bretagne/morbihan-56/baud/denzel-le-petit-garcon-de-la-communaute-des-gens-du-voyage-va-pouvoir-passer-noel-en-famille-dans-le-morbihan-4761706
+   Denzel, le petit garçon de la communauté des gens du voyage, va pouvoir passer Noël en famille, dans le Morbihan ici.fr
+
+66. **L’École politique rom de Barcelone clôture sa première édition universitaire - www.coe.int** — www.coe.int [fr]
+   https://www.coe.int/fr/web/roma-and-travellers/-/roma-political-school-in-barcelona-concludes-its-first-university-based-edition
+   L’École politique rom de Barcelone clôture sa première édition universitaire www.coe.int
+
+67. **Morbihan : l'enfant placé de la communauté des gens du voyage ne sera finalement pas rendu à sa famille - CNews** — CNews [fr]
+   https://news.google.com/rss/articles/CBMivAFBVV95cUxQS0c5STJuRHpkcmFLR3c5QnQ5dmU5dnZlMWp1SjVoTXlvX05lWjNPTUo0WU1OZVpQOVN6djQweDJmOFp0eDJVUWZTbE1MRVpmVUxYcmZFQVFfUXVEQ0pid2tCT0JpVm9kWm54OFRLTHRGZ1NsZDA2UG9Cc1V0aWwzaXdVTVhZTjhoNVJCd0l0ell0Z1ZMeTljVlUzOW1VOF9pazQ2Q1kzeW14Q3FfM19YQXpFNjVZcGhOX1Buaw?oc=5
+   Morbihan : l'enfant placé de la communauté des gens du voyage ne sera finalement pas rendu à sa famille CNews
+
+68. **Enfant des gens du voyage placé. « Lorsqu’un enfant est en danger, sa protection reste la priorité » : un éducateur morbihannais témoigne - Ouest-France** — Ouest-France [fr]
+   https://news.google.com/rss/articles/CBMiogJBVV95cUxNakZnMjRTQTQ5djEybGUyWG44bVRvd3g4dFlrV1hBdkMyNGVydV91V0NIN0Y5X01kMWNUUDZzQ3FDN2xZdTF1bFZzU3FldWs2MmlZTE9leE4welAyS3h3RG9pc2lHNUgxcUUyWW1BbWlhdzhQMlRvdW9QNzFBM3FzRE11YWVpV2RGeVFVQ2s3LThHcF9nVGM0OUd0Ujd3MWF3NTFpUmN5VDk3eFJPVk5TdlI0a0pPUmxOdUZObkJIa1ZBelAxbWVib011bXhMb09fMldkV3FjVzRDdVhNS01Vc21lY0pwOGZ5Q0pveWJ4TU5UTzdnTE9WUGZ4YkEybUVMWV9RSGpfMUNVVExWUXUtMHNVY09VLXk5S1lxVlBRWTE4QQ?oc=5
+   Enfant des gens du voyage placé. « Lorsqu’un enfant est en danger, sa protection reste la priorité » : un éducateur morbihannais témoigne Ouest-France
+
+69. **Il «Sistema Cosenza» raccontato dai pentiti, la pace tra i clan, la droga e la cassa comune - Corriere della Calabria** — Corriere della Calabria [it]
+   https://www.corrieredellacalabria.it/2026/12/23/il-sistema-cosenza-raccontato-dai-pentiti-la-pace-tra-i-clan-la-droga-e-la-cassa-comune/
+   Il «Sistema Cosenza» raccontato dai pentiti, la pace tra i clan, la droga e la cassa comune Corriere della Calabria
+
+70. **Alghero in lutto per la scomparsa di Joan Oliva - Alguer.it** — Alguer.it [it]
+   https://www.alguer.it/notizie/n.php?id=195296
+   Alghero in lutto per la scomparsa di Joan Oliva Alguer.it
+
+71. **Ευρωπαϊκή τεχνογνωσία στον Δ. Τρικκαίων για καλές πρακτικές σε θέματα στέγασης ευάλωτων ομάδων και Ρομά - Δήμος Τρικκαίων** — Δήμος Τρικκαίων [el]
+   https://trikalacity.gr/eyropaiki-technognosia-ston-d-trikkaion-gia-kales-praktikes-se-themata-stegasis-eyaloton-omadon-kai-roma/
+   Ευρωπαϊκή τεχνογνωσία στον Δ. Τρικκαίων για καλές πρακτικές σε θέματα στέγασης ευάλωτων ομάδων και Ρομά Δήμος Τρικκαίων
+
+72. **Λατινοπούλου: Τα χρήματα για το Market Pass πήγαν στις τσέπες γύφτων, θα έπρεπε να λέγεται «Γυφτο-pass» - ProtoThema** — ProtoThema [el]
+   https://www.protothema.gr/politics/article/1931735/latinopoulou-ta-hrimata-gia-to-market-pass-pigan-stis-tsepes-gufton-tha-eprepe-na-onomazetai-gufto-pass/
+   Λατινοπούλου: Τα χρήματα για το Market Pass πήγαν στις τσέπες γύφτων, θα έπρεπε να λέγεται «Γυφτο-pass» ProtoThema
+
+73. **Νέος σάλος από δηλώσεις Λατινοπούλου για το Market Pass και τους Ρομά: «Γυφτο-pass έπρεπε να το λένε - AlfaVita** — AlfaVita [el]
+   https://www.alfavita.gr/politiki/573228_neos-salos-apo-diloseis-latinopoyloy-gia-market-pass-kai-toys-roma-gyfto-pass
+   Νέος σάλος από δηλώσεις Λατινοπούλου για το Market Pass και τους Ρομά: «Γυφτο-pass έπρεπε να το λένε AlfaVita
+
+74. **«Θα έπρεπε να λέγεται Γυφτο-pass»: Πυρά Λατινοπούλου κατά Μιχαηλίδου για το Market Pass - Zougla** — Zougla [el]
+   https://www.zougla.gr/politiki/tha-eprepe-na-legetai-gyfto-pass-oxeia-epithesi-latinopoulou-kata-tis-domnas-michailidou-kai-ton-roma-gia-to-market-pass/
+   «Θα έπρεπε να λέγεται Γυφτο-pass»: Πυρά Λατινοπούλου κατά Μιχαηλίδου για το Market Pass Zougla
+
+75. **Λατινοπούλου: Νέα επίθεση κατά των Ρομά με αφορμή το Market Pass - pelop.gr** — pelop.gr [el]
+   https://pelop.gr/latinopoulou-nea-epithesi-kata-ton-roma-me-aformi-to-market-pass/
+   Λατινοπούλου: Νέα επίθεση κατά των Ρομά με αφορμή το Market Pass pelop.gr
+
+76. **Λατινοπούλου για Ρομά και επισιτιστική βοήθεια: Το 6,3% - Ikoinonia** — Ikoinonia [el]
+   https://ikoinonia.gr/latinopoulou-gia-roma-kai-episitistiki-voitheia/
+   Λατινοπούλου για Ρομά και επισιτιστική βοήθεια: Το 6,3% Ikoinonia
+
+77. **Ρατσιστικό παραλήρημα Λατινοπούλου για το Market Pass: «Έπρεπε να λέγεται γυφτο-pass» - Aftodioikisi.gr** — Aftodioikisi.gr [el]
+   https://www.aftodioikisi.gr/paraskinia/latinopoyloy-gia-market-pass-eprepe-na-legetai-gyfto-pass/
+   Ρατσιστικό παραλήρημα Λατινοπούλου για το Market Pass: «Έπρεπε να λέγεται γυφτο-pass» Aftodioikisi.gr
+
+78. **Νέο παραλήρημα της Λατινοπούλου: «Γυφτο-pass έπρεπε να λένε το επίδομα» - Reader.gr** — Reader.gr [el]
+   https://www.reader.gr/politiki/neo-paralirima-tis-latinopoyloy-gyfto-pass-eprepe-na-lene-epidoma/674110
+   Νέο παραλήρημα της Λατινοπούλου: «Γυφτο-pass έπρεπε να λένε το επίδομα» Reader.gr
+
+79. **Market Pass - Δόμνα Μιχαηλίδου: Μόνο το 6,3% των δικαιούχων είναι Ρομά – Η απάντηση για τα βίντεο στο TikTok - ANT1 TV** — ANT1 TV [el]
+   https://www.antenna.gr/Society/article/4/mo6c2la6w8tetq3ubztj4sa1/market-pass-domna-mixailidoy-mono-to-6-325-ton-dikaioyxon-einai-roma-i-apantisi-gia-ta-binteo-sto-tiktok
    Market Pass - Δόμνα Μιχαηλίδου: Μόνο το 6,3% των δικαιούχων είναι Ρομά – Η απάντηση για τα βίντεο στο TikTok ANT1 TV
 
-106. **Ποιοι είναι δικαιούχοι του Market Pass: Τα κριτήρια για το voucher και πόσοι είναι οι ωφελούμενοι - Μόνο το 6,36% είναι Ρομά, λέει η Μιχαηλίδου - ProtoThema** — ProtoThema [el]
-   https://www.protothema.gr/economy/article/1930636/market-pass-poioi-kai-posoi-einai-dikaiouhoi-tou-voucher-mono-to-636-einai-roma-leei-i-mihailidou/
-   Ποιοι είναι δικαιούχοι του Market Pass: Τα κριτήρια για το voucher και πόσοι είναι οι ωφελούμενοι - Μόνο το 6,36% είναι Ρομά, λέει η Μιχαηλίδου ProtoThema
+80. **Πρόγραμμα Επισιτιστικής Βοήθειας: Αυξάνεται η ζήτηση για τα vouchers – Ελάχιστη η συμμετοχή των Ρομά, απαντά η Μιχαηλίδου - Patras Events** — Patras Events [el]
+   https://www.patrasevents.gr/articles/691148-programma-episitistikis-voitheias-afxanetai-i-zitisi-gia-ta-vouchers---elachisti-i-symmetochi-ton-roma-apanta-i-michailidou
+   Πρόγραμμα Επισιτιστικής Βοήθειας: Αυξάνεται η ζήτηση για τα vouchers – Ελάχιστη η συμμετοχή των Ρομά, απαντά η Μιχαηλίδου Patras Events
 
-107. **Μιχαηλίδου για Εθνικό Πρόγραμμα Επισιτιστικής Βοήθειας: Το 6,3% των δικαιούχων είναι Ρομά - Zougla** — Zougla [el]
-   https://www.zougla.gr/greece/xekatharizei-i-michailidou-gia-to-evys/
-   Μιχαηλίδου για Εθνικό Πρόγραμμα Επισιτιστικής Βοήθειας: Το 6,3% των δικαιούχων είναι Ρομά Zougla
+81. **Τρίκαλα: Ευρωπαϊκές πρακτικές για τη στέγαση των Ρομά - TrikalaNews** — TrikalaNews [el]
+   https://www.trikalanews.gr/trikala-romact-stegasi-roma/
+   Τρίκαλα: Ευρωπαϊκές πρακτικές για τη στέγαση των Ρομά TrikalaNews
 
-108. **Jak mieszka Don Vasyl w Ciechocinku? Oto luksusowe wnętrza domu Króla Cyganów [23.12.2026] - Gazeta Pomorska** — Gazeta Pomorska [pl]
-   https://pomorska.pl/jak-mieszka-don-vasyl-w-ciechocinku-oto-luksusowe-wnetrza-domu-krola-cyganow-23-12-2026/ar/c9p2-29544697
-   Jak mieszka Don Vasyl w Ciechocinku? Oto luksusowe wnętrza domu Króla Cyganów [23.12.2026] Gazeta Pomorska
+82. **Σύλληψη 23χρονου Ρομά για τροχαίο με παράσυρση πεζού στο Ασπρόχωμα - ΕΛΕΥΘΕΡΙΑ Online** — ΕΛΕΥΘΕΡΙΑ Online [el]
+   https://eleftheriaonline.gr/local/koinonia/astynomika/item/364836-syllipsi-23xronou-roma-gia-troxaio-me-parasyrsi-pezoy-sto-asproxoma
+   Σύλληψη 23χρονου Ρομά για τροχαίο με παράσυρση πεζού στο Ασπρόχωμα ΕΛΕΥΘΕΡΙΑ Online
 
-109. **Jak mieszka Don Vasyl? Czerwone ściany, złocone meble w domu Króla Cyganów w Ciechocinku - Nowości Dziennik Toruński** — Nowości Dziennik Toruński [pl]
-   https://nowosci.com.pl/jak-mieszka-don-vasyl-czerwone-sciany-zlocone-meble-w-domu-krola-cyganow-w-ciechocinku/ar/c9p2-29503627
-   Jak mieszka Don Vasyl? Czerwone ściany, złocone meble w domu Króla Cyganów w Ciechocinku Nowości Dziennik Toruński
+83. **Jak mieszka Don Vasyl? Oto luksusowe wnętrza domu Króla Cyganów w Ciechocinku - Gazeta Pomorska** — Gazeta Pomorska [pl]
+   https://pomorska.pl/jak-mieszka-don-vasyl-oto-luksusowe-wnetrza-domu-krola-cyganow-w-ciechocinku/ar/c9p2-29544697
+   Jak mieszka Don Vasyl? Oto luksusowe wnętrza domu Króla Cyganów w Ciechocinku Gazeta Pomorska
 
-110. **Don Vasyl ma troje dzieci. Syn króla Cyganów zwany jest „łamaczem kobiecych serc” - Gazeta Pomorska** — Gazeta Pomorska [pl]
-   https://pomorska.pl/don-vasyl-ma-troje-dzieci-syn-krola-cyganow-zwany-jest-lamaczem-kobiecych-serc/ar/c1p2-29423099
-   Don Vasyl ma troje dzieci. Syn króla Cyganów zwany jest „łamaczem kobiecych serc” Gazeta Pomorska
+84. **Jak mieszka Don Vasyl? Czerwone ściany i złocone meble w domu Króla Cyganów w Ciechocinku - Nowości Dziennik Toruński** — Nowości Dziennik Toruński [pl]
+   https://nowosci.com.pl/jak-mieszka-don-vasyl-czerwone-sciany-i-zlocone-meble-w-domu-krola-cyganow-w-ciechocinku/ar/c9p2-29503627
+   Jak mieszka Don Vasyl? Czerwone ściany i złocone meble w domu Króla Cyganów w Ciechocinku Nowości Dziennik Toruński
 
-111. **Tak wygląda teraz syn Don Vasyla. Dziani to prawdziwy „łamacz kobiecych serc” - Nowości Dziennik Toruński** — Nowości Dziennik Toruński [pl]
-   https://nowosci.com.pl/tak-wyglada-teraz-syn-don-vasyla-dziani-to-prawdziwy-lamacz-kobiecych-serc/ar/c1p2-29515517
-   Tak wygląda teraz syn Don Vasyla. Dziani to prawdziwy „łamacz kobiecych serc” Nowości Dziennik Toruński
+85. **Don Vasyl ma troje dzieci. Syna króla Cyganów nazywano „łamaczem kobiecych serc” - Gazeta Pomorska** — Gazeta Pomorska [pl]
+   https://pomorska.pl/don-vasyl-ma-troje-dzieci-syna-krola-cyganow-nazywano-lamaczem-kobiecych-serc/ar/c1p2-29423099
+   Don Vasyl ma troje dzieci. Syna króla Cyganów nazywano „łamaczem kobiecych serc” Gazeta Pomorska
 
-112. **Urząd Marszałkowski w Łodzi ma nowy adres przy ul. Kilińskiego 66A. Teraz wszystko można załatwić w jednym budynku - Express Ilustrowany** — Express Ilustrowany [pl]
-   https://expressilustrowany.pl/urzad-marszalkowski-w-lodzi-ma-nowy-adres-przy-ul-kilinskiego-66a-teraz-wszystko-mozna-zalatwic-w-jednym-budynku/gh/c1p2-29634377/5
-   Urząd Marszałkowski w Łodzi ma nowy adres przy ul. Kilińskiego 66A. Teraz wszystko można załatwić w jednym budynku Express Ilustrowany
+86. **Tak wygląda syn Don Vasyla. Utalentowany Dziani to prawdziwy „łamacz kobiecych serc” - Nowości Dziennik Toruński** — Nowości Dziennik Toruński [pl]
+   https://nowosci.com.pl/tak-wyglada-syn-don-vasyla-utalentowany-dziani-to-prawdziwy-lamacz-kobiecych-serc/ar/c1p2-29515517
+   Tak wygląda syn Don Vasyla. Utalentowany Dziani to prawdziwy „łamacz kobiecych serc” Nowości Dziennik Toruński
 
-113. **Borys Szyc mieszka w willi wartej miliony. Na ekranie jest twardzielem, a w życiu prywatnym? - Gazeta Krakowska** — Gazeta Krakowska [pl]
-   https://gazetakrakowska.pl/borys-szyc-mieszka-w-willi-wartej-miliony-na-ekranie-jest-twardzielem-a-w-zyciu-prywatnym/ar/c1p2-29624395
-   Borys Szyc mieszka w willi wartej miliony. Na ekranie jest twardzielem, a w życiu prywatnym? Gazeta Krakowska
+87. **Tak wygląda syn Don Vasyla. Dziani to prawdziwy „łamacz kobiecych serc” - Nowości Dziennik Toruński** — Nowości Dziennik Toruński [pl]
+   https://nowosci.com.pl/jak-wyglada-syn-don-vasyla-dziani-artysta-z-dusza-i-lamacz-kobiecych-serc/ar/c1p2-29515517
+   Tak wygląda syn Don Vasyla. Dziani to prawdziwy „łamacz kobiecych serc” Nowości Dziennik Toruński
 
-114. **Te archiwalne zdjęcia przywołują wspomnienia i pokazują miasto, którego już nie ma. Tak wyglądała Łódź w latach 60 - Express Ilustrowany** — Express Ilustrowany [pl]
-   https://expressilustrowany.pl/te-archiwalne-zdjecia-przywoluja-wspomnienia-i-pokazuja-miasto-ktorego-juz-nie-ma-tak-wygladala-lodz-w-latach-60/gh/c15-844463
-   Te archiwalne zdjęcia przywołują wspomnienia i pokazują miasto, którego już nie ma. Tak wyglądała Łódź w latach 60 Express Ilustrowany
+88. **Don Vasyl, jego syn Dziani i Justyna Steczkowska - Gazeta Pomorska** — Gazeta Pomorska [pl]
+   https://pomorska.pl/jak-mieszka-don-vasyl-w-ciechocinku-oto-luksusowe-wnetrza-domu-krola-cyganow-23-12-2026/gh/c9p2-29544697/6
+   Don Vasyl, jego syn Dziani i Justyna Steczkowska Gazeta Pomorska
 
-115. **Don Vasyl ma córkę z pierwszego małżeństwa z Polką. Tak wygląda na rodzinnych zdjęciach - Gazeta Pomorska** — Gazeta Pomorska [pl]
-   https://pomorska.pl/don-vasyl-ma-corke-z-pierwszego-malzenstwa-z-polka-tak-wyglada-na-rodzinnych-zdjeciach/ar/c11p2-29445259
-   Don Vasyl ma córkę z pierwszego małżeństwa z Polką. Tak wygląda na rodzinnych zdjęciach Gazeta Pomorska
+89. **Tak luksusowo mieszka Don Vasyl. Zobacz bogate wnętrza domu artysty! - GP24** — GP24 [pl]
+   https://gp24.pl/zloto-krysztaly-i-cyganska-dusza-tak-wyglada-luksusowa-rezydencja-dona-vasyla/ar/c9p2-29417133
+   Tak luksusowo mieszka Don Vasyl. Zobacz bogate wnętrza domu artysty! GP24
 
-116. **Tak żyje i mieszka Justyna Wasilewska. Zachwyciła widzów rolą Ireny Karaś w głośnym serialu "Wśród nocnej ciszy" - Gazeta Krakowska** — Gazeta Krakowska [pl]
-   https://gazetakrakowska.pl/tak-zyje-i-mieszka-justyna-wasilewska-zachwycila-widzow-rola-ireny-karas-w-glosnym-serialu-wsrod-nocnej-ciszy/ar/c1p2-29631079
-   Tak żyje i mieszka Justyna Wasilewska. Zachwyciła widzów rolą Ireny Karaś w głośnym serialu "Wśród nocnej ciszy" Gazeta Krakowska
+90. **Dziani na scenie w Ciechocinku - Nowości Dziennik Toruński** — Nowości Dziennik Toruński [pl]
+   https://nowosci.com.pl/tak-wyglada-teraz-syn-don-vasyla-dziani-to-prawdziwy-lamacz-kobiecych-serc-23-12-2026/gh/c1p2-29515517/8
+   Dziani na scenie w Ciechocinku Nowości Dziennik Toruński
 
-117. **Najlepsze memy o prezentach. Skarpety, żel pod prysznic, a może mandarynki. Internauci podchodzą do Bożego Narodzenia na wesoło - Express Ilustrowany** — Express Ilustrowany [pl]
-   https://expressilustrowany.pl/najlepsze-memy-o-prezentach-skarpety-zel-pod-prysznic-a-moze-mandarynki-internauci-podchodza-do-bozego-narodzenia-na-wesolo/gh/c1p2-29631295
-   Najlepsze memy o prezentach. Skarpety, żel pod prysznic, a może mandarynki. Internauci podchodzą do Bożego Narodzenia na wesoło Express Ilustrowany
+91. **Há 30 anos ciganos faziam negócio na Zona Velha para garantir o sustento - dnoticias.pt** — dnoticias.pt [pt]
+   https://www.dnoticias.pt/2026/12/23/517254-ha-30-anos-ciganos-faziam-negocio-na-zona-velha-para-garantir-o-sustento/
+   Há 30 anos ciganos faziam negócio na Zona Velha para garantir o sustento dnoticias.pt
 
-118. **Nevimata - nyheter för romer - Sveriges Radio** — Sveriges Radio [sv]
-   https://www.sverigesradio.se/avsnitt/2898792
-   Nevimata - nyheter för romer Sveriges Radio
+92. **Opinião - Igor Shimura: Fé evangélica ajuda ciganos a defender direitos humanos na Espanha - Folha de S.Paulo** — Folha de S.Paulo [pt]
+   https://www1.folha.uol.com.br/cotidiano/2026/12/fe-evangelica-ajuda-ciganos-a-defender-direitos-humanos-na-espanha.shtml
+   Opinião - Igor Shimura: Fé evangélica ajuda ciganos a defender direitos humanos na Espanha Folha de S.Paulo
 
-119. **Soraya Post: Romer måste ses som människor - TV4 Nyheterna** — TV4 Nyheterna [sv]
-   https://www.tv4.se/klipp/va/e0858cf7a45af7eb151c/soraya-post-romer-maste-ses-som-manniskor
-   Soraya Post: Romer måste ses som människor TV4 Nyheterna
+93. **Fé evangélica ajuda ciganos a defender direitos humanos na Espanha - Portal Revista Kdea 360** — Portal Revista Kdea 360 [pt]
+   https://revistakdea360.com.br/noticia/112904/fe-evangelica-ajuda-ciganos-a-defender-direitos-humanos-na-espanha
+   Fé evangélica ajuda ciganos a defender direitos humanos na Espanha Portal Revista Kdea 360
 
-120. **Sar sas ando kedipe ando Malmö palal e romane chachimata thaj lengi inkludacia - Sveriges Radio** — Sveriges Radio [sv]
-   https://www.sverigesradio.se/artikel/sar-sas-ando-kedipe-ando-malmo-palal-e-romane-chachimata-thaj-lengi-inkludacia
-   Sar sas ando kedipe ando Malmö palal e romane chachimata thaj lengi inkludacia Sveriges Radio
+94. **Arena de Verão 2027 terá manhã especial dedicada às mulheres em janeiro - Agora ES** — Agora ES [pt]
+   https://agoraes.com.br/noticia/47776/arena-de-verao-2027-tera-manha-especial-dedicada-as-mulheres-em-janeiro
+   Arena de Verão 2027 terá manhã especial dedicada às mulheres em janeiro Agora ES
 
-121. **Robert: ”O krechuno naj so sas” - Sveriges Radio** — Sveriges Radio [sv]
-   https://www.sverigesradio.se/artikel/robert-o-krechuno-naj-so-sas
-   Robert: ”O krechuno naj so sas” Sveriges Radio
+95. **Arena de Verão terá manhã especial para mulheres em Vitória - ES Hoje** — ES Hoje [pt]
+   https://eshoje.com.br/espirito-santo/2026/12/arena-de-verao-mulheres/
+   Arena de Verão terá manhã especial para mulheres em Vitória ES Hoje
+
+96. **Crescer para fixar talento - dnoticias.pt** — dnoticias.pt [pt]
+   https://www.dnoticias.pt/app/2026/12/23/517187-crescer-para-fixar-talento/
+   Crescer para fixar talento dnoticias.pt
+
+97. **Conheça a chave vencedora do Euromilhões - dnoticias.pt** — dnoticias.pt [pt]
+   https://www.dnoticias.pt/app/2026/12/22/517167-conheca-a-chave-vencedora-do-euromilhoes/
+   Conheça a chave vencedora do Euromilhões dnoticias.pt
+
+98. **Jackpot de 54 milhões de euros no próximo sorteio do Euromilhões - dnoticias.pt** — dnoticias.pt [pt]
+   https://www.dnoticias.pt/app/2026/12/22/517168-jackpot-de-54-milhoes-de-euros-no-proximo-sorteio-do-euromilhoes/
+   Jackpot de 54 milhões de euros no próximo sorteio do Euromilhões dnoticias.pt
+
+99. **Torneio solidário da Juventude Popular triplica angariação de alimentos - dnoticias.pt** — dnoticias.pt [pt]
+   https://www.dnoticias.pt/app/2026/12/22/517151-torneio-solidario-da-juventude-popular-triplica-angariacao-de-alimentos/
+   Torneio solidário da Juventude Popular triplica angariação de alimentos dnoticias.pt
+
+100. **Assembleia Legislativa ganha vida com espectáculo de luz e som - dnoticias.pt** — dnoticias.pt [pt]
+   https://www.dnoticias.pt/app/2026/12/22/517150-assembleia-legislativa-ganha-vida-com-espectaculo-de-luz-e-som/
+   Assembleia Legislativa ganha vida com espectáculo de luz e som dnoticias.pt
+
+101. **Funchal altera horários da recolha de lixo no Natal e Fim-de-Ano - dnoticias.pt** — dnoticias.pt [pt]
+   https://www.dnoticias.pt/app/2026/12/22/517146-funchal-altera-horarios-da-recolha-de-lixo-no-natal-e-fim-de-ano/
+   Funchal altera horários da recolha de lixo no Natal e Fim-de-Ano dnoticias.pt
+
+102. **“Cigano”, com manddo por homicídio, é preso em Teresina | Bom Dia - Meio News** — Meio News [pt]
+   https://www.meionews.com/videos/cigano-com-manddo-por-homicidio-e-preso-em-teresina-bom-dia-111111
+   “Cigano”, com manddo por homicídio, é preso em Teresina | Bom Dia Meio News
+
+103. **A União Europeia pouco conta - dnoticias.pt** — dnoticias.pt [pt]
+   https://www.dnoticias.pt/app/2026/12/22/517085-a-uniao-europeia-pouco-conta/
+   A União Europeia pouco conta dnoticias.pt
+
+104. **Almanaque do Pensamento chega à sua 115ª edição com previsões para 2027 - bra1.com.br** — bra1.com.br [pt]
+   https://www.bra1.com.br/geral/id-756376/almanaque_do_pensamento_chega_a_sua_115_edicao_com_previsoes_para_2027
+   Almanaque do Pensamento chega à sua 115ª edição com previsões para 2027 bra1.com.br
+
+105. **Julens betydelse i romska familjer - Sveriges Radio** — Sveriges Radio [sv]
+   https://www.sverigesradio.se/avsnitt/julens-betydelse-i-romska-familjer
+   Julens betydelse i romska familjer Sveriges Radio
+
+106. **Romernas hem brändes ner - här är allt som finns kvar - TV4 Nyheterna** — TV4 Nyheterna [sv]
+   https://www.tv4.se/klipp/va/5e1df39899765257f133/romernas-hem-brandes-ner-har-ar-allt-som-finns-kvar
+   Romernas hem brändes ner - här är allt som finns kvar TV4 Nyheterna
+
+107. **Racine homelessness funding remains uncertain after federal court ruling** — wrjn.com [English]
+   https://wrjn.com/news/2026/12/23/racine-homelessness-funding-remains-uncertain-after-federal-court-ruling
+
+108. **Пять вечеров арфы ... ** — isra.com [Russian]
+   https://www.isra.com/news/283328
+
+109. **Desahucios , viviendas precarias , paro desbocado y abandono institucional : radiografía de las calles más vulnerables de Catalunya** — publico.es [Spanish]
+   https://www.publico.es/sociedad/desahucios-viviendas-precarias-paro-desbocado-abandono-institucional-radiografia-calles-vulnerables-catalunya.html
