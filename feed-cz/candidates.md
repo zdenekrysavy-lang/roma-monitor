@@ -1,123 +1,55 @@
-# Kandidáti — 2026-12-24T07:46:40+00:00 (30 položek)
+# Kandidáti — 2026-12-25T01:56:40+00:00 (13 položek)
 
-_Zdroje: Google News 148 · GDELT 0 (disabled) · feedy 3 · watch 3_
+_Zdroje: Google News 157 · GDELT 0 (disabled) · feedy 2 · watch 1_
 
-1. **Ajťák z Brna se přestěhoval do romské osady a začal tam pomáhat. Díky AI může odejít z IT a dělat to naplno - CzechCrunch** — CzechCrunch [cs]
-   https://cc.cz/ajtak-z-brna-se-prestehoval-do-romske-osady-a-zacal-tam-pomahat-diky-ai-muze-odejit-z-it-a-delat-to-naplno/
-   Ajťák z Brna se přestěhoval do romské osady a začal tam pomáhat. Díky AI může odejít z IT a dělat to naplno CzechCrunch
+1. **„Toto je pro Europu.“ Proč si pravicoví extremisté našli nový oblíbený výraz** — https://servis.idnes.cz/rss.aspx?c=zpravodaj [cs]
+   https://www.idnes.cz/zpravy/zahranicni/toto-je-pro-europu-proc-si-pravicovi-extremiste-nasli-novy-oblibeny-vyraz.A261218_145015_zahranicni_kha#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main
+   Nejen útočník z amerického Milwaukee, ale i další krajně pravicoví teroristé před ním si oblíbili jeden konkrétní výraz: „Europa“. Do zápisu evropského kontinentu z časů antického Řecka si projektují,
 
-2. **„Ku*vy, táhněte!“ Neonacisté číhali na pochod Prague Pride s nadávkami a vejci - Blesk.cz** — Blesk.cz [cs]
-   https://www.blesk.cz/galerie/regiony-praha/674095/ku-vy-tahnete-neonaciste-cihali-na-pochod-prague-pride-s-nadavkami-a-vejci?foto=17
-   „Ku*vy, táhněte!“ Neonacisté číhali na pochod Prague Pride s nadávkami a vejci Blesk.cz
+2. **Vánoce s císařovnou Sissi: Romy Schneider se stala miláčkem Evropy, svou nejslavnější roli ale nesnášela - Super.cz** — Super.cz [cs]
+   https://www.super.cz/clanek/televize-vanoce-s-cisarovnou-sissi-romy-schneider-se-stala-milackem-evropy-svou-nejslavnejsi-roli-ale-nesnasela-1530747
+   Vánoce s císařovnou Sissi: Romy Schneider se stala miláčkem Evropy, svou nejslavnější roli ale nesnášela Super.cz
 
-3. **Nezvládnutá superdávka. Ministr Juchelka odvolal ředitele Úřadu práce Chlopčíka - Echo24** — Echo24 [cs]
-   https://www.echo24.cz/a/H4Csf/zpravy-domov-nezvladl-superdavku-ministr-juchelka-odvolal-reditele-uradu-prace-chlopcik
-   Nezvládnutá superdávka. Ministr Juchelka odvolal ředitele Úřadu práce Chlopčíka Echo24
+3. **Dva Romy odsoudili za útok v Duchcově 3 a 2 roky vězení, další dostali podmínku. Je to dle vás málo? - Blesk.cz** — Blesk.cz [cs]
+   https://www.blesk.cz/galerie/zpravy-domaci/333144/dva-romy-odsoudili-za-utok-v-duchcove-3-a-2-roky-vezeni-dalsi-dostali-podminku-je-to-dle-vas-malo?foto=3
+   Dva Romy odsoudili za útok v Duchcově 3 a 2 roky vězení, další dostali podmínku. Je to dle vás málo? Blesk.cz
 
-4. **Juchelka odvolal ředitele Úřadu práce ČR Romana Chlopčíka - České noviny** — České noviny [cs]
-   https://www.ceskenoviny.cz/zpravy/2918741
-   Juchelka odvolal ředitele Úřadu práce ČR Romana Chlopčíka České noviny
-
-5. **Požár ubytovny likvidovalo přes 40 hasičských vozů: Dávno tam neměla stát! Kdo zaplatí nákladný zásah? - Blesk.cz** — Blesk.cz [cs]
-   https://www.blesk.cz/galerie/regiony-praha/1471156/pozar-ubytovny-likvidovalo-pres-40-hasicskych-vozu-davno-tam-nemela-stat-kdo-zaplati-nakladny-zasah?foto=3
-   Požár ubytovny likvidovalo přes 40 hasičských vozů: Dávno tam neměla stát! Kdo zaplatí nákladný zásah? Blesk.cz
-
-6. **Plaga: Nové platové tabulky pro učitele mohou začít platit nejdříve v únoru 2027 - Učitelské noviny** — Učitelské noviny [cs]
-   https://www.ucitelskenoviny.cz/plaga-nove-platove-tabulky-pro-ucitele-mohou-zacit-platit-nejdrive-v-unoru-2027
-   Plaga: Nové platové tabulky pro učitele mohou začít platit nejdříve v únoru 2027 Učitelské noviny
-
-7. **Svlékání do naha, dřepování, toaleťák jen na požádání: Ombudsmanka Šabatová kritizuje policejní cely - Blesk.cz** — Blesk.cz [cs]
-   https://www.blesk.cz/galerie/regiony-brno/679376/svlekani-do-naha-drepovani-toaletak-jen-na-pozadani-ombudsmanka-sabatova-kritizuje-policejni-cely?foto=11
-   Svlékání do naha, dřepování, toaleťák jen na požádání: Ombudsmanka Šabatová kritizuje policejní cely Blesk.cz
-
-8. **Nechceme dělat všechno najednou.** — https://iqrs.cz/feed/ [cs]
-   https://iqrs.cz/nechceme-delat-vsechno-najednou/
-   Jak vznikala nová strategie IQ Roma servisu. IQ Roma servis letos slaví třicáté narozeniny a zároveň se pouští do nového tříletého plánu. O tom, jak se hledá rovnováha mezi velkými plány a každodenní 
-
-9. **Člen SPD na zastupitelstvu s radikálními symboly? Policie prověřuje Foldynova kolegu** — https://www.novinky.cz/rss [cs]
-   https://www.novinky.cz/clanek/domaci-clen-spd-na-zastupitelstvu-s-radikalnimi-symboly-policie-proveruje-foldynova-kolegu-40615342
-   Zastupitel Děčína Jiří Nešněra (SPD) dorazil na čtvrteční jednání vedení města s notebookem polepeným symboly spojovanými s pravicovými extremisty. Mezi nimi byla vlajka Konfederace nebo samolepka odk
-
-10. **Notebook polepený symboly pravicových extremistů. Foldynova kolegu prověřuje policie** — https://www.forum24.cz/feed/ [cs]
-   https://www.forum24.cz/notebook-polepeny-symboly-pravicovych-extremistu-foldynova-kolegu-proveruje-policie
-   Vlajka Konfederace či heslo spojované s propagací násilí vůči stoupencům levice. Takovými samolepkami si svůj notebook vyzdobil děčínský zastupitel za SPD Jiří Nešněra, který s ním minulý čtvrtek dora
-
-11. **Ruský dronový útok poškodil v Kyjevě ubytovnu kanadské vlády** — https://www.forum24.cz/feed/ [cs]
-   https://www.forum24.cz/rusky-dronovy-utok-poskodil-v-kyjeve-ubytovnu-kanadske-vlady
-   Ruský dronový útok poškodil v úterý v Kyjevě budovu, kterou kanadská vláda využívá pro ubytování. Na síti X to ve středu oznámilo kanadské ministerstvo zahraničí s tím, že všichni zaměstnanci jsou v p
-
-12. **ROZSUDEK J M É N E M REPUBLIKY - Nejvyšší správní soud** — Nejvyšší správní soud [cs]
-   https://www.nssoud.cz/modalni-obsah/rozhodovaci-cinnost/rozhodnuti-433308?cHash=207dc614143ebb33a4761ed66d675870
-   ROZSUDEK J M É N E M REPUBLIKY Nejvyšší správní soud
-
-13. **Obcházení vesnic a zpívání koled. Vzpomínky na Vánoce v podání Gejzy Horvátha - Radiožurnál** — Radiožurnál [cs]
-   https://radiozurnal.rozhlas.cz/obchazeni-vesnic-a-zpivani-koled-vzpominky-na-vanoce-v-podani-gejzy-horvatha-9665437
-   Obcházení vesnic a zpívání koled. Vzpomínky na Vánoce v podání Gejzy Horvátha Radiožurnál
-
-14. **Pražská výstava o osudech lidí z koncentráku v Letech u Písku: Poprvé ukázali i deník Josefa Serinka - Blesk.cz** — Blesk.cz [cs]
-   https://www.blesk.cz/galerie/regiony-praha/1315318/prazska-vystava-o-osudech-lidi-z-koncentraku-v-letech-u-pisku-poprve-ukazali-i-denik-josefa-serinka?foto=18
+4. **Pražská výstava o osudech lidí z koncentráku v Letech u Písku: Poprvé ukázali i deník Josefa Serinka - Blesk.cz** — Blesk.cz [cs]
+   https://www.blesk.cz/galerie/regiony-praha/1315318/prazska-vystava-o-osudech-lidi-z-koncentraku-v-letech-u-pisku-poprve-ukazali-i-denik-josefa-serinka?foto=11
    Pražská výstava o osudech lidí z koncentráku v Letech u Písku: Poprvé ukázali i deník Josefa Serinka Blesk.cz
 
-15. **Jak krajní pravice ovládla stranu, která měla být alternativou k ODS - Deník N** — Deník N [cs]
-   https://denikn.cz/2293717/jak-krajni-pravice-ovladla-stranu-ktera-mela-byt-alternativou-k-ods/
-   Jak krajní pravice ovládla stranu, která měla být alternativou k ODS Deník N
+5. **Vánoce v rodných Košicích. Oto Bunda vzpomíná na sílu rodinných tradic a romské hudby - Radiožurnál** — Radiožurnál [cs]
+   https://radiozurnal.rozhlas.cz/vanoce-v-rodnych-kosicich-oto-bunda-vzpomina-na-silu-rodinnych-tradic-a-romske-9665456
+   Vánoce v rodných Košicích. Oto Bunda vzpomíná na sílu rodinných tradic a romské hudby Radiožurnál
 
-16. **Slováky v roce 2027 čekají volby, kterým se opět bude říkat historické. Podle čeho se budou rozhodovat? - Hospodářské noviny** — Hospodářské noviny [cs]
-   https://zahranicni.hn.cz/c1-67975930-slovaky-v-roce-2027-cekaji-volby-kterym-se-opet-bude-rikat-historicke-podle-ceho-se-budou-rozhodovat
-   Slováky v roce 2027 čekají volby, kterým se opět bude říkat historické. Podle čeho se budou rozhodovat? Hospodářské noviny
+6. **S anglickými studenty zdolával Sněžku v bouřce, romské děti učí fotbalu. Ottovým (20) vzorem je britský princ - Blesk.cz** — Blesk.cz [cs]
+   https://www.blesk.cz/galerie/regiony-praha/1087163/s-anglickymi-studenty-zdolaval-snezku-v-bource-romske-deti-uci-fotbalu-ottovym-20-vzorem-je-britsky-princ?foto=6
+   S anglickými studenty zdolával Sněžku v bouřce, romské děti učí fotbalu. Ottovým (20) vzorem je britský princ Blesk.cz
 
-17. **Janis Varufakis: Mélenchon se v otázce francouzského dluhu nemýlí - Deník Referendum** — Deník Referendum [cs]
-   https://denikreferendum.cz/clanek/239743-melenchon-se-v-otazce-francouzskeho-dluhu-nemyli
-   Janis Varufakis: Mélenchon se v otázce francouzského dluhu nemýlí Deník Referendum
+7. **Žádný alkohol a rasistické nadávky, v deset na kutě. Na lodi Hermes pro bezdomovce platí přísná pravidla - Blesk.cz** — Blesk.cz [cs]
+   https://www.blesk.cz/galerie/regiony-praha/721086/zadny-alkohol-a-rasisticke-nadavky-v-deset-na-kute-na-lodi-hermes-pro-bezdomovce-plati-prisna-pravidla?foto=29
+   Žádný alkohol a rasistické nadávky, v deset na kutě. Na lodi Hermes pro bezdomovce platí přísná pravidla Blesk.cz
 
-18. **Doba zmatených pojmů. Hloupost, nebo záměr? - Konzervativní noviny** — Konzervativní noviny [cs]
-   https://www.konzervativninoviny.cz/doba-zmatenych-pojmu-hloupost-nebo-zamer/
-   Doba zmatených pojmů. Hloupost, nebo záměr? Konzervativní noviny
+8. **Řev, bitky i domov bez nábytku: Expertka popsala covidové peklo tisíců dětí. A prosí o pomoc rodiče - Blesk.cz** — Blesk.cz [cs]
+   https://www.blesk.cz/galerie/zpravy-domaci/1026162/rev-bitky-i-domov-bez-nabytku-expertka-popsala-covidove-peklo-tisicu-deti-a-prosi-o-pomoc-rodice?foto=22
+   Řev, bitky i domov bez nábytku: Expertka popsala covidové peklo tisíců dětí. A prosí o pomoc rodiče Blesk.cz
 
-19. **Tak dlouho nás varovali před „pravicovými extremisty“, až se utrhli ti levicoví - Deník TO** — Deník TO [cs]
-   https://denik.to/tak-dlouho-nas-varovali-pred-pravicovymi-extremisty-az-se-utrhli-ti-levicovi/
-   Tak dlouho nás varovali před „pravicovými extremisty“, až se utrhli ti levicoví Deník TO
+9. **Juchelka popřál lidem k Vánocům a dostal pořádně naloženo. Hroší kůže a výsměch nám všem, schytal to kvůli superdávce - Život v Česku** — Život v Česku [cs]
+   https://zivotvcesku.cz/juchelka-popral-lidem-k-vanocum-a-poradne-to-schytal-misto-prani-chceme-penize-vzkazali-mu-doslo-i-na-hrosi-kuzi/
+   Juchelka popřál lidem k Vánocům a dostal pořádně naloženo. Hroší kůže a výsměch nám všem, schytal to kvůli superdávce Život v Česku
 
-20. **Finanční prostředky pro „právní stát“ a další provádění migračního paktu: Pracovní program Evropské komise na rok 2027 – 1. část - Katolické noviny** — Katolické noviny [cs]
-   https://katolickenoviny.cz/financni-prostredky-pro-pravni-stat-a-dalsi-provadeni-migracniho-paktu-pracovni-program-evropske-komise-na-rok-2027-1-cast/
-   Finanční prostředky pro „právní stát“ a další provádění migračního paktu: Pracovní program Evropské komise na rok 2027 – 1. část Katolické noviny
+10. **„Šťára“ mezi zahraničními dělníky: Chovanec s Tuhým si posvítili na cizince - Blesk.cz** — Blesk.cz [cs]
+   https://www.blesk.cz/galerie/zpravy-domaci/615330/stara-mezi-zahranicnimi-delniky-chovanec-s-tuhym-si-posvitili-na-cizince?foto=12
+   „Šťára“ mezi zahraničními dělníky: Chovanec s Tuhým si posvítili na cizince Blesk.cz
 
-21. **Konec dávek pro nové obyvatele ghett? V Mostě vznikla petice za omezení příspěvků v chudých oblastech - Hospodářské noviny** — Hospodářské noviny [cs]
-   https://archiv.hn.cz/c1-67964960-konec-davek-pro-nove-obyvatele-ghett-v-moste-vznikla-petice-za-omezeni-prispevku-v-chudych-oblastech
-   Konec dávek pro nové obyvatele ghett? V Mostě vznikla petice za omezení příspěvků v chudých oblastech Hospodářské noviny
-
-22. **Ministerstvo práce a sociálních věcí slibuje technickou novelu k superdávce - Deník N** — Deník N [cs]
-   https://denikn.cz/minuta/2532599/
-   Ministerstvo práce a sociálních věcí slibuje technickou novelu k superdávce Deník N
-
-23. **Z několika tisíc korun máme jen několik set. Lidé kritizují superdávku i trik úředníků - CNN Prima NEWS** — CNN Prima NEWS [cs]
-   https://cnn.iprima.cz/z-nekolika-tisic-korun-mame-jen-nekolik-set-lide-kritizuji-superdavku-i-trik-uredniku-530515
-   Z několika tisíc korun máme jen několik set. Lidé kritizují superdávku i trik úředníků CNN Prima NEWS
-
-24. **Juchelka odvolal ředitele Úřadu práce Chlopčíka - ČT24** — ČT24 [cs]
-   https://ct24.ceskatelevize.cz/clanek/domaci/juchelka-odvolal-reditele-uradu-prace-chlopcika-380676
-   Juchelka odvolal ředitele Úřadu práce Chlopčíka ČT24
-
-25. **Superdávka 2027: Seniorům roste strop uznaného nájmu asi o 270 Kč. Pracující manžel bez důchodu ho srazí o tisíce - Centrum.cz** — Centrum.cz [cs]
-   https://www.centrum.cz/clanek/superdavka-2027-seniorum-roste-strop-uznaneho-najmu-asi-o-270-kc-pracujici-manzel-bez-duchodu-ho-srazi-o-tisice-370442
-   Superdávka 2027: Seniorům roste strop uznaného nájmu asi o 270 Kč. Pracující manžel bez důchodu ho srazí o tisíce Centrum.cz
-
-26. **Čekání na peníze ze superdávky - CNN Prima NEWS** — CNN Prima NEWS [cs]
-   https://cnn.iprima.cz/porady/hlavni-zpravy/cekani-na-penize-ze-superdavky
-   Čekání na peníze ze superdávky CNN Prima NEWS
-
-27. **Nová služba zaměřená na dostupné bydlení, která má pomoci vyřešit bytovou krizi v Portugalsku - The Portugal News** — The Portugal News [cs]
-   https://www.theportugalnews.com/cs/zpravy/2026-12-23/nova-sluzba-zamena-na-dostupne-bydleni-ktera-ma-vyesit-bytovou-krizi-v-portugalsku/1135850
-   Nová služba zaměřená na dostupné bydlení, která má pomoci vyřešit bytovou krizi v Portugalsku The Portugal News
-
-28. **Psychiatr Höschl v rámci festivalu Na hlavu odpovídal: Má mazlení vliv na zvládání stresu v dospělosti? - Blesk.cz** — Blesk.cz [cs]
-   https://www.blesk.cz/galerie/regiony-praha/838529/psychiatr-hoschl-v-ramci-festivalu-na-hlavu-odpovidal-ma-mazleni-vliv-na-zvladani-stresu-v-dospelosti?foto=9
+11. **Psychiatr Höschl v rámci festivalu Na hlavu odpovídal: Má mazlení vliv na zvládání stresu v dospělosti? - Blesk.cz** — Blesk.cz [cs]
+   https://www.blesk.cz/galerie/regiony-praha/838529/psychiatr-hoschl-v-ramci-festivalu-na-hlavu-odpovidal-ma-mazleni-vliv-na-zvladani-stresu-v-dospelosti?foto=14
    Psychiatr Höschl v rámci festivalu Na hlavu odpovídal: Má mazlení vliv na zvládání stresu v dospělosti? Blesk.cz
 
-29. **Sdílené elektrokoloběžky si už na pěších zónách neškrtnou? Praha 1 chystá zákaz. Lime: „Diskriminace!“ - Blesk.cz** — Blesk.cz [cs]
-   https://www.blesk.cz/galerie/regiony-praha/932579/sdilene-elektrokolobezky-si-uz-na-pesich-zonach-neskrtnou-praha-1-chysta-zakaz-lime-diskriminace?foto=7
+12. **Sdílené elektrokoloběžky si už na pěších zónách neškrtnou? Praha 1 chystá zákaz. Lime: „Diskriminace!“ - Blesk.cz** — Blesk.cz [cs]
+   https://www.blesk.cz/galerie/regiony-praha/932579/sdilene-elektrokolobezky-si-uz-na-pesich-zonach-neskrtnou-praha-1-chysta-zakaz-lime-diskriminace?foto=1
    Sdílené elektrokoloběžky si už na pěších zónách neškrtnou? Praha 1 chystá zákaz. Lime: „Diskriminace!“ Blesk.cz
 
-30. **Nákladná podatelna. Louny budou mít vlastního ombudsmana, opozice to kritizuje - iDNES.cz** — iDNES.cz [cs]
-   https://www.idnes.cz/usti/zpravy/ombudsman-radnice-hons-opozice-kritika-penize-louny.A261223_082311_usti-zpravy_grr
-   Nákladná podatelna. Louny budou mít vlastního ombudsmana, opozice to kritizuje iDNES.cz
+13. **Ombudsman Blesku: Půjčil na byt synovi, ten začal pít, zavřeli ho a děti skončily bez střechy nad hlavou - Blesk.cz** — Blesk.cz [cs]
+   https://www.blesk.cz/galerie/radce-pravni-poradna/527762/ombudsman-blesku-pujcil-na-byt-synovi-ten-zacal-pit-zavreli-ho-a-deti-skoncily-bez-strechy-nad-hlavou
+   Ombudsman Blesku: Půjčil na byt synovi, ten začal pít, zavřeli ho a děti skončily bez střechy nad hlavou Blesk.cz
