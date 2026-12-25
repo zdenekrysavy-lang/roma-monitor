@@ -1,30 +1,129 @@
 {
-  "generated_utc": "2026-12-25T01:56:40+00:00",
-  "count": 13,
+  "generated_utc": "2026-12-25T07:46:57+00:00",
+  "count": 23,
   "sources": {
     "profile": "cz",
-    "google_news": 157,
+    "google_news": 159,
     "google_news_status": "ok",
     "gdelt": 0,
     "gdelt_status": "disabled",
     "gdelt_note": "GDELT je v tomto profilu vypnutý",
     "feeds": 2,
     "sections": 0,
-    "news_feeds": 2,
+    "news_feeds": 7,
     "watch": 1,
-    "before_dedup": 58,
-    "total": 50,
-    "skipped_seen": 37,
-    "gn_resolved": 12,
-    "gn_resolve_tried": 12,
-    "dropped_after_resolve": 0,
-    "new": 13,
-    "carried_over": 0,
+    "before_dedup": 64,
+    "total": 56,
+    "skipped_seen": 44,
+    "gn_resolved": 7,
+    "gn_resolve_tried": 7,
+    "dropped_after_resolve": 1,
+    "new": 11,
+    "carried_over": 12,
     "window_start": "2026-12-24T07:46:40+00:00",
-    "publish_run": false,
+    "publish_run": true,
     "vps_trigger": "ok"
   },
   "candidates": [
+    {
+      "title": "O odškodnění za nezákonné sterilizace požádalo 3000 žen. Ministerstvo zdravotnictví vyplatilo 400 milionů",
+      "url": "https://www.irozhlas.cz/zpravy-domov/o-odskodneni-za-nezakonne-sterilizace-pozadalo-3000-zen-ministerstvo_2612250716_tez",
+      "source": "https://www.irozhlas.cz/rss/irozhlas",
+      "snippet": "Ministerstvo zdravotnictví zatím vyplatilo za nezákonné sterilizace především romských žen za minulého režimu 403,5 milionu korun. O odškodné požádalo více než tři tisíce žen. Uvedl to Martin Novotný z tiskového oddělení ministerstva. Termín pro podávání žádostí končí po několika prodlouženích 4. le",
+      "published": "Fri, 25 Dec 2026 07:16:00 +0100",
+      "lang": "cs",
+      "collected_utc": "2026-12-25T07:46:57+00:00"
+    },
+    {
+      "title": "MZd vyplatilo za nezákonné sterilizace přes 400 milionů, požádaly tisíce žen",
+      "url": "https://www.idnes.cz/zpravy/domaci/mzd-vyplatilo-za-nezakonne-sterilizace-pres-400-milionu-pozadaly-tisice-zen.A261225_071659_domaci_kkos#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
+      "source": "https://servis.idnes.cz/rss.aspx?c=zpravodaj",
+      "snippet": "Ministerstvo zdravotnictví (MZd) zatím vyplatilo za nezákonné sterilizace především romských žen za minulého režimu 403,5 milionu korun. O odškodné požádalo více než tři tisíce žen. Termín pro podávání žádostí končí po několika prodlouženích 4. ledna 2027.",
+      "published": "Fri, 25 Dec 2026 06:16:00 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-25T07:46:57+00:00"
+    },
+    {
+      "title": "Ministerstvo vyplatilo za nezákonné sterilizace přes 400 milionů korun",
+      "url": "https://zpravy.aktualne.cz/domaci/ministerstvo-vyplatilo-za-nezakonne-sterilizace-pres-400-milionu-korun/r~aaa29b714ec21d1f69f0e4650988b600/",
+      "source": "https://www.aktualne.cz/rss/",
+      "snippet": "Ministerstvo zdravotnictví (MZd) zatím vyplatilo za nezákonné sterilizace především romských žen za minulého režimu 403,5 milionu korun. O odškodné požádalo více než 3000 žen. Na dotaz ČTK to sdělilo tiskové oddělení. Termín pro podávání žádostí končí po několika prodlouženích 4. ledna 2027.",
+      "published": "Fri, 25 Dec 2026 08:00:00 +0100",
+      "lang": "cs",
+      "collected_utc": "2026-12-25T07:46:57+00:00"
+    },
+    {
+      "title": "Ministerstvo zdravotnictví vyplatilo za nezákonné sterilizace přes 400 milionů",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-ministerstvo-zdravotnictvi-vyplatilo-za-nezakonne-sterilizace-pres-400-milionu-323708",
+      "source": "https://www.seznamzpravy.cz/rss",
+      "snippet": "Nezákonně sterilizované ženy mohou podle odškodňovacího zákona získat jednorázovou částku 300 000 korun.",
+      "published": "Fri, 25 Dec 2026 07:23:57 +0100",
+      "lang": "cs",
+      "collected_utc": "2026-12-25T07:46:57+00:00"
+    },
+    {
+      "title": "Janoušek na jachtě, skrytí neonacisté i moc těžařů. Případy roku 2026",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-kauzy-co-jsme-letos-odkryli-neonacisty-nemocnicni-cachry-i-miliony-politiku-322988",
+      "source": "https://www.seznamzpravy.cz/rss",
+      "snippet": "Padali ředitelé státních podniků, zasahovala policie, úřady zadávaly audity. Investigativní reportéři Seznam Zpráv letos pronikli také mezi neonacisty, odkryli fungování ruské propagandy a zmapovali systém vlivu polostátního ČEZu.",
+      "published": "Fri, 25 Dec 2026 06:00:00 +0100",
+      "lang": "cs",
+      "collected_utc": "2026-12-25T07:46:57+00:00"
+    },
+    {
+      "title": "MZd vyplatilo za nezákonné sterilizace 403,5 milionu korun, požádalo 3000 žen - Deník N",
+      "url": "https://denikn.cz/minuta/2533456/",
+      "source": "Deník N",
+      "snippet": "MZd vyplatilo za nezákonné sterilizace 403,5 milionu korun, požádalo 3000 žen Deník N",
+      "published": "Fri, 25 Dec 2026 06:37:42 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-25T07:46:57+00:00"
+    },
+    {
+      "title": "Odškodné za sterilizace hlavně Romek se blíží půl miliardě korun - zdravezpravy.cz",
+      "url": "https://www.zdravezpravy.cz/2026/12/25/odskodne-za-sterilizace-hlavne-romek-se-blizi-pul-miliarde-korun/",
+      "source": "zdravezpravy.cz",
+      "snippet": "Odškodné za sterilizace hlavně Romek se blíží půl miliardě korun zdravezpravy.cz",
+      "published": "Fri, 25 Dec 2026 06:28:02 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-25T07:46:57+00:00"
+    },
+    {
+      "title": "„Ku*vy, táhněte!“ Neonacisté číhali na pochod Prague Pride s nadávkami a vejci - Blesk.cz",
+      "url": "https://www.blesk.cz/galerie/regiony-praha/674095/ku-vy-tahnete-neonaciste-cihali-na-pochod-prague-pride-s-nadavkami-a-vejci?foto=87",
+      "source": "Blesk.cz",
+      "snippet": "„Ku*vy, táhněte!“ Neonacisté číhali na pochod Prague Pride s nadávkami a vejci Blesk.cz",
+      "published": "Thu, 24 Dec 2026 20:17:57 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-25T07:46:57+00:00"
+    },
+    {
+      "title": "Jak vznikla superdávka a proč se na podzim 2026 zpožďovaly výplaty - Objevit.cz",
+      "url": "https://www.objevit.cz/jak-vznikla-superdavka-a-proc-se-na-podzim-2026-zpozdovaly-vyplaty-t1006319",
+      "source": "Objevit.cz",
+      "snippet": "Jak vznikla superdávka a proč se na podzim 2026 zpožďovaly výplaty Objevit.cz",
+      "published": "Fri, 25 Dec 2026 00:04:19 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-25T07:46:57+00:00"
+    },
+    {
+      "title": "Další odchod kvůli superdávce. Šéf Úřadu práce vydržel ve funkci jen deset měsíců - REFRESHER.cz",
+      "url": "https://news.refresher.cz/218932-Dalsi-odchod-kvuli-superdavce-Sef-Uradu-prace-vydrzel-ve-funkci-jen-deset-mesicu/gallery/1?return=image-1",
+      "source": "REFRESHER.cz",
+      "snippet": "Další odchod kvůli superdávce. Šéf Úřadu práce vydržel ve funkci jen deset měsíců REFRESHER.cz",
+      "published": "Tue, 22 Dec 2026 10:42:05 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-25T07:46:57+00:00"
+    },
+    {
+      "title": "Psychiatr Höschl v rámci festivalu Na hlavu odpovídal: Má mazlení vliv na zvládání stresu v dospělosti? - Blesk.cz",
+      "url": "https://www.blesk.cz/galerie/regiony-praha/838529/psychiatr-hoschl-v-ramci-festivalu-na-hlavu-odpovidal-ma-mazleni-vliv-na-zvladani-stresu-v-dospelosti?foto=18",
+      "source": "Blesk.cz",
+      "snippet": "Psychiatr Höschl v rámci festivalu Na hlavu odpovídal: Má mazlení vliv na zvládání stresu v dospělosti? Blesk.cz",
+      "published": "Thu, 24 Dec 2026 06:32:59 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-25T07:46:57+00:00"
+    },
     {
       "title": "„Toto je pro Europu.“ Proč si pravicoví extremisté našli nový oblíbený výraz",
       "url": "https://www.idnes.cz/zpravy/zahranicni/toto-je-pro-europu-proc-si-pravicovi-extremiste-nasli-novy-oblibeny-vyraz.A261218_145015_zahranicni_kha#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
@@ -112,15 +211,6 @@
       "source": "Blesk.cz",
       "snippet": "„Šťára“ mezi zahraničními dělníky: Chovanec s Tuhým si posvítili na cizince Blesk.cz",
       "published": "Wed, 23 Dec 2026 19:53:12 GMT",
-      "lang": "cs",
-      "collected_utc": "2026-12-25T01:56:40+00:00"
-    },
-    {
-      "title": "Psychiatr Höschl v rámci festivalu Na hlavu odpovídal: Má mazlení vliv na zvládání stresu v dospělosti? - Blesk.cz",
-      "url": "https://www.blesk.cz/galerie/regiony-praha/838529/psychiatr-hoschl-v-ramci-festivalu-na-hlavu-odpovidal-ma-mazleni-vliv-na-zvladani-stresu-v-dospelosti?foto=14",
-      "source": "Blesk.cz",
-      "snippet": "Psychiatr Höschl v rámci festivalu Na hlavu odpovídal: Má mazlení vliv na zvládání stresu v dospělosti? Blesk.cz",
-      "published": "Thu, 24 Dec 2026 15:14:08 GMT",
       "lang": "cs",
       "collected_utc": "2026-12-25T01:56:40+00:00"
     },
