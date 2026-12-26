@@ -1,30 +1,228 @@
 {
-  "generated_utc": "2026-12-26T01:41:48+00:00",
-  "count": 82,
+  "generated_utc": "2026-12-26T07:42:34+00:00",
+  "count": 104,
   "sources": {
     "profile": "world",
-    "google_news": 123,
+    "google_news": 119,
     "google_news_status": "ok",
-    "gdelt": 21,
+    "gdelt": 23,
     "gdelt_status": "ok",
     "gdelt_note": "",
-    "feeds": 37,
+    "feeds": 38,
     "sections": 1,
     "news_feeds": 0,
-    "watch": 5,
-    "before_dedup": 178,
-    "total": 168,
-    "skipped_seen": 85,
-    "gn_resolved": 65,
-    "gn_resolve_tried": 65,
-    "dropped_after_resolve": 1,
-    "new": 82,
-    "carried_over": 0,
+    "watch": 4,
+    "before_dedup": 174,
+    "total": 164,
+    "skipped_seen": 142,
+    "gn_resolved": 20,
+    "gn_resolve_tried": 20,
+    "dropped_after_resolve": 0,
+    "new": 22,
+    "carried_over": 82,
     "window_start": "2026-12-25T07:43:37+00:00",
-    "publish_run": false,
+    "publish_run": true,
     "vps_trigger": "ok"
   },
   "candidates": [
+    {
+      "title": "Náhly problém pri presune Rómov v Kolačkove: Vycestoval tam uznávaný ústavný právnik, komplikácie s elektrinou - Topky",
+      "url": "https://www.topky.sk/cl/10/9589887/Nahly-problem-pri-presune-Romov-v-Kolackove--Vycestoval-tam-uznavany-ustavny-pravnik--komplikacie-s-elektrinou",
+      "source": "Topky",
+      "snippet": "Náhly problém pri presune Rómov v Kolačkove: Vycestoval tam uznávaný ústavný právnik, komplikácie s elektrinou Topky",
+      "published": "Sat, 26 Dec 2026 07:00:00 GMT",
+      "lang": "sk",
+      "collected_utc": "2026-12-26T07:42:34+00:00"
+    },
+    {
+      "title": "El Cartero Real visitará la Hermandad de los Gitanos de Utrera los días 26 y 27 de diciembre - www.utreraweb.com",
+      "url": "https://www.utreraweb.com/noticias-de-utrera/navidad/2026/22145/el-cartero-real-visitara-la-hermandad-de-los-gitanos-de-utrera-los-dias-26-y-27-de-diciembre/",
+      "source": "www.utreraweb.com",
+      "snippet": "El Cartero Real visitará la Hermandad de los Gitanos de Utrera los días 26 y 27 de diciembre www.utreraweb.com",
+      "published": "Fri, 25 Dec 2026 10:44:33 GMT",
+      "lang": "es",
+      "collected_utc": "2026-12-26T07:42:34+00:00"
+    },
+    {
+      "title": "Ocultamientos, sorpresas y distorsiones en la Ley catalana de memoria democrática - Vozpopuli",
+      "url": "https://www.vozpopuli.com/espana/politica/ocultamientos-sorpresas-y-distorsiones-en-la-ley-catalana-de-memoria-democratica.html",
+      "source": "Vozpopuli",
+      "snippet": "Ocultamientos, sorpresas y distorsiones en la Ley catalana de memoria democrática Vozpopuli",
+      "published": "Sat, 26 Dec 2026 03:44:00 GMT",
+      "lang": "es",
+      "collected_utc": "2026-12-26T07:42:34+00:00"
+    },
+    {
+      "title": "Lituania pondrá un impuesto especial a las ganancias de sus petroleras para financiar el presupuesto de Defensa - Libertad Digital",
+      "url": "https://www.libertaddigital.com/defensa/2026-12-26/lituania-pondra-un-impuesto-especial-a-las-ganancias-de-sus-petroleras-para-financiar-el-presupuesto-de-defensa-7509172/",
+      "source": "Libertad Digital",
+      "snippet": "Lituania pondrá un impuesto especial a las ganancias de sus petroleras para financiar el presupuesto de Defensa Libertad Digital",
+      "published": "Sat, 26 Dec 2026 04:40:16 GMT",
+      "lang": "es",
+      "collected_utc": "2026-12-26T07:42:34+00:00"
+    },
+    {
+      "title": "¿Cuándo vienen los Reyes Magos de verdad? - lavozdelsur.es",
+      "url": "https://www.lavozdelsur.es/opinion/viendolas-venir/cuando-vienen-los-reyes-magos-de-verdad.html",
+      "source": "lavozdelsur.es",
+      "snippet": "¿Cuándo vienen los Reyes Magos de verdad? lavozdelsur.es",
+      "published": "Thu, 24 Dec 2026 10:16:32 GMT",
+      "lang": "es",
+      "collected_utc": "2026-12-26T07:42:34+00:00"
+    },
+    {
+      "title": "Enfant de la communauté des gens du voyage placé dans le Morbihan : un revirement de situation qui pose question - Ouest-France",
+      "url": "https://www.ouest-france.fr/faits-divers/violence-sexuelle/enfant-de-la-communaute-des-gens-du-voyage-place-dans-le-morbihan-un-revirement-de-situation-qui-pose-question-c4fc45a8-ffa3-11f1-941a-fad2d65d6924",
+      "source": "Ouest-France",
+      "snippet": "Enfant de la communauté des gens du voyage placé dans le Morbihan : un revirement de situation qui pose question Ouest-France",
+      "published": "Sat, 26 Dec 2026 06:45:15 GMT",
+      "lang": "fr",
+      "collected_utc": "2026-12-26T07:42:34+00:00"
+    },
+    {
+      "title": "Petits génies, contresens, naissance hors norme : découvrez le top 10 des articles les plus lus de La Nouvelle République d’Indre-et-Loire en 2026 - lanouvellerepublique.fr",
+      "url": "https://www.lanouvellerepublique.fr/indre-et-loire/commune/chambray-les-tours/petits-genies-contresens-naissance-hors-norme-decouvrez-le-top-10-des-articles-les-plus-lus-de-la-nouvelle-republique-d-indre-et-loire-en-2026-1798210210",
+      "source": "lanouvellerepublique.fr",
+      "snippet": "Petits génies, contresens, naissance hors norme : découvrez le top 10 des articles les plus lus de La Nouvelle République d’Indre-et-Loire en 2026 lanouvellerepublique.fr",
+      "published": "Fri, 25 Dec 2026 14:49:58 GMT",
+      "lang": "fr",
+      "collected_utc": "2026-12-26T07:42:34+00:00"
+    },
+    {
+      "title": "La magie de Noël a illuminé le village - Midi Libre",
+      "url": "https://www.midilibre.fr/2026/12/25/la-magie-de-noel-a-illumine-le-village-13720051.php",
+      "source": "Midi Libre",
+      "snippet": "La magie de Noël a illuminé le village Midi Libre",
+      "published": "Fri, 25 Dec 2026 20:41:00 GMT",
+      "lang": "fr",
+      "collected_utc": "2026-12-26T07:42:34+00:00"
+    },
+    {
+      "title": "Bozouls. La période des fêtes de fin d’année n’arrête pas les sportifs de Bozsports - Centre Presse Aveyron",
+      "url": "https://www.centrepresseaveyron.fr/2026/12/25/la-periode-des-fetes-de-fin-dannee-narrete-pas-les-sportifs-de-bozsports-13719919.php",
+      "source": "Centre Presse Aveyron",
+      "snippet": "Bozouls. La période des fêtes de fin d’année n’arrête pas les sportifs de Bozsports Centre Presse Aveyron",
+      "published": "Fri, 25 Dec 2026 17:49:00 GMT",
+      "lang": "fr",
+      "collected_utc": "2026-12-26T07:42:34+00:00"
+    },
+    {
+      "title": "Enquête d'action - Délinquance dans le Nord : policiers et gendarmes au charbon ! (2/2), à la tv - Linternaute.com",
+      "url": "https://www.linternaute.com/television/magazine-enquete-d-action-p3115603/delinquance-dans-le-nord-policiers-et-gendarmes-au-charbon-2-2-e7174941/",
+      "source": "Linternaute.com",
+      "snippet": "Enquête d'action - Délinquance dans le Nord : policiers et gendarmes au charbon ! (2/2), à la tv Linternaute.com",
+      "published": "Sat, 26 Dec 2026 04:51:23 GMT",
+      "lang": "fr",
+      "collected_utc": "2026-12-26T07:42:34+00:00"
+    },
+    {
+      "title": "Météo. Quel temps fera-t-il à Baud et ses environs le samedi 26 décembre 2026 ? - Ouest-France",
+      "url": "https://www.ouest-france.fr/meteo/bretagne/baud-56150/la-meteo-du-jour-a-baud-9da90e38-91b4-414d-bdbb-4066810438f0",
+      "source": "Ouest-France",
+      "snippet": "Météo. Quel temps fera-t-il à Baud et ses environs le samedi 26 décembre 2026 ? Ouest-France",
+      "published": "Sat, 26 Dec 2026 03:50:00 GMT",
+      "lang": "fr",
+      "collected_utc": "2026-12-26T07:42:34+00:00"
+    },
+    {
+      "title": "La Maison des chasseurs renaît de ses cendres - Midi Libre",
+      "url": "https://www.midilibre.fr/2026/12/25/la-maison-des-chasseurs-renait-de-ses-cendres-13720012.php",
+      "source": "Midi Libre",
+      "snippet": "La Maison des chasseurs renaît de ses cendres Midi Libre",
+      "published": "Fri, 25 Dec 2026 20:40:00 GMT",
+      "lang": "fr",
+      "collected_utc": "2026-12-26T07:42:34+00:00"
+    },
+    {
+      "title": "Sainte-Radegonde. Sur la piste mystérieuse tracée par les lutins farceurs de Noël - Centre Presse Aveyron",
+      "url": "https://www.centrepresseaveyron.fr/2026/12/25/sur-la-piste-mysterieuse-tracee-par-les-lutins-farceurs-de-noel-13719895.php",
+      "source": "Centre Presse Aveyron",
+      "snippet": "Sainte-Radegonde. Sur la piste mystérieuse tracée par les lutins farceurs de Noël Centre Presse Aveyron",
+      "published": "Fri, 25 Dec 2026 17:49:00 GMT",
+      "lang": "fr",
+      "collected_utc": "2026-12-26T07:42:34+00:00"
+    },
+    {
+      "title": "Flavin. Le repas de Noël des Joyeux vétérans a fait des heureux - Centre Presse Aveyron",
+      "url": "https://www.centrepresseaveyron.fr/2026/12/25/le-repas-de-noel-des-joyeux-veterans-a-fait-des-heureux-13719909.php",
+      "source": "Centre Presse Aveyron",
+      "snippet": "Flavin. Le repas de Noël des Joyeux vétérans a fait des heureux Centre Presse Aveyron",
+      "published": "Fri, 25 Dec 2026 17:49:00 GMT",
+      "lang": "fr",
+      "collected_utc": "2026-12-26T07:42:34+00:00"
+    },
+    {
+      "title": "Συνελήφθη 57χρονος στα Τρίκαλα μα οδηγεί χωρίς άδεια, χωρίς δίπλωμα, χωρίς πινακίδες και μεθυσμένος - Trikala Online",
+      "url": "https://www.trikalaonline.gr/trikala/%CF%83%CF%85%CE%BD%CE%B5%CE%BB%CE%AE%CF%86%CE%B8%CE%B7-57%CF%87%CF%81%CE%BF%CE%BD%CE%BF%CF%82-%CF%83%CF%84%CE%B1-%CF%84%CF%81%CE%AF%CE%BA%CE%B1%CE%BB%CE%B1-%CE%BC%CE%B1-%CE%BF%CE%B4%CE%B7%CE%B3%CE%B5/",
+      "source": "Trikala Online",
+      "snippet": "Συνελήφθη 57χρονος στα Τρίκαλα μα οδηγεί χωρίς άδεια, χωρίς δίπλωμα, χωρίς πινακίδες και μεθυσμένος Trikala Online",
+      "published": "Fri, 25 Dec 2026 04:22:46 GMT",
+      "lang": "el",
+      "collected_utc": "2026-12-26T07:42:34+00:00"
+    },
+    {
+      "title": "Παρίσι: 1 νεκρός από φονική επίθεση στη μέση του δρόμου τα Χριστούγεννα - newsfire.gr",
+      "url": "https://newsfire.gr/world/parisi-1-nekros-apo-foniki-epithesi-sti-mesi-tou-dromou-ta-christougenna/",
+      "source": "newsfire.gr",
+      "snippet": "Παρίσι: 1 νεκρός από φονική επίθεση στη μέση του δρόμου τα Χριστούγεννα newsfire.gr",
+      "published": "Sat, 26 Dec 2026 06:28:24 GMT",
+      "lang": "el",
+      "collected_utc": "2026-12-26T07:42:34+00:00"
+    },
+    {
+      "title": "Η μόνη είδηση που νικά το σκοτάδι — Καλά και Ευλογημένα Χριστούγεννα! - Kapa News",
+      "url": "https://www.kapa-news.gr/2026/12/blog-post_24.html",
+      "source": "Kapa News",
+      "snippet": "Η μόνη είδηση που νικά το σκοτάδι — Καλά και Ευλογημένα Χριστούγεννα! Kapa News",
+      "published": "Thu, 24 Dec 2026 13:38:00 GMT",
+      "lang": "el",
+      "collected_utc": "2026-12-26T07:42:34+00:00"
+    },
+    {
+      "title": "Don Vasyl ma troje dzieci, a syna Dzianiego nazywano „łamaczem kobiecych serc” - Gazeta Pomorska",
+      "url": "https://pomorska.pl/don-vasyl-ma-troje-dzieci-a-syna-dzianiego-nazywano-lamaczem-kobiecych-serc/ar/c1p2-29423099",
+      "source": "Gazeta Pomorska",
+      "snippet": "Don Vasyl ma troje dzieci, a syna Dzianiego nazywano „łamaczem kobiecych serc” Gazeta Pomorska",
+      "published": "Sat, 26 Dec 2026 07:00:56 GMT",
+      "lang": "pl",
+      "collected_utc": "2026-12-26T07:42:34+00:00"
+    },
+    {
+      "title": "Don Vasyl z Marylą Rodowicz - Nowości Dziennik Toruński",
+      "url": "https://nowosci.com.pl/jak-mieszka-don-vasyl-w-ciechocinku-czerwone-sciany-i-zlocone-meble-w-domu-krola-cyganow-26-12-2026/gh/c9p2-29503627/2",
+      "source": "Nowości Dziennik Toruński",
+      "snippet": "Don Vasyl z Marylą Rodowicz Nowości Dziennik Toruński",
+      "published": "Sat, 26 Dec 2026 03:05:12 GMT",
+      "lang": "pl",
+      "collected_utc": "2026-12-26T07:42:34+00:00"
+    },
+    {
+      "title": "Você viu? Encontro inesperado de irmãos e desabamentos com 4 mortes em Juiz de Fora - G1",
+      "url": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/26/voce-viu-encontro-inesperado-de-irmaos-e-desabamentos-com-4-mortes-em-juiz-de-fora.ghtml",
+      "source": "G1",
+      "snippet": "Você viu? Encontro inesperado de irmãos e desabamentos com 4 mortes em Juiz de Fora G1",
+      "published": "Sat, 26 Dec 2026 03:05:01 GMT",
+      "lang": "pt",
+      "collected_utc": "2026-12-26T07:42:34+00:00"
+    },
+    {
+      "title": "ปี 1994 เมื่อญี่ปุ่นเปลี่ยนกติกาเพื่อเปลี่ยนพรรคการเมือง",
+      "url": "https://prachatai.com/journal/2026/12/119899",
+      "source": "prachatai.com",
+      "snippet": "",
+      "published": "20261226T063000Z",
+      "lang": "Thai",
+      "collected_utc": "2026-12-26T07:42:34+00:00"
+    },
+    {
+      "title": "Sorana Cîrstea continuă tenisul și în 2027",
+      "url": "https://www.sfin.ro/retragerea-soranei-cirstea-2/",
+      "source": "sfin.ro",
+      "snippet": "",
+      "published": "20261226T063000Z",
+      "lang": "Romanian",
+      "collected_utc": "2026-12-26T07:42:34+00:00"
+    },
     {
       "title": "Christmas Traditions in Hungary?",
       "url": "https://rroma.org/christmas-traditions-in-hungary/?utm_source=rss&utm_medium=rss&utm_campaign=christmas-traditions-in-hungary",
