@@ -1,358 +1,322 @@
-# Kandidáti — 2026-12-25T07:43:37+00:00 (90 položek)
+# Kandidáti — 2026-12-26T01:41:48+00:00 (82 položek)
 
-_Zdroje: Google News 147 · GDELT 14 (ok) · feedy 37 · watch 6_
+_Zdroje: Google News 123 · GDELT 21 (ok) · feedy 37 · watch 5_
 
-1. **ENECA predlaže jedinstven pregled programa podrške preduzetnicima i povoljniji zakup za socijalna preduzeća** — https://romaworld.rs/feed/ [sr]
-   https://romaworld.rs/eneca-predlaze-jedinstven-pregled-programa-podrske-preduzetnicima-i-povoljniji-zakup-za-socijalna-preduzeca/
-   Niški preduzetnici mogli bi da dobiju mogućnost da na jednom mestu pronađu informacije o dostupnim programima podrške, a socijalna preduzeća povoljniji zakup poslovnog prostora i to na duži rok. To su
+1. **Christmas Traditions in Hungary?** — https://rroma.org/feed/ [en]
+   https://rroma.org/christmas-traditions-in-hungary/?utm_source=rss&utm_medium=rss&utm_campaign=christmas-traditions-in-hungary
+   The article compiles anonymous accounts of Christmas and New Year traditions, including family rituals, inherited customs, meals, gift-giving, charitable donations, […]
 
-2. **Czech Compensation for Unlawful Sterilizations: Application Deadline Is Jan. 4, 2027 - Around Prague** — Around Prague [en]
-   https://aroundprague.cz/en/news/czech-republic/czech-compensation-for-unlawful-sterilizations-application-deadline-is-jan-4
-   Czech Compensation for Unlawful Sterilizations: Application Deadline Is Jan. 4, 2027 Around Prague
+2. **Leskovac Killings** — https://rroma.org/feed/ [en]
+   https://rroma.org/leskovac-killings/?utm_source=rss&utm_medium=rss&utm_campaign=leskovac-killings
+   On December 11, 1941, German occupying forces executed Roma, Serbs, and Jews at Arapova Dolina in Leskovac; historical records cited […]
 
-3. **[Video] Știri mondiale 24/12: Două petroliere explodează în Hormuz; SUA-China prelungesc armistițiul comercial; Roma strălucește puternic de Crăciun - Vietnam.vn** — Vietnam.vn [ro]
-   https://www.vietnam.vn/ro/video-the-gioi-24-12-hai-tau-dau-phat-no-o-hormuz-my-trung-gia-han-dinh-chien-thuong-mai-rome-ruc-ro-don-giang-sinh
-   [Video] Știri mondiale 24/12: Două petroliere explodează în Hormuz; SUA-China prelungesc armistițiul comercial; Roma strălucește puternic de Crăciun Vietnam.vn
+3. **Politics and Vouchers** — https://rroma.org/feed/ [en]
+   https://rroma.org/politics-and-vouchers/?utm_source=rss&utm_medium=rss&utm_campaign=politics-and-vouchers
+   Extreme Right Greek politician Afroditi Latinopoulou drew criticism after calling the Market Pass a derogatory anti-Roma name during a television […]
 
-4. **Tânăr din Biertan, reținut după ce a furat țigări și alcool. Metoda de operare — VIDEO - Ora de Sibiu** — Ora de Sibiu [ro]
-   https://www.oradesibiu.ro/video/clipuri/tanar-din-biertan-retinut-dupa-ce-a-furat-tigari-si-alcool-metoda-de-operare-video/
-   Tânăr din Biertan, reținut după ce a furat țigări și alcool. Metoda de operare — VIDEO Ora de Sibiu
+4. **Education in Slovakia** — https://rroma.org/feed/ [en]
+   https://rroma.org/education-in-slovakia-4/?utm_source=rss&utm_medium=rss&utm_campaign=education-in-slovakia-4
+   Slovak Romanes-language educator and researcher Lenka Goroľová says inclusive education is more than placing Roma and non-Roma pupils in the […]
 
-5. **Crăciunul în Banat: tradițiile comunităților etnice, poveștile de altădată și bucuria sărbătorilor petrecute în familie - Radio România Reșița** — Radio România Reșița [ro]
-   https://www.radioresita.ro/fapt-divers/craciunul-in-banat-traditiile-comunitatilor-etnice-povestile-de-altadata-si-bucuria-sarbatorilor-petrecute-in-familie
-   Crăciunul în Banat: tradițiile comunităților etnice, poveștile de altădată și bucuria sărbătorilor petrecute în familie Radio România Reșița
+5. **Kolačkov** — https://rroma.org/feed/ [en]
+   https://rroma.org/kolackov-6/?utm_source=rss&utm_medium=rss&utm_campaign=kolackov-6
+   Nearly a month after a fire killed three children and left hundreds homeless in Kolačkov, state officials and local residents […]
 
-6. **„Mâncați cu Dumnezeu!” La o vorbă și o ciorbă cu Luminița Cioabă, prințesa din căruța șatrei - Tribuna** — Tribuna [ro]
-   https://www.tribuna.ro/mancati-cu-dumnezeu-la-o-vorba-si-o-ciorba-cu-luminita-cioaba-printesa-din-caruta-satrei/
-   „Mâncați cu Dumnezeu!” La o vorbă și o ciorbă cu Luminița Cioabă, prințesa din căruța șatrei Tribuna
+6. **Christmas Traditions** — https://rroma.org/feed/ [en]
+   https://rroma.org/christmas-traditions/?utm_source=rss&utm_medium=rss&utm_campaign=christmas-traditions
+   Gejza Horváth recalls Christmas in his childhood in Kolinovce, where his musician family sang carols around the village and decorated […]
 
-7. **La un ceaun de ciorbă după rețeta bunicii, Luminița Cioabă a povestit cum s-a stabilit la Sibiu: a crescut într-o șatră și visa la o casă cu sobă / foto - Ora de Sibiu** — Ora de Sibiu [ro]
-   https://www.oradesibiu.ro/2026/12/24/la-un-ceaun-de-ciorba-dupa-reteta-bunicii-luminita-cioaba-a-povestit-cum-s-a-stabilit-la-sibiu-a-crescut-intr-o-satra-si-visa-la-o-casa-cu-soba-foto/
-   La un ceaun de ciorbă după rețeta bunicii, Luminița Cioabă a povestit cum s-a stabilit la Sibiu: a crescut într-o șatră și visa la o casă cu sobă / foto Ora de Sibiu
+7. **Redakčné tipy na vianočné čítanie: O malých radostiach, ženskej odvahe aj ceste k hlbším rozhovorom** — https://romanoforum.dennikn.sk/feed/ [sk]
+   https://romanoforum.dennikn.sk/redakcne-tipy-na-vianocne-citanie-o-malych-radostiach-zenskej-odvahe-aj-ceste-k-hlbsim-rozhovorom/
+   Dve desiatky tipov, ako si spríjemniť sviatky dobrou knihou.
 
-8. **Celebra Fontana Trevi din Roma ar putea pierde sute de mii de euro - noi.md** — noi.md [ro]
-   https://noi.md/md/in-lume/celebra-fontana-trevi-din-roma-ar-putea-pierde-sute-de-mii-de-euro?prev=1.&utm_medium=organic&utm_source=yandexsmartcamera
-   Celebra Fontana Trevi din Roma ar putea pierde sute de mii de euro noi.md
+8. **Trauer um Zeitzeugin Margarethe Baranyai** — ORF Volksgruppen – Roma [de]
+   https://volksgruppen.orf.at/roma/meldungen/stories/3385106/
+   Deutsch Kaltenbrunn, 25. Dezember 2026 – Margarethe Baranyai, burgenländische Romni und Zeitzeugin, ist heute in der Früh im 79. Lebensjahr verstorben. Sie wurde am 3. Mai 1947 in Deutsch Kaltenbrunn 
 
-9. **Carmen Amaya, la bailaora gitana que creció en una barraca de Barcelona y llevó a Hollywood lo que el flamenco llamaba "baile de hombre" - Trendencias** — Trendencias [es]
-   https://www.trendencias.com/feminismo/carmen-amaya-bailaora-gitana-que-crecio-barraca-barcelona-llevo-a-hollywood-que-flamenco-llamaba-baile-hombre
-   Carmen Amaya, la bailaora gitana que creció en una barraca de Barcelona y llevó a Hollywood lo que el flamenco llamaba "baile de hombre" Trendencias
+9. **Rómske dejiny v školách. V Zlatých Klasoch to už funguje - Roma Television** — Roma Television [sk]
+   https://romatv.sk/zaujimavosti/r%C3%B3mske-dejiny-v-%C5%A1kol%C3%A1ch-v-zlat%C3%BDch-klasoch-to-u%C5%BE-funguje/1401305
+   Rómske dejiny v školách. V Zlatých Klasoch to už funguje Roma Television
 
-10. **Gypsy jazz con JAI Trío, este sábado 26 de diciembre en el pub irlandés Grimes de Lezkairu - Noticias de Navarra** — Noticias de Navarra [es]
-   https://www.noticiasdenavarra.com/cultura/2026/12/24/gypsy-jazz-jai-trio-sabado-11890969.html
-   Gypsy jazz con JAI Trío, este sábado 26 de diciembre en el pub irlandés Grimes de Lezkairu Noticias de Navarra
+10. **Sťahovanie v Kolačkove: „Z troch izieb do jednej bunky nepôjdem!“ - Roma Television** — Roma Television [sk]
+   https://romatv.sk/slovensko/s%C5%A5ahovanie-v-kola%C4%8Dkove-z-troch-izieb-do-jednej-bunky-nep%C3%B4jdem/1401306
+   Sťahovanie v Kolačkove: „Z troch izieb do jednej bunky nepôjdem!“ Roma Television
 
-11. **Chima Moneke, Chris Jones e Ibon Navarro frenan la racha de Saski Baskonia (82-73) - naiz:** — naiz: [es]
-   https://www.naiz.eus/info/noticia/amp/20261223/chima-moneke-chris-jones-e-ibon-navarro-frenan-la-racha-de-saski-baskonia-82-73
-   Chima Moneke, Chris Jones e Ibon Navarro frenan la racha de Saski Baskonia (82-73) naiz:
+11. **Rómske politické strany na Slovensku sú zbytočné! Rómovia ich nevolia - fotogaléria 4 - Aktuality** — Aktuality [sk]
+   https://www.aktuality.sk/foto/238537/romske-politicke-strany-na-slovensku-su-zbytocne-romovia-ich-nevolia/4/detail/
+   Rómske politické strany na Slovensku sú zbytočné! Rómovia ich nevolia - fotogaléria 4 Aktuality
 
-12. **Programación de Dkiss del Sábado 26 de Diciembre del 2026 - ABC** — ABC [es]
-   https://www.abc.es/play/television/programacion-tv/dkiss/sabado-26-diciembre-2026/
-   Programación de Dkiss del Sábado 26 de Diciembre del 2026 ABC
+12. **Lázár János csúfosan leköszönt, de a világképe velünk maradt - Mérce** — Mérce [hu]
+   https://merce.hu/2026/12/25/lazar-janos-csufosan-lekoszont-de-a-vilagkepe-velunk-maradt/
+   Lázár János csúfosan leköszönt, de a világképe velünk maradt Mérce
 
-13. **La viñeta de Miguel Parra | Malas nuevas - lavozdelsur.es** — lavozdelsur.es [es]
-   https://www.lavozdelsur.es/opinion/negro-sobre-negro/malas-nuevas.html
-   La viñeta de Miguel Parra | Malas nuevas lavozdelsur.es
+13. **Robul din mahalaua Frecăului, legenda absolută a muzicii lăutărești românești. A fost prima vedetă veritabilă și l-a uluit pe Franz Liszt - Adevarul.ro** — Adevarul.ro [ro]
+   https://adevarul.ro/stil-de-viata/magazin/robul-din-mahalaua-frecaului-legenda-absoluta-a-2581686.html
+   Robul din mahalaua Frecăului, legenda absolută a muzicii lăutărești românești. A fost prima vedetă veritabilă și l-a uluit pe Franz Liszt Adevarul.ro
 
-14. **Alba Flores, sobre la Navidad en casa de su abuela Lola Flores: "Las fiestas era una rave flamenca, muchísima gente" - La Razón** — La Razón [es]
-   https://www.larazon.es/gente/alba-flores-navidad-casa-abuela-lola-flores-fiestas-era-rave-flamenca-muchisima-gente_202612236b2bb5c8187d0d4959be272d.html
-   Alba Flores, sobre la Navidad en casa de su abuela Lola Flores: "Las fiestas era una rave flamenca, muchísima gente" La Razón
+14. **Tunelurile istorice ale Romei, care dezvăluie "măruntaiele" Cetăţii Eterne, deschise în premieră pentru public - Observator Constanța** — Observator Constanța [ro]
+   https://observatorconstanta.ro/tunelurile-istorice-ale-romei-care-dezvaluie-maruntaiele-cetatii-eterne-deschise-in-premiera-pentru-public
+   Tunelurile istorice ale Romei, care dezvăluie "măruntaiele" Cetăţii Eterne, deschise în premieră pentru public Observator Constanța
 
-15. **Issus de la communauté des gens du voyage, Fernando et Tciguen sont champions de France de pétanque : "Je me rendais bien compte qu'ils progressaient très vite" - ladepeche.fr** — ladepeche.fr [fr]
-   https://www.ladepeche.fr/2026/12/25/ca-a-beau-etre-mes-enfants-je-me-rendais-bien-compte-quils-progressaient-tres-vite-venus-de-la-communaute-des-gens-du-voyage-fernando-et-tciguen-sont-13718861.php
-   Issus de la communauté des gens du voyage, Fernando et Tciguen sont champions de France de pétanque : "Je me rendais bien compte qu'ils progressaient très vite" ladepeche.fr
+15. **Maria Zaharova, furioasă după ce un cor din Moscova nu a mai fost primit într-o biserică din Roma: „Este un act ostil” - Adevarul.ro** — Adevarul.ro [ro]
+   https://adevarul.ro/stiri-externe/europa/maria-zaharova-furioasa-dupa-ce-un-cor-din-2581710.html
+   Maria Zaharova, furioasă după ce un cor din Moscova nu a mai fost primit într-o biserică din Roma: „Este un act ostil” Adevarul.ro
 
-16. **Wojskowa Wigilia 6 Brygady przy wschodniej granicy. Z żołnierzami spotkał się generał Piotr Bieniek - Gazeta Krakowska** — Gazeta Krakowska [pl]
-   https://gazetakrakowska.pl/wojskowa-wigilia-6-brygady-przy-wschodniej-granicy-z-zolnierzami-spotkal-sie-general-piotr-bieniek/gh/c1p2-29637809/5
-   Wojskowa Wigilia 6 Brygady przy wschodniej granicy. Z żołnierzami spotkał się generał Piotr Bieniek Gazeta Krakowska
+16. **Arhiva video - Pagina 10697 - Stirile ProTV** — Stirile ProTV [ro]
+   https://stirileprotv.ro/video/arhiva/?page=10697
+   Arhiva video - Pagina 10697 Stirile ProTV
 
-17. **Niesamowite jak żyje i mieszka Don Vasyl. Tak wyglądają wnętrza willi króla Romów - Nowy Sącz Nasze Miasto** — Nowy Sącz Nasze Miasto [pl]
-   https://nowysacz.naszemiasto.pl/niesamowite-jak-zyje-i-mieszka-don-vasyl-tak-wygladaja-wnetrza-willi-krola-romow/ar/c13p2-29605113
-   Niesamowite jak żyje i mieszka Don Vasyl. Tak wyglądają wnętrza willi króla Romów Nowy Sącz Nasze Miasto
+17. **Polițiștii au identificat și sancționat un șofer care a încălcat grav Regulamentul circulației rutiere - noi.md** — noi.md [ro]
+   https://noi.md/md/societate/politistii-au-identificat-si-sanctionat-un-sofer-care-a-incalcat-grav-regulamentul-circulatiei-rutiere?prev=1&%3Bfbclid=IwAR1PPyXitSblDqzbQ9imFjA5DStHWuV6f7HbD6RM-FKceQJKIT8a7Tw2uQY
+   Polițiștii au identificat și sancționat un șofer care a încălcat grav Regulamentul circulației rutiere noi.md
 
-18. **Quem é Jack Rocha, a ministra da Igualdade Racial de Lula em 2027 - Nexo Jornal** — Nexo Jornal [pt]
-   https://www.nexojornal.com.br/expresso/2026/12/23/quem-e-jack-rocha-ministra-da-igualdade-racial-lula
-   Quem é Jack Rocha, a ministra da Igualdade Racial de Lula em 2027 Nexo Jornal
+18. **VIDEO Crăciun cu tradiții și schimbări la Casa Regală a Romilor din Sibiu. Ce spune Dorin Cioabă - Kanal D2** — Kanal D2 [ro]
+   https://kanald2.ro/video-craciun-cu-traditii-si-schimbari-la-casa-regala-a-romilor-din-sibiu-ce-spune-dorin-cioaba-20553102
+   VIDEO Crăciun cu tradiții și schimbări la Casa Regală a Romilor din Sibiu. Ce spune Dorin Cioabă Kanal D2
 
-19. **O que pode ter sido a 'estrela de Natal' e o que a ciência diz a respeito - avozdocampo** — avozdocampo [pt]
-   https://avozdocampo.com/ciencia-e-tecnologia/o-que-pode-ter-sido-a-estrela-de-natal-e-o-que-a-ciencia-diz-a-respeito/
-   O que pode ter sido a 'estrela de Natal' e o que a ciência diz a respeito avozdocampo
+19. **Romi Becheanu: Investițiile continue în infrastructură sunt imperios necesare pentru a oferi servicii la standarde europene - Ziarul Ancheta Online** — Ziarul Ancheta Online [ro]
+   https://anchetaonline.ro/romi-becheanu-investitiile-continue-in-infrastructura-sunt-imperios-necesare-pentru-a-oferi-servicii-la-standarde-europene-364328/
+   Romi Becheanu: Investițiile continue în infrastructură sunt imperios necesare pentru a oferi servicii la standarde europene Ziarul Ancheta Online
 
-20. **Ubili su joj supruga, šestoro dece ostalo bez oca: Azemina Alilović svedočila o zločinu u Leskovcu (Video)** — https://rominfomedia.rs/feed/ [sr]
-   https://rominfomedia.rs/2026/12/24/ubili-su-joj-supruga-sestoro-dece-ostalo-bez-oca-azemina-alilovic-svedocila-o-zlocinu-u-leskovcu-video/
-   Iza jednog imena u istorijskom dokumentu krije se tragedija čitave porodice. Jašar Alilović ubijen je tokom masovnog streljanja Roma u Leskovcu 11. decembra 1941. godine, a njegova supruga Azemina ost
+20. **Retrospectiva 2026 a comunităților etnice care dau suflet Dobrogei - ZIUA de Constanta** — ZIUA de Constanta [ro]
+   https://www.ziuaconstanta.ro/stiri/actualitate/retrospectiva-2026-a-comunitatilor-etnice-care-dau-suflet-dobrogei-965419.html
+   Retrospectiva 2026 a comunităților etnice care dau suflet Dobrogei ZIUA de Constanta
 
-21. **Kadira Idić – svedočenje koje je preživelo zločin: Glas žene koja je izgubila supruga u Arapovoj dolini** — https://rominfomedia.rs/feed/ [sr]
-   https://rominfomedia.rs/2026/12/24/kadira-idic-svedocenje-koje-je-prezivelo-zlocin-glas-zene-koja-je-izgubila-supruga-u-arapovoj-dolini/
-   Više od osam decenija nakon masovnog streljanja Roma u Leskovcu, svedočenje Kadire Idić vraća glas jednoj od žrtava zločina i čuva od zaborava sudbinu porodica koje su zauvek ostale bez svojih najbliž
+21. **Roma își schimbă strategia turistică: mai puține magazine cu suveniruri ieftine, brand cu produse oficiale de lux - - Obiectiv de Suceava** — - Obiectiv de Suceava [ro]
+   https://www.obiectivdesuceava.ro/vedete/roma-isi-schimba-strategia-turistica-mai-putine-magazine-cu-suveniruri-ieftine-brand-cu-produse-oficiale-de-lux/
+   Roma își schimbă strategia turistică: mai puține magazine cu suveniruri ieftine, brand cu produse oficiale de lux - Obiectiv de Suceava
 
-22. **Bebi-bum u leskovačkom porodilištu: Rođeno devet beba!** — https://rominfomedia.rs/feed/ [sr]
-   https://rominfomedia.rs/2026/12/24/bebi-bum-u-leskovackom-porodilistu-rodjeno-devet-beba/
-   U leskovačkom porodilištu tokom protekla 24 časa rođeno je devet beba, čime je grad postao bogatiji za pet dečaka i četiri devojčice. Lepe vesti iz porodilišta obeležile su prethodni dan u Leskovcu, a
+22. **Preot, intre Dumnezeu si Satana! VIDEO SOCANT - Kanal D Romania** — Kanal D Romania [ro]
+   https://www.kanald.ro/preot-intre-dumnezeu-si-satana-video-socant-16674198
+   Preot, intre Dumnezeu si Satana! VIDEO SOCANT Kanal D Romania
 
-23. **Bez saobraćajnih nezgoda u Leskovcu: Policija apeluje na oprez tokom praznika** — https://rominfomedia.rs/feed/ [sr]
-   https://rominfomedia.rs/2026/12/24/bez-saobracajnih-nezgoda-u-leskovcu-policija-apeluje-na-oprez-tokom-praznika/
-   Na području Policijske uprave Leskovac tokom prethodnog dana nije zabeležena nijedna saobraćajna nezgoda, saopštila je policija, uz apel vozačima da tokom predstojećih praznika budu posebno oprezni u 
+23. **El flamenco y las hogueras llenan el Mesón Gitano en la Noche de las Candelas - Diario de Almería** — Diario de Almería [es]
+   https://www.diariodealmeria.es/ocio/flamenco-hogueras-llenan-meson-gitano_0_2008817398.html
+   El flamenco y las hogueras llenan el Mesón Gitano en la Noche de las Candelas Diario de Almería
 
-24. **Gejza Horváth spomína na rómske Vianoce. Čokoládky vymieňali za uhlie - Roma Television** — Roma Television [sk]
-   https://romatv.sk/zaujimavosti/gejza-horv%C3%A1th-spom%C3%ADna-na-r%C3%B3mske-vianoce-%C4%8Dokol%C3%A1dky-vymie%C5%88ali-za-uhlie/1401304
-   Gejza Horváth spomína na rómske Vianoce. Čokoládky vymieňali za uhlie Roma Television
+24. **El Cartero Real visitará la Hermandad de los Gitanos de Utrera los días 26 y 27 de diciembre - www.utreraweb.com** — www.utreraweb.com [es]
+   https://www.utreraweb.com/noticias-de-utrera/navidad/2026/22145/el-cartero-real-visitara-la-hermandad-de-los-gitanos-de-utrera-los-dias-26-y-27-de-diciembre
+   El Cartero Real visitará la Hermandad de los Gitanos de Utrera los días 26 y 27 de diciembre www.utreraweb.com
 
-25. **Štát nechal napospas obce, mestá aj rómske osady, kde tieto problémy vybujneli | Postoj - Postoj** — Postoj [sk]
-   https://www.postoj.sk/205130/stat-nechal-napospas-obce-mesta-aj-romske-osady-kde-tieto-problemy-vybujneli
-   Štát nechal napospas obce, mestá aj rómske osady, kde tieto problémy vybujneli | Postoj Postoj
-
-26. **PS: Rómovia nepatria do špeciálnych škôl, nesmieme ich diskriminovať! - Veci verejné** — Veci verejné [sk]
-   https://veci-verejne.sk/ps-romovia-nepatria-do-specialnych-skol-nesmieme-ich-diskriminovat/
-   PS: Rómovia nepatria do špeciálnych škôl, nesmieme ich diskriminovať! Veci verejné
-
-27. **Vianočný zázrak na kolesách: Sanitku v Komárne ozdobili tisíckami dekorácií, vytvorila rekord - Plus JEDEN DEŇ** — Plus JEDEN DEŇ [sk]
-   https://www1.pluska.sk/regiony/vianocny-zazrak-na-kolesach-sanitku-v-komarne-ozdobili-tisickami-dekoracii-vytvorila-rekord
-   Vianočný zázrak na kolesách: Sanitku v Komárne ozdobili tisíckami dekorácií, vytvorila rekord Plus JEDEN DEŇ
-
-28. **Make money doing the work you believe in - Substack** — Substack [en]
-   https://substack.com/@marijnmarkus/note/c-421005018
-   Make money doing the work you believe in Substack
-
-29. **Több helyről is érkezett támogatás - Súgóparti Hírek** — Súgóparti Hírek [hu]
-   https://sugopart.hu/uncategorized/tobb-helyrol-is-erkezett-tamogatas
-   Több helyről is érkezett támogatás Súgóparti Hírek
-
-30. **RÉGI(j)ÓK... átörökítése – folklórelőadás december 27. - Zile și Nopți** — Zile și Nopți [hu]
-   https://zilesinopti.ro/evenimente/regijok-atorokitese/
-   RÉGI(j)ÓK... átörökítése – folklórelőadás december 27. Zile și Nopți
-
-31. **Növekszik-e a cigány lakosság száma miskolcon? - Északhírnök** — Északhírnök [hu]
-   https://www.eszakhirnok.com/2026/12/24/novekszik-e-a-cigany-lakossag-szama-miskolcon/
-   Növekszik-e a cigány lakosság száma miskolcon? Északhírnök
-
-32. **Karácsony a hajdú-bihari vajdánál - HAON** — HAON [hu]
-   https://www.haon.hu/helyi-eletstilus/2026/12/karacsony-hajdu-bihar-vajda-macsaj
-   Karácsony a hajdú-bihari vajdánál HAON
-
-33. **Cum se sărbătorește Crăciunul în familia regelui romilor din Sibiu. Nimeni nu începe masa până nu ajunge Dorin Cioabă / foto video - Ora de Sibiu** — Ora de Sibiu [ro]
-   https://www.oradesibiu.ro/2026/12/24/cum-se-sarbatoreste-craciunul-in-familia-regelui-romilor-din-sibiu-nimeni-nu-incepe-masa-pana-nu-ajunge-dorin-cioaba-foto-video/
-   Cum se sărbătorește Crăciunul în familia regelui romilor din Sibiu. Nimeni nu începe masa până nu ajunge Dorin Cioabă / foto video Ora de Sibiu
-
-34. **Abandonul școlar, prevenit printr-un proiect de trei ani destinat copiilor romi - noi.md** — noi.md [ro]
-   https://noi.md/md/societate/abandonul-scolar-prevenit-printr-un-proiect-de-trei-ani-destinat-copiilor-romi?prev=1&%3Bfbclid=IwAR1PPyXitSblDqzbQ9imFjA5DStHWuV6f7HbD6RM-FKceQJKIT8a7Tw2uQY
-   Abandonul școlar, prevenit printr-un proiect de trei ani destinat copiilor romi noi.md
-
-35. **Cum se sărbătorește Crăciunul în familia regelui romilor din Sibiu. Nimeni nu începe masa până nu ajunge Dorin Cioabă — VIDEO - Ora de Sibiu** — Ora de Sibiu [ro]
-   https://www.oradesibiu.ro/video/clipuri/cum-se-sarbatoreste-craciunul-in-familia-regelui-romilor-din-sibiu-nimeni-nu-incepe-masa-pana-nu-ajunge-dorin-cioaba-video/
-   Cum se sărbătorește Crăciunul în familia regelui romilor din Sibiu. Nimeni nu începe masa până nu ajunge Dorin Cioabă — VIDEO Ora de Sibiu
-
-36. **Arhiva video - Pagina 10079 - Stirile ProTV** — Stirile ProTV [ro]
-   https://stirileprotv.ro/video/arhiva/?page=10079
-   Arhiva video - Pagina 10079 Stirile ProTV
-
-37. **Cum va arăta Palatul Cantacuzino după restaurare. Expoziție de 2,4 milioane de euro - Mediafax** — Mediafax [ro]
-   https://www.mediafax.ro/cultura-media/cum-va-arata-palatul-cantacuzino-dupa-restaurare-expozitie-de-24-milioane-de-euro-23865230
-   Cum va arăta Palatul Cantacuzino după restaurare. Expoziție de 2,4 milioane de euro Mediafax
-
-38. **CIL Blaj crește sub conducerea lui Daniel Tătar - Liga 2** — Liga 2 [ro]
-   https://liga2.prosport.ro/liga-3/cil-blaj-creste-sub-conducerea-lui-daniel-tatar-19411755
-   CIL Blaj crește sub conducerea lui Daniel Tătar Liga 2
-
-39. **Crăciun: De la Gazzé la Gospel, două zile de sărbătoare muzicală la Roma - Agenzia Nova** — Agenzia Nova [ro]
-   https://www.agenzianova.com/ro/news/natale-da-gazze-ai-gospel-due-giorni-di-festa-in-musica-a-roma/
-   Crăciun: De la Gazzé la Gospel, două zile de sărbătoare muzicală la Roma Agenzia Nova
-
-40. **El Cartero Real visitará la Hermandad de los Gitanos de Utrera este fin de semana - Utrera al día** — Utrera al día [es]
-   https://utreraaldia.com/el-cartero-real-visitara-la-hermandad-de-los-gitanos-de-utrera-este-fin-de-semana/
-   El Cartero Real visitará la Hermandad de los Gitanos de Utrera este fin de semana Utrera al día
-
-41. **El Teatro Leal acoge ‘Familienqo: El cante de las familias gitanas’, prolegómeno al Festival Flamenco Romí - Canal 4 Tenerife** — Canal 4 Tenerife [es]
-   https://www.canal4tenerife.tv/el-teatro-leal-acoge-familienqo-el-cante-de-las-familias-gitanas-prolegomeno-al-festival-flamenco-romi/
-   El Teatro Leal acoge ‘Familienqo: El cante de las familias gitanas’, prolegómeno al Festival Flamenco Romí Canal 4 Tenerife
-
-42. **La bola de cristal de la Gitana habló en Nochebuena: estos son los números de la Quiniela para cada signo - Crónica** — Crónica [es]
-   https://www.cronica.com.ar/numerosydestino/la-bola-de-cristal-de-la-gitana-hablo-en-nochebuena-estos-son-los-numeros-de-la-quiniela-para-cada-signo/
-   La bola de cristal de la Gitana habló en Nochebuena: estos son los números de la Quiniela para cada signo Crónica
-
-43. **Fotos de los paisajes y turismo afectado por el desastre ecológico de la mina Los Brones en Santiago - Guioteca** — Guioteca [es]
-   https://www.guioteca.com/fotografia/fotos-de-los-paisajes-y-turismo-afectado-por-el-desastre-ecologico-de-la-mina-los-brones-en-santiago/
-   Fotos de los paisajes y turismo afectado por el desastre ecológico de la mina Los Brones en Santiago Guioteca
-
-44. **Marcelo Véliz encabeza la "Fiesta Gitana" este sábado 26 de diciembre en Santiago del Estero - www.examedia.com.ar** — www.examedia.com.ar [es]
-   https://www.examedia.com.ar/portada/post/88481378
-   Marcelo Véliz encabeza la "Fiesta Gitana" este sábado 26 de diciembre en Santiago del Estero www.examedia.com.ar
-
-45. **Gens du voyage : après la mobilisation dans le Morbihan, le jeune Denzel passera bien Noël en famille - Libération** — Libération [fr]
-   https://www.liberation.fr/societe/gens-du-voyage-apres-la-mobilisation-dans-le-morbihan-le-jeune-denzel-passera-bien-noel-en-famille-20261224_ORZP7GK6RRAOVPA653LJTEALN4/
-   Gens du voyage : après la mobilisation dans le Morbihan, le jeune Denzel passera bien Noël en famille Libération
-
-46. **Ille-et-Vilaine : 191 terrains d'accueil pour les gens du voyage aménagés d'ici 2032 ? - Actu.fr** — Actu.fr [fr]
-   https://actu.fr/bretagne/rennes_35238/ille-et-vilaine-191-terrains-d-accueil-pour-les-gens-du-voyage-amenages-d-ici-2032_65218896.html
-   Ille-et-Vilaine : 191 terrains d'accueil pour les gens du voyage aménagés d'ici 2032 ? Actu.fr
-
-47. **Gens du voyage : Malgré son placement, le jeune Denzel passera les fêtes de fin d’année chez sa tante - 20 Minutes** — 20 Minutes [fr]
-   https://www.20minutes.fr/societe/4271982-20261224-gens-voyage-malgre-placement-jeune-denzel-passera-fetes-fin-annee-chez-tante
-   Gens du voyage : Malgré son placement, le jeune Denzel passera les fêtes de fin d’année chez sa tante 20 Minutes
-
-48. **Son placement avait déclenché des violences dans le Morbihan : Denzel, 9 ans, issu de la communauté des gens du voyage, va "passer Noël avec les siens" - ladepeche.fr** — ladepeche.fr [fr]
-   https://www.ladepeche.fr/2026/12/24/son-placement-avait-declenche-des-violences-dans-le-morbihan-denzel-9-ans-issu-de-la-communaute-des-gens-du-voyage-va-passer-noel-avec-les-siens-13718693.php
-   Son placement avait déclenché des violences dans le Morbihan : Denzel, 9 ans, issu de la communauté des gens du voyage, va "passer Noël avec les siens" ladepeche.fr
-
-49. **Diese Einrichtungen im Norden Münchens sollen 2028 ihre komplette Förderung verlieren - TZ** — TZ [de]
-   https://www.tz.de/muenchen/stadt/feldmoching-hasenbergl-ort43356/diese-einrichtungen-im-norden-muenchens-sollen-2028-ihre-komplette-foerderung-verlieren-94652068.html
-   Diese Einrichtungen im Norden Münchens sollen 2028 ihre komplette Förderung verlieren TZ
-
-50. **Общинските съветници в Мъглиж приеха План за действие на Община Мъглиж за равенство, приобщаване и участие на ромите - БТА** — БТА [bg]
-   https://www.bta.bg/bg/news/bulgaria/municipal-council/1235733-obshtinskite-savetnitsi-v-maglizh-prieha-plan-za-deystvie-na-obshtina-maglizh-za
-   Общинските съветници в Мъглиж приеха План за действие на Община Мъглиж за равенство, приобщаване и участие на ромите БТА
-
-51. **В Горски извор пазят традициите за Бъдни вечер, приготвиха 11 постни ястия - Dimitrovgrad.bgvesti.NET** — Dimitrovgrad.bgvesti.NET [bg]
-   https://www.dimitrovgrad.bgvesti.net/news/643620/v-gorski-izvor-paziat-traditsiite-za-bdni-vecher-prigotvikha-11-postni-iastiia
-   В Горски извор пазят традициите за Бъдни вечер, приготвиха 11 постни ястия Dimitrovgrad.bgvesti.NET
-
-52. **Χριστουγεννιάτικο Εργαστήρι στο Παράρτημα Ρομά του Δήμου Τρικκαίων στον Πύργο - Δήμος Τρικκαίων** — Δήμος Τρικκαίων [el]
-   https://trikalacity.gr/christoygenniatiko-ergastiri-sto-parartima-roma-toy-dimoy-trikkaion-ston-pyrgo/
-   Χριστουγεννιάτικο Εργαστήρι στο Παράρτημα Ρομά του Δήμου Τρικκαίων στον Πύργο Δήμος Τρικκαίων
-
-53. **Δόμνα Μιχαηλίδου: Mόλις το 6% των δικαιούχων του Market Pass είναι Ρομά – «Δεν θα επιτρέψουμε τον στιγματισμό - Sofokleous10.gr** — Sofokleous10.gr [el]
-   https://sofokleous10.gr/2026/12/23/%CE%B4%CF%8C%CE%BC%CE%BD%CE%B1-%CE%BC%CE%B9%CF%87%CE%B1%CE%B7%CE%BB%CE%AF%CE%B4%CE%BF%CF%85-m%CF%8C%CE%BB%CE%B9%CF%82-%CF%84%CE%BF-6-%CF%84%CF%89%CE%BD-%CE%B4%CE%B9%CE%BA%CE%B1%CE%B9%CE%BF%CF%8D/
-   Δόμνα Μιχαηλίδου: Mόλις το 6% των δικαιούχων του Market Pass είναι Ρομά – «Δεν θα επιτρέψουμε τον στιγματισμό Sofokleous10.gr
-
-54. **«Θα έπρεπε να λέγεται Γυφτο-pass»: Οξεία επίθεση Λατινοπούλου κατά της Δόμνας Μιχαηλίδου και των Ρομά για το - Zougla** — Zougla [el]
-   https://www.zougla.gr/politiki/tha-eprepe-na-legetai-gyfto-pass-oxeia-epithesi-latinopoulou-kata-tis-domnas-michailidou-kai-ton-roma-gia-to-market-pass/amp/
-   «Θα έπρεπε να λέγεται Γυφτο-pass»: Οξεία επίθεση Λατινοπούλου κατά της Δόμνας Μιχαηλίδου και των Ρομά για το Zougla
-
-55. **Ρατσιστικό παραλήρημα Λατινοπούλου για Market Pass: «Γυφτο-pass έπρεπε να το λένε» [βίντεο] - Η Εφημερίδα των Συντακτών** — Η Εφημερίδα των Συντακτών [el]
-   https://www.efsyn.gr/politiki/1536599/ratsistiko-paralirima-latinopoyloy-gia-market-pass-gyfto-pass-eprepe-na-to-lene-vinteo/
-   Ρατσιστικό παραλήρημα Λατινοπούλου για Market Pass: «Γυφτο-pass έπρεπε να το λένε» [βίντεο] Η Εφημερίδα των Συντακτών
-
-56. **Λατινοπούλου για Market Pass: «Τα χρήματα πήγαν στις τσέπες γύφτων – Θα έπρεπε να λέγεται Γυφτο-pass» - HuffPost Greece** — HuffPost Greece [el]
-   https://www.huffingtonpost.gr/politiki/latinopoulou-gyfto-pass/
-   Λατινοπούλου για Market Pass: «Τα χρήματα πήγαν στις τσέπες γύφτων – Θα έπρεπε να λέγεται Γυφτο-pass» HuffPost Greece
-
-57. **Λατινοπούλου για Market Pass: «Θα έπρεπε να λέγεται Γυφτο-pass» – «Τραγική η διάταξη που επιβάλλει ποσόστωση - Το Κουτί της Πανδώρας** — Το Κουτί της Πανδώρας [el]
-   https://www.koutipandoras.gr/article/latinopoulou-gia-market-pass-tha-eprepe-na-legetai-gyfto-pass-tragiki-i-diataxi-pou-epivallei-posostosi-gynaikon-40-sta-kommata/
-   Λατινοπούλου για Market Pass: «Θα έπρεπε να λέγεται Γυφτο-pass» – «Τραγική η διάταξη που επιβάλλει ποσόστωση Το Κουτί της Πανδώρας
-
-58. **Λατινοπούλου: “Το Market Pass έπρεπε να λέγεται Γυφτο-pass” - Libre.gr** — Libre.gr [el]
-   https://www.libre.gr/2026/12/23/latinopoulou-to-market-pass-eprepe-na-legetai-g/
-   Λατινοπούλου: “Το Market Pass έπρεπε να λέγεται Γυφτο-pass” Libre.gr
-
-59. **Αφροδίτη Λατινοπούλου: «Το Market Pass έπρεπε να λέγεται… Γυφτο-pass» - Howl.link** — Howl.link [el]
-   https://t.co/JnHnk1HlqP
-   Αφροδίτη Λατινοπούλου: «Το Market Pass έπρεπε να λέγεται… Γυφτο-pass» Howl.link
-
-60. **Χριστουγεννιάτικο εργαστήρι στο Παράρτημα Ρομά στον Πύργο - TrikalaNews** — TrikalaNews [el]
-   https://www.trikalanews.gr/christougenniatiko-ergastiri-roma-pyrgos-trikala/
-   Χριστουγεννιάτικο εργαστήρι στο Παράρτημα Ρομά στον Πύργο TrikalaNews
-
-61. **Market pass: Ο πρόεδρος των Ελλήνων Ρομά ζητά να κατέβουν τα βίντεο από το TikTok - CretaOne** — CretaOne [el]
-   https://cretaone.gr/market-pass-epithesi-latinopoyloy-se-michailidoy-me-ratsistikes-ekfraseis-gia-toys-roma/
-   Market pass: Ο πρόεδρος των Ελλήνων Ρομά ζητά να κατέβουν τα βίντεο από το TikTok CretaOne
+25. **Lorena Ros: «Hay cosas recreadas basadas en sus vidas, pero yo no le llamaría ficción» - La Voz de Galicia** — La Voz de Galicia [es]
+   https://www.lavozdegalicia.es/noticia/pontevedra/2026/12/24/lorena-ros-recreadas-basadas-vidas-llamaria-ficcion/0003_202612P24C4993.htm
+   Lorena Ros: «Hay cosas recreadas basadas en sus vidas, pero yo no le llamaría ficción» La Voz de Galicia
+
+26. **Cuando el refuerzo escolar incluye a toda la familia - El Correo** — El Correo [es]
+   https://www.elcorreo.com/xlsemanal/fundacion-la-caixa-infancia-refuerzo-escolar-familia-20261221192408-ntrc.html
+   Cuando el refuerzo escolar incluye a toda la familia El Correo
+
+27. **Las zambombas flamencas irrumpen en la provincia compaginando con la ‘Noche de las Candelas’ - La Voz de Almería** — La Voz de Almería [es]
+   https://www.lavozdealmeria.com/vivir/cultura/738508/zambombas-flamencas-irrumpen-provincia-compaginando-noche-candelas.html
+   Las zambombas flamencas irrumpen en la provincia compaginando con la ‘Noche de las Candelas’ La Voz de Almería
+
+28. **Artista es viral por dibujar de manera notable y divertida a personas que viajan en el transporte público - Guioteca** — Guioteca [es]
+   https://www.guioteca.com/fotografia/artista-es-viral-por-dibujar-de-manera-notable-y-divertida-a-personas-que-viajan-en-el-transporte-publico/
+   Artista es viral por dibujar de manera notable y divertida a personas que viajan en el transporte público Guioteca
+
+29. **Gipsy Kings en Belgrado: concierto de Tonino Baliardo 2027 - KarloBag.eu** — KarloBag.eu [es]
+   https://karlobag.eu/es/musica/gipsy-kings-ft-tonino-baliardo-en-belgrado-concierto-en-mts-dvorana-y-gira-europ-lpirc/
+   Gipsy Kings en Belgrado: concierto de Tonino Baliardo 2027 KarloBag.eu
+
+30. **Cronicazo de Navidad: estos son los números de la suerte que dejó Papá Noel bajo el arbolito - Crónica** — Crónica [es]
+   https://www.cronica.com.ar/numerosydestino/cronicazo-de-navidad-estos-son-los-numeros-de-la-suerte-que-dejo-p/
+   Cronicazo de Navidad: estos son los números de la suerte que dejó Papá Noel bajo el arbolito Crónica
+
+31. **Cronicazo de Nochebuena: los números "tocados por la varita" para la Quiniela antes del brindis - Crónica** — Crónica [es]
+   https://www.cronica.com.ar/numerosydestino/cronicazo-de-nochebuena-los-numeros-tocados-por-la-varita-para-la-quiniela-antes-del-brindis/
+   Cronicazo de Nochebuena: los números "tocados por la varita" para la Quiniela antes del brindis Crónica
+
+32. **Storpelsteine (I): Europa y los adoquines de la memoria - Periodistas en Español** — Periodistas en Español [es]
+   https://periodistas-es.com/storpelsteine-i-europa-y-los-adoquines-de-la-memoria-221869
+   Storpelsteine (I): Europa y los adoquines de la memoria Periodistas en Español
+
+33. **La columna de Antonia I. Nogales Bocio | Descanso del trigo y el papel - lavozdelsur.es** — lavozdelsur.es [es]
+   https://www.lavozdelsur.es/opinion/descanso-del-trigo-y-el-papel.html
+   La columna de Antonia I. Nogales Bocio | Descanso del trigo y el papel lavozdelsur.es
+
+34. **Gens du voyage : une nouvelle aire de grand passage en projet près de Toulouse - Actu.fr** — Actu.fr [fr]
+   https://actu.fr/occitanie/plaisance-du-touch_31424/gens-du-voyage-une-nouvelle-aire-de-grand-passage-en-projet-pres-de-toulouse_65221033.html
+   Gens du voyage : une nouvelle aire de grand passage en projet près de Toulouse Actu.fr
+
+35. **Exposition "l'internement des Tsiganes", Exposition à Ruffec : dates, horaires, tarifs - jds.fr** — jds.fr [fr]
+   https://www.jds.fr/ruffec/expos/exposition-l-internement-des-tsiganes-1904480_A
+   Exposition "l'internement des Tsiganes", Exposition à Ruffec : dates, horaires, tarifs jds.fr
+
+36. **Chauvency-le-Château. Succès pour le concert de jazz manouche ! - L'Est Républicain** — L'Est Républicain [fr]
+   https://www.estrepublicain.fr/culture-loisirs/2026/12/25/succes-pour-le-concert-de-jazz-manouche
+   Chauvency-le-Château. Succès pour le concert de jazz manouche ! L'Est Républicain
+
+37. **Haute-Savoie : La colère du maire de Marigny-Saint-Marcel après l'annulation d'un arrêté d'expulsion visant des gens du voyage installés sur un terrain privé – « La justice fait n'importe quoi - Jean-Marc Morandini** — Jean-Marc Morandini [fr]
+   https://www.jeanmarcmorandini.com/article-660891-haute-savoie-la-colere-du-maire-de-marigny-saint-marcel-apres-l-annulation-d-un-arrete-d-expulsion-visant-des-gens-du-voyage-installes-sur-un-terrain-prive-la-justice-fait-n-importe-quoi.html
+   Haute-Savoie : La colère du maire de Marigny-Saint-Marcel après l'annulation d'un arrêté d'expulsion visant des gens du voyage installés sur un terrain privé – « La justice fait n'importe quoi Jean-Ma
+
+38. **Morbihan : Denzel, 9 ans, va finalement être hébergé chez sa tante après des tensions dans la communauté des gens du voyage - Le Pays Roannais** — Le Pays Roannais [fr]
+   https://www.le-pays.fr/lorient-56100/faits-divers/morbihan-denzel-9ans-va-finalement-etre-heberge-chez-sa-tante-apres-des-tensions-dans-la-communaute-des-gens-du-voyage_15117316/
+   Morbihan : Denzel, 9 ans, va finalement être hébergé chez sa tante après des tensions dans la communauté des gens du voyage Le Pays Roannais
+
+39. **Placement d’un enfant des gens du voyage: Denzel pourra passer Noël 'dans sa famille' - Head Topics** — Head Topics [fr]
+   https://fr.headtopics.com/news/placement-d-un-enfant-des-gens-du-voyage-denzel-pourra-91006875
+   Placement d’un enfant des gens du voyage: Denzel pourra passer Noël 'dans sa famille' Head Topics
+
+40. **Compiégnois. Première condamnation pour l’homme du Bois-de-Plaisance identifié dans trois vols - Oise Hebdo** — Oise Hebdo [fr]
+   https://www.oisehebdo.fr/2026/12/24/compiegnois-premiere-condamnation-homme-bois-plaisance-trois-vols/
+   Compiégnois. Première condamnation pour l’homme du Bois-de-Plaisance identifié dans trois vols Oise Hebdo
+
+41. **Saint-James. Cérémonies des vœux des communes déléguées du secteur saint-jamais - lamanchelibre.fr** — lamanchelibre.fr [fr]
+   https://www.lamanchelibre.fr/actualite-1253678-saint-james-ceremonies-des-voeux-des-communes-deleguees-du-secteur-saint-jamais
+   Saint-James. Cérémonies des vœux des communes déléguées du secteur saint-jamais lamanchelibre.fr
+
+42. **Pour empêcher les gens du voyage de s'y installer, cette commune a installé des plots en béton, la justice force le maire à les faire retirer illico - melty.fr** — melty.fr [fr]
+   https://www.melty.fr/divers/pour-empecher-les-gens-du-voyage-de-sy-installer-cette-commune-a-installe-des-plots-en-beton-la-justice-force-le-maire-a-les-faire-retirer-illico-2371022.html
+   Pour empêcher les gens du voyage de s'y installer, cette commune a installé des plots en béton, la justice force le maire à les faire retirer illico melty.fr
+
+43. **Коментари - Мрачната страна на Рождество Христово в пет шедьовъра - от Мунк до Леонардо - Impressio.bg** — Impressio.bg [bg]
+   https://impressio.dir.bg/comments/mrachnata-strana-na-rozhdestvo-hristovo-v-pet-shedyovara-ot-munk-do-leonardo
+   Коментари - Мрачната страна на Рождество Христово в пет шедьовъра - от Мунк до Леонардо Impressio.bg
+
+44. **Германия издирва българка от Монтанско за измами с Ковид тестове - Mediapool.bg** — Mediapool.bg [bg]
+   https://www.mediapool.bg/bulgaria/germaniya-izdirva-balgarka-ot-montansko-za-izmami-s-kovid-testove/
+   Германия издирва българка от Монтанско за измами с Ковид тестове Mediapool.bg
+
+45. **Пет бебета са проплакали на 24 декември в болница „Майчин дом“ - Cross.bg** — Cross.bg [bg]
+   https://www.cross.bg/bebeta-maiichin-mesetza-1813589.html
+   Пет бебета са проплакали на 24 декември в болница „Майчин дом“ Cross.bg
+
+46. **Απίστευτη διάρρηξη στη Βάρκιζα με δράστες μεταμφιεσμένους σε Άη Βασίληδες - ΤΑ ΝΕΑ** — ΤΑ ΝΕΑ [el]
+   https://www.tanea.gr/2026/12/25/greece/apisteyti-diarriksi-sti-varkiza-me-drastes-metamfiesmenous-se-ai-vasilides/
+   Απίστευτη διάρρηξη στη Βάρκιζα με δράστες μεταμφιεσμένους σε Άη Βασίληδες ΤΑ ΝΕΑ
+
+47. **Προσφορά αγάπης: Τρόφιμα από το 3 ο Νηπιαγωγείο Τρικάλων στο Κοινωνικό Εστιατόριο του Δήμου Τρικκαίων - Trikala Online** — Trikala Online [el]
+   https://www.trikalaonline.gr/world-news/%CF%80%CF%81%CE%BF%CF%83%CF%86%CE%BF%CF%81%CE%AC-%CE%B1%CE%B3%CE%AC%CF%80%CE%B7%CF%82-%CF%84%CF%81%CF%8C%CF%86%CE%B9%CE%BC%CE%B1-%CE%B1%CF%80%CF%8C-%CF%84%CE%BF-3-%CE%BF-%CE%BD%CE%B7%CF%80%CE%B9/
+   Προσφορά αγάπης: Τρόφιμα από το 3 ο Νηπιαγωγείο Τρικάλων στο Κοινωνικό Εστιατόριο του Δήμου Τρικκαίων Trikala Online
+
+48. **Πετροπόλεμος μεταξύ συγγενών στο Ηράκλειο - Δύο τραυματίες και τέσσερις συλλήψεις - toManifesto.gr** — toManifesto.gr [el]
+   https://www.tomanifesto.gr/petropolemos-metaxy-syggenon-sto-irakleio-dyo-traymaties-kai-tesseris-syllipseis-264898
+   Πετροπόλεμος μεταξύ συγγενών στο Ηράκλειο - Δύο τραυματίες και τέσσερις συλλήψεις toManifesto.gr
+
+49. **Ομορφη χριστουγεννιάτικη γιορτή στον Γ΄ Παιδικό Σταθμό Δήμου Τρικκαίων - Trikala Online** — Trikala Online [el]
+   https://www.trikalaonline.gr/world-news/%CE%BF%CE%BC%CE%BF%CF%81%CF%86%CE%B7-%CF%87%CF%81%CE%B9%CF%83%CF%84%CE%BF%CF%85%CE%B3%CE%B5%CE%BD%CE%BD%CE%B9%CE%AC%CF%84%CE%B9%CE%BA%CE%B7-%CE%B3%CE%B9%CE%BF%CF%81%CF%84%CE%AE-%CF%83%CF%84%CE%BF-4/
+   Ομορφη χριστουγεννιάτικη γιορτή στον Γ΄ Παιδικό Σταθμό Δήμου Τρικκαίων Trikala Online
 
-62. **Θεσσαλονίκη: 14χρονος Ρομά λήστεψε οδηγό ταξί – Αναζητούνται και οι δύο συνεργοί του - Typosthes** — Typosthes [el]
-   https://www.typosthes.gr/thessaloniki/452736_thessaloniki-14hronos-roma-listepse-odigo-taxi-anazitoyntai-kai-oi-dyo-synergoi
-   Θεσσαλονίκη: 14χρονος Ρομά λήστεψε οδηγό ταξί – Αναζητούνται και οι δύο συνεργοί του Typosthes
+50. **Πνεύμα Χριστουγέννων στη γιορτή του ΚΔΑΠ ΜΕΑ «ΗΦΑΙΣΤΟΣ» (β΄ βάρδια) του Δ. Τρικκαίων - Trikala Online** — Trikala Online [el]
+   https://www.trikalaonline.gr/world-news/%CF%80%CE%BD%CE%B5%CF%8D%CE%BC%CE%B1-%CF%87%CF%81%CE%B9%CF%83%CF%84%CE%BF%CF%85%CE%B3%CE%AD%CE%BD%CE%BD%CF%89%CE%BD-%CF%83%CF%84%CE%B7-%CE%B3%CE%B9%CE%BF%CF%81%CF%84%CE%AE-%CF%84%CE%BF%CF%85-%CE%BA/
+   Πνεύμα Χριστουγέννων στη γιορτή του ΚΔΑΠ ΜΕΑ «ΗΦΑΙΣΤΟΣ» (β΄ βάρδια) του Δ. Τρικκαίων Trikala Online
 
-63. **Λατινοπούλου για Market Pass: «Τα χρήματα πήγαν στις τσέπες Ρομά – Θα έπρεπε να λέγεται “Γυφτο-pass” - Lawandorder.gr** — Lawandorder.gr [el]
-   https://lawandorder.gr/latinopoulou-gia-market-pass-ta-chrimata-pigan-stis-tsepes-roma-tha-eprepe-na-legetai-gyfto-pass/
-   Λατινοπούλου για Market Pass: «Τα χρήματα πήγαν στις τσέπες Ρομά – Θα έπρεπε να λέγεται “Γυφτο-pass” Lawandorder.gr
+51. **Βέροια: Ομόφωνα εγκρίθηκε η επικαιροποίηση του σχεδίου κοινωνικής ένταξης των Ρομά - Pliroforiodotis.gr** — Pliroforiodotis.gr [el]
+   https://www.pliroforiodotis.gr/veroia-omofona-egkrithike-i-epikairopoiisi-tou-schediou-koinonikis-entaxis-ton-roma/
+   Βέροια: Ομόφωνα εγκρίθηκε η επικαιροποίηση του σχεδίου κοινωνικής ένταξης των Ρομά Pliroforiodotis.gr
 
-64. **Radośnie, syto i w licznym gronie – tak wyglądają święta u Romów - RDN** — RDN [pl]
-   https://rdn.pl/490995/radosnie-syto-i-w-licznym-gronie-tak-wygladaja-swieta-u-romow/
-   Radośnie, syto i w licznym gronie – tak wyglądają święta u Romów RDN
+52. **Διπλή επίθεση Λατινοπούλου σε Δόμνα και Ρομά - Thita News** — Thita News [el]
+   https://www.thitanews.gr/dipli-epithesi-latinopoulou-se-domna-kai-roma/
+   Διπλή επίθεση Λατινοπούλου σε Δόμνα και Ρομά Thita News
 
-65. **Jak mieszka Don Vasyl? Czerwone ściany i złocone meble we wnętrzach domu Króla Cyganów w Ciechocinku - Nowości Dziennik Toruński** — Nowości Dziennik Toruński [pl]
-   https://nowosci.com.pl/jak-mieszka-don-vasyl-czerwone-sciany-i-zlocone-meble-we-wnetrzach-domu-krola-cyganow-w-ciechocinku/ar/c9p2-29503627
-   Jak mieszka Don Vasyl? Czerwone ściany i złocone meble we wnętrzach domu Króla Cyganów w Ciechocinku Nowości Dziennik Toruński
+53. **Άκουσε τα κάλαντα και έχασε 5.000 ευρώ – Θρασύτατη κλοπή στις Σέρρες - Rthess** — Rthess [el]
+   https://www.rthess.gr/ellada/akouse-ta-kalanta-kai-echase-5-000-evro-thrasytati-klopi-stis-serres/
+   Άκουσε τα κάλαντα και έχασε 5.000 ευρώ – Θρασύτατη κλοπή στις Σέρρες Rthess
 
-66. **Don Vasyl ma troje dzieci. Syn króla Cyganów jest nazywany „łamaczem kobiecych serc” - Gazeta Pomorska** — Gazeta Pomorska [pl]
-   https://pomorska.pl/don-vasyl-ma-troje-dzieci-syn-krola-cyganow-jest-nazywany-lamaczem-kobiecych-serc/ar/c1p2-29423099
-   Don Vasyl ma troje dzieci. Syn króla Cyganów jest nazywany „łamaczem kobiecych serc” Gazeta Pomorska
+54. **Ρευματοκλοπές: Οι συνεπείς καταναλωτές πληρώνουν το κόστος – Απώλειες 10,1% στο δίκτυο - ArcadiaPortal.gr** — ArcadiaPortal.gr [el]
+   https://www.arcadiaportal.gr/news/reymatoklopes-oi-synepeis-katanalotes-plironoyn-kostos-apoleies-101-sto-diktyo
+   Ρευματοκλοπές: Οι συνεπείς καταναλωτές πληρώνουν το κόστος – Απώλειες 10,1% στο δίκτυο ArcadiaPortal.gr
 
-67. **Wigilijne stoły polskich gwiazd. Nie wszyscy stawiają na karpia i tradycyjne potrawy - Radio ESKA** — Radio ESKA [pl]
-   https://www.eska.pl/rozrywka/gwiazdy/wigilijne-stoly-polskich-gwiazd-nie-wszyscy-stawiaja-na-karpia-i-tradycyjne-potrawy-aa-PPzc-7g2S-vtyR.html
-   Wigilijne stoły polskich gwiazd. Nie wszyscy stawiają na karpia i tradycyjne potrawy Radio ESKA
+55. **Ευρωπαϊκή τεχνογνωσία στον Δ. Τρικκαίων για καλές πρακτικές σε θέματα στέγασης ευάλωτων ομάδων και Ρομά - Trikala Culture News** — Trikala Culture News [el]
+   https://trikalaculture.gr/%CE%B5%CE%B9%CE%B4%CE%AE%CF%83%CE%B5%CE%B9%CF%82/%CE%B5%CF%85%CF%81%CF%89%CF%80%CE%B1%CF%8A%CE%BA%CE%AE-%CF%84%CE%B5%CF%87%CE%BD%CE%BF%CE%B3%CE%BD%CF%89%CF%83%CE%AF%CE%B1-%CF%83%CF%84%CE%BF%CE%BD-%CE%B4-%CF%84%CF%81%CE%B9%CE%BA%CE%BA%CE%B1%CE%AF/
+   Ευρωπαϊκή τεχνογνωσία στον Δ. Τρικκαίων για καλές πρακτικές σε θέματα στέγασης ευάλωτων ομάδων και Ρομά Trikala Culture News
 
-68. **Na ekranie jest twardzielem, a w życiu prywatnym? Borys Szyc mieszka w warszawskiej willi wartej miliony - Nowy Sącz Nasze Miasto** — Nowy Sącz Nasze Miasto [pl]
-   https://nowysacz.naszemiasto.pl/na-ekranie-jest-twardzielem-a-w-zyciu-prywatnym-borys-szyc-mieszka-w-warszawskiej-willi-wartej-miliony/ar/c1p2-29624395
-   Na ekranie jest twardzielem, a w życiu prywatnym? Borys Szyc mieszka w warszawskiej willi wartej miliony Nowy Sącz Nasze Miasto
+56. **Market Pass και «οικονομικά αδύναμοι» - PatrisNews** — PatrisNews [el]
+   https://www.patrisnews.com/market-pass-kai-oikonomika-adynamoi/
+   Market Pass και «οικονομικά αδύναμοι» PatrisNews
 
-69. **Kartka z życzeniami na Boże Narodzenie 2026 - Gazeta Pomorska** — Gazeta Pomorska [pl]
-   https://pomorska.pl/kartki-swiateczne-2026-do-pobrania-za-darmo-piekne-zyczenia-i-grafiki-na-boze-narodzenie/gh/c1p2-29620795/9
-   Kartka z życzeniami na Boże Narodzenie 2026 Gazeta Pomorska
+57. **Αττική : Η Κυβέρνηση Μητσοτάκη έχει εγκαταλείψει στην τύχη της την μεγαλύτερη Περιφέρεια τής χώρας όπου ζούν και μετακινούνται πάνω από 6 εκατομμύρια άνθρωποι – Το κυκλοφοριακό χάος , η αδιαφορία για νέα συγκοινωνιακά έργα , η ανεξέλεγκτη ακρίβεια - Europost.gr** — Europost.gr [el]
+   https://europost.gr/?p=846884
+   Αττική : Η Κυβέρνηση Μητσοτάκη έχει εγκαταλείψει στην τύχη της την μεγαλύτερη Περιφέρεια τής χώρας όπου ζούν και μετακινούνται πάνω από 6 εκατομμύρια άνθρωποι – Το κυκλοφοριακό χάος , η αδιαφορία για 
 
-70. **Wyjątkowe miejsce w Kujawsko-Pomorskiem! Rozświetlony dom Griswoldów - Gazeta Pomorska** — Gazeta Pomorska [pl]
-   https://pomorska.pl/wyjatkowe-miejsce-w-kujawsko-pomorskiem-rozswietlony-dom-griswoldow/gh/c7p2-29634565/5
-   Wyjątkowe miejsce w Kujawsko-Pomorskiem! Rozświetlony dom Griswoldów Gazeta Pomorska
+58. **Η τεχνητή νοημοσύνη στα χέρια των χάκερ: Κυβερνοεπιθέσεις μέσα σε 3 ώρες αντί για μήνες - Γιατί οι ειδικοί φοβούνται το 2027 - Karvasaras** — Karvasaras [el]
+   https://karvasaras.gr/i-techniti-noimosyni-sta-cheria-ton-chaker-kyvernoepitheseis-mesa-se-3-ores-anti-gia-mines-giati-oi-eidikoi-fovoyntai-to-2027/
+   Η τεχνητή νοημοσύνη στα χέρια των χάκερ: Κυβερνοεπιθέσεις μέσα σε 3 ώρες αντί για μήνες - Γιατί οι ειδικοί φοβούνται το 2027 Karvasaras
 
-71. **Renta wdowia - o ile wzrośnie od 1 stycznia 2027? Oto nowe kwoty i tabele podwyżek - Gazeta Pomorska** — Gazeta Pomorska [pl]
-   https://pomorska.pl/renta-wdowia-o-ile-wzrosnie-od-1-stycznia-2027-oto-nowe-kwoty-i-tabele-podwyzek/gh/c1p2-29635573/3
-   Renta wdowia - o ile wzrośnie od 1 stycznia 2027? Oto nowe kwoty i tabele podwyżek Gazeta Pomorska
+59. **Βάρκιζα: «Άη Βασίληδες» διέρρηξαν διαμέρισμα παραμονή των Χριστουγέννων - iRafina** — iRafina [el]
+   https://www.irafina.gr/varkiza-ai-vasilides-dierriksan-diamerisma-paramoni-ton-christougennon/
+   Βάρκιζα: «Άη Βασίληδες» διέρρηξαν διαμέρισμα παραμονή των Χριστουγέννων iRafina
 
-72. **Tak wewnątrz wygląda nowa hala lekkoatletyczna i strzelectwa sportowego w Bydgoszczy - Gazeta Pomorska** — Gazeta Pomorska [pl]
-   https://pomorska.pl/tak-wewnatrz-wyglada-nowa-hala-lekkoatletyczna-i-strzelectwa-sportowego-w-bydgoszczy/gh/c2p2-29631035/3
-   Tak wewnątrz wygląda nowa hala lekkoatletyczna i strzelectwa sportowego w Bydgoszczy Gazeta Pomorska
+60. **Χριστός γεννάται… και ας ενοχλεί – Χρόνια πολλά σε όσους δεν ντρέπονται για την πίστη τους - newsfire.gr** — newsfire.gr [el]
+   https://newsfire.gr/culture/christos-gennatai-kai-as-enochlei-chronia-polla-se-osous-den-ntrepontai-gia-tin-pisti-tous/
+   Χριστός γεννάται… και ας ενοχλεί – Χρόνια πολλά σε όσους δεν ντρέπονται για την πίστη τους newsfire.gr
 
-73. **Najlepsza oferta świąteczna 2026: Tani pakiet MS Office 2024 za jedyne 20,99 EUR i Windows 11 Pro za 12,25 EUR - xiaomi-miui.gr** — xiaomi-miui.gr [pl]
-   https://pl.xiaomi-miui.gr/best-christmas-sale-2026-cheap-ms-office-2024-for-only-20-99e-and-windows-11-pro-for-12-25e/
-   Najlepsza oferta świąteczna 2026: Tani pakiet MS Office 2024 za jedyne 20,99 EUR i Windows 11 Pro za 12,25 EUR xiaomi-miui.gr
+61. **Ο λαός ζητά απαλλαγή από το ΣημιτικοΜητσοτακικό καθεστώς... Το ελληνικό Watergate είναι χειρότερο από το αμερικανικό»: Παρέμβαση της Δήμητρας Λιάνη-Παπανδρέου για υποκλοπές και ΟΠΕΚΕΠΕ - Αγώνας της Κρήτης** — Αγώνας της Κρήτης [el]
+   https://agonaskritis.gr/o-laos-zita-apallagi-apo-to-simitikomitsotakiko-kathestos-to-elliniko-watergate-einai-cheirotero-apo-to-amerikaniko-paremvasi-tis-dimitras-liani-papandreou-gia-ypoklopes-kai-opekepe/
+   Ο λαός ζητά απαλλαγή από το ΣημιτικοΜητσοτακικό καθεστώς... Το ελληνικό Watergate είναι χειρότερο από το αμερικανικό»: Παρέμβαση της Δήμητρας Λιάνη-Παπανδρέου για υποκλοπές και ΟΠΕΚΕΠΕ Αγώνας της Κρήτ
 
-74. **Carnaval de Manaus 2027: confira a ordem e os horários dos desfiles do Grupo Especial - Amazonas1** — Amazonas1 [pt]
-   https://amazonas1.com.br/carnaval-de-manaus-2027-confira-a-ordem-e-os-horarios-dos-desfiles-do-grupo-especial/
-   Carnaval de Manaus 2027: confira a ordem e os horários dos desfiles do Grupo Especial Amazonas1
+62. **Πήγαν δήθεν για κάλαντα & έκλεψαν 5.000 ευρώ - Λόγος της Πέλλας** — Λόγος της Πέλλας [el]
+   https://logospellas.gr/%CE%95%CE%B9%CE%B4%CE%AE%CF%83%CE%B5%CE%B9%CF%82/%CE%B5%CE%BB%CE%BB%CE%AC%CE%B4%CE%B1/%CF%81%CE%BF%CE%BC%CE%AC-%CF%80%CE%AE%CE%B3%CE%B1%CE%BD-%CE%B4%CE%AE%CE%B8%CE%B5%CE%BD-%CE%B3%CE%B9%CE%B1-%CE%BA%CE%AC%CE%BB%CE%B1%CE%BD%CF%84%CE%B1-%CE%AD%CE%BA%CE%BB%CE%B5%CF%88%CE%B1%CE%BD-5-000/
+   Πήγαν δήθεν για κάλαντα & έκλεψαν 5.000 ευρώ Λόγος της Πέλλας
 
-75. **MP ainda não descobriu identidades de três cúmplices de fuga de Vale dos Judeus - Now Canal** — Now Canal [pt]
-   https://www.nowcanal.pt/portugal/detalhe/mp-ainda-nao-descobriu-identidades-de-tres-cumplices-de-fuga-de-vale-dos-judeus
-   MP ainda não descobriu identidades de três cúmplices de fuga de Vale dos Judeus Now Canal
+63. **Don Vasyl ma troje dzieci. Syna Dzianiego nazywano „łamaczem kobiecych serc” - Gazeta Pomorska** — Gazeta Pomorska [pl]
+   https://pomorska.pl/don-vasyl-ma-troje-dzieci-syna-dzianiego-nazywano-lamaczem-kobiecych-serc/ar/c1p2-29423099
+   Don Vasyl ma troje dzieci. Syna Dzianiego nazywano „łamaczem kobiecych serc” Gazeta Pomorska
 
-76. **Sorteio define ordem de desfile das oito escolas do Grupo Especial no Carnaval de Manaus 2027 - Diário da Capital** — Diário da Capital [pt]
-   https://diariodacapital.com/materias/sorteio-define-ordem-de-desfile-das-oito-escolas-do-grupo-especial-no-carnaval-de-manaus-2027/
-   Sorteio define ordem de desfile das oito escolas do Grupo Especial no Carnaval de Manaus 2027 Diário da Capital
+64. **„Ojciec kupił tramwaj, bo wóz był dla nas za mały”. Don Vasyl szczerze, z humorem i nostalgią - Nowości Dziennik Toruński** — Nowości Dziennik Toruński [pl]
+   https://nowosci.com.pl/ojciec-kupil-tramwaj-bo-woz-byl-dla-nas-za-maly-don-vasyl-szczerze-z-humorem-i-nostalgia/ar/c1p2-29635199
+   „Ojciec kupił tramwaj, bo wóz był dla nas za mały”. Don Vasyl szczerze, z humorem i nostalgią Nowości Dziennik Toruński
 
-77. **Férias em Curitiba: 05 cachoeiras na região para aproveitar o calor - Prensa Mercosur** — Prensa Mercosur [pt]
-   https://prensamercosur.org/2026/12/23/ferias-em-curitiba-05-cachoeiras-na-regiao-para-aproveitar-o-calor/
-   Férias em Curitiba: 05 cachoeiras na região para aproveitar o calor Prensa Mercosur
+65. **Parafia Dobrego Pasterza w Łodzi – harmonogram kolęd (wizyt duszpasterskich) 2026/2027 - informacjelodzkie.pl** — informacjelodzkie.pl [pl]
+   https://informacjelodzkie.pl/20261225363344/parafia-dobrego-pasterza-w-lodzi-harmonogram-koled-wizyt-duszpasterskich-20262027
+   Parafia Dobrego Pasterza w Łodzi – harmonogram kolęd (wizyt duszpasterskich) 2026/2027 informacjelodzkie.pl
 
-78. **Sidney Magal é atração do CasaBloco com show gratuito no Bairro do Recife em janeiro - Folha de Pernambuco** — Folha de Pernambuco [pt]
-   https://www.folhape.com.br/cultura/sidney-magal-recife-casabloco/531407/
-   Sidney Magal é atração do CasaBloco com show gratuito no Bairro do Recife em janeiro Folha de Pernambuco
+66. **Tak mieszka Borys Szyc. Jego dom to willa warta miliony - Gazeta Krakowska** — Gazeta Krakowska [pl]
+   https://gazetakrakowska.pl/tak-mieszka-borys-szyc-jego-dom-to-willa-warta-miliony/ar/c1p2-29624395
+   Tak mieszka Borys Szyc. Jego dom to willa warta miliony Gazeta Krakowska
 
-79. **Simaria e Raça Negra vão agitar o Réveillon de Manaus 2027; veja locais e outras atrações - Portal Em Tempo** — Portal Em Tempo [pt]
-   https://emtempo.com.br/615880/cultura/simaria-e-raca-negra-vao-agitar-o-reveillon-de-manaus-2027-veja-locais-e-outras-atracoes/
-   Simaria e Raça Negra vão agitar o Réveillon de Manaus 2027; veja locais e outras atrações Portal Em Tempo
+67. **Mulher de Fábio 'Cigano' lidera plano de fuga da cadeia de Vale Judeus - Correio da Manhã** — Correio da Manhã [pt]
+   https://www.cmjornal.pt/portugal/detalhe/mulher-de-fabio-cigano-lidera-plano-de-fuga-da-cadeia-de-vale-judeus
+   Mulher de Fábio 'Cigano' lidera plano de fuga da cadeia de Vale Judeus Correio da Manhã
 
-80. **Pesquisa Ibrape: 65% aprovam a gestão de Rodrigo Cunha em Maceió - Francês News** — Francês News [pt]
-   https://francesnews.com.br/post/2026/12/23/50651-pesquisa-ibrape-65-aprovam-a-gestao-de-rodrigo-cunha-em-maceio
-   Pesquisa Ibrape: 65% aprovam a gestão de Rodrigo Cunha em Maceió Francês News
+68. **Baralho cigano de Natal (25/12): qual bênção se aproxima da sua vida na reta final de dezembro - Brasil 247** — Brasil 247 [pt]
+   https://www.brasil247.com/tendencias/2026/12/25/baralho-cigano-de-natal-25-12-qual-bencao-se-aproxima-da-sua-vida-na-reta-final-de-dezembro/
+   Baralho cigano de Natal (25/12): qual bênção se aproxima da sua vida na reta final de dezembro Brasil 247
 
-81. **Preparação para 2027: dicas para elevar sua energia e autoconfiança - boca.com.br** — boca.com.br [pt]
-   https://boca.com.br/cultura/preparacao-para-2027-dicas-para-elevar-sua-energia
-   Preparação para 2027: dicas para elevar sua energia e autoconfiança boca.com.br
+69. **Atriz de Os Outros entra em novela das dez da Globo para morrer logo no começo - Notícias da TV** — Notícias da TV [pt]
+   https://noticiasdatv.uol.com.br/noticia/novelas/atriz-de-os-outros-entra-em-novela-das-dez-da-globo-para-morrer-logo-no-comeco-161352
+   Atriz de Os Outros entra em novela das dez da Globo para morrer logo no começo Notícias da TV
 
-82. **Nevimata - nyheter för romer - Sveriges Radio** — Sveriges Radio [sv]
-   https://www.sverigesradio.se/avsnitt/2898796
-   Nevimata - nyheter för romer Sveriges Radio
+70. **Quem faz acontecer o Natal na Avenida Arriaga - dnoticias.pt** — dnoticias.pt [pt]
+   https://www.dnoticias.pt/2026/12/22/517140-quem-faz-acontecer-o-natal-na-avenida-arriaga/
+   Quem faz acontecer o Natal na Avenida Arriaga dnoticias.pt
 
-83. **Dyr polisnota för registrering av romer - TV4 Nyheterna** — TV4 Nyheterna [sv]
-   https://www.tv4.se/klipp/va/6d46743bb6e88667b5b7/dyr-polisnota-for-registrering-av-romer
-   Dyr polisnota för registrering av romer TV4 Nyheterna
+71. **Bastidores de uma tradição madeirense que aquece os corações na 'Festa' - dnoticias.pt** — dnoticias.pt [pt]
+   https://www.dnoticias.pt/2026/12/10/515870-bastidores-de-uma-tradicao-madeirense-que-aquece-os-coracoes-na-festa/
+   Bastidores de uma tradição madeirense que aquece os corações na 'Festa' dnoticias.pt
 
-84. **Savo si o romano krechunosko habe? - Sveriges Radio** — Sveriges Radio [sv]
-   https://www.sverigesradio.se/artikel/savo-si-o-romano-krechunosko-habe
-   Savo si o romano krechunosko habe? Sveriges Radio
+72. **Trailers do filme Hamilton (Relançamento) - Ingresso.com** — Ingresso.com [pt]
+   https://www.ingresso.com/filme/hamilton-relancamento/trailers?city=rio-de-janeiro&partnership=porto&ing_source=api&ing_medium=link-filme&ing_campaign=porto&ing_content=espelho-cigano
+   Trailers do filme Hamilton (Relançamento) Ingresso.com
 
-85. **Garcia Blom körde ihjäl sin mamma – hedersmotiv ligger bakom - TV4 Nyheterna** — TV4 Nyheterna [sv]
-   https://www.tv4.se/artikel/4vyAPvzWAq6JclsVNuNpdt/koerde-ihjael-sin-mamma-hovraetten-faststaeller-hedersmotiv
-   Garcia Blom körde ihjäl sin mamma – hedersmotiv ligger bakom TV4 Nyheterna
+73. **Julens sånger på romani chib på SR-Radio Romano - Sveriges Radio** — Sveriges Radio [sv]
+   https://www.sverigesradio.se/avsnitt/julens-sanger-pa-romani-chib-pa-sr-radio-romano
+   Julens sånger på romani chib på SR-Radio Romano Sveriges Radio
 
-86. **Giang hồ mạng  Dũng trọc Hà Đông  bị khởi tố thêm tội danh** — baomoi.com [Vietnamese]
-   https://baomoi.com/giang-ho-mang-dung-troc-ha-dong-bi-khoi-to-them-toi-danh-c56841645.epi
+74. **Giang hồ mạng Dũng  trọc  livestream hơn một giờ chửi bới , xúc phạm người khác** — baomoi.com [Vietnamese]
+   https://baomoi.com/giang-ho-mang-dung-troc-livestream-hon-mot-gio-chui-boi-xuc-pham-nguoi-khac-c56848701.epi
 
-87. **Οι 100 καλύτεροι ποδοσφαιριστές του 2026 σύμφωνα με την Guardian – Χωρίς Έλληνα η λίστα** — kerkida.net [Greek]
-   https://www.kerkida.net/eidiseis/diethni/kosmos/manchester-united/oi-100-kalyteroi-podosfairistes-toy-2026-symfona-me-tin-guardian-horis-ellina-i-lista
+75. **Un copil român din Italia şi - a salvat mama sunând la 112 , când și - a văzut tatăl cu cuțitul în mână** — antena3.ro [Romanian]
+   https://www.antena3.ro/externe/diaspora/un-copil-roman-din-italia-si-a-salvat-mama-sunand-la-112-cand-si-a-vazut-tatal-cu-cutitul-in-mana-816074.html
 
-88. **  Estrela de Natal : o que ela pode ter sido e o que a ciência diz a respeito** — bbc.com [Portuguese]
-   https://www.bbc.com/portuguese/articles/cqy4j38w2rljo
+76. **Dàn ca sĩ Việt đồng loạt xóa sổ MV chục triệu view** — tienphong.vn [Vietnamese]
+   https://tienphong.vn/dan-ca-si-viet-dong-loat-xoa-so-mv-chuc-trieu-view-post1906047.tpo
 
-89. **日向坂46 、『 ひなくり 』 で初披露のユニット曲に反響 「 なんだこれは !!! 最高 !!」「 まさかあの曲が披露されるとは !!」： 紀伊民報AGARA｜和歌山県のニュースサイト** — agara.co.jp [Japanese]
-   https://www.agara.co.jp/article/731471
+77. **Harta surprinzătoare a credinței în România . Declinul cultelor istorice , ascensiunea penticostalilor și satele care atrag adventiști** — adevarul.ro [Romanian]
+   https://adevarul.ro/stiri-interne/societate/harta-surprinzatoare-a-credintei-in-romania-2581328.html
 
-90. **O que pode ter sido a  estrela de Natal  e o que a ciência diz a respeito** — correiobraziliense.com.br [Portuguese]
-   https://www.correiobraziliense.com.br/mundo/2026/12/7559353-o-que-pode-ter-sido-a-estrela-de-natal-e-o-que-a-ciencia-diz-a-respeito.html
+78. **Scots dad goes TikTok viral after singing with buskers on New York subway** — dailyrecord.co.uk [English]
+   https://www.dailyrecord.co.uk/news/scottish-news/scots-dad-goes-tiktok-viral-38010413
+
+79. **Brandurile internaționale de hoteluri deschid tot mai multe afaceri în România** — stiripesurse.ro [Romanian]
+   https://www.stiripesurse.ro/brandurile-internationale-de-hoteluri-deschid-tot-mai-multe-afaceri-in-romania-e-surprinzator-ce-a-salvat-horeca-de-la-faliment_3946518
+
+80. **Mileniul și nota de plată** — adevarul.ro [Romanian]
+   https://adevarul.ro/blogurile-adevarul/mileniul-si-nota-de-plata-2581712.html
+
+81. **Tyson Fury immediate ban from boxing , £34m loss and retirement disagreement** — aol.co.uk [English]
+   https://www.aol.co.uk/articles/tyson-furys-immediate-ban-boxing-093701000.html
+
+82. **Άρης : Δεν υπάρχουν αδιάφορα παιχνίδια στον όμιλο του EuroCup παρά την εξασφάλιση της 2ης θέσης** — protothema.gr [Greek]
+   https://www.protothema.gr/blogs/fotis-pliakos/article/1932793/aris-den-uparhoun-adiafora-paihnidia-ston-omilo-tou-eurocup-para-tin-exasfalisi-tis-2is-thesis/
