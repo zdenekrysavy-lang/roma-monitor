@@ -1,9 +1,9 @@
 {
-  "generated_utc": "2026-12-26T01:52:17+00:00",
-  "count": 16,
+  "generated_utc": "2026-12-26T07:47:01+00:00",
+  "count": 23,
   "sources": {
     "profile": "cz",
-    "google_news": 157,
+    "google_news": 165,
     "google_news_status": "ok",
     "gdelt": 0,
     "gdelt_status": "disabled",
@@ -12,19 +12,82 @@
     "sections": 0,
     "news_feeds": 1,
     "watch": 1,
-    "before_dedup": 46,
-    "total": 40,
-    "skipped_seen": 24,
-    "gn_resolved": 16,
-    "gn_resolve_tried": 16,
+    "before_dedup": 45,
+    "total": 39,
+    "skipped_seen": 32,
+    "gn_resolved": 6,
+    "gn_resolve_tried": 6,
     "dropped_after_resolve": 0,
-    "new": 16,
-    "carried_over": 0,
+    "new": 7,
+    "carried_over": 16,
     "window_start": "2026-12-25T07:46:57+00:00",
-    "publish_run": false,
+    "publish_run": true,
     "vps_trigger": "ok"
   },
   "candidates": [
+    {
+      "title": "Než přišel holokaust. Obyčejný život židovské dívky Kamily Frischmannové",
+      "url": "https://www.forum24.cz/nez-prisel-holokaust-obycejny-zivot-zidovske-divky-kamily-frischmannove",
+      "source": "https://www.forum24.cz/feed/",
+      "snippet": "Bylo jí sedmnáct let, když odjela transportem do ghetta v Terezíně. Prošla koncentračními tábory Osvětim a Bergen-Belsen. Na konci války ztratila mladší sestru. Jak ale vypadal její život, než ji nacisté připravili o domov i rodinu? „Když vše tě v životě opustilo, ty na svém místě pevně stůj. Všem v",
+      "published": "Sat, 26 Dec 2026 05:00:00 +0100",
+      "lang": "cs",
+      "collected_utc": "2026-12-26T07:47:01+00:00"
+    },
+    {
+      "title": "O odškodnění za nezákonné sterilizace požádalo 3000 žen. Ministerstvo zdravotnictví vyplatilo 400 milionů - iROZHLAS",
+      "url": "https://www.irozhlas.cz/zpravy-domov/o-odskodneni-za-nezakonne-sterilizace-pozadalo-3000-zen-ministerstvo_2612250716_tez",
+      "source": "iROZHLAS",
+      "snippet": "O odškodnění za nezákonné sterilizace požádalo 3000 žen. Ministerstvo zdravotnictví vyplatilo 400 milionů iROZHLAS",
+      "published": "Fri, 25 Dec 2026 06:16:00 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-26T07:47:01+00:00"
+    },
+    {
+      "title": "Řev, bitky i domov bez nábytku: Expertka popsala covidové peklo tisíců dětí. A prosí o pomoc rodiče - Blesk.cz",
+      "url": "https://www.blesk.cz/galerie/zpravy-domaci/1026162/rev-bitky-i-domov-bez-nabytku-expertka-popsala-covidove-peklo-tisicu-deti-a-prosi-o-pomoc-rodice?foto=15",
+      "source": "Blesk.cz",
+      "snippet": "Řev, bitky i domov bez nábytku: Expertka popsala covidové peklo tisíců dětí. A prosí o pomoc rodiče Blesk.cz",
+      "published": "Fri, 25 Dec 2026 05:45:14 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-26T07:47:01+00:00"
+    },
+    {
+      "title": "Úřad samoživitelce započítal příjem, který ve skutečnosti nemá. Místo 9 355 korun dostala superdávku jen 594 Kč - TVGURU.cz",
+      "url": "https://www.tvguru.cz/samozivitelka-superdavka-neexistujici-prijem/",
+      "source": "TVGURU.cz",
+      "snippet": "Úřad samoživitelce započítal příjem, který ve skutečnosti nemá. Místo 9 355 korun dostala superdávku jen 594 Kč TVGURU.cz",
+      "published": "Sat, 26 Dec 2026 05:57:00 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-26T07:47:01+00:00"
+    },
+    {
+      "title": "Jihočeské obce chystají výstavbu obecních bytů. Dostupné bydlení má udržet mladé lidi v kraji – fotogalerie - Budějcká Drbna",
+      "url": "https://budejcka.drbna.cz/galerie/clanek/487835-jihoceske-obce-chystaji-vystavbu-obecnich-bytu-dostupne-bydleni-ma-udrzet-mlade-lidi-v-kraji.html",
+      "source": "Budějcká Drbna",
+      "snippet": "Jihočeské obce chystají výstavbu obecních bytů. Dostupné bydlení má udržet mladé lidi v kraji – fotogalerie Budějcká Drbna",
+      "published": "Wed, 23 Dec 2026 17:54:56 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-26T07:47:01+00:00"
+    },
+    {
+      "title": "Inspekce: Žáků se speciálními potřebami ve školách přibývá - České noviny",
+      "url": "https://www.ceskenoviny.cz/zpravy/inspekce-zaku-se-specialnimi-potrebami-ve-skolach-pribyva/2919603",
+      "source": "České noviny",
+      "snippet": "Inspekce: Žáků se speciálními potřebami ve školách přibývá České noviny",
+      "published": "Fri, 25 Dec 2026 07:20:00 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-26T07:47:01+00:00"
+    },
+    {
+      "title": "Ombudsman u soudu přetlačil Fica. „Když bude vláda omezovat práva, zasáhneme.“ - Seznam Zprávy",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-stredni-evropa-ombudsman-u-soudu-pretlacil-fica-kdyz-bude-vlada-omezovat-prava-zasahneme-323284",
+      "source": "Seznam Zprávy",
+      "snippet": "Ombudsman u soudu přetlačil Fica. „Když bude vláda omezovat práva, zasáhneme.“ Seznam Zprávy",
+      "published": "Sat, 26 Dec 2026 05:30:00 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-26T07:47:01+00:00"
+    },
     {
       "title": "„Nenáviděl jsem se, že jsem jiný,“ říká David. Jako Rom otevřeně přiznal, že je gay - Blesk.cz",
       "url": "https://www.blesk.cz/galerie/regiony-praha/858565/nenavidel-jsem-se-ze-jsem-jiny-rika-david-jako-rom-otevrene-priznal-ze-je-gay?foto=15",
