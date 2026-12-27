@@ -1,30 +1,372 @@
 {
-  "generated_utc": "2026-12-27T01:05:48+00:00",
-  "count": 59,
+  "generated_utc": "2026-12-27T07:45:33+00:00",
+  "count": 97,
   "sources": {
     "profile": "world",
-    "google_news": 106,
+    "google_news": 105,
     "google_news_status": "ok",
-    "gdelt": 0,
-    "gdelt_status": "rate_limited",
-    "gdelt_note": "HTTP 429 (rate-limit)",
-    "feeds": 24,
+    "gdelt": 37,
+    "gdelt_status": "ok",
+    "gdelt_note": "",
+    "feeds": 2,
     "sections": 1,
     "news_feeds": 0,
     "watch": 3,
-    "before_dedup": 128,
-    "total": 117,
-    "skipped_seen": 58,
-    "gn_resolved": 56,
-    "gn_resolve_tried": 56,
+    "before_dedup": 141,
+    "total": 139,
+    "skipped_seen": 101,
+    "gn_resolved": 21,
+    "gn_resolve_tried": 21,
     "dropped_after_resolve": 0,
-    "new": 59,
-    "carried_over": 0,
+    "new": 38,
+    "carried_over": 59,
     "window_start": "2026-12-26T07:42:34+00:00",
-    "publish_run": false,
+    "publish_run": true,
     "vps_trigger": "ok"
   },
   "candidates": [
+    {
+      "title": "Unde se află cea mai frumoasă stație de metrou din lume: „Este un adevărat muzeu subteran” | GALERIE FOTO - Stirile ProTV",
+      "url": "https://stirileprotv.ro/stiri/international/unde-se-afla-cea-mai-frumoasa-statie-de-metrou-din-lume-este-un-adevarat-muzeu-subteran-galerie-foto.html",
+      "source": "Stirile ProTV",
+      "snippet": "Unde se află cea mai frumoasă stație de metrou din lume: „Este un adevărat muzeu subteran” | GALERIE FOTO Stirile ProTV",
+      "published": "Sun, 27 Dec 2026 05:59:34 GMT",
+      "lang": "ro",
+      "collected_utc": "2026-12-27T07:45:33+00:00"
+    },
+    {
+      "title": "Primul Crăciun acasă cu o inimă nouă. Povestea micului Pietro din Italia - Mediafax",
+      "url": "https://www.mediafax.ro/it/primul-craciun-acasa-cu-o-inima-noua-povestea-micului-pietro-din-italia-7749",
+      "source": "Mediafax",
+      "snippet": "Primul Crăciun acasă cu o inimă nouă. Povestea micului Pietro din Italia Mediafax",
+      "published": "Sun, 27 Dec 2026 04:59:24 GMT",
+      "lang": "ro",
+      "collected_utc": "2026-12-27T07:45:33+00:00"
+    },
+    {
+      "title": "Rândunică și Oneață, liderul romilor și regele barbutului, dezvăluiri impresionante la „Fiță cu... - Kanal D Romania",
+      "url": "https://www.kanald.ro/fita-cu-adita-20259805",
+      "source": "Kanal D Romania",
+      "snippet": "Rândunică și Oneață, liderul romilor și regele barbutului, dezvăluiri impresionante la „Fiță cu... Kanal D Romania",
+      "published": "Fri, 25 Dec 2026 15:13:02 GMT",
+      "lang": "ro",
+      "collected_utc": "2026-12-27T07:45:33+00:00"
+    },
+    {
+      "title": "Gardul conacului Mikes-Szentkereszty din Zagon, vandalizat cu un mesaj antimaghiar de Crăciun - We Radio Sfântu Gheorghe",
+      "url": "https://weradio.ro/gardul-conacului-mikes-szentkereszty-din-zagon-vandalizat-cu-un-mesaj-antimaghiar-de-craciun/",
+      "source": "We Radio Sfântu Gheorghe",
+      "snippet": "Gardul conacului Mikes-Szentkereszty din Zagon, vandalizat cu un mesaj antimaghiar de Crăciun We Radio Sfântu Gheorghe",
+      "published": "Sun, 27 Dec 2026 06:35:34 GMT",
+      "lang": "ro",
+      "collected_utc": "2026-12-27T07:45:33+00:00"
+    },
+    {
+      "title": "Ahmed și Andra au părăsit România! Unde au plecat foștii concurenți „Casa iubirii”, la scurt timp... - Kanal D Romania",
+      "url": "https://www.kanald.ro/ahmed-si-andra-au-parasit-romania-unde-au-plecat-fostii-concurenti-casa-iubirii-la-scurt-timp-dupa-descalificare-20546047",
+      "source": "Kanal D Romania",
+      "snippet": "Ahmed și Andra au părăsit România! Unde au plecat foștii concurenți „Casa iubirii”, la scurt timp... Kanal D Romania",
+      "published": "Fri, 25 Dec 2026 15:13:02 GMT",
+      "lang": "ro",
+      "collected_utc": "2026-12-27T07:45:33+00:00"
+    },
+    {
+      "title": "El ventilador sigue en marcha - The New Barcelona Post",
+      "url": "https://www.thenewbarcelonapost.com/ventilador-sigue-en-marcha/",
+      "source": "The New Barcelona Post",
+      "snippet": "El ventilador sigue en marcha The New Barcelona Post",
+      "published": "Sun, 27 Dec 2026 04:30:00 GMT",
+      "lang": "es",
+      "collected_utc": "2026-12-27T07:45:33+00:00"
+    },
+    {
+      "title": "\"Ay, qué pena que tengas hijos\": la jerezana rechazada en entrevistas de trabajo por ser madre que hoy lidera su propia juguetería educativa - Diario de Jerez",
+      "url": "https://www.diariodejerez.es/que-hacer/ay-pena-tengas-hijos-jerezana_0_2008818633.html",
+      "source": "Diario de Jerez",
+      "snippet": "\"Ay, qué pena que tengas hijos\": la jerezana rechazada en entrevistas de trabajo por ser madre que hoy lidera su propia juguetería educativa Diario de Jerez",
+      "published": "Sun, 27 Dec 2026 05:31:30 GMT",
+      "lang": "es",
+      "collected_utc": "2026-12-27T07:45:33+00:00"
+    },
+    {
+      "title": "En 2026, facture salée pour une commune après le séjour de gens du voyage - Actu.fr",
+      "url": "https://actu.fr/societe/en-2026-facture-salee-pour-une-commune-apres-le-sejour-de-gens-du-voyage_65212758.html",
+      "source": "Actu.fr",
+      "snippet": "En 2026, facture salée pour une commune après le séjour de gens du voyage Actu.fr",
+      "published": "Sun, 27 Dec 2026 05:20:01 GMT",
+      "lang": "fr",
+      "collected_utc": "2026-12-27T07:45:33+00:00"
+    },
+    {
+      "title": "Histoire. La mémoire douloureuse des Tsiganes d’Alsace-Moselle internés pendant la guerre - Le Republicain Lorrain",
+      "url": "https://www.republicain-lorrain.fr/defense-guerre-conflit/2026/12/27/la-memoire-douloureuse-des-tsiganes-d-alsace-moselle-internes-pendant-la-guerre",
+      "source": "Le Republicain Lorrain",
+      "snippet": "Histoire. La mémoire douloureuse des Tsiganes d’Alsace-Moselle internés pendant la guerre Le Republicain Lorrain",
+      "published": "Sun, 27 Dec 2026 06:01:24 GMT",
+      "lang": "fr",
+      "collected_utc": "2026-12-27T07:45:33+00:00"
+    },
+    {
+      "title": "« Il y a plus de 200 caravanes, ce n’est pas vivable » : le cri d’alerte d’un maire face à ce campement sauvage de gens du voyage en Ille-et-Vilaine - Le Télégramme",
+      "url": "https://www.letelegramme.fr/ille-et-vilaine/il-y-a-plus-de-200-caravanes-ce-nest-pas-vivable-le-cri-dalerte-dun-maire-face-a-ce-campement-sauvage-de-gens-du-voyage-en-ille-et-vilaine-7185857.php",
+      "source": "Le Télégramme",
+      "snippet": "« Il y a plus de 200 caravanes, ce n’est pas vivable » : le cri d’alerte d’un maire face à ce campement sauvage de gens du voyage en Ille-et-Vilaine Le Télégramme",
+      "published": "Sun, 27 Dec 2026 06:55:02 GMT",
+      "lang": "fr",
+      "collected_utc": "2026-12-27T07:45:33+00:00"
+    },
+    {
+      "title": "HyperOS 4.x Stable & Beta - ROMs pilotes : Liste de toutes les ROMs officielles de Xiaomi basées sur Android 16 et 17 (mise à jour : 26er décembre 2026) - xiaomi-miui.gr",
+      "url": "https://fr.xiaomi-miui.gr/hyperos-4x-stable-beta-pilot-official-xiaomi-roms/",
+      "source": "xiaomi-miui.gr",
+      "snippet": "HyperOS 4.x Stable & Beta - ROMs pilotes : Liste de toutes les ROMs officielles de Xiaomi basées sur Android 16 et 17 (mise à jour : 26er décembre 2026) xiaomi-miui.gr",
+      "published": "Sun, 27 Dec 2026 00:29:08 GMT",
+      "lang": "fr",
+      "collected_utc": "2026-12-27T07:45:33+00:00"
+    },
+    {
+      "title": "Un randonneur disparaît dans les Alpes : son chien équipé d'un GPS retrouve son corps, là où les drones et l'hélicoptère des secours avaient échoué - Centre Presse Aveyron",
+      "url": "https://www.centrepresseaveyron.fr/2026/12/26/un-randonneur-disparait-dans-les-alpes-son-chien-equipe-dun-gps-retrouve-son-corps-la-ou-les-drones-et-lhelicoptere-des-secours-avaient-echoue-13720683.php",
+      "source": "Centre Presse Aveyron",
+      "snippet": "Un randonneur disparaît dans les Alpes : son chien équipé d'un GPS retrouve son corps, là où les drones et l'hélicoptère des secours avaient échoué Centre Presse Aveyron",
+      "published": "Sat, 26 Dec 2026 20:01:00 GMT",
+      "lang": "fr",
+      "collected_utc": "2026-12-27T07:45:33+00:00"
+    },
+    {
+      "title": "Onet-le-Château. À nouveau le plein de joueurs pour APF France handicap - Centre Presse Aveyron",
+      "url": "https://www.centrepresseaveyron.fr/2026/12/26/a-nouveau-le-plein-de-joueurs-pour-apf-france-handicap-13720859.php",
+      "source": "Centre Presse Aveyron",
+      "snippet": "Onet-le-Château. À nouveau le plein de joueurs pour APF France handicap Centre Presse Aveyron",
+      "published": "Sat, 26 Dec 2026 19:01:00 GMT",
+      "lang": "fr",
+      "collected_utc": "2026-12-27T07:45:33+00:00"
+    },
+    {
+      "title": "Trèbes : résultats du tarot - L'Indépendant",
+      "url": "https://www.lindependant.fr/2026/12/26/trebes-resultats-du-tarot-13719813.php",
+      "source": "L'Indépendant",
+      "snippet": "Trèbes : résultats du tarot L'Indépendant",
+      "published": "Sat, 26 Dec 2026 08:23:00 GMT",
+      "lang": "fr",
+      "collected_utc": "2026-12-27T07:45:33+00:00"
+    },
+    {
+      "title": "Από πότε άρχισε η προσέγγιση Μητσοτάκη και Δημητριάδη - Τι πραγματικά ζητά ο Αλέξης Παπαχελάς - Στην αντεπίθεση η Δόμνα για το επίδομα στους Ρομά - Dnews",
+      "url": "https://www.dnews.gr/eidhseis/paixnidia-eksousias/630619/apo-pote-arxise-i-proseggisi-mitsotaki-kai-dimitriadi-ti-pragmatika-zita-o-aleksis-papaxelas-stin-antepithesi-i-domna-gia-to-epidoma-stous-roma",
+      "source": "Dnews",
+      "snippet": "Από πότε άρχισε η προσέγγιση Μητσοτάκη και Δημητριάδη - Τι πραγματικά ζητά ο Αλέξης Παπαχελάς - Στην αντεπίθεση η Δόμνα για το επίδομα στους Ρομά Dnews",
+      "published": "Sun, 27 Dec 2026 07:21:27 GMT",
+      "lang": "el",
+      "collected_utc": "2026-12-27T07:45:33+00:00"
+    },
+    {
+      "title": "Πολιτεία και εσωτερικές αγκυλώσεις κρατούν στο περιθώριο τους Ρομά - 1 Voice",
+      "url": "https://1voice.gr/politeia-kai-esoterikes-agkyloseis-kratoun-sto-perithorio-tous-roma/",
+      "source": "1 Voice",
+      "snippet": "Πολιτεία και εσωτερικές αγκυλώσεις κρατούν στο περιθώριο τους Ρομά 1 Voice",
+      "published": "Sun, 27 Dec 2026 06:03:00 GMT",
+      "lang": "el",
+      "collected_utc": "2026-12-27T07:45:33+00:00"
+    },
+    {
+      "title": "Tak żyje i mieszka Don Vasyl. Król Romów urządził swoją niezwykłą willę w niezwykłym stylu - Nowy Sącz Nasze Miasto",
+      "url": "https://nowysacz.naszemiasto.pl/tak-zyje-i-mieszka-don-vasyl-krol-romow-urzadzil-swoja-niezwykla-wille-w-niezwyklym-stylu/ar/c13p2-29605113",
+      "source": "Nowy Sącz Nasze Miasto",
+      "snippet": "Tak żyje i mieszka Don Vasyl. Król Romów urządził swoją niezwykłą willę w niezwykłym stylu Nowy Sącz Nasze Miasto",
+      "published": "Sat, 26 Dec 2026 23:36:54 GMT",
+      "lang": "pl",
+      "collected_utc": "2026-12-27T07:45:33+00:00"
+    },
+    {
+      "title": "Przyjechali z całego regionu do Tarnowa, aby złożyć sobie życzenia i połamać się opłatkiem - Gazeta Krakowska",
+      "url": "https://gazetakrakowska.pl/samorzadowe-spotkanie-oplatkowe-w-tarnowie-swiateczna-atmosfera-zapanowala-w-delegaturze-urzedu-wojewodzkiego-byly-zyczenia-i-spiew-koled/gh/c1p2-29618453/11",
+      "source": "Gazeta Krakowska",
+      "snippet": "Przyjechali z całego regionu do Tarnowa, aby złożyć sobie życzenia i połamać się opłatkiem Gazeta Krakowska",
+      "published": "Sun, 27 Dec 2026 05:45:10 GMT",
+      "lang": "pl",
+      "collected_utc": "2026-12-27T07:45:33+00:00"
+    },
+    {
+      "title": "Carnaval de Manaus 2027: veja horários, ordem e enredos das escolas - Rede Onda Digital",
+      "url": "https://redeondadigital.com.br/amazonas/carnaval-de-manaus-2027-veja-horarios-ordem-e-enredos-das-escolas",
+      "source": "Rede Onda Digital",
+      "snippet": "Carnaval de Manaus 2027: veja horários, ordem e enredos das escolas Rede Onda Digital",
+      "published": "Sun, 27 Dec 2026 00:45:00 GMT",
+      "lang": "pt",
+      "collected_utc": "2026-12-27T07:45:33+00:00"
+    },
+    {
+      "title": "Signos com mais mudanças em 2027: o que o céu movimenta - WeMystic Brasil",
+      "url": "https://www.wemystic.com.br/signos-mais-mudancas-2027/",
+      "source": "WeMystic Brasil",
+      "snippet": "Signos com mais mudanças em 2027: o que o céu movimenta WeMystic Brasil",
+      "published": "Sun, 27 Dec 2026 01:46:06 GMT",
+      "lang": "pt",
+      "collected_utc": "2026-12-27T07:45:33+00:00"
+    },
+    {
+      "title": "Moni ei tiedä, mihin romaneja tarvittiin talvisodassa – ”Sota-Janne” kuoli julmalla tavalla - Iltalehti",
+      "url": "https://www.iltalehti.fi/kotimaa/a/a302b539-653d-4fd9-a950-c2da1fff8a21?ilsi=List-latest",
+      "source": "Iltalehti",
+      "snippet": "Moni ei tiedä, mihin romaneja tarvittiin talvisodassa – ”Sota-Janne” kuoli julmalla tavalla Iltalehti",
+      "published": "Sun, 27 Dec 2026 04:00:57 GMT",
+      "lang": "fi",
+      "collected_utc": "2026-12-27T07:45:33+00:00"
+    },
+    {
+      "title": "Ziua în istorie | 27 decembrie",
+      "url": "https://www.antenasatelor.ro/srr/ziua-in-istorie-27-decembrie-id46532.html",
+      "source": "antenasatelor.ro",
+      "snippet": "",
+      "published": "20261227T070000Z",
+      "lang": "Romanian",
+      "collected_utc": "2026-12-27T07:45:33+00:00"
+    },
+    {
+      "title": "مدينتان لا أتذكر كم زرتهما - 2 - ",
+      "url": "https://www.aletihad.ae/editorial/4714366/%D9%85%D8%AF%D9%8A%D9%86%D8%AA%D8%A7%D9%86-%D9%84%D8%A7-%D8%A3%D8%AA%D8%B0%D9%83%D8%B1-%D9%83%D9%85-%D8%B2%D8%B1%D8%AA%D9%87%D9%85%D8%A7--2",
+      "source": "aletihad.ae",
+      "snippet": "",
+      "published": "20261227T064500Z",
+      "lang": "Arabic",
+      "collected_utc": "2026-12-27T07:45:33+00:00"
+    },
+    {
+      "title": "Antía Yez , escritora : « Un interno dixo que no cárcere a lectura che quitaba anos de condena",
+      "url": "https://www.lavozdegalicia.es/noticia/coruna/2026/12/26/span-langglantia-yanez-escritora-interno-dixo-carcere-lectura-che-quitaba-anos-condenaspan/00031798316323341507124.htm",
+      "source": "lavozdegalicia.es",
+      "snippet": "",
+      "published": "20261227T064500Z",
+      "lang": "Galician",
+      "collected_utc": "2026-12-27T07:45:33+00:00"
+    },
+    {
+      "title": "Histoire . La mémoire douloureuse des Tsiganes dAlsace - Moselle internés pendant la guerre",
+      "url": "https://www.estrepublicain.fr/defense-guerre-conflit/2026/12/27/la-memoire-douloureuse-des-tsiganes-d-alsace-moselle-internes-pendant-la-guerre",
+      "source": "estrepublicain.fr",
+      "snippet": "",
+      "published": "20261227T064500Z",
+      "lang": "French",
+      "collected_utc": "2026-12-27T07:45:33+00:00"
+    },
+    {
+      "title": "Ce nume se sărbătoresc de Sfântul Ștefan 2026 . Cui îi spui „ La mulți ani  în a treia zi de Crăciun",
+      "url": "https://www.digi24.ro/magazin/ce-nume-se-sarbatoresc-de-sfantul-stefan-2026-cui-ii-spui-la-multi-ani-in-a-treia-zi-de-craciun-4094595",
+      "source": "digi24.ro",
+      "snippet": "",
+      "published": "20261227T064500Z",
+      "lang": "Romanian",
+      "collected_utc": "2026-12-27T07:45:33+00:00"
+    },
+    {
+      "title": "Sofradaki bereketli lü : Nar Buğday Mercimek",
+      "url": "https://www.milliyet.com.tr/yazarlar/aylin-oney-tan/sofradaki-bereketli-uclu-nar-bugday-mercimek-7827135",
+      "source": "milliyet.com.tr",
+      "snippet": "",
+      "published": "20261227T061500Z",
+      "lang": "Turkish",
+      "collected_utc": "2026-12-27T07:45:33+00:00"
+    },
+    {
+      "title": "Un preot român de 59 de ani a fost ridicat de pe stradă și trimis în Armată în Ucraina , iar ministrul de Externe din România a intervenit . Dar lucrurile sunt mai complicate",
+      "url": "https://hotnews.ro/un-preot-roman-de-59-de-ani-a-fost-ridicat-de-pe-strada-si-trimis-in-armata-in-ucraina-iar-ministrul-de-externe-din-romania-a-intervenit-dar-lucrurile-sunt-mai-complicate-2442799",
+      "source": "hotnews.ro",
+      "snippet": "",
+      "published": "20261227T053000Z",
+      "lang": "Romanian",
+      "collected_utc": "2026-12-27T07:45:33+00:00"
+    },
+    {
+      "title": "สนามบินเบรุตป่วน สั่งระงับเที่ยวบิน 6 ชั่วโมง",
+      "url": "https://www.ryt9.com/s/iq/12865288",
+      "source": "ryt9.com",
+      "snippet": "",
+      "published": "20261227T053000Z",
+      "lang": "Thai",
+      "collected_utc": "2026-12-27T07:45:33+00:00"
+    },
+    {
+      "title": "Campo nomadi di via Chiesa Rossa sgomberato : il monumento rom trasloca",
+      "url": "https://www.ilgiorno.it/milano/cronaca/campo-nomadi-sgomberato-r1dske7p",
+      "source": "ilgiorno.it",
+      "snippet": "",
+      "published": "20261227T053000Z",
+      "lang": "Italian",
+      "collected_utc": "2026-12-27T07:45:33+00:00"
+    },
+    {
+      "title": "Europa în 2027 : alegeri cruciale în Franța , Italia , Polonia și Germania . „ Miza este enormă pentru Europa și alte democrații  ",
+      "url": "https://hotnews.ro/europa-in-2027-alegeri-cruciale-in-franta-italia-polonia-si-germania-miza-este-enorma-pentru-europa-si-alte-democratii-2442503",
+      "source": "hotnews.ro",
+      "snippet": "",
+      "published": "20261227T053000Z",
+      "lang": "Romanian",
+      "collected_utc": "2026-12-27T07:45:33+00:00"
+    },
+    {
+      "title": "Setiausaha DAP Sarawak seru bubar Parlimen pandangan peribadi , kata Chong",
+      "url": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/27/sua-dap-sarawak-seru-bubar-parlimen-pandangan-peribadi-kata-chong",
+      "source": "freemalaysiatoday.com",
+      "snippet": "",
+      "published": "20261227T053000Z",
+      "lang": "Malay",
+      "collected_utc": "2026-12-27T07:45:33+00:00"
+    },
+    {
+      "title": "Hào quang ảo từ phim giang hồ",
+      "url": "https://tienphong.vn/hao-quang-ao-tu-phim-giang-ho-post1906658.tpo",
+      "source": "tienphong.vn",
+      "snippet": "",
+      "published": "20261227T040000Z",
+      "lang": "Vietnamese",
+      "collected_utc": "2026-12-27T07:45:33+00:00"
+    },
+    {
+      "title": "Juegos Rionegrinos y su balance del 2026",
+      "url": "https://www.barilocheopina.com/noticias/2026/12/26/99186-juegos-rionegrinos-y-su-balance-del-2026",
+      "source": "barilocheopina.com",
+      "snippet": "",
+      "published": "20261227T024500Z",
+      "lang": "Spanish",
+      "collected_utc": "2026-12-27T07:45:33+00:00"
+    },
+    {
+      "title": "Este domingo , El Liberal y Plaza Mayor lanzan la segunda parte del sorteo de 12 millones  - La nueva edición del concurso comenzará este domingo 27 de diciembre . Habrá diez órdenes de compra de $500 . 000 y dos de $1 millón . Los ganadores se conoc...",
+      "url": "https://www.elliberal.com.ar/nota/102358/2026/12/el-liberal-y-plaza-mayor-lanzan-un-super-sorteo--12-premios-y-7-millones-para-ganar",
+      "source": "elliberal.com.ar",
+      "snippet": "",
+      "published": "20261227T023000Z",
+      "lang": "Spanish",
+      "collected_utc": "2026-12-27T07:45:33+00:00"
+    },
+    {
+      "title": "27 decembrie : 195 de ani de când Charles Darwin a pornit în călătoria care a schimbat modul în care înțelegem viața",
+      "url": "https://adevarul.ro/istoria-zilei/27-decembrie-195-de-ani-de-cand-charles-darwin-a-2580887.html",
+      "source": "adevarul.ro",
+      "snippet": "",
+      "published": "20261226T233000Z",
+      "lang": "Romanian",
+      "collected_utc": "2026-12-27T07:45:33+00:00"
+    },
+    {
+      "title": "Rieti , treni : lavori da gennaio . Soppressioni e modifiche per nove giornate",
+      "url": "https://www.ilmessaggero.it:443/rieti/rieti_lazio_treni_sabina-9971763.html",
+      "source": "ilmessaggero.it",
+      "snippet": "",
+      "published": "20261226T233000Z",
+      "lang": "Italian",
+      "collected_utc": "2026-12-27T07:45:33+00:00"
+    },
+    {
+      "title": "As measles roars back in richer nations , Romania points to a grim future",
+      "url": "https://www.wahpetondailynews.com/news/national/as-measles-roars-back-in-richer-nations-romania-points-to-a-grim-future",
+      "source": "wahpetondailynews.com",
+      "snippet": "",
+      "published": "20261226T230000Z",
+      "lang": "English",
+      "collected_utc": "2026-12-27T07:45:33+00:00"
+    },
     {
       "title": "History Witness",
       "url": "https://rroma.org/history-witness/?utm_source=rss&utm_medium=rss&utm_campaign=history-witness",
