@@ -1,9 +1,9 @@
 {
-  "generated_utc": "2026-12-27T01:04:20+00:00",
-  "count": 7,
+  "generated_utc": "2026-12-27T07:46:54+00:00",
+  "count": 11,
   "sources": {
     "profile": "cz",
-    "google_news": 152,
+    "google_news": 138,
     "google_news_status": "ok",
     "gdelt": 0,
     "gdelt_status": "disabled",
@@ -12,19 +12,55 @@
     "sections": 0,
     "news_feeds": 0,
     "watch": 1,
-    "before_dedup": 40,
-    "total": 36,
+    "before_dedup": 36,
+    "total": 33,
     "skipped_seen": 29,
-    "gn_resolved": 7,
-    "gn_resolve_tried": 7,
+    "gn_resolved": 4,
+    "gn_resolve_tried": 4,
     "dropped_after_resolve": 0,
-    "new": 7,
-    "carried_over": 0,
+    "new": 4,
+    "carried_over": 7,
     "window_start": "2026-12-26T07:47:01+00:00",
-    "publish_run": false,
+    "publish_run": true,
     "vps_trigger": "ok"
   },
   "candidates": [
+    {
+      "title": "„Nenáviděl jsem se, že jsem jiný,“ říká David. Jako Rom otevřeně přiznal, že je gay - Blesk.cz",
+      "url": "https://www.blesk.cz/galerie/regiony-praha/858565/nenavidel-jsem-se-ze-jsem-jiny-rika-david-jako-rom-otevrene-priznal-ze-je-gay?foto=12",
+      "source": "Blesk.cz",
+      "snippet": "„Nenáviděl jsem se, že jsem jiný,“ říká David. Jako Rom otevřeně přiznal, že je gay Blesk.cz",
+      "published": "Sat, 26 Dec 2026 15:09:28 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-27T07:46:54+00:00"
+    },
+    {
+      "title": "„Ku*vy, táhněte!“ Neonacisté číhali na pochod Prague Pride s nadávkami a vejci - Blesk.cz",
+      "url": "https://www.blesk.cz/galerie/regiony-praha/674095/ku-vy-tahnete-neonaciste-cihali-na-pochod-prague-pride-s-nadavkami-a-vejci?foto=52",
+      "source": "Blesk.cz",
+      "snippet": "„Ku*vy, táhněte!“ Neonacisté číhali na pochod Prague Pride s nadávkami a vejci Blesk.cz",
+      "published": "Sat, 26 Dec 2026 08:36:00 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-27T07:46:54+00:00"
+    },
+    {
+      "title": "Exteriéry ubytovny Sandra na Jižním Městě se zatím opravovat nebudou. Radnici chybí 100 milionů - Blesk.cz",
+      "url": "https://www.blesk.cz/galerie/regiony-praha/1075008/exteriery-ubytovny-sandra-na-jiznim-meste-se-zatim-opravovat-nebudou-radnici-chybi-100-milionu?foto=12",
+      "source": "Blesk.cz",
+      "snippet": "Exteriéry ubytovny Sandra na Jižním Městě se zatím opravovat nebudou. Radnici chybí 100 milionů Blesk.cz",
+      "published": "Sat, 26 Dec 2026 20:02:19 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-27T07:46:54+00:00"
+    },
+    {
+      "title": "Požár ubytovny likvidovalo přes 40 hasičských vozů: Dávno tam neměla stát! Kdo zaplatí nákladný zásah? - Blesk.cz",
+      "url": "https://www.blesk.cz/galerie/regiony-praha/1471156/pozar-ubytovny-likvidovalo-pres-40-hasicskych-vozu-davno-tam-nemela-stat-kdo-zaplati-nakladny-zasah?foto=2",
+      "source": "Blesk.cz",
+      "snippet": "Požár ubytovny likvidovalo přes 40 hasičských vozů: Dávno tam neměla stát! Kdo zaplatí nákladný zásah? Blesk.cz",
+      "published": "Sat, 26 Dec 2026 05:34:33 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-27T07:46:54+00:00"
+    },
     {
       "title": "„Fešný černoch i politické spiknutí“: Odradil Čechy od nákupů model tmavé pleti? - Blesk.cz",
       "url": "https://www.blesk.cz/galerie/zpravy-domaci/604495/fesny-cernoch-i-politicke-spiknuti-odradil-cechy-od-nakupu-model-tmave-pleti?foto=10",
