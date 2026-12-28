@@ -1,47 +1,55 @@
-# Kandidáti — 2026-12-27T07:46:54+00:00 (11 položek)
+# Kandidáti — 2026-12-28T01:45:45+00:00 (13 položek)
 
-_Zdroje: Google News 138 · GDELT 0 (disabled) · feedy 0 · watch 1_
+_Zdroje: Google News 135 · GDELT 0 (disabled) · feedy 2 · watch 1_
 
-1. **„Nenáviděl jsem se, že jsem jiný,“ říká David. Jako Rom otevřeně přiznal, že je gay - Blesk.cz** — Blesk.cz [cs]
-   https://www.blesk.cz/galerie/regiony-praha/858565/nenavidel-jsem-se-ze-jsem-jiny-rika-david-jako-rom-otevrene-priznal-ze-je-gay?foto=12
-   „Nenáviděl jsem se, že jsem jiný,“ říká David. Jako Rom otevřeně přiznal, že je gay Blesk.cz
+1. **KDYŽ DŮCHOD NESTAČÍ ANI NA LÉKY** — https://iqrs.cz/feed/ [cs]
+   https://iqrs.cz/kdyz-duchod-nestaci-ani-na-leky/
+   Pan Karel je senior, který se potýká se zdravotními problémy. Letos podstoupil operaci a značnou část svých příjmů musí vynakládat na léky. Když získal obecní byt, mohl se konečně těšit z vlastního do
 
-2. **„Ku*vy, táhněte!“ Neonacisté číhali na pochod Prague Pride s nadávkami a vejci - Blesk.cz** — Blesk.cz [cs]
-   https://www.blesk.cz/galerie/regiony-praha/674095/ku-vy-tahnete-neonaciste-cihali-na-pochod-prague-pride-s-nadavkami-a-vejci?foto=52
+2. **KDYŽ KOMUNITA A MĚSTO TÁHNOU ZA JEDEN PROVAZ** — https://iqrs.cz/feed/ [cs]
+   https://iqrs.cz/komunita-rozhovor/
+   I zdánlivě obyčejná záležitost, jako je vyúčtování služeb spojených s bydlením, může ukázat, jak důležitá je soudržnost komunity a dobrá spolupráce s městem. V Břeclavi se díky společné iniciativě náj
+
+3. **Televizní zpráva o stěhování ukrajinských Romů do Litovle zaskočila obyvatele i vedení města – fotogalerie - Drbna.cz** — Drbna.cz [cs]
+   https://www.drbna.cz/galerie/clanek/887956-televizni-zprava-o-stehovani-ukrajinskych-romu-do-litovle-zaskocila-obyvatele-i-vedeni-mesta.html
+   Televizní zpráva o stěhování ukrajinských Romů do Litovle zaskočila obyvatele i vedení města – fotogalerie Drbna.cz
+
+4. **Ajťák v romské osadě, sílící válka mladých miliardářů sílí a Křetínský, který pošle miliardy do Francie - CzechCrunch** — CzechCrunch [cs]
+   https://cc.cz/ajtak-v-romske-osade-silici-valka-mladych-miliardaru-sili-a-kretinsky-ktery-posle-miliardy-do-francie/
+   Ajťák v romské osadě, sílící válka mladých miliardářů sílí a Křetínský, který pošle miliardy do Francie CzechCrunch
+
+5. **Drsné dětství v romské rodině, pak dvě vysoké. Terapeut líčí cestu z chudoby - Rádio Impuls** — Rádio Impuls [cs]
+   https://www.impuls.cz/zpravy/regiony/ustecky-kraj/kudry-psychoterapeut-vanoce-policie-detstvi/
+   Drsné dětství v romské rodině, pak dvě vysoké. Terapeut líčí cestu z chudoby Rádio Impuls
+
+6. **Diskuze: Největší hity popkultury pro rok 2026? Mamdani, GTA VI nebo Ewa Farna - Reflex.cz** — Reflex.cz [cs]
+   https://www.reflex.cz/diskuse/1385330/1
+   Diskuze: Největší hity popkultury pro rok 2026? Mamdani, GTA VI nebo Ewa Farna Reflex.cz
+
+7. **Vánoční víkend v Ústeckém kraji doprovodily dva útoky nožem. Jeden muž skončil ve vazbě - iDNES.cz** — iDNES.cz [cs]
+   https://www.idnes.cz/usti/zpravy/vanocni-vikend-ustecky-kraj-utoky-nozem-zatec-litomericko-soud.A261227_142235_usti-zpravy_imst
+   Vánoční víkend v Ústeckém kraji doprovodily dva útoky nožem. Jeden muž skončil ve vazbě iDNES.cz
+
+8. **O Vánocích pobodal dva lidi v Žatci. Soud ho poslal do vazby - iDNES.tv** — iDNES.tv [cs]
+   https://tv.idnes.cz/krimi/o-vanocich-pobodal-dva-lidi-v-zatci-soud-ho-poslal-do-vazby.V261227_141916_tv-krimi_jda
+   O Vánocích pobodal dva lidi v Žatci. Soud ho poslal do vazby iDNES.tv
+
+9. **„Ku*vy, táhněte!“ Neonacisté číhali na pochod Prague Pride s nadávkami a vejci - Blesk.cz** — Blesk.cz [cs]
+   https://www.blesk.cz/galerie/regiony-praha/674095/ku-vy-tahnete-neonaciste-cihali-na-pochod-prague-pride-s-nadavkami-a-vejci?foto=61
    „Ku*vy, táhněte!“ Neonacisté číhali na pochod Prague Pride s nadávkami a vejci Blesk.cz
 
-3. **Exteriéry ubytovny Sandra na Jižním Městě se zatím opravovat nebudou. Radnici chybí 100 milionů - Blesk.cz** — Blesk.cz [cs]
-   https://www.blesk.cz/galerie/regiony-praha/1075008/exteriery-ubytovny-sandra-na-jiznim-meste-se-zatim-opravovat-nebudou-radnici-chybi-100-milionu?foto=12
+10. **Mladá politika: Jak vyřešit krizi bydlení? Poslanci vyrazili do Ústeckého kraje - iROZHLAS** — iROZHLAS [cs]
+   https://www.irozhlas.cz/zpravy-domov/mlada-politika-jak-vyresit-krizi-bydleni-poslanci-vyrazili-do-usteckeho-kraje_2612271306_bva
+   Mladá politika: Jak vyřešit krizi bydlení? Poslanci vyrazili do Ústeckého kraje iROZHLAS
+
+11. **Ověřování věku na erotických webech: co je pravda - Objevit.cz** — Objevit.cz [cs]
+   https://www.objevit.cz/overovani-veku-eroticke-weby-obcanka-selfie-t1012514
+   Ověřování věku na erotických webech: co je pravda Objevit.cz
+
+12. **Frost & Sullivan řadí Huawei na první místo. Jde o napájení telekomunikačních stanic - Objevit.cz** — Objevit.cz [cs]
+   https://www.objevit.cz/frost-sullivan-radi-huawei-na-prvni-misto-jde-o-napajeni-telekomunikacnich-stanic-t1007625
+   Frost & Sullivan řadí Huawei na první místo. Jde o napájení telekomunikačních stanic Objevit.cz
+
+13. **Exteriéry ubytovny Sandra na Jižním Městě se zatím opravovat nebudou. Radnici chybí 100 milionů - Blesk.cz** — Blesk.cz [cs]
+   https://www.blesk.cz/galerie/regiony-praha/1075008/exteriery-ubytovny-sandra-na-jiznim-meste-se-zatim-opravovat-nebudou-radnici-chybi-100-milionu?foto=14
    Exteriéry ubytovny Sandra na Jižním Městě se zatím opravovat nebudou. Radnici chybí 100 milionů Blesk.cz
-
-4. **Požár ubytovny likvidovalo přes 40 hasičských vozů: Dávno tam neměla stát! Kdo zaplatí nákladný zásah? - Blesk.cz** — Blesk.cz [cs]
-   https://www.blesk.cz/galerie/regiony-praha/1471156/pozar-ubytovny-likvidovalo-pres-40-hasicskych-vozu-davno-tam-nemela-stat-kdo-zaplati-nakladny-zasah?foto=2
-   Požár ubytovny likvidovalo přes 40 hasičských vozů: Dávno tam neměla stát! Kdo zaplatí nákladný zásah? Blesk.cz
-
-5. **„Fešný černoch i politické spiknutí“: Odradil Čechy od nákupů model tmavé pleti? - Blesk.cz** — Blesk.cz [cs]
-   https://www.blesk.cz/galerie/zpravy-domaci/604495/fesny-cernoch-i-politicke-spiknuti-odradil-cechy-od-nakupu-model-tmave-pleti?foto=10
-   „Fešný černoch i politické spiknutí“: Odradil Čechy od nákupů model tmavé pleti? Blesk.cz
-
-6. **Úřad práce bude mít nové vedení. Chlopčík skončil kvůli superdávce - EuroZprávy.cz** — EuroZprávy.cz [cs]
-   https://eurozpravy.cz/domaci/urad-prace-bude-mit-nove-vedeni-chlopcik-skoncil-kvuli-superdavce.ycoq49x8
-   Úřad práce bude mít nové vedení. Chlopčík skončil kvůli superdávce EuroZprávy.cz
-
-7. **Jídlo a základní vybavení pro samoživitele a lidi bez domova - Donio** — Donio [cs]
-   https://donio.cz/pomoc-pro-rodiny-s-detmi-samozivitelky
-   Jídlo a základní vybavení pro samoživitele a lidi bez domova Donio
-
-8. **„Diskriminace!“ Eurovia napadla miliardový tendr na stavbu metra D, do soutěže se nepřihlásila - Blesk.cz** — Blesk.cz [cs]
-   https://www.blesk.cz/galerie/regiony-praha/962445/diskriminace-eurovia-napadla-miliardovy-tendr-na-stavbu-metra-d-do-souteze-se-neprihlasila?foto=14
-   „Diskriminace!“ Eurovia napadla miliardový tendr na stavbu metra D, do soutěže se nepřihlásila Blesk.cz
-
-9. **Psychiatr Petr Winkler: „Starejte se o duševní zdraví jako o své zuby,“ radil lidem na filmovém festivalu - Blesk.cz** — Blesk.cz [cs]
-   https://www.blesk.cz/galerie/regiony-praha/758602/psychiatr-petr-winkler-starejte-se-o-dusevni-zdravi-jako-o-sve-zuby-radil-lidem-na-filmovem-festivalu?foto=9
-   Psychiatr Petr Winkler: „Starejte se o duševní zdraví jako o své zuby,“ radil lidem na filmovém festivalu Blesk.cz
-
-10. **Matka čekala na dávku 16 měsíců. Omluva nestačí, rozhodla ombudsmanka - Seznam Zprávy** — Seznam Zprávy [cs]
-   https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-matka-cekala-na-davku-16-mesicu-omluva-nestaci-rozhodla-ombudsmanka-322928
-   Matka čekala na dávku 16 měsíců. Omluva nestačí, rozhodla ombudsmanka Seznam Zprávy
-
-11. **Bizarní spor o zadní strany obrazů. Badatel narazil u soudu, galerie se bojí padělatelů - Česká justice** — Česká justice [cs]
-   https://www.ceska-justice.cz/2026/12/narodni-galerie-zadni-strany-obrazu-ombudsmanka/
-   Bizarní spor o zadní strany obrazů. Badatel narazil u soudu, galerie se bojí padělatelů Česká justice
