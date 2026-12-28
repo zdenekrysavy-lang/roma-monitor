@@ -1,9 +1,9 @@
 {
-  "generated_utc": "2026-12-28T01:45:45+00:00",
-  "count": 13,
+  "generated_utc": "2026-12-28T07:47:26+00:00",
+  "count": 20,
   "sources": {
     "profile": "cz",
-    "google_news": 135,
+    "google_news": 119,
     "google_news_status": "ok",
     "gdelt": 0,
     "gdelt_status": "disabled",
@@ -12,19 +12,82 @@
     "sections": 0,
     "news_feeds": 0,
     "watch": 1,
-    "before_dedup": 38,
-    "total": 35,
-    "skipped_seen": 22,
-    "gn_resolved": 11,
-    "gn_resolve_tried": 11,
+    "before_dedup": 34,
+    "total": 32,
+    "skipped_seen": 25,
+    "gn_resolved": 7,
+    "gn_resolve_tried": 7,
     "dropped_after_resolve": 0,
-    "new": 13,
-    "carried_over": 0,
+    "new": 7,
+    "carried_over": 13,
     "window_start": "2026-12-27T07:46:54+00:00",
-    "publish_run": false,
+    "publish_run": true,
     "vps_trigger": "ok"
   },
   "candidates": [
+    {
+      "title": "Drsné dětství v romské rodině, pak dvě vysoké. Terapeut líčí cestu z chudoby - iDNES.cz",
+      "url": "https://www.idnes.cz/usti/zpravy/kudry-psychoterapeut-vanoce-policie-detstvi.A261215_112254_usti-zpravy_grr",
+      "source": "iDNES.cz",
+      "snippet": "Drsné dětství v romské rodině, pak dvě vysoké. Terapeut líčí cestu z chudoby iDNES.cz",
+      "published": "Sun, 27 Dec 2026 19:00:00 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-28T07:47:26+00:00"
+    },
+    {
+      "title": "Slováky v roce 2027 čekají volby, kterým se opět bude říkat historické. Podle čeho se budou rozhodovat? - Hospodářské noviny",
+      "url": "https://archiv.hn.cz/c1-67975930-slovaky-v-roce-2027-cekaji-volby-kterym-se-opet-bude-rikat-historicke-podle-ceho-se-budou-rozhodovat",
+      "source": "Hospodářské noviny",
+      "snippet": "Slováky v roce 2027 čekají volby, kterým se opět bude říkat historické. Podle čeho se budou rozhodovat? Hospodářské noviny",
+      "published": "Mon, 28 Dec 2026 06:35:39 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-28T07:47:26+00:00"
+    },
+    {
+      "title": "Žijete sami? U superdávky vám stát v Praze uzná nájem i 13 809 Kč, jinde jen 5 880 Kč - Centrum.cz",
+      "url": "https://www.centrum.cz/clanek/zijete-sami-u-superdavky-vam-stat-v-praze-uzna-najem-i-13-809-kc-jinde-jen-5-880-kc-372902",
+      "source": "Centrum.cz",
+      "snippet": "Žijete sami? U superdávky vám stát v Praze uzná nájem i 13 809 Kč, jinde jen 5 880 Kč Centrum.cz",
+      "published": "Sun, 27 Dec 2026 22:20:00 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-28T07:47:26+00:00"
+    },
+    {
+      "title": "Zajíčková (ODS): Tady je skutečná revize inkluze. Ne ta vaše změna parametrů - ParlamentniListy.cz",
+      "url": "https://www.parlamentnilisty.cz/politika/politici-volicum/Zajickova-ODS-Tady-je-skutecna-revize-inkluze-Ne-ta-vase-zmena-parametru-801341",
+      "source": "ParlamentniListy.cz",
+      "snippet": "Zajíčková (ODS): Tady je skutečná revize inkluze. Ne ta vaše změna parametrů ParlamentniListy.cz",
+      "published": "Mon, 28 Dec 2026 06:04:00 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-28T07:47:26+00:00"
+    },
+    {
+      "title": "Psychiatr Petr Winkler: „Starejte se o duševní zdraví jako o své zuby,“ radil lidem na filmovém festivalu - Blesk.cz",
+      "url": "https://www.blesk.cz/galerie/regiony-praha/758602/psychiatr-petr-winkler-starejte-se-o-dusevni-zdravi-jako-o-sve-zuby-radil-lidem-na-filmovem-festivalu?foto=12",
+      "source": "Blesk.cz",
+      "snippet": "Psychiatr Petr Winkler: „Starejte se o duševní zdraví jako o své zuby,“ radil lidem na filmovém festivalu Blesk.cz",
+      "published": "Sun, 27 Dec 2026 16:32:23 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-28T07:47:26+00:00"
+    },
+    {
+      "title": "Vánoční smrk skončil na náměstí, povolení ke kácení ale mělo chyby - Drbna.cz",
+      "url": "https://www.drbna.cz/domaci/909564-vanocni-smrk-skoncil-na-namesti-povoleni-ke-kaceni-ale-melo-chyby.html",
+      "source": "Drbna.cz",
+      "snippet": "Vánoční smrk skončil na náměstí, povolení ke kácení ale mělo chyby Drbna.cz",
+      "published": "Mon, 28 Dec 2026 07:10:00 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-28T07:47:26+00:00"
+    },
+    {
+      "title": "Kurti o svobodě médií: Hlavním problémem je tlak oligarchů, nikoli vlády - KoSSev",
+      "url": "https://kossev.info/cs/kurti-o-slobodi-medija-glavni-problem-je-pritisak-oligaha-a-ne-vlasti/",
+      "source": "KoSSev",
+      "snippet": "Kurti o svobodě médií: Hlavním problémem je tlak oligarchů, nikoli vlády KoSSev",
+      "published": "Fri, 25 Dec 2026 14:00:05 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-28T07:47:26+00:00"
+    },
     {
       "title": "KDYŽ DŮCHOD NESTAČÍ ANI NA LÉKY",
       "url": "https://iqrs.cz/kdyz-duchod-nestaci-ani-na-leky/",
