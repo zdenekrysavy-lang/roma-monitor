@@ -1,9 +1,9 @@
 {
-  "generated_utc": "2026-12-29T04:04:16+00:00",
-  "count": 22,
+  "generated_utc": "2026-12-29T07:47:34+00:00",
+  "count": 30,
   "sources": {
     "profile": "cz",
-    "google_news": 152,
+    "google_news": 162,
     "google_news_status": "ok",
     "gdelt": 0,
     "gdelt_status": "disabled",
@@ -12,19 +12,118 @@
     "sections": 0,
     "news_feeds": 1,
     "watch": 1,
-    "before_dedup": 47,
-    "total": 44,
-    "skipped_seen": 22,
-    "gn_resolved": 17,
-    "gn_resolve_tried": 21,
+    "before_dedup": 52,
+    "total": 48,
+    "skipped_seen": 37,
+    "gn_resolved": 11,
+    "gn_resolve_tried": 11,
     "dropped_after_resolve": 0,
-    "new": 22,
-    "carried_over": 0,
+    "new": 11,
+    "carried_over": 19,
     "window_start": "2026-12-28T07:47:26+00:00",
-    "publish_run": false,
+    "publish_run": true,
     "vps_trigger": "ok"
   },
   "candidates": [
+    {
+      "title": "„Kolik Romů máte ve třídách?“ Ředitelé škol opět počítají, řídit se mají vzhledem - Blesk.cz",
+      "url": "https://www.blesk.cz/galerie/zpravy-domaci/806086/kolik-romu-mate-ve-tridach-reditele-skol-opet-pocitaji-ridit-se-maji-vzhledem?foto=2",
+      "source": "Blesk.cz",
+      "snippet": "„Kolik Romů máte ve třídách?“ Ředitelé škol opět počítají, řídit se mají vzhledem Blesk.cz",
+      "published": "Mon, 28 Dec 2026 18:46:02 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-29T07:47:34+00:00"
+    },
+    {
+      "title": "„Plyn pro Romy zdarma“. Na Slovensku se objevily provokativní billboardy - Blesk.cz",
+      "url": "https://www.blesk.cz/galerie/zpravy-domaci/442113/plyn-pro-romy-zdarma-na-slovensku-se-objevily-provokativni-billboardy?foto=2",
+      "source": "Blesk.cz",
+      "snippet": "„Plyn pro Romy zdarma“. Na Slovensku se objevily provokativní billboardy Blesk.cz",
+      "published": "Mon, 28 Dec 2026 23:08:20 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-29T07:47:34+00:00"
+    },
+    {
+      "title": "Pestrobarevný rej kostýmů a balkánská dechovka: Romský festival Khamoro se po roce vrátil do Prahy - Blesk.cz",
+      "url": "https://www.blesk.cz/galerie/regiony-praha/1325634/pestrobarevny-rej-kostymu-a-balkanska-dechovka-romsky-festival-khamoro-se-po-roce-vratil-do-prahy?foto=30",
+      "source": "Blesk.cz",
+      "snippet": "Pestrobarevný rej kostýmů a balkánská dechovka: Romský festival Khamoro se po roce vrátil do Prahy Blesk.cz",
+      "published": "Mon, 28 Dec 2026 16:44:01 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-29T07:47:34+00:00"
+    },
+    {
+      "title": "„Cikáni, já vás tady vystřílím!“ křičel muž na ubytovně a pálil. Zadržela ho policie - Blesk.cz",
+      "url": "https://www.blesk.cz/galerie/regiony-praha/677922/cikani-ja-vas-tady-vystrilim-kricel-muz-na-ubytovne-a-palil-zadrzela-ho-policie?foto=14",
+      "source": "Blesk.cz",
+      "snippet": "„Cikáni, já vás tady vystřílím!“ křičel muž na ubytovně a pálil. Zadržela ho policie Blesk.cz",
+      "published": "Mon, 28 Dec 2026 23:14:25 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-29T07:47:34+00:00"
+    },
+    {
+      "title": "Žádný alkohol a rasistické nadávky, v deset na kutě. Na lodi Hermes pro bezdomovce platí přísná pravidla - Blesk.cz",
+      "url": "https://www.blesk.cz/galerie/regiony-praha/721086/zadny-alkohol-a-rasisticke-nadavky-v-deset-na-kute-na-lodi-hermes-pro-bezdomovce-plati-prisna-pravidla?foto=35",
+      "source": "Blesk.cz",
+      "snippet": "Žádný alkohol a rasistické nadávky, v deset na kutě. Na lodi Hermes pro bezdomovce platí přísná pravidla Blesk.cz",
+      "published": "Tue, 29 Dec 2026 00:28:01 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-29T07:47:34+00:00"
+    },
+    {
+      "title": "„Žijí z ruky do huby.“ Milion Čechů se potýká s chudobou, experti přidali varování - Blesk.cz",
+      "url": "https://www.blesk.cz/galerie/zpravy-domaci/1021253/ziji-z-ruky-do-huby-milion-cechu-se-potyka-s-chudobou-experti-pridali-varovani?foto=18",
+      "source": "Blesk.cz",
+      "snippet": "„Žijí z ruky do huby.“ Milion Čechů se potýká s chudobou, experti přidali varování Blesk.cz",
+      "published": "Mon, 28 Dec 2026 18:49:07 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-29T07:47:34+00:00"
+    },
+    {
+      "title": "Další změna v superdávce. Kdo si polepší? Normativy se zvyšují, ale ne všude - Lidovky.cz",
+      "url": "https://www.lidovky.cz/byznys/superdavka-na-bydleni-se-meni-normativy-rostou-az-o-15-procent-nikde-neklesaji.A261222_104838_ln_ekonomika_paza",
+      "source": "Lidovky.cz",
+      "snippet": "Další změna v superdávce. Kdo si polepší? Normativy se zvyšují, ale ne všude Lidovky.cz",
+      "published": "Tue, 29 Dec 2026 05:35:00 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-29T07:47:34+00:00"
+    },
+    {
+      "title": "Monitoring v Jablonci nad Nisou odhalil vážné problémy i nelegální ubytovny - Centrum.cz",
+      "url": "https://www.centrum.cz/clanek/monitoring-v-jablonci-nad-nisou-odhalil-vazne-problemy-i-nelegalni-ubytovny-373235",
+      "source": "Centrum.cz",
+      "snippet": "Monitoring v Jablonci nad Nisou odhalil vážné problémy i nelegální ubytovny Centrum.cz",
+      "published": "Mon, 28 Dec 2026 07:47:00 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-29T07:47:34+00:00"
+    },
+    {
+      "title": "„Je to diskriminace,“ hřímají bezdomovci. Naděje u Hlaváku nebere staré - Blesk.cz",
+      "url": "https://www.blesk.cz/galerie/zpravy-domaci/486837/je-to-diskriminace-hrimaji-bezdomovci-nadeje-u-hlavaku-nebere-stare?foto=8",
+      "source": "Blesk.cz",
+      "snippet": "„Je to diskriminace,“ hřímají bezdomovci. Naděje u Hlaváku nebere staré Blesk.cz",
+      "published": "Mon, 28 Dec 2026 13:14:34 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-29T07:47:34+00:00"
+    },
+    {
+      "title": "Sdílené elektrokoloběžky si už na pěších zónách neškrtnou? Praha 1 chystá zákaz. Lime: „Diskriminace!“ - Blesk.cz",
+      "url": "https://www.blesk.cz/galerie/regiony-praha/932579/sdilene-elektrokolobezky-si-uz-na-pesich-zonach-neskrtnou-praha-1-chysta-zakaz-lime-diskriminace?foto=3",
+      "source": "Blesk.cz",
+      "snippet": "Sdílené elektrokoloběžky si už na pěších zónách neškrtnou? Praha 1 chystá zákaz. Lime: „Diskriminace!“ Blesk.cz",
+      "published": "Mon, 28 Dec 2026 10:28:47 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-29T07:47:34+00:00"
+    },
+    {
+      "title": "Úřednická chyba připravila důchodce o desítky tisíc korun. Svých peněz se nakonec po letech domohl až díky ombudsmance - České důchody",
+      "url": "https://ceskeduchody.cz/zpravy/urednicka-chyba-pripravila-duchodce-o-desitky-tisic-korun-svych-penez-se-nakonec-po-letech-domohl-az-diky-ombudsmance",
+      "source": "České důchody",
+      "snippet": "Úřednická chyba připravila důchodce o desítky tisíc korun. Svých peněz se nakonec po letech domohl až díky ombudsmance České důchody",
+      "published": "Tue, 29 Dec 2026 07:45:10 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-29T07:47:34+00:00"
+    },
     {
       "title": "Sociální pracovnice: Lidí bez domova přibývá. Zaslouží si důstojnost",
       "url": "https://denikreferendum.cz/clanek/239758-socialni-pracovnice-lidi-bez-domova-pribyva-zaslouzi-si-dustojnost",
@@ -67,33 +166,6 @@
       "source": "Blesk.cz",
       "snippet": "Pražská výstava o osudech lidí z koncentráku v Letech u Písku: Poprvé ukázali i deník Josefa Serinka Blesk.cz",
       "published": "Sun, 27 Dec 2026 13:51:14 GMT",
-      "lang": "cs",
-      "collected_utc": "2026-12-29T04:04:16+00:00"
-    },
-    {
-      "title": "„Cikáni, já vás tady vystřílím!“ křičel muž na ubytovně a pálil. Zadržela ho policie - Blesk.cz",
-      "url": "https://www.blesk.cz/galerie/regiony-praha/677922/cikani-ja-vas-tady-vystrilim-kricel-muz-na-ubytovne-a-palil-zadrzela-ho-policie?foto=10",
-      "source": "Blesk.cz",
-      "snippet": "„Cikáni, já vás tady vystřílím!“ křičel muž na ubytovně a pálil. Zadržela ho policie Blesk.cz",
-      "published": "Mon, 28 Dec 2026 20:04:58 GMT",
-      "lang": "cs",
-      "collected_utc": "2026-12-29T04:04:16+00:00"
-    },
-    {
-      "title": "Žádný alkohol a rasistické nadávky, v deset na kutě. Na lodi Hermes pro bezdomovce platí přísná pravidla - Blesk.cz",
-      "url": "https://www.blesk.cz/galerie/regiony-praha/721086/zadny-alkohol-a-rasisticke-nadavky-v-deset-na-kute-na-lodi-hermes-pro-bezdomovce-plati-prisna-pravidla?foto=6",
-      "source": "Blesk.cz",
-      "snippet": "Žádný alkohol a rasistické nadávky, v deset na kutě. Na lodi Hermes pro bezdomovce platí přísná pravidla Blesk.cz",
-      "published": "Mon, 28 Dec 2026 13:13:13 GMT",
-      "lang": "cs",
-      "collected_utc": "2026-12-29T04:04:16+00:00"
-    },
-    {
-      "title": "„Žijí z ruky do huby.“ Milion Čechů se potýká s chudobou, experti přidali varování - Blesk.cz",
-      "url": "https://www.blesk.cz/galerie/zpravy-domaci/1021253/ziji-z-ruky-do-huby-milion-cechu-se-potyka-s-chudobou-experti-pridali-varovani",
-      "source": "Blesk.cz",
-      "snippet": "„Žijí z ruky do huby.“ Milion Čechů se potýká s chudobou, experti přidali varování Blesk.cz",
-      "published": "Mon, 28 Dec 2026 10:39:33 GMT",
       "lang": "cs",
       "collected_utc": "2026-12-29T04:04:16+00:00"
     },
