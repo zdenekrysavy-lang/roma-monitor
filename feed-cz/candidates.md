@@ -1,83 +1,91 @@
-# Kandidáti — 2026-12-28T07:47:26+00:00 (20 položek)
+# Kandidáti — 2026-12-29T04:04:16+00:00 (22 položek)
 
-_Zdroje: Google News 119 · GDELT 0 (disabled) · feedy 2 · watch 1_
+_Zdroje: Google News 152 · GDELT 0 (disabled) · feedy 2 · watch 1_
 
-1. **Drsné dětství v romské rodině, pak dvě vysoké. Terapeut líčí cestu z chudoby - iDNES.cz** — iDNES.cz [cs]
-   https://www.idnes.cz/usti/zpravy/kudry-psychoterapeut-vanoce-policie-detstvi.A261215_112254_usti-zpravy_grr
-   Drsné dětství v romské rodině, pak dvě vysoké. Terapeut líčí cestu z chudoby iDNES.cz
+1. **Sociální pracovnice: Lidí bez domova přibývá. Zaslouží si důstojnost** — https://denikreferendum.cz/rss.xml [cs]
+   https://denikreferendum.cz/clanek/239758-socialni-pracovnice-lidi-bez-domova-pribyva-zaslouzi-si-dustojnost
+   Proč se na ulici ocitají děti z dětských domovů, jaká jsou úskalí azylových domů a jak se do života lidí v bytové nouzi promítl růst nájemného a problémy se superdávkou, vysvětluje Veronika Vondruš z 
 
-2. **Slováky v roce 2027 čekají volby, kterým se opět bude říkat historické. Podle čeho se budou rozhodovat? - Hospodářské noviny** — Hospodářské noviny [cs]
-   https://archiv.hn.cz/c1-67975930-slovaky-v-roce-2027-cekaji-volby-kterym-se-opet-bude-rikat-historicke-podle-ceho-se-budou-rozhodovat
-   Slováky v roce 2027 čekají volby, kterým se opět bude říkat historické. Podle čeho se budou rozhodovat? Hospodářské noviny
+2. **Na jihlavskou Romu chodí nejvíc diváků z nejnižších soutěží v Česku - Jihlavský deník** — Jihlavský deník [cs]
+   https://jihlavsky.denik.cz/fotbal/na-jihlavskou-romu-chodi-nejvic-divaku-z-cele-nejnizsi-souteze-v-cesku/
+   Na jihlavskou Romu chodí nejvíc diváků z nejnižších soutěží v Česku Jihlavský deník
 
-3. **Žijete sami? U superdávky vám stát v Praze uzná nájem i 13 809 Kč, jinde jen 5 880 Kč - Centrum.cz** — Centrum.cz [cs]
-   https://www.centrum.cz/clanek/zijete-sami-u-superdavky-vam-stat-v-praze-uzna-najem-i-13-809-kc-jinde-jen-5-880-kc-372902
-   Žijete sami? U superdávky vám stát v Praze uzná nájem i 13 809 Kč, jinde jen 5 880 Kč Centrum.cz
+3. **Dva Romy odsoudili za útok v Duchcově 3 a 2 roky vězení, další dostali podmínku. Je to dle vás málo? - Blesk.cz** — Blesk.cz [cs]
+   https://www.blesk.cz/galerie/zpravy-domaci/333144/dva-romy-odsoudili-za-utok-v-duchcove-3-a-2-roky-vezeni-dalsi-dostali-podminku-je-to-dle-vas-malo?foto=4
+   Dva Romy odsoudili za útok v Duchcově 3 a 2 roky vězení, další dostali podmínku. Je to dle vás málo? Blesk.cz
 
-4. **Zajíčková (ODS): Tady je skutečná revize inkluze. Ne ta vaše změna parametrů - ParlamentniListy.cz** — ParlamentniListy.cz [cs]
-   https://www.parlamentnilisty.cz/politika/politici-volicum/Zajickova-ODS-Tady-je-skutecna-revize-inkluze-Ne-ta-vase-zmena-parametru-801341
-   Zajíčková (ODS): Tady je skutečná revize inkluze. Ne ta vaše změna parametrů ParlamentniListy.cz
+4. **Ve Znojmě porodila teprve dvanáctiletá dívka. Případem se zabývá kriminálka - Deník.cz** — Deník.cz [cs]
+   https://www.denik.cz/regiony/znojmo-nemocnice-porod-divka-nezletila
+   Ve Znojmě porodila teprve dvanáctiletá dívka. Případem se zabývá kriminálka Deník.cz
 
-5. **Psychiatr Petr Winkler: „Starejte se o duševní zdraví jako o své zuby,“ radil lidem na filmovém festivalu - Blesk.cz** — Blesk.cz [cs]
-   https://www.blesk.cz/galerie/regiony-praha/758602/psychiatr-petr-winkler-starejte-se-o-dusevni-zdravi-jako-o-sve-zuby-radil-lidem-na-filmovem-festivalu?foto=12
+5. **Pražská výstava o osudech lidí z koncentráku v Letech u Písku: Poprvé ukázali i deník Josefa Serinka - Blesk.cz** — Blesk.cz [cs]
+   https://www.blesk.cz/galerie/regiony-praha/1315318/prazska-vystava-o-osudech-lidi-z-koncentraku-v-letech-u-pisku-poprve-ukazali-i-denik-josefa-serinka?foto=8
+   Pražská výstava o osudech lidí z koncentráku v Letech u Písku: Poprvé ukázali i deník Josefa Serinka Blesk.cz
+
+6. **„Cikáni, já vás tady vystřílím!“ křičel muž na ubytovně a pálil. Zadržela ho policie - Blesk.cz** — Blesk.cz [cs]
+   https://www.blesk.cz/galerie/regiony-praha/677922/cikani-ja-vas-tady-vystrilim-kricel-muz-na-ubytovne-a-palil-zadrzela-ho-policie?foto=10
+   „Cikáni, já vás tady vystřílím!“ křičel muž na ubytovně a pálil. Zadržela ho policie Blesk.cz
+
+7. **Žádný alkohol a rasistické nadávky, v deset na kutě. Na lodi Hermes pro bezdomovce platí přísná pravidla - Blesk.cz** — Blesk.cz [cs]
+   https://www.blesk.cz/galerie/regiony-praha/721086/zadny-alkohol-a-rasisticke-nadavky-v-deset-na-kute-na-lodi-hermes-pro-bezdomovce-plati-prisna-pravidla?foto=6
+   Žádný alkohol a rasistické nadávky, v deset na kutě. Na lodi Hermes pro bezdomovce platí přísná pravidla Blesk.cz
+
+8. **„Žijí z ruky do huby.“ Milion Čechů se potýká s chudobou, experti přidali varování - Blesk.cz** — Blesk.cz [cs]
+   https://www.blesk.cz/galerie/zpravy-domaci/1021253/ziji-z-ruky-do-huby-milion-cechu-se-potyka-s-chudobou-experti-pridali-varovani
+   „Žijí z ruky do huby.“ Milion Čechů se potýká s chudobou, experti přidali varování Blesk.cz
+
+9. **Přes polovinu samoživitelek bere méně peněz. Ekonom vysvětlil, proč je superdávka past - CNN Prima NEWS** — CNN Prima NEWS [cs]
+   https://cnn.iprima.cz/pres-polovinu-samozivitelek-bere-mene-penez-ekonom-vysvetlil-proc-je-superdavka-past-530210
+   Přes polovinu samoživitelek bere méně peněz. Ekonom vysvětlil, proč je superdávka past CNN Prima NEWS
+
+10. **Juchelka by měl skončit. Viníky hledá všude kolem, ale na svou práci evidentně nestačí - Reflex.cz** — Reflex.cz [cs]
+   https://news.google.com/rss/articles/CBMi0AFBVV95cUxNaldSbFktZ0dGdzhrbGFTQUt1XzR4Q0I2VE9QalBjWVJQcDFwU2xNTlZId3FneVoyNXk0Wi1seG1pR3c3VGdJdUFOM0xGZjhTTG9KT0VJU0oxek0yUTVlOXRrc04xc2c1UEVnWXIwZkl4TlNFRFhoVEs0N3NacFVLd2dJX3BkdnE3YTdaOE5pMzVZbGFBckFtYmt2M3lTUnZSeHpoNkRUQmdRaXcyTG1TVnJyMl8tUlBwczM5M2JZVzdRZTFZZzdDdDh6cG9kbWRr?oc=5
+   Juchelka by měl skončit. Viníky hledá všude kolem, ale na svou práci evidentně nestačí Reflex.cz
+
+11. **Zásilkovna hlásí únik údajů. Heslo měnit nemusíte, pozor na podvodné zprávy - Objevit.cz** — Objevit.cz [cs]
+   https://www.objevit.cz/zasilkovna-hlasi-unik-udaju-zakazniku-t1012527
+   Zásilkovna hlásí únik údajů. Heslo měnit nemusíte, pozor na podvodné zprávy Objevit.cz
+
+12. **Podvodné dovednosti pro AI agenty se dostaly na vrchol žebříčku a kradly hesla - Objevit.cz** — Objevit.cz [cs]
+   https://www.objevit.cz/podvodne-dovednosti-ai-agenti-skills-kradez-hesel-t1012518
+   Podvodné dovednosti pro AI agenty se dostaly na vrchol žebříčku a kradly hesla Objevit.cz
+
+13. **Důchodci si příští rok pohorší. O kolik přijdou? - ProSvět.cz** — ProSvět.cz [cs]
+   https://news.google.com/rss/articles/CBMinAFBVV95cUxOb2drdHZZeGluT0tjcEhhYkNpbWxqMkpLYjdoYm1Bd0FHQmRnbjctMGs1dWdYS2FYMUsyX2ZMVjZjZjBKUGo2VEp3T29JSHBxZnVIWmRYMnV6d0pyckdVUUtzTHMxdGs1QUlDTE1LcUl4RTJrc21QVEoybGcxc1h0MEFHNDlqcldONXJOSV9nUjdkX3hHLS1DWHlHT3Q?oc=5
+   Důchodci si příští rok pohorší. O kolik přijdou? ProSvět.cz
+
+14. **Lidé v Jablonci bydlí i v bývalých skladech. Monitoring odhalil vážné problémy - Jablonecký deník** — Jablonecký deník [cs]
+   https://jablonecky.denik.cz/zpravy-region/jablonec-kontrola-ubytovny-2026/
+   Lidé v Jablonci bydlí i v bývalých skladech. Monitoring odhalil vážné problémy Jablonecký deník
+
+15. **Lidé v Česku jsou se žalobami na diskriminaci stále úspěšnější, odškodné za ni je ale nízké - Novinky** — Novinky [cs]
+   https://www.novinky.cz/clanek/domaci-lide-v-cesku-jsou-se-zalobami-na-diskriminaci-stale-uspesnejsi-odskodne-za-ni-je-ale-nizke-40613886
+   Lidé v Česku jsou se žalobami na diskriminaci stále úspěšnější, odškodné za ni je ale nízké Novinky
+
+16. **Kdeže loňské sněhy jsou. V Česku viditelně ubývá pracovněprávních sporů - Lidovky.cz** — Lidovky.cz [cs]
+   https://www.lidovky.cz/nazory/pracovni-pravo-pracovne-pravni-spory-realny-socialismus-soudy.A261222_170518_ln_nazory_lgs
+   Kdeže loňské sněhy jsou. V Česku viditelně ubývá pracovněprávních sporů Lidovky.cz
+
+17. **Dokáže Česká republika po dvaceti letech od potvrzení diskriminace romských dětí ve školství s problémem pohnout? - Seznam** — Seznam [cs]
+   https://news.google.com/rss/articles/CBMi6gFBVV95cUxONjRRZ0RpMDJ6Szh4VDctTXZIYkQxWm4wUDV1c1UySUd6VFB4c05seG5fUGw4bFZoYnZ2UHI1emtNa2tfQThWU0dhOXZRWjFEYjJhRTl1MTRYcFU1ODFGaHlFN3dkSzEzMzZVcThBVi1FZ3BlTUlkRXBISWF2X0o2U1BSNm9Sdm8xcVQwRjBjWjlQYVlQYVFaWWV4ellMV19vWW5ZYlB1TkVCaVlhRXcwYjVJZEZSbmlwZGdVUlFsdW1xRTlGSWRBb25wbzlQM202dzI2VFl3Mi0wUWVXdXp3YVZ4dmZmZEhienc?oc=5
+   Dokáže Česká republika po dvaceti letech od potvrzení diskriminace romských dětí ve školství s problémem pohnout? Seznam
+
+18. **Japonsko popravilo oběšením dva muže odsouzené k trestu smrti - REFRESHER.cz** — REFRESHER.cz [cs]
+   https://news.refresher.cz/219230-Japonsko-popravilo-obesenim-dva-muze-odsouzene-k-trestu-smrti
+   Japonsko popravilo oběšením dva muže odsouzené k trestu smrti REFRESHER.cz
+
+19. **Psychiatr Höschl v rámci festivalu Na hlavu odpovídal: Má mazlení vliv na zvládání stresu v dospělosti? - Blesk.cz** — Blesk.cz [cs]
+   https://www.blesk.cz/galerie/regiony-praha/838529/psychiatr-hoschl-v-ramci-festivalu-na-hlavu-odpovidal-ma-mazleni-vliv-na-zvladani-stresu-v-dospelosti?foto=4
+   Psychiatr Höschl v rámci festivalu Na hlavu odpovídal: Má mazlení vliv na zvládání stresu v dospělosti? Blesk.cz
+
+20. **Střet zájmů je u nás součástí každodenního života. Jen o tom nemluvíme - Lidovky.cz** — Lidovky.cz [cs]
+   https://news.google.com/rss/articles/CBMiywFBVV95cUxOM1oxVTg5UERuYXR1Q1pDQVJHVFhXZFdzSi1NMVhVcDNEN2VLZjdQVzhDYjd5TUhMcVBGR0xIV1ktWjBhRE1qYmg3MVBFMXRkMmVQci1EYmk3ZVEwTEIxY1ZSaEJwWHdvNUNvLWpQLXdCekJGdzFKcWt3MXdqS2h1cjN4ak41M1ZEb2pnczdTUUFIQldBbUNsNko0S3VlRlAtc0RNTmJPenczYmQ4dFdtd0d5WlBMVXdMVG5OWHdYbk5LZTVsMmhTX2FtOA?oc=5
+   Střet zájmů je u nás součástí každodenního života. Jen o tom nemluvíme Lidovky.cz
+
+21. **Psychiatr Petr Winkler: „Starejte se o duševní zdraví jako o své zuby,“ radil lidem na filmovém festivalu - Blesk.cz** — Blesk.cz [cs]
+   https://www.blesk.cz/galerie/regiony-praha/758602/psychiatr-petr-winkler-starejte-se-o-dusevni-zdravi-jako-o-sve-zuby-radil-lidem-na-filmovem-festivalu?foto=2
    Psychiatr Petr Winkler: „Starejte se o duševní zdraví jako o své zuby,“ radil lidem na filmovém festivalu Blesk.cz
 
-6. **Vánoční smrk skončil na náměstí, povolení ke kácení ale mělo chyby - Drbna.cz** — Drbna.cz [cs]
-   https://www.drbna.cz/domaci/909564-vanocni-smrk-skoncil-na-namesti-povoleni-ke-kaceni-ale-melo-chyby.html
-   Vánoční smrk skončil na náměstí, povolení ke kácení ale mělo chyby Drbna.cz
-
-7. **Kurti o svobodě médií: Hlavním problémem je tlak oligarchů, nikoli vlády - KoSSev** — KoSSev [cs]
-   https://kossev.info/cs/kurti-o-slobodi-medija-glavni-problem-je-pritisak-oligaha-a-ne-vlasti/
-   Kurti o svobodě médií: Hlavním problémem je tlak oligarchů, nikoli vlády KoSSev
-
-8. **KDYŽ DŮCHOD NESTAČÍ ANI NA LÉKY** — https://iqrs.cz/feed/ [cs]
-   https://iqrs.cz/kdyz-duchod-nestaci-ani-na-leky/
-   Pan Karel je senior, který se potýká se zdravotními problémy. Letos podstoupil operaci a značnou část svých příjmů musí vynakládat na léky. Když získal obecní byt, mohl se konečně těšit z vlastního do
-
-9. **KDYŽ KOMUNITA A MĚSTO TÁHNOU ZA JEDEN PROVAZ** — https://iqrs.cz/feed/ [cs]
-   https://iqrs.cz/komunita-rozhovor/
-   I zdánlivě obyčejná záležitost, jako je vyúčtování služeb spojených s bydlením, může ukázat, jak důležitá je soudržnost komunity a dobrá spolupráce s městem. V Břeclavi se díky společné iniciativě náj
-
-10. **Televizní zpráva o stěhování ukrajinských Romů do Litovle zaskočila obyvatele i vedení města – fotogalerie - Drbna.cz** — Drbna.cz [cs]
-   https://www.drbna.cz/galerie/clanek/887956-televizni-zprava-o-stehovani-ukrajinskych-romu-do-litovle-zaskocila-obyvatele-i-vedeni-mesta.html
-   Televizní zpráva o stěhování ukrajinských Romů do Litovle zaskočila obyvatele i vedení města – fotogalerie Drbna.cz
-
-11. **Ajťák v romské osadě, sílící válka mladých miliardářů sílí a Křetínský, který pošle miliardy do Francie - CzechCrunch** — CzechCrunch [cs]
-   https://cc.cz/ajtak-v-romske-osade-silici-valka-mladych-miliardaru-sili-a-kretinsky-ktery-posle-miliardy-do-francie/
-   Ajťák v romské osadě, sílící válka mladých miliardářů sílí a Křetínský, který pošle miliardy do Francie CzechCrunch
-
-12. **Drsné dětství v romské rodině, pak dvě vysoké. Terapeut líčí cestu z chudoby - Rádio Impuls** — Rádio Impuls [cs]
-   https://www.impuls.cz/zpravy/regiony/ustecky-kraj/kudry-psychoterapeut-vanoce-policie-detstvi/
-   Drsné dětství v romské rodině, pak dvě vysoké. Terapeut líčí cestu z chudoby Rádio Impuls
-
-13. **Diskuze: Největší hity popkultury pro rok 2026? Mamdani, GTA VI nebo Ewa Farna - Reflex.cz** — Reflex.cz [cs]
-   https://www.reflex.cz/diskuse/1385330/1
-   Diskuze: Největší hity popkultury pro rok 2026? Mamdani, GTA VI nebo Ewa Farna Reflex.cz
-
-14. **Vánoční víkend v Ústeckém kraji doprovodily dva útoky nožem. Jeden muž skončil ve vazbě - iDNES.cz** — iDNES.cz [cs]
-   https://www.idnes.cz/usti/zpravy/vanocni-vikend-ustecky-kraj-utoky-nozem-zatec-litomericko-soud.A261227_142235_usti-zpravy_imst
-   Vánoční víkend v Ústeckém kraji doprovodily dva útoky nožem. Jeden muž skončil ve vazbě iDNES.cz
-
-15. **O Vánocích pobodal dva lidi v Žatci. Soud ho poslal do vazby - iDNES.tv** — iDNES.tv [cs]
-   https://tv.idnes.cz/krimi/o-vanocich-pobodal-dva-lidi-v-zatci-soud-ho-poslal-do-vazby.V261227_141916_tv-krimi_jda
-   O Vánocích pobodal dva lidi v Žatci. Soud ho poslal do vazby iDNES.tv
-
-16. **„Ku*vy, táhněte!“ Neonacisté číhali na pochod Prague Pride s nadávkami a vejci - Blesk.cz** — Blesk.cz [cs]
-   https://www.blesk.cz/galerie/regiony-praha/674095/ku-vy-tahnete-neonaciste-cihali-na-pochod-prague-pride-s-nadavkami-a-vejci?foto=61
-   „Ku*vy, táhněte!“ Neonacisté číhali na pochod Prague Pride s nadávkami a vejci Blesk.cz
-
-17. **Mladá politika: Jak vyřešit krizi bydlení? Poslanci vyrazili do Ústeckého kraje - iROZHLAS** — iROZHLAS [cs]
-   https://www.irozhlas.cz/zpravy-domov/mlada-politika-jak-vyresit-krizi-bydleni-poslanci-vyrazili-do-usteckeho-kraje_2612271306_bva
-   Mladá politika: Jak vyřešit krizi bydlení? Poslanci vyrazili do Ústeckého kraje iROZHLAS
-
-18. **Ověřování věku na erotických webech: co je pravda - Objevit.cz** — Objevit.cz [cs]
-   https://www.objevit.cz/overovani-veku-eroticke-weby-obcanka-selfie-t1012514
-   Ověřování věku na erotických webech: co je pravda Objevit.cz
-
-19. **Frost & Sullivan řadí Huawei na první místo. Jde o napájení telekomunikačních stanic - Objevit.cz** — Objevit.cz [cs]
-   https://www.objevit.cz/frost-sullivan-radi-huawei-na-prvni-misto-jde-o-napajeni-telekomunikacnich-stanic-t1007625
-   Frost & Sullivan řadí Huawei na první místo. Jde o napájení telekomunikačních stanic Objevit.cz
-
-20. **Exteriéry ubytovny Sandra na Jižním Městě se zatím opravovat nebudou. Radnici chybí 100 milionů - Blesk.cz** — Blesk.cz [cs]
-   https://www.blesk.cz/galerie/regiony-praha/1075008/exteriery-ubytovny-sandra-na-jiznim-meste-se-zatim-opravovat-nebudou-radnici-chybi-100-milionu?foto=14
-   Exteriéry ubytovny Sandra na Jižním Městě se zatím opravovat nebudou. Radnici chybí 100 milionů Blesk.cz
+22. **Ve věznici objevili tajné VIP oddělení. Našli tam byty, posilovnu, chystal se i golfový simulátor - Poznatsvet.cz** — Poznatsvet.cz [cs]
+   https://www.poznatsvet.cz/kultura-a-umeni/luxusni-apartmany-ve-veznici-cibinong/
+   Ve věznici objevili tajné VIP oddělení. Našli tam byty, posilovnu, chystal se i golfový simulátor Poznatsvet.cz

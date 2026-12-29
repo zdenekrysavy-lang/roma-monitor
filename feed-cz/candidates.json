@@ -1,209 +1,227 @@
 {
-  "generated_utc": "2026-12-28T07:47:26+00:00",
-  "count": 20,
+  "generated_utc": "2026-12-29T04:04:16+00:00",
+  "count": 22,
   "sources": {
     "profile": "cz",
-    "google_news": 119,
+    "google_news": 152,
     "google_news_status": "ok",
     "gdelt": 0,
     "gdelt_status": "disabled",
     "gdelt_note": "GDELT je v tomto profilu vypnutý",
     "feeds": 2,
     "sections": 0,
-    "news_feeds": 0,
+    "news_feeds": 1,
     "watch": 1,
-    "before_dedup": 34,
-    "total": 32,
-    "skipped_seen": 25,
-    "gn_resolved": 7,
-    "gn_resolve_tried": 7,
+    "before_dedup": 47,
+    "total": 44,
+    "skipped_seen": 22,
+    "gn_resolved": 17,
+    "gn_resolve_tried": 21,
     "dropped_after_resolve": 0,
-    "new": 7,
-    "carried_over": 13,
-    "window_start": "2026-12-27T07:46:54+00:00",
-    "publish_run": true,
+    "new": 22,
+    "carried_over": 0,
+    "window_start": "2026-12-28T07:47:26+00:00",
+    "publish_run": false,
     "vps_trigger": "ok"
   },
   "candidates": [
     {
-      "title": "Drsné dětství v romské rodině, pak dvě vysoké. Terapeut líčí cestu z chudoby - iDNES.cz",
-      "url": "https://www.idnes.cz/usti/zpravy/kudry-psychoterapeut-vanoce-policie-detstvi.A261215_112254_usti-zpravy_grr",
-      "source": "iDNES.cz",
-      "snippet": "Drsné dětství v romské rodině, pak dvě vysoké. Terapeut líčí cestu z chudoby iDNES.cz",
-      "published": "Sun, 27 Dec 2026 19:00:00 GMT",
+      "title": "Sociální pracovnice: Lidí bez domova přibývá. Zaslouží si důstojnost",
+      "url": "https://denikreferendum.cz/clanek/239758-socialni-pracovnice-lidi-bez-domova-pribyva-zaslouzi-si-dustojnost",
+      "source": "https://denikreferendum.cz/rss.xml",
+      "snippet": "Proč se na ulici ocitají děti z dětských domovů, jaká jsou úskalí azylových domů a jak se do života lidí v bytové nouzi promítl růst nájemného a problémy se superdávkou, vysvětluje Veronika Vondruš z Charity v Jindřichově Hradci.",
+      "published": "Mon, 28 Dec 2026 11:17:18 GMT",
       "lang": "cs",
-      "collected_utc": "2026-12-28T07:47:26+00:00"
+      "collected_utc": "2026-12-29T04:04:16+00:00"
     },
     {
-      "title": "Slováky v roce 2027 čekají volby, kterým se opět bude říkat historické. Podle čeho se budou rozhodovat? - Hospodářské noviny",
-      "url": "https://archiv.hn.cz/c1-67975930-slovaky-v-roce-2027-cekaji-volby-kterym-se-opet-bude-rikat-historicke-podle-ceho-se-budou-rozhodovat",
-      "source": "Hospodářské noviny",
-      "snippet": "Slováky v roce 2027 čekají volby, kterým se opět bude říkat historické. Podle čeho se budou rozhodovat? Hospodářské noviny",
-      "published": "Mon, 28 Dec 2026 06:35:39 GMT",
+      "title": "Na jihlavskou Romu chodí nejvíc diváků z nejnižších soutěží v Česku - Jihlavský deník",
+      "url": "https://jihlavsky.denik.cz/fotbal/na-jihlavskou-romu-chodi-nejvic-divaku-z-cele-nejnizsi-souteze-v-cesku/",
+      "source": "Jihlavský deník",
+      "snippet": "Na jihlavskou Romu chodí nejvíc diváků z nejnižších soutěží v Česku Jihlavský deník",
+      "published": "Mon, 28 Dec 2026 12:00:00 GMT",
       "lang": "cs",
-      "collected_utc": "2026-12-28T07:47:26+00:00"
+      "collected_utc": "2026-12-29T04:04:16+00:00"
     },
     {
-      "title": "Žijete sami? U superdávky vám stát v Praze uzná nájem i 13 809 Kč, jinde jen 5 880 Kč - Centrum.cz",
-      "url": "https://www.centrum.cz/clanek/zijete-sami-u-superdavky-vam-stat-v-praze-uzna-najem-i-13-809-kc-jinde-jen-5-880-kc-372902",
-      "source": "Centrum.cz",
-      "snippet": "Žijete sami? U superdávky vám stát v Praze uzná nájem i 13 809 Kč, jinde jen 5 880 Kč Centrum.cz",
-      "published": "Sun, 27 Dec 2026 22:20:00 GMT",
+      "title": "Dva Romy odsoudili za útok v Duchcově 3 a 2 roky vězení, další dostali podmínku. Je to dle vás málo? - Blesk.cz",
+      "url": "https://www.blesk.cz/galerie/zpravy-domaci/333144/dva-romy-odsoudili-za-utok-v-duchcove-3-a-2-roky-vezeni-dalsi-dostali-podminku-je-to-dle-vas-malo?foto=4",
+      "source": "Blesk.cz",
+      "snippet": "Dva Romy odsoudili za útok v Duchcově 3 a 2 roky vězení, další dostali podmínku. Je to dle vás málo? Blesk.cz",
+      "published": "Mon, 28 Dec 2026 06:59:58 GMT",
       "lang": "cs",
-      "collected_utc": "2026-12-28T07:47:26+00:00"
+      "collected_utc": "2026-12-29T04:04:16+00:00"
     },
     {
-      "title": "Zajíčková (ODS): Tady je skutečná revize inkluze. Ne ta vaše změna parametrů - ParlamentniListy.cz",
-      "url": "https://www.parlamentnilisty.cz/politika/politici-volicum/Zajickova-ODS-Tady-je-skutecna-revize-inkluze-Ne-ta-vase-zmena-parametru-801341",
-      "source": "ParlamentniListy.cz",
-      "snippet": "Zajíčková (ODS): Tady je skutečná revize inkluze. Ne ta vaše změna parametrů ParlamentniListy.cz",
-      "published": "Mon, 28 Dec 2026 06:04:00 GMT",
+      "title": "Ve Znojmě porodila teprve dvanáctiletá dívka. Případem se zabývá kriminálka - Deník.cz",
+      "url": "https://www.denik.cz/regiony/znojmo-nemocnice-porod-divka-nezletila",
+      "source": "Deník.cz",
+      "snippet": "Ve Znojmě porodila teprve dvanáctiletá dívka. Případem se zabývá kriminálka Deník.cz",
+      "published": "Mon, 28 Dec 2026 14:31:28 GMT",
       "lang": "cs",
-      "collected_utc": "2026-12-28T07:47:26+00:00"
+      "collected_utc": "2026-12-29T04:04:16+00:00"
+    },
+    {
+      "title": "Pražská výstava o osudech lidí z koncentráku v Letech u Písku: Poprvé ukázali i deník Josefa Serinka - Blesk.cz",
+      "url": "https://www.blesk.cz/galerie/regiony-praha/1315318/prazska-vystava-o-osudech-lidi-z-koncentraku-v-letech-u-pisku-poprve-ukazali-i-denik-josefa-serinka?foto=8",
+      "source": "Blesk.cz",
+      "snippet": "Pražská výstava o osudech lidí z koncentráku v Letech u Písku: Poprvé ukázali i deník Josefa Serinka Blesk.cz",
+      "published": "Sun, 27 Dec 2026 13:51:14 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-29T04:04:16+00:00"
+    },
+    {
+      "title": "„Cikáni, já vás tady vystřílím!“ křičel muž na ubytovně a pálil. Zadržela ho policie - Blesk.cz",
+      "url": "https://www.blesk.cz/galerie/regiony-praha/677922/cikani-ja-vas-tady-vystrilim-kricel-muz-na-ubytovne-a-palil-zadrzela-ho-policie?foto=10",
+      "source": "Blesk.cz",
+      "snippet": "„Cikáni, já vás tady vystřílím!“ křičel muž na ubytovně a pálil. Zadržela ho policie Blesk.cz",
+      "published": "Mon, 28 Dec 2026 20:04:58 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-29T04:04:16+00:00"
+    },
+    {
+      "title": "Žádný alkohol a rasistické nadávky, v deset na kutě. Na lodi Hermes pro bezdomovce platí přísná pravidla - Blesk.cz",
+      "url": "https://www.blesk.cz/galerie/regiony-praha/721086/zadny-alkohol-a-rasisticke-nadavky-v-deset-na-kute-na-lodi-hermes-pro-bezdomovce-plati-prisna-pravidla?foto=6",
+      "source": "Blesk.cz",
+      "snippet": "Žádný alkohol a rasistické nadávky, v deset na kutě. Na lodi Hermes pro bezdomovce platí přísná pravidla Blesk.cz",
+      "published": "Mon, 28 Dec 2026 13:13:13 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-29T04:04:16+00:00"
+    },
+    {
+      "title": "„Žijí z ruky do huby.“ Milion Čechů se potýká s chudobou, experti přidali varování - Blesk.cz",
+      "url": "https://www.blesk.cz/galerie/zpravy-domaci/1021253/ziji-z-ruky-do-huby-milion-cechu-se-potyka-s-chudobou-experti-pridali-varovani",
+      "source": "Blesk.cz",
+      "snippet": "„Žijí z ruky do huby.“ Milion Čechů se potýká s chudobou, experti přidali varování Blesk.cz",
+      "published": "Mon, 28 Dec 2026 10:39:33 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-29T04:04:16+00:00"
+    },
+    {
+      "title": "Přes polovinu samoživitelek bere méně peněz. Ekonom vysvětlil, proč je superdávka past - CNN Prima NEWS",
+      "url": "https://cnn.iprima.cz/pres-polovinu-samozivitelek-bere-mene-penez-ekonom-vysvetlil-proc-je-superdavka-past-530210",
+      "source": "CNN Prima NEWS",
+      "snippet": "Přes polovinu samoživitelek bere méně peněz. Ekonom vysvětlil, proč je superdávka past CNN Prima NEWS",
+      "published": "Mon, 28 Dec 2026 10:22:30 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-29T04:04:16+00:00"
+    },
+    {
+      "title": "Juchelka by měl skončit. Viníky hledá všude kolem, ale na svou práci evidentně nestačí - Reflex.cz",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNaldSbFktZ0dGdzhrbGFTQUt1XzR4Q0I2VE9QalBjWVJQcDFwU2xNTlZId3FneVoyNXk0Wi1seG1pR3c3VGdJdUFOM0xGZjhTTG9KT0VJU0oxek0yUTVlOXRrc04xc2c1UEVnWXIwZkl4TlNFRFhoVEs0N3NacFVLd2dJX3BkdnE3YTdaOE5pMzVZbGFBckFtYmt2M3lTUnZSeHpoNkRUQmdRaXcyTG1TVnJyMl8tUlBwczM5M2JZVzdRZTFZZzdDdDh6cG9kbWRr?oc=5",
+      "source": "Reflex.cz",
+      "snippet": "Juchelka by měl skončit. Viníky hledá všude kolem, ale na svou práci evidentně nestačí Reflex.cz",
+      "published": "Mon, 28 Dec 2026 11:00:00 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-29T04:04:16+00:00"
+    },
+    {
+      "title": "Zásilkovna hlásí únik údajů. Heslo měnit nemusíte, pozor na podvodné zprávy - Objevit.cz",
+      "url": "https://www.objevit.cz/zasilkovna-hlasi-unik-udaju-zakazniku-t1012527",
+      "source": "Objevit.cz",
+      "snippet": "Zásilkovna hlásí únik údajů. Heslo měnit nemusíte, pozor na podvodné zprávy Objevit.cz",
+      "published": "Mon, 28 Dec 2026 19:35:48 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-29T04:04:16+00:00"
+    },
+    {
+      "title": "Podvodné dovednosti pro AI agenty se dostaly na vrchol žebříčku a kradly hesla - Objevit.cz",
+      "url": "https://www.objevit.cz/podvodne-dovednosti-ai-agenti-skills-kradez-hesel-t1012518",
+      "source": "Objevit.cz",
+      "snippet": "Podvodné dovednosti pro AI agenty se dostaly na vrchol žebříčku a kradly hesla Objevit.cz",
+      "published": "Sun, 27 Dec 2026 08:00:00 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-29T04:04:16+00:00"
+    },
+    {
+      "title": "Důchodci si příští rok pohorší. O kolik přijdou? - ProSvět.cz",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOb2drdHZZeGluT0tjcEhhYkNpbWxqMkpLYjdoYm1Bd0FHQmRnbjctMGs1dWdYS2FYMUsyX2ZMVjZjZjBKUGo2VEp3T29JSHBxZnVIWmRYMnV6d0pyckdVUUtzTHMxdGs1QUlDTE1LcUl4RTJrc21QVEoybGcxc1h0MEFHNDlqcldONXJOSV9nUjdkX3hHLS1DWHlHT3Q?oc=5",
+      "source": "ProSvět.cz",
+      "snippet": "Důchodci si příští rok pohorší. O kolik přijdou? ProSvět.cz",
+      "published": "Mon, 28 Dec 2026 13:28:13 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-29T04:04:16+00:00"
+    },
+    {
+      "title": "Lidé v Jablonci bydlí i v bývalých skladech. Monitoring odhalil vážné problémy - Jablonecký deník",
+      "url": "https://jablonecky.denik.cz/zpravy-region/jablonec-kontrola-ubytovny-2026/",
+      "source": "Jablonecký deník",
+      "snippet": "Lidé v Jablonci bydlí i v bývalých skladech. Monitoring odhalil vážné problémy Jablonecký deník",
+      "published": "Mon, 28 Dec 2026 16:09:22 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-29T04:04:16+00:00"
+    },
+    {
+      "title": "Lidé v Česku jsou se žalobami na diskriminaci stále úspěšnější, odškodné za ni je ale nízké - Novinky",
+      "url": "https://www.novinky.cz/clanek/domaci-lide-v-cesku-jsou-se-zalobami-na-diskriminaci-stale-uspesnejsi-odskodne-za-ni-je-ale-nizke-40613886",
+      "source": "Novinky",
+      "snippet": "Lidé v Česku jsou se žalobami na diskriminaci stále úspěšnější, odškodné za ni je ale nízké Novinky",
+      "published": "Mon, 28 Dec 2026 10:10:04 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-29T04:04:16+00:00"
+    },
+    {
+      "title": "Kdeže loňské sněhy jsou. V Česku viditelně ubývá pracovněprávních sporů - Lidovky.cz",
+      "url": "https://www.lidovky.cz/nazory/pracovni-pravo-pracovne-pravni-spory-realny-socialismus-soudy.A261222_170518_ln_nazory_lgs",
+      "source": "Lidovky.cz",
+      "snippet": "Kdeže loňské sněhy jsou. V Česku viditelně ubývá pracovněprávních sporů Lidovky.cz",
+      "published": "Mon, 28 Dec 2026 08:00:00 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-29T04:04:16+00:00"
+    },
+    {
+      "title": "Dokáže Česká republika po dvaceti letech od potvrzení diskriminace romských dětí ve školství s problémem pohnout? - Seznam",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxONjRRZ0RpMDJ6Szh4VDctTXZIYkQxWm4wUDV1c1UySUd6VFB4c05seG5fUGw4bFZoYnZ2UHI1emtNa2tfQThWU0dhOXZRWjFEYjJhRTl1MTRYcFU1ODFGaHlFN3dkSzEzMzZVcThBVi1FZ3BlTUlkRXBISWF2X0o2U1BSNm9Sdm8xcVQwRjBjWjlQYVlQYVFaWWV4ellMV19vWW5ZYlB1TkVCaVlhRXcwYjVJZEZSbmlwZGdVUlFsdW1xRTlGSWRBb25wbzlQM202dzI2VFl3Mi0wUWVXdXp3YVZ4dmZmZEhienc?oc=5",
+      "source": "Seznam",
+      "snippet": "Dokáže Česká republika po dvaceti letech od potvrzení diskriminace romských dětí ve školství s problémem pohnout? Seznam",
+      "published": "Mon, 28 Dec 2026 14:39:16 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-29T04:04:16+00:00"
+    },
+    {
+      "title": "Japonsko popravilo oběšením dva muže odsouzené k trestu smrti - REFRESHER.cz",
+      "url": "https://news.refresher.cz/219230-Japonsko-popravilo-obesenim-dva-muze-odsouzene-k-trestu-smrti",
+      "source": "REFRESHER.cz",
+      "snippet": "Japonsko popravilo oběšením dva muže odsouzené k trestu smrti REFRESHER.cz",
+      "published": "Mon, 28 Dec 2026 08:30:00 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-29T04:04:16+00:00"
+    },
+    {
+      "title": "Psychiatr Höschl v rámci festivalu Na hlavu odpovídal: Má mazlení vliv na zvládání stresu v dospělosti? - Blesk.cz",
+      "url": "https://www.blesk.cz/galerie/regiony-praha/838529/psychiatr-hoschl-v-ramci-festivalu-na-hlavu-odpovidal-ma-mazleni-vliv-na-zvladani-stresu-v-dospelosti?foto=4",
+      "source": "Blesk.cz",
+      "snippet": "Psychiatr Höschl v rámci festivalu Na hlavu odpovídal: Má mazlení vliv na zvládání stresu v dospělosti? Blesk.cz",
+      "published": "Tue, 29 Dec 2026 00:00:44 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-29T04:04:16+00:00"
+    },
+    {
+      "title": "Střet zájmů je u nás součástí každodenního života. Jen o tom nemluvíme - Lidovky.cz",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOM1oxVTg5UERuYXR1Q1pDQVJHVFhXZFdzSi1NMVhVcDNEN2VLZjdQVzhDYjd5TUhMcVBGR0xIV1ktWjBhRE1qYmg3MVBFMXRkMmVQci1EYmk3ZVEwTEIxY1ZSaEJwWHdvNUNvLWpQLXdCekJGdzFKcWt3MXdqS2h1cjN4ak41M1ZEb2pnczdTUUFIQldBbUNsNko0S3VlRlAtc0RNTmJPenczYmQ4dFdtd0d5WlBMVXdMVG5OWHdYbk5LZTVsMmhTX2FtOA?oc=5",
+      "source": "Lidovky.cz",
+      "snippet": "Střet zájmů je u nás součástí každodenního života. Jen o tom nemluvíme Lidovky.cz",
+      "published": "Sun, 27 Dec 2026 14:00:00 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-29T04:04:16+00:00"
     },
     {
       "title": "Psychiatr Petr Winkler: „Starejte se o duševní zdraví jako o své zuby,“ radil lidem na filmovém festivalu - Blesk.cz",
-      "url": "https://www.blesk.cz/galerie/regiony-praha/758602/psychiatr-petr-winkler-starejte-se-o-dusevni-zdravi-jako-o-sve-zuby-radil-lidem-na-filmovem-festivalu?foto=12",
+      "url": "https://www.blesk.cz/galerie/regiony-praha/758602/psychiatr-petr-winkler-starejte-se-o-dusevni-zdravi-jako-o-sve-zuby-radil-lidem-na-filmovem-festivalu?foto=2",
       "source": "Blesk.cz",
       "snippet": "Psychiatr Petr Winkler: „Starejte se o duševní zdraví jako o své zuby,“ radil lidem na filmovém festivalu Blesk.cz",
-      "published": "Sun, 27 Dec 2026 16:32:23 GMT",
+      "published": "Mon, 28 Dec 2026 02:48:15 GMT",
       "lang": "cs",
-      "collected_utc": "2026-12-28T07:47:26+00:00"
+      "collected_utc": "2026-12-29T04:04:16+00:00"
     },
     {
-      "title": "Vánoční smrk skončil na náměstí, povolení ke kácení ale mělo chyby - Drbna.cz",
-      "url": "https://www.drbna.cz/domaci/909564-vanocni-smrk-skoncil-na-namesti-povoleni-ke-kaceni-ale-melo-chyby.html",
-      "source": "Drbna.cz",
-      "snippet": "Vánoční smrk skončil na náměstí, povolení ke kácení ale mělo chyby Drbna.cz",
-      "published": "Mon, 28 Dec 2026 07:10:00 GMT",
+      "title": "Ve věznici objevili tajné VIP oddělení. Našli tam byty, posilovnu, chystal se i golfový simulátor - Poznatsvet.cz",
+      "url": "https://www.poznatsvet.cz/kultura-a-umeni/luxusni-apartmany-ve-veznici-cibinong/",
+      "source": "Poznatsvet.cz",
+      "snippet": "Ve věznici objevili tajné VIP oddělení. Našli tam byty, posilovnu, chystal se i golfový simulátor Poznatsvet.cz",
+      "published": "Mon, 28 Dec 2026 10:42:30 GMT",
       "lang": "cs",
-      "collected_utc": "2026-12-28T07:47:26+00:00"
-    },
-    {
-      "title": "Kurti o svobodě médií: Hlavním problémem je tlak oligarchů, nikoli vlády - KoSSev",
-      "url": "https://kossev.info/cs/kurti-o-slobodi-medija-glavni-problem-je-pritisak-oligaha-a-ne-vlasti/",
-      "source": "KoSSev",
-      "snippet": "Kurti o svobodě médií: Hlavním problémem je tlak oligarchů, nikoli vlády KoSSev",
-      "published": "Fri, 25 Dec 2026 14:00:05 GMT",
-      "lang": "cs",
-      "collected_utc": "2026-12-28T07:47:26+00:00"
-    },
-    {
-      "title": "KDYŽ DŮCHOD NESTAČÍ ANI NA LÉKY",
-      "url": "https://iqrs.cz/kdyz-duchod-nestaci-ani-na-leky/",
-      "source": "https://iqrs.cz/feed/",
-      "snippet": "Pan Karel je senior, který se potýká se zdravotními problémy. Letos podstoupil operaci a značnou část svých příjmů musí vynakládat na léky. Když získal obecní byt, mohl se konečně těšit z vlastního domova. Jenže kvůli nízkému důchodu a dluhům neměl peníze na jeho vybavení. Půl roku spal na matraci, ",
-      "published": "Sun, 27 Dec 2026 15:04:38 +0000",
-      "lang": "cs",
-      "collected_utc": "2026-12-28T01:45:45+00:00"
-    },
-    {
-      "title": "KDYŽ KOMUNITA A MĚSTO TÁHNOU ZA JEDEN PROVAZ",
-      "url": "https://iqrs.cz/komunita-rozhovor/",
-      "source": "https://iqrs.cz/feed/",
-      "snippet": "I zdánlivě obyčejná záležitost, jako je vyúčtování služeb spojených s bydlením, může ukázat, jak důležitá je soudržnost komunity a dobrá spolupráce s městem. V Břeclavi se díky společné iniciativě nájemníků a vstřícnému přístupu města podařilo vyřešit nedorozumění, které se dotýkalo rozpočtů desítek",
-      "published": "Sun, 27 Dec 2026 10:33:53 +0000",
-      "lang": "cs",
-      "collected_utc": "2026-12-28T01:45:45+00:00"
-    },
-    {
-      "title": "Televizní zpráva o stěhování ukrajinských Romů do Litovle zaskočila obyvatele i vedení města – fotogalerie - Drbna.cz",
-      "url": "https://www.drbna.cz/galerie/clanek/887956-televizni-zprava-o-stehovani-ukrajinskych-romu-do-litovle-zaskocila-obyvatele-i-vedeni-mesta.html",
-      "source": "Drbna.cz",
-      "snippet": "Televizní zpráva o stěhování ukrajinských Romů do Litovle zaskočila obyvatele i vedení města – fotogalerie Drbna.cz",
-      "published": "Sat, 26 Dec 2026 18:45:00 GMT",
-      "lang": "cs",
-      "collected_utc": "2026-12-28T01:45:45+00:00"
-    },
-    {
-      "title": "Ajťák v romské osadě, sílící válka mladých miliardářů sílí a Křetínský, který pošle miliardy do Francie - CzechCrunch",
-      "url": "https://cc.cz/ajtak-v-romske-osade-silici-valka-mladych-miliardaru-sili-a-kretinsky-ktery-posle-miliardy-do-francie/",
-      "source": "CzechCrunch",
-      "snippet": "Ajťák v romské osadě, sílící válka mladých miliardářů sílí a Křetínský, který pošle miliardy do Francie CzechCrunch",
-      "published": "Sun, 27 Dec 2026 17:43:56 GMT",
-      "lang": "cs",
-      "collected_utc": "2026-12-28T01:45:45+00:00"
-    },
-    {
-      "title": "Drsné dětství v romské rodině, pak dvě vysoké. Terapeut líčí cestu z chudoby - Rádio Impuls",
-      "url": "https://www.impuls.cz/zpravy/regiony/ustecky-kraj/kudry-psychoterapeut-vanoce-policie-detstvi/",
-      "source": "Rádio Impuls",
-      "snippet": "Drsné dětství v romské rodině, pak dvě vysoké. Terapeut líčí cestu z chudoby Rádio Impuls",
-      "published": "Sun, 27 Dec 2026 20:02:42 GMT",
-      "lang": "cs",
-      "collected_utc": "2026-12-28T01:45:45+00:00"
-    },
-    {
-      "title": "Diskuze: Největší hity popkultury pro rok 2026? Mamdani, GTA VI nebo Ewa Farna - Reflex.cz",
-      "url": "https://www.reflex.cz/diskuse/1385330/1",
-      "source": "Reflex.cz",
-      "snippet": "Diskuze: Největší hity popkultury pro rok 2026? Mamdani, GTA VI nebo Ewa Farna Reflex.cz",
-      "published": "Sun, 27 Dec 2026 17:00:00 GMT",
-      "lang": "cs",
-      "collected_utc": "2026-12-28T01:45:45+00:00"
-    },
-    {
-      "title": "Vánoční víkend v Ústeckém kraji doprovodily dva útoky nožem. Jeden muž skončil ve vazbě - iDNES.cz",
-      "url": "https://www.idnes.cz/usti/zpravy/vanocni-vikend-ustecky-kraj-utoky-nozem-zatec-litomericko-soud.A261227_142235_usti-zpravy_imst",
-      "source": "iDNES.cz",
-      "snippet": "Vánoční víkend v Ústeckém kraji doprovodily dva útoky nožem. Jeden muž skončil ve vazbě iDNES.cz",
-      "published": "Sun, 27 Dec 2026 14:31:00 GMT",
-      "lang": "cs",
-      "collected_utc": "2026-12-28T01:45:45+00:00"
-    },
-    {
-      "title": "O Vánocích pobodal dva lidi v Žatci. Soud ho poslal do vazby - iDNES.tv",
-      "url": "https://tv.idnes.cz/krimi/o-vanocich-pobodal-dva-lidi-v-zatci-soud-ho-poslal-do-vazby.V261227_141916_tv-krimi_jda",
-      "source": "iDNES.tv",
-      "snippet": "O Vánocích pobodal dva lidi v Žatci. Soud ho poslal do vazby iDNES.tv",
-      "published": "Sun, 27 Dec 2026 13:18:00 GMT",
-      "lang": "cs",
-      "collected_utc": "2026-12-28T01:45:45+00:00"
-    },
-    {
-      "title": "„Ku*vy, táhněte!“ Neonacisté číhali na pochod Prague Pride s nadávkami a vejci - Blesk.cz",
-      "url": "https://www.blesk.cz/galerie/regiony-praha/674095/ku-vy-tahnete-neonaciste-cihali-na-pochod-prague-pride-s-nadavkami-a-vejci?foto=61",
-      "source": "Blesk.cz",
-      "snippet": "„Ku*vy, táhněte!“ Neonacisté číhali na pochod Prague Pride s nadávkami a vejci Blesk.cz",
-      "published": "Sun, 27 Dec 2026 11:54:21 GMT",
-      "lang": "cs",
-      "collected_utc": "2026-12-28T01:45:45+00:00"
-    },
-    {
-      "title": "Mladá politika: Jak vyřešit krizi bydlení? Poslanci vyrazili do Ústeckého kraje - iROZHLAS",
-      "url": "https://www.irozhlas.cz/zpravy-domov/mlada-politika-jak-vyresit-krizi-bydleni-poslanci-vyrazili-do-usteckeho-kraje_2612271306_bva",
-      "source": "iROZHLAS",
-      "snippet": "Mladá politika: Jak vyřešit krizi bydlení? Poslanci vyrazili do Ústeckého kraje iROZHLAS",
-      "published": "Sun, 27 Dec 2026 12:06:00 GMT",
-      "lang": "cs",
-      "collected_utc": "2026-12-28T01:45:45+00:00"
-    },
-    {
-      "title": "Ověřování věku na erotických webech: co je pravda - Objevit.cz",
-      "url": "https://www.objevit.cz/overovani-veku-eroticke-weby-obcanka-selfie-t1012514",
-      "source": "Objevit.cz",
-      "snippet": "Ověřování věku na erotických webech: co je pravda Objevit.cz",
-      "published": "Sun, 27 Dec 2026 13:32:31 GMT",
-      "lang": "cs",
-      "collected_utc": "2026-12-28T01:45:45+00:00"
-    },
-    {
-      "title": "Frost & Sullivan řadí Huawei na první místo. Jde o napájení telekomunikačních stanic - Objevit.cz",
-      "url": "https://www.objevit.cz/frost-sullivan-radi-huawei-na-prvni-misto-jde-o-napajeni-telekomunikacnich-stanic-t1007625",
-      "source": "Objevit.cz",
-      "snippet": "Frost & Sullivan řadí Huawei na první místo. Jde o napájení telekomunikačních stanic Objevit.cz",
-      "published": "Fri, 25 Dec 2026 01:45:41 GMT",
-      "lang": "cs",
-      "collected_utc": "2026-12-28T01:45:45+00:00"
-    },
-    {
-      "title": "Exteriéry ubytovny Sandra na Jižním Městě se zatím opravovat nebudou. Radnici chybí 100 milionů - Blesk.cz",
-      "url": "https://www.blesk.cz/galerie/regiony-praha/1075008/exteriery-ubytovny-sandra-na-jiznim-meste-se-zatim-opravovat-nebudou-radnici-chybi-100-milionu?foto=14",
-      "source": "Blesk.cz",
-      "snippet": "Exteriéry ubytovny Sandra na Jižním Městě se zatím opravovat nebudou. Radnici chybí 100 milionů Blesk.cz",
-      "published": "Sun, 27 Dec 2026 13:06:34 GMT",
-      "lang": "cs",
-      "collected_utc": "2026-12-28T01:45:45+00:00"
+      "collected_utc": "2026-12-29T04:04:16+00:00"
     }
   ]
 }
