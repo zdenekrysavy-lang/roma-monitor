@@ -1,30 +1,165 @@
 {
-  "generated_utc": "2026-12-29T04:03:35+00:00",
-  "count": 176,
+  "generated_utc": "2026-12-29T07:45:55+00:00",
+  "count": 191,
   "sources": {
     "profile": "world",
-    "google_news": 142,
-    "google_news_status": "partial",
-    "gdelt": 213,
-    "gdelt_status": "ok",
-    "gdelt_note": "",
+    "google_news": 138,
+    "google_news_status": "ok",
+    "gdelt": 0,
+    "gdelt_status": "rate_limited",
+    "gdelt_note": "HTTP 429 (rate-limit)",
     "feeds": 21,
     "sections": 0,
     "news_feeds": 0,
     "watch": 6,
-    "before_dedup": 364,
-    "total": 325,
-    "skipped_seen": 149,
-    "gn_resolved": 70,
-    "gn_resolve_tried": 70,
+    "before_dedup": 158,
+    "total": 137,
+    "skipped_seen": 122,
+    "gn_resolved": 14,
+    "gn_resolve_tried": 15,
     "dropped_after_resolve": 0,
-    "new": 176,
-    "carried_over": 0,
+    "new": 15,
+    "carried_over": 176,
     "window_start": "2026-12-28T07:46:19+00:00",
-    "publish_run": false,
+    "publish_run": true,
     "vps_trigger": "ok"
   },
   "candidates": [
+    {
+      "title": "Rómovia by mali začať makať na svojom talente - Živé.sk",
+      "url": "https://zive.aktuality.sk/fotogaleria/49919/romovia-by-mali-zacat-makat-na-svojom-talente/3/detail/",
+      "source": "Živé.sk",
+      "snippet": "Rómovia by mali začať makať na svojom talente Živé.sk",
+      "published": "Sun, 27 Dec 2026 22:02:08 GMT",
+      "lang": "sk",
+      "collected_utc": "2026-12-29T07:45:55+00:00"
+    },
+    {
+      "title": "Profil: Marek Šarišský – eCultureBase - Moja Kultúra",
+      "url": "https://eculturebase.com/profiles/1125/marek-sarissky",
+      "source": "Moja Kultúra",
+      "snippet": "Profil: Marek Šarišský – eCultureBase Moja Kultúra",
+      "published": "Sun, 27 Dec 2026 15:22:06 GMT",
+      "lang": "sk",
+      "collected_utc": "2026-12-29T07:45:55+00:00"
+    },
+    {
+      "title": "Brazil’s Treasury sees debt-to-GDP ratio rising through 2031 - WKZO",
+      "url": "https://wkzo.com/2026/12/28/brazils-treasury-sees-debt-to-gdp-ratio-rising-through-2031/",
+      "source": "WKZO",
+      "snippet": "Brazil’s Treasury sees debt-to-GDP ratio rising through 2031 WKZO",
+      "published": "Mon, 28 Dec 2026 19:16:20 GMT",
+      "lang": "en",
+      "collected_utc": "2026-12-29T07:45:55+00:00"
+    },
+    {
+      "title": "Italia se remarcă printr-o evoluţie atipică a pieţei imobiliare. Care este aceasta? - afaceri.news",
+      "url": "https://www.afaceri.news/italia-se-remarca-printr-o-evolutie-atipica-a-pietei-imobiliare-care-este-aceasta/",
+      "source": "afaceri.news",
+      "snippet": "Italia se remarcă printr-o evoluţie atipică a pieţei imobiliare. Care este aceasta? afaceri.news",
+      "published": "Tue, 29 Dec 2026 07:04:26 GMT",
+      "lang": "ro",
+      "collected_utc": "2026-12-29T07:45:55+00:00"
+    },
+    {
+      "title": "ANUL 2026 - Ada Solomon: „Un an încărcat, confuz, al divergenţelor, zgomotos; un an fantastic pentru cinematografia românească” - News.ro",
+      "url": "https://www.news.ro/cultura-media/anul-2026-ada-solomon-un-an-incarcat-confuz-al-divergentelor-zgomotos-un-an-fantastic-pentru-cinematografia-romaneasca-1922400029002026120823095224",
+      "source": "News.ro",
+      "snippet": "ANUL 2026 - Ada Solomon: „Un an încărcat, confuz, al divergenţelor, zgomotos; un an fantastic pentru cinematografia românească” News.ro",
+      "published": "Tue, 29 Dec 2026 06:00:00 GMT",
+      "lang": "ro",
+      "collected_utc": "2026-12-29T07:45:55+00:00"
+    },
+    {
+      "title": "Cupa Minerul 2026 ajunge la final. Astăzi se dispută fazele eliminatorii, iar câștigătoarea va primi 20.000 de lei - jurnal mm",
+      "url": "https://jurnalmm.ro/cupa-minerul-2026-ajunge-la-final-astazi-se-disputa-fazele-eliminatorii-iar-castigatoarea-va-primi-20000-de-lei/",
+      "source": "jurnal mm",
+      "snippet": "Cupa Minerul 2026 ajunge la final. Astăzi se dispută fazele eliminatorii, iar câștigătoarea va primi 20.000 de lei jurnal mm",
+      "published": "Tue, 29 Dec 2026 07:25:44 GMT",
+      "lang": "ro",
+      "collected_utc": "2026-12-29T07:45:55+00:00"
+    },
+    {
+      "title": "Desde la cerámica de toda la vida hasta el traje de gitana: la Zona Sur de Jerez encuentra el regalo perfecto para Reyes - lavozdelsur.es",
+      "url": "https://www.lavozdelsur.es/ediciones/jerez/de-la-ceramica-de-toda-la-vida-hasta-el-traje-de-gitana-la-zona-sur-de-jerez-encuentra-el-regalo-perfecto-para-reyes.html",
+      "source": "lavozdelsur.es",
+      "snippet": "Desde la cerámica de toda la vida hasta el traje de gitana: la Zona Sur de Jerez encuentra el regalo perfecto para Reyes lavozdelsur.es",
+      "published": "Tue, 29 Dec 2026 06:51:26 GMT",
+      "lang": "es",
+      "collected_utc": "2026-12-29T07:45:55+00:00"
+    },
+    {
+      "title": "Jean-Pierre Combettes a s’est éteint à Montclarat - Midi Libre",
+      "url": "https://www.midilibre.fr/2026/12/29/jean-pierre-combettes-a-sest-eteint-a-montclarat-13723360.php",
+      "source": "Midi Libre",
+      "snippet": "Jean-Pierre Combettes a s’est éteint à Montclarat Midi Libre",
+      "published": "Tue, 29 Dec 2026 04:08:00 GMT",
+      "lang": "fr",
+      "collected_utc": "2026-12-29T07:45:55+00:00"
+    },
+    {
+      "title": "Le comité des feux de forêt lance un appel aux bénévoles - Midi Libre",
+      "url": "https://www.midilibre.fr/2026/12/29/le-comite-des-feux-de-foret-lance-un-appel-aux-benevoles-13723288.php",
+      "source": "Midi Libre",
+      "snippet": "Le comité des feux de forêt lance un appel aux bénévoles Midi Libre",
+      "published": "Tue, 29 Dec 2026 04:05:00 GMT",
+      "lang": "fr",
+      "collected_utc": "2026-12-29T07:45:55+00:00"
+    },
+    {
+      "title": "Τάνος: Ενημερωτική δράση για την πρόσβαση των οικογενειών Ρομά σε κοινωνικές υπηρεσίες και παροχές - AstrosNews.gr",
+      "url": "https://www.astrosnews.gr/news/tanos-enimerotiki-drasi-gia-tin-prosbasi-ton-oikogeneion-roma-se-koinonikes-ypiresies-kai",
+      "source": "AstrosNews.gr",
+      "snippet": "Τάνος: Ενημερωτική δράση για την πρόσβαση των οικογενειών Ρομά σε κοινωνικές υπηρεσίες και παροχές AstrosNews.gr",
+      "published": "Tue, 29 Dec 2026 07:22:37 GMT",
+      "lang": "el",
+      "collected_utc": "2026-12-29T07:45:55+00:00"
+    },
+    {
+      "title": "Don Vasyl ma trójkę dzieci. Przystojny Dziani nazywany jest „łamaczem kobiecych serc” - Gazeta Pomorska",
+      "url": "https://pomorska.pl/don-vasyl-ma-trojke-dzieci-przystojny-dziani-nazywany-jest-lamaczem-kobiecych-serc/ar/c1p2-29423099",
+      "source": "Gazeta Pomorska",
+      "snippet": "Don Vasyl ma trójkę dzieci. Przystojny Dziani nazywany jest „łamaczem kobiecych serc” Gazeta Pomorska",
+      "published": "Tue, 29 Dec 2026 06:22:21 GMT",
+      "lang": "pl",
+      "collected_utc": "2026-12-29T07:45:55+00:00"
+    },
+    {
+      "title": "Jak mieszka Don Vasyl w Ciechocinku? Oto luksusowe wnętrza domu Króla Cyganów - Gazeta Pomorska",
+      "url": "https://pomorska.pl/jak-mieszka-don-vasyl-w-ciechocinku-oto-luksusowe-wnetrza-domu-krola-cyganow/ar/c9p2-29544697",
+      "source": "Gazeta Pomorska",
+      "snippet": "Jak mieszka Don Vasyl w Ciechocinku? Oto luksusowe wnętrza domu Króla Cyganów Gazeta Pomorska",
+      "published": "Mon, 28 Dec 2026 13:16:57 GMT",
+      "lang": "pl",
+      "collected_utc": "2026-12-29T07:45:55+00:00"
+    },
+    {
+      "title": "Local First w Gdańsku - panel o barierach wejścia - Gazeta Pomorska",
+      "url": "https://pomorska.pl/energia-z-polski-local-first-za-nami-pomorze-nabiera-inwestycyjnego-rozpedu/gh/c1p2-29593023/2",
+      "source": "Gazeta Pomorska",
+      "snippet": "Local First w Gdańsku - panel o barierach wejścia Gazeta Pomorska",
+      "published": "Mon, 28 Dec 2026 18:50:23 GMT",
+      "lang": "pl",
+      "collected_utc": "2026-12-29T07:45:55+00:00"
+    },
+    {
+      "title": "34,50 miesięcznie opłaty niemal dla każdego od 2027 roku. Decyzja zapadła - Gazeta Pomorska",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObEd3TENXa01LcjBReldwS3JjaU9KOTZuck1od3NfYWtrcEFKYUNWSEd2eEtxQXJXc0ZFWHhYTWJGNXd6QnJYUDhybjFEelFqYXFkMDExOFV5YWJqSThYNEpobkMzS2hjM2lrRldhdWRrRTVfcld2UWlIQmxUNzg5bXVoZDVxS09uOE1ZZDI5Tk1ORzh0Y2RFTlJBRzQ3b1R4WlEtYUxrNmN1MzUtdWtEWA?oc=5",
+      "source": "Gazeta Pomorska",
+      "snippet": "34,50 miesięcznie opłaty niemal dla każdego od 2027 roku. Decyzja zapadła Gazeta Pomorska",
+      "published": "Mon, 28 Dec 2026 00:18:48 GMT",
+      "lang": "pl",
+      "collected_utc": "2026-12-29T07:45:55+00:00"
+    },
+    {
+      "title": "Baralho cigano: veja as previsões para os 12 signos de 28/12/2026 a 03/01/2027 - O POVO",
+      "url": "https://www.opovo.com.br/agencia/edicase/2026/12/28/baralho-cigano-veja-as-previsoes-para-os-12-signos-de-28-12-2026-a-03-01-2027.html",
+      "source": "O POVO",
+      "snippet": "Baralho cigano: veja as previsões para os 12 signos de 28/12/2026 a 03/01/2027 O POVO",
+      "published": "Mon, 28 Dec 2026 10:01:39 GMT",
+      "lang": "pt",
+      "collected_utc": "2026-12-29T07:45:55+00:00"
+    },
     {
       "title": "Forced Sterilisations",
       "url": "https://rroma.org/forced-sterilisations-3/?utm_source=rss&utm_medium=rss&utm_campaign=forced-sterilisations-3",
