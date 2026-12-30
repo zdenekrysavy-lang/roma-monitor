@@ -1,30 +1,1740 @@
 {
-  "generated_utc": "2026-12-30T02:14:28+00:00",
-  "count": 85,
+  "generated_utc": "2026-12-30T07:42:41+00:00",
+  "count": 275,
   "sources": {
     "profile": "world",
-    "google_news": 163,
+    "google_news": 169,
     "google_news_status": "ok",
-    "gdelt": 0,
-    "gdelt_status": "rate_limited",
-    "gdelt_note": "HTTP 429 (rate-limit)",
+    "gdelt": 250,
+    "gdelt_status": "ok",
+    "gdelt_note": "",
     "feeds": 26,
     "sections": 2,
     "news_feeds": 0,
-    "watch": 4,
-    "before_dedup": 185,
-    "total": 161,
-    "skipped_seen": 76,
-    "gn_resolved": 71,
-    "gn_resolve_tried": 75,
+    "watch": 3,
+    "before_dedup": 427,
+    "total": 379,
+    "skipped_seen": 189,
+    "gn_resolved": 19,
+    "gn_resolve_tried": 19,
     "dropped_after_resolve": 0,
-    "new": 85,
-    "carried_over": 0,
+    "new": 190,
+    "carried_over": 85,
     "window_start": "2026-12-29T07:45:55+00:00",
-    "publish_run": false,
+    "publish_run": true,
     "vps_trigger": "ok"
   },
   "candidates": [
+    {
+      "title": "Keď nestačí byť dobrou mamou - Týždeň",
+      "url": "https://www.tyzden.sk/spolocnost/142310/ked-nestaci-byt-dobrou-mamou/?ref=tit",
+      "source": "Týždeň",
+      "snippet": "Keď nestačí byť dobrou mamou Týždeň",
+      "published": "Wed, 30 Dec 2026 06:36:06 GMT",
+      "lang": "sk",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Michigan State hockey defeats Lindenwood in GLI semifinal - Merced Sun-Star",
+      "url": "https://www.mercedsunstar.com/sports/article318788147.html",
+      "source": "Merced Sun-Star",
+      "snippet": "Michigan State hockey defeats Lindenwood in GLI semifinal Merced Sun-Star",
+      "published": "Wed, 30 Dec 2026 03:08:00 GMT",
+      "lang": "en",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Székely kastélyra festettek trágár feliratokat - Infostart",
+      "url": "https://infostart.hu/kulfold/2026/12/28/szekely-kastelyra-festettek-tragar-feliratokat",
+      "source": "Infostart",
+      "snippet": "Székely kastélyra festettek trágár feliratokat Infostart",
+      "published": "Mon, 28 Dec 2026 09:02:01 GMT",
+      "lang": "hu",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Brutális gyilkosság Olaszországban: lakásáért ölte meg az idős nőt a Magyarországon született cigány fiatal - Magyar Jelen",
+      "url": "https://magyarjelen.hu/bunugy/35123-brutalis-gyilkossag-olaszorszagban-lakasaert-olte-meg-az-idos-not-a-magyarorszagon-szuletett-cigany-fiatal-",
+      "source": "Magyar Jelen",
+      "snippet": "Brutális gyilkosság Olaszországban: lakásáért ölte meg az idős nőt a Magyarországon született cigány fiatal Magyar Jelen",
+      "published": "Wed, 30 Dec 2026 07:33:29 GMT",
+      "lang": "hu",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Vicc: Két szomszédasszony összefut a folyosón, az egyik kissé rosszmájúan… - Bikuci.hu",
+      "url": "https://www.bikuci.hu/vicc-ket-szomszedasszony-osszefut-a-folyoson-az-egyik-kisse-rosszmajuan-3/",
+      "source": "Bikuci.hu",
+      "snippet": "Vicc: Két szomszédasszony összefut a folyosón, az egyik kissé rosszmájúan… Bikuci.hu",
+      "published": "Wed, 30 Dec 2026 07:11:04 GMT",
+      "lang": "hu",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Capodopere readuse la strălucirea inițială: Importante restaurări prezentate în 2026 - Curatorial",
+      "url": "https://curatorial.ro/arta/capodopere-readuse-la-stralucirea-initiala-importante-restaurari-prezentate-in-2026/",
+      "source": "Curatorial",
+      "snippet": "Capodopere readuse la strălucirea inițială: Importante restaurări prezentate în 2026 Curatorial",
+      "published": "Wed, 30 Dec 2026 05:47:21 GMT",
+      "lang": "ro",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "”Prințul” Marco de la „Insula Iubirii” 2026 a recunoscut de ce etnie este! Dezvăluirea făcută i-a surprins pe fani - Oficiul de Știri",
+      "url": "https://oficiuldestiri.ro/printul-marco-de-la-insula-iubirii-2026-a-recunoscut-de-ce-etnie-este-dezvaluirea-facuta-i-a-surprins-pe-fani",
+      "source": "Oficiul de Știri",
+      "snippet": "”Prințul” Marco de la „Insula Iubirii” 2026 a recunoscut de ce etnie este! Dezvăluirea făcută i-a surprins pe fani Oficiul de Știri",
+      "published": "Wed, 30 Dec 2026 06:39:39 GMT",
+      "lang": "ro",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "De ce etnie este Prințul Marco Dăscăliuc, de fapt. A recunoscut totul abia acum - Cancan",
+      "url": "https://www.cancan.ro/de-ce-etnie-este-printul-marco-dascaliuc-de-fapt-a-recunoscut-totul-abia-acum-21573384",
+      "source": "Cancan",
+      "snippet": "De ce etnie este Prințul Marco Dăscăliuc, de fapt. A recunoscut totul abia acum Cancan",
+      "published": "Wed, 30 Dec 2026 05:47:47 GMT",
+      "lang": "ro",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Un tânăr de 22 de ani a căzut de pe Colosseum, în Italia. Motivul pentru care se afla pe monument... - Kanal D Romania",
+      "url": "https://www.kanald.ro/un-tanar-de-22-de-ani-a-cazut-de-pe-colosseum-in-italia-motivul-pentru-care-se-afla-pe-monument-fara-schela-20545203",
+      "source": "Kanal D Romania",
+      "snippet": "Un tânăr de 22 de ani a căzut de pe Colosseum, în Italia. Motivul pentru care se afla pe monument... Kanal D Romania",
+      "published": "Mon, 28 Dec 2026 09:31:18 GMT",
+      "lang": "ro",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Héctor Sosa dará voz al tango “El gitano de Gardel”, una creación con sello de Tampico - El Sol de México",
+      "url": "https://oem.com.mx/elsoldetampico/gossip/hector-sosa-dara-voz-al-tango-el-gitano-de-gardel-una-creacion-con-sello-de-tampico-33764247",
+      "source": "El Sol de México",
+      "snippet": "Héctor Sosa dará voz al tango “El gitano de Gardel”, una creación con sello de Tampico El Sol de México",
+      "published": "Wed, 30 Dec 2026 06:14:15 GMT",
+      "lang": "es",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Balance de atenciones a los pueblos étnicos de Bogotá en 2026 - Secretaría Distrital de Gobierno",
+      "url": "http://www.gobiernobogota.gov.co/noticias/pueblos-etnicos-recibieron-mas-12-mil-atenciones-2026",
+      "source": "Secretaría Distrital de Gobierno",
+      "snippet": "Balance de atenciones a los pueblos étnicos de Bogotá en 2026 Secretaría Distrital de Gobierno",
+      "published": "Tue, 29 Dec 2026 16:10:11 GMT",
+      "lang": "es",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Violences menées par des gens du voyage dans le Morbihan : le juge des enfants reçoit l'enfant placé et ses parents ce mercredi - CNews",
+      "url": "https://www.cnews.fr/france/2026-12-30/violences-menees-par-des-gens-du-voyage-dans-le-morbihan-le-juge-des-enfants",
+      "source": "CNews",
+      "snippet": "Violences menées par des gens du voyage dans le Morbihan : le juge des enfants reçoit l'enfant placé et ses parents ce mercredi CNews",
+      "published": "Wed, 30 Dec 2026 06:39:21 GMT",
+      "lang": "fr",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Λατινοπούλου: Αιχμές προς την Πολιτεία για τις ανήλικες εγκύους - Ελευθερία",
+      "url": "https://www.eleftheria.gr/ellada/latinopoulou-aichmes-pros-tin-politeia-gia-tis-anilikes-egkyous/",
+      "source": "Ελευθερία",
+      "snippet": "Λατινοπούλου: Αιχμές προς την Πολιτεία για τις ανήλικες εγκύους Ελευθερία",
+      "published": "Tue, 29 Dec 2026 17:20:53 GMT",
+      "lang": "el",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Μαύρο χρήμα σε 4 διαιτητές του μπάσκετ: 1.72 εκατ. ευρώ ο Παπαπέτρου, 250.000 η Τσαρούχα, 600.000 ο Πηλοΐδης και 470.000 ο Κορομηλάς - Kapa News",
+      "url": "https://www.kapa-news.gr/2026/12/4-172-250000-600000-470000.html",
+      "source": "Kapa News",
+      "snippet": "Μαύρο χρήμα σε 4 διαιτητές του μπάσκετ: 1.72 εκατ. ευρώ ο Παπαπέτρου, 250.000 η Τσαρούχα, 600.000 ο Πηλοΐδης και 470.000 ο Κορομηλάς Kapa News",
+      "published": "Tue, 29 Dec 2026 10:30:00 GMT",
+      "lang": "el",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Παραμονή Πρωτοχρονιάς: Τι ώρα κλείνουν μαγαζιά και σούπερ μάρκετ - Kapa News",
+      "url": "https://www.kapa-news.gr/2026/12/blog-post_6701.html",
+      "source": "Kapa News",
+      "snippet": "Παραμονή Πρωτοχρονιάς: Τι ώρα κλείνουν μαγαζιά και σούπερ μάρκετ Kapa News",
+      "published": "Tue, 29 Dec 2026 07:00:00 GMT",
+      "lang": "el",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Don Vasyl ma troje dzieci. Jego starszy syn Dziani nazywany jest „łamaczem kobiecych serc” - Gazeta Pomorska",
+      "url": "https://pomorska.pl/don-vasyl-ma-troje-dzieci-jego-starszy-syn-dziani-nazywany-jest-lamaczem-kobiecych-serc/gh/c1p2-29423099",
+      "source": "Gazeta Pomorska",
+      "snippet": "Don Vasyl ma troje dzieci. Jego starszy syn Dziani nazywany jest „łamaczem kobiecych serc” Gazeta Pomorska",
+      "published": "Wed, 30 Dec 2026 06:26:46 GMT",
+      "lang": "pl",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Pamiętamy o zbrodni w Ponarach - Wojsko-Polskie.pl",
+      "url": "https://www.wojsko-polskie.pl/dgw/aktualnosci-articles/2-pamietamy-o-zbrodni-w-ponarach/",
+      "source": "Wojsko-Polskie.pl",
+      "snippet": "Pamiętamy o zbrodni w Ponarach Wojsko-Polskie.pl",
+      "published": "Tue, 29 Dec 2026 19:45:04 GMT",
+      "lang": "pl",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Conheça o jacu-cigano, o 'pássaro fedorento' da Amazônia que come como uma vaca - Noroeste News",
+      "url": "http://www.noroestenews.com/2026/12/conheca-o-jacu-cigano-o-passaro.html",
+      "source": "Noroeste News",
+      "snippet": "Conheça o jacu-cigano, o 'pássaro fedorento' da Amazônia que come como uma vaca Noroeste News",
+      "published": "Mon, 28 Dec 2026 13:51:00 GMT",
+      "lang": "pt",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Seitsemäs taivas Ti 02.02.2027 klo 15.50 - Ilta-Sanomat",
+      "url": "https://www.is.fi/iltapulu/seitsemas-taivas/20270202155023",
+      "source": "Ilta-Sanomat",
+      "snippet": "Seitsemäs taivas Ti 02.02.2027 klo 15.50 Ilta-Sanomat",
+      "published": "Wed, 30 Dec 2026 02:56:09 GMT",
+      "lang": "fi",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "List of Maine Restaurants That Closed in 2026",
+      "url": "https://wokq.com/ixp/696/p/maine-restaurants-closed-2026/",
+      "source": "wokq.com",
+      "snippet": "",
+      "published": "20261230T071500Z",
+      "lang": "English",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "รูบิโอต่อสายหลานคาสโตร หวังเปิดโต๊ะเจรจาคิวบา แต่ขู่โจมตีซ้ำถ้าไม่คืบหน้า",
+      "url": "https://www.dailynews.co.th/news/6475697/",
+      "source": "dailynews.co.th",
+      "snippet": "",
+      "published": "20261230T070000Z",
+      "lang": "Thai",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "สหรัฐคุมตัวนักธุรกิจชาวเวเนซุเอลาเอี่ยวรัฐบาลสมัยมาดูโร ในข้อหาฟอกเงิน",
+      "url": "https://www.dailynews.co.th/news/6475976/",
+      "source": "dailynews.co.th",
+      "snippet": "",
+      "published": "20261230T070000Z",
+      "lang": "Thai",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Nočni streli v romskem naselju pri Metliki : krogla zadela 17 - letnika",
+      "url": "https://slovenskenovice.delo.si/novice/slovenija/nocni-streli-v-romskem-naselju-pri-metliki-krogla-zadela-17-letnika",
+      "source": "slovenskenovice.delo.si",
+      "snippet": "",
+      "published": "20261230T070000Z",
+      "lang": "Slovenian",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "  มาเรสกา  ​ ไม่ชัวร์  รุลลี  ​เฝ้าเสาต่อหรือไม่",
+      "url": "https://www.dailynews.co.th/news/6476017/",
+      "source": "dailynews.co.th",
+      "snippet": "",
+      "published": "20261230T070000Z",
+      "lang": "Thai",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Romanın Oosterwolde teklifi ortaya çıktı ! İşte Fenerbahçenin beklentisi",
+      "url": "https://ajansspor.com/haber/romanin-oosterwolde-teklifi-ortaya-cikti-iste-fenerbahcenin-beklentisi-742481",
+      "source": "ajansspor.com",
+      "snippet": "",
+      "published": "20261230T070000Z",
+      "lang": "Turkish",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "First images from  Flamingo Flamenco , the animated blockbuster set in Malaga",
+      "url": "https://www.surinenglish.com/lifestyle/first-images-from-20261229000500-nt.html",
+      "source": "surinenglish.com",
+      "snippet": "",
+      "published": "20261230T064500Z",
+      "lang": "English",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Câinele pentru care Vaticanul a schimbat regulile : cine este Max , puiul de Chow Chow primit de Papa Leon",
+      "url": "https://adevarul.ro/stiri-externe/europa/cainele-pentru-care-vaticanul-a-schimbat-regulile-2582666.html",
+      "source": "adevarul.ro",
+      "snippet": "",
+      "published": "20261230T064500Z",
+      "lang": "Romanian",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "La reestructuración de González Byass se estrena con el peor dato de consumo de vino desde la pandemia",
+      "url": "https://www.abc.es/sevilla/economia/reestructuracion-gonzalez-byass-estrena-peor-dato-consumo-20261230071155-nts.html",
+      "source": "abc.es",
+      "snippet": "",
+      "published": "20261230T064500Z",
+      "lang": "Spanish",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Vì sao có một phiên bản nữ chính khác trong  Căn nhà không mái che ? ",
+      "url": "https://thanhnien.vn/vi-sao-co-mot-phien-ban-nu-chinh-khac-trong-can-nha-khong-mai-che-185261230120740513.htm",
+      "source": "thanhnien.vn",
+      "snippet": "",
+      "published": "20261230T063000Z",
+      "lang": "Vietnamese",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Фильмы для двоих : классика для идеального романтического вечера в праздники | Москва",
+      "url": "https://fedpress.ru/news/77/society/3465634",
+      "source": "fedpress.ru",
+      "snippet": "",
+      "published": "20261230T063000Z",
+      "lang": "Russian",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Revelion fără petarde și artificii . Soluția ingenioasă găsită de aeroporturile europene pentru animalele de companie",
+      "url": "https://www.mediafax.ro/life-inedit/revelion-fara-petarde-si-artificii-solutia-ingenioasa-gasita-de-aeroporturile-europene-pentru-animalele-de-companie-23867450",
+      "source": "mediafax.ro",
+      "snippet": "",
+      "published": "20261230T063000Z",
+      "lang": "Romanian",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Bowers Gifford Traveller site approved despite concerns",
+      "url": "https://www.echo-news.co.uk/news/26852719.bowers-gifford-traveller-site-approved-despite-concerns/",
+      "source": "echo-news.co.uk",
+      "snippet": "",
+      "published": "20261230T054500Z",
+      "lang": "English",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Prințul Marco și Remi Dobre , bătuți de un grup de români , chiar în centrul Romei",
+      "url": "https://www.bzi.ro/printul-marco-si-remi-dobre-batuti-de-un-grup-de-romani-chiar-in-centrul-romei-5668073",
+      "source": "bzi.ro",
+      "snippet": "",
+      "published": "20261230T054500Z",
+      "lang": "Romanian",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "ดูดวงรายวัน 30 ธันวาคม 2569 เช็กดวงวันนี้ ดวงความรัก การงาน การเงิน",
+      "url": "https://horoscope.kapook.com/view/501704",
+      "source": "horoscope.kapook.com",
+      "snippet": "",
+      "published": "20261230T054500Z",
+      "lang": "Thai",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "40 yaş sürprizi",
+      "url": "https://www.sabah.com.tr/magazin/40-yas-surprizi-7732221",
+      "source": "sabah.com.tr",
+      "snippet": "",
+      "published": "20261230T054500Z",
+      "lang": "Turkish",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "ЕДНИ НÈ ЗАСМЕВАА , ДРУГИ НÈ РАСПЛАКУВАА , СИТЕ ОСТАВИЈА НЕИЗБРИШЛИВА ТРАГА Кои македонски и регионални ѕвезди нѐ напуштија во 2026 година ? ",
+      "url": "https://plusinfo.mk/edni-ne-zasmevaa-drugi-ne-rasplakuvaa-site-ostavija-neizbrishliva-traga-koi-makedonski-i-regionalni-vezdi-n-napushtija-vo-2026-godina/",
+      "source": "plusinfo.mk",
+      "snippet": "",
+      "published": "20261230T054500Z",
+      "lang": "Macedonian",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Calendarul zilei - 30 decembrie - Radio România Constanța",
+      "url": "https://www.radioconstanta.ro/2026/12/30/calendarul-zilei-30-decembrie-13/",
+      "source": "radioconstanta.ro",
+      "snippet": "",
+      "published": "20261230T050000Z",
+      "lang": "Romanian",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Shabbir Kumar shares rare BTS picture from Betaab , captures Sunny Deol stealing glances at Amrita Singh with Dharmendra standing besides him",
+      "url": "https://ianslive.in/shabbir-kumar-shares-rare-bts-picture-from-betaab-captures-sunny-deol-stealing-glances-at-amrita-singh--20261230080325",
+      "source": "ianslive.in",
+      "snippet": "",
+      "published": "20261230T044500Z",
+      "lang": "English",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "La base nelle Marche poi i furti nel Foggiano : così la banda di rom svaligiava le gioiellerie",
+      "url": "https://www.lagazzettadelmezzogiorno.it/news/foggia/2269087/la-base-nelle-marche-poi-i-furti-nel-foggiano-cosi-la-banda-di-rom-svaligiava-le-gioiellerie.html",
+      "source": "lagazzettadelmezzogiorno.it",
+      "snippet": "",
+      "published": "20261230T040000Z",
+      "lang": "Italian",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Pirelli почала випускати розумні шини деталі Finance . ua",
+      "url": "https://news.finance.ua/ua/pirelli-pochala-vypuskaty-rozumni-shyny-detali",
+      "source": "news.finance.ua",
+      "snippet": "",
+      "published": "20261230T040000Z",
+      "lang": "Ukrainian",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Sở Văn hóa TP HCM nhắc đến vụ việc Hứa Minh Đạt , Quách Ngọc Tuyên , cảnh báo các nghệ sĩ vi phạm",
+      "url": "https://www.techz.vn/187-1226-5-so-van-hoa-tp-hcm-nhac-den-vu-viec-hua-minh-dat-quach-ngoc-tuyen-canh-bao-cac-nghe-si-vi-pham-ylt722670.html",
+      "source": "techz.vn",
+      "snippet": "",
+      "published": "20261230T030000Z",
+      "lang": "Vietnamese",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Sở Văn hóa nêu lý do phim giang hồ của Việt Hương , Nam Thư bốc hơi",
+      "url": "https://kenh14.vn/so-van-hoa-neu-ly-do-phim-giang-ho-cua-viet-huong-nam-thu-boc-hoi-215261230073932543.chn",
+      "source": "kenh14.vn",
+      "snippet": "",
+      "published": "20261230T024500Z",
+      "lang": "Vietnamese",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Ketidaktentuan politik beri tekanan saham pembinaan , utiliti",
+      "url": "https://www.utusan.com.my/ekonomi/2026/12/ketidaktentuan-politik-beri-tekanan-saham-pembinaan-utiliti/",
+      "source": "utusan.com.my",
+      "snippet": "",
+      "published": "20261230T021500Z",
+      "lang": "Malay",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Curtis Yarvin is no visionary . He an authoritarian",
+      "url": "https://nypost.com/2026/12/29/opinion/curtis-yarvin-is-no-visionary-hes-an-authoritarian/",
+      "source": "nypost.com",
+      "snippet": "",
+      "published": "20261230T021500Z",
+      "lang": "English",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Las muertes del espectáculo que marcaron 2026",
+      "url": "https://plazadearmas.com.mx/las-muertes-del-espectaculo-que-marcaron-2026/",
+      "source": "plazadearmas.com.mx",
+      "snippet": "",
+      "published": "20261230T021500Z",
+      "lang": "Spanish",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Halklar Kübanın yanında",
+      "url": "https://www.birgun.net/haber/halklar-kubanin-yaninda-754785",
+      "source": "birgun.net",
+      "snippet": "",
+      "published": "20261230T021500Z",
+      "lang": "Turkish",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "  เรือใบสีฟ้า  ฟอร์มฝืดบุกเจ๊า  ทอฟฟี  ไร้สกอร์",
+      "url": "https://www.dailynews.co.th/news/6475217/",
+      "source": "dailynews.co.th",
+      "snippet": "",
+      "published": "20261230T013000Z",
+      "lang": "Thai",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "  มาเรสกา  อุบไต๋ส่ง  รุลลี  เฝ้าเสาเกมซดไก่หรือไม่",
+      "url": "https://www.dailynews.co.th/news/6475243/",
+      "source": "dailynews.co.th",
+      "snippet": "",
+      "published": "20261230T013000Z",
+      "lang": "Thai",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "NYT Connections hints and answers for Wednesday , December 30 ( game # 1298 ) ",
+      "url": "https://www.techradar.com/gaming/nyt-connections-today-answers-hints-30-december-2026",
+      "source": "techradar.com",
+      "snippet": "",
+      "published": "20261230T004500Z",
+      "lang": "English",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "El granadino Evaristo Páez recopila en un libro de lujo las tradiciones de nuestro país",
+      "url": "https://www.ideal.es/culturas/evaristo-paez-recopila-libro-lujo-tradiciones-pais-20261229000624-nt.html",
+      "source": "ideal.es",
+      "snippet": "",
+      "published": "20261230T004500Z",
+      "lang": "Spanish",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Nữ đại gia chuyển hơn 1 . 200 tỷ đồng cho bà Phạm Thị Hường là ai ? ",
+      "url": "https://vietgiaitri.com/nu-dai-gia-chuyen-hon-1200-ty-dong-cho-ba-pham-thi-huong-la-ai-20261230i7846259/",
+      "source": "vietgiaitri.com",
+      "snippet": "",
+      "published": "20261230T004500Z",
+      "lang": "Vietnamese",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Din ianuarie , în cinematografe - „ Sfârșitul lumii , premiat în Germania",
+      "url": "https://www.crisana.ro/stiri/actualitate-2/din-ianuarie-in-cinematografe-sfarsitul-lumii-premiat-in-germania-217091.html",
+      "source": "crisana.ro",
+      "snippet": "",
+      "published": "20261230T003000Z",
+      "lang": "Romanian",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Nigerian stars in demand ahead of January window",
+      "url": "https://punchng.com/nigerian-stars-in-demand-ahead-of-january-window/",
+      "source": "punchng.com",
+      "snippet": "",
+      "published": "20261230T003000Z",
+      "lang": "English",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Ήττα του ΠΑΟΚ από την Μπαχτσεσεχίρ ( 72 - 83 ) ",
+      "url": "https://www.dnews.gr/eidhseis/athlitismos/631078/itta-tou-paok-apo-tin-baxtsesexir-72-83",
+      "source": "dnews.gr",
+      "snippet": "",
+      "published": "20261229T224500Z",
+      "lang": "Greek",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "AACTA ends International Awards",
+      "url": "https://tvtonight.com.au/2026/12/aacta-ends-international-awards.html",
+      "source": "tvtonight.com.au",
+      "snippet": "",
+      "published": "20261229T223000Z",
+      "lang": "English",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Rumoured deal Man Utd about to make is a  red herring  ",
+      "url": "https://www.teamtalk.com/manchester-united/rumoured-deal-man-utd-tiago-pinto-bournemouth-red-herring-wont-happen",
+      "source": "teamtalk.com",
+      "snippet": "",
+      "published": "20261229T221500Z",
+      "lang": "English",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Queenslanders cool off during severe heatwave in final days of 2026",
+      "url": "https://www.abc.net.au/news/2026-12-30/severe-weather-warning-for-large-parts-of-queensland-wednesday/107543864",
+      "source": "abc.net.au",
+      "snippet": "",
+      "published": "20261229T211500Z",
+      "lang": "English",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Ήττα για τον ΠΑΟΚ από την ανώτερη Μπαχτσέσεχιρ στο « Παλατάκι » ( βίντεο ) ",
+      "url": "https://www.voria.gr/article/itta-gia-ton-paok-apo-tin-anoteri-mpahtsesehir-sto-palataki-binteo",
+      "source": "voria.gr",
+      "snippet": "",
+      "published": "20261229T211500Z",
+      "lang": "Greek",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Plamene pripravili o domov sedem rodín . Po požiari v Jelšave je bez bývania takmer 40 ľudí vrátane detí",
+      "url": "https://www.ta3.com/regiony/clanok/1090647/plamene-pripravili-o-domov-sedem-rodin-po-poziari-v-jelsave-je-bez-byvania-takmer-40-ludi-vratane-deti",
+      "source": "ta3.com",
+      "snippet": "",
+      "published": "20261229T204500Z",
+      "lang": "Slovak",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Fenerbahçede Oosterwolde ayrılığı yakın ! Roma devreye girdi",
+      "url": "https://www.hurriyet.com.tr/sporarena/fenerbahcede-oosterwolde-ayriligi-yakin-roma-devreye-girdi-43431189",
+      "source": "hurriyet.com.tr",
+      "snippet": "",
+      "published": "20261229T204500Z",
+      "lang": "Turkish",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Fenomenul „ Ieftinuarie : de ce prima lună a anului este cea mai avantajoasă pentru bugetul de călătorii al românilor",
+      "url": "https://www.romaniapozitiva.ro/turism/fenomenul-ieftinuarie-de-ce-prima-luna-a-anului-este-cea-mai-avantajoasa-pentru-bugetul-de-calatorii-al-romanilor/",
+      "source": "romaniapozitiva.ro",
+      "snippet": "",
+      "published": "20261229T204500Z",
+      "lang": "Romanian",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": " « Η Φιορεντίνα τσεκάρει τον Τσιμίκα ενόψει Ιανουαρίου » ",
+      "url": "https://gipedo.politis.com.cy/serie-a/1090722/h-fiorentina-tsekarei-ton-tsimika-enopsei-ianoyarioy",
+      "source": "gipedo.politis.com.cy",
+      "snippet": "",
+      "published": "20261229T204500Z",
+      "lang": "Greek",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Rizbulohet pas më shumë se 60 vitesh versioni i parë i finales së  8½  të Fellinit – ATSH",
+      "url": "https://ata.gov.al/2026/12/29/rizbulohet-pas-me-shume-se-60-vitesh-versioni-i-pare-i-finales-se-8%C2%BD-te-fellinit/",
+      "source": "ata.gov.al",
+      "snippet": "",
+      "published": "20261229T201500Z",
+      "lang": "Albanian",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "A Big List of January 2027 Events Across Eastern Iowa",
+      "url": "https://kdat.com/ixp/675/p/january-events-eastern-iowa-2027/",
+      "source": "kdat.com",
+      "snippet": "",
+      "published": "20261229T200000Z",
+      "lang": "English",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Itthon : Szabadlábra helyezték Orosz Mihály Zoltánt",
+      "url": "https://hvg.hu/itthon/20261229_szabadlabra-helyeztek-orosz-mihaly-zoltant",
+      "source": "hvg.hu",
+      "snippet": "",
+      "published": "20261229T200000Z",
+      "lang": "Hungarian",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Požiar v Jelšave pripravil sedem rodín o strechu nad hlavou , mesto reaguje pomocou",
+      "url": "https://www.aktuality.sk/clanok/4fc6f1l/poziar-pripravil-v-jelsave-o-domov-39-ludi-vratane-20-deti-mesto-riesi-nudzove-ubytovanie-a-pomoc-rodinam/",
+      "source": "aktuality.sk",
+      "snippet": "",
+      "published": "20261229T194500Z",
+      "lang": "Slovak",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Review : Side by Side by Sondheim , Upstairs at the Gatehouse",
+      "url": "https://www.islingtontribune.co.uk/article/review-side-by-side-by-sondheim-upstairs-at-the-gatehouse",
+      "source": "islingtontribune.co.uk",
+      "snippet": "",
+      "published": "20261229T194500Z",
+      "lang": "English",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "50 anos de poder local Democrático . Que balanço ? ",
+      "url": "https://www.esquerda.net/opiniao/50-anos-de-poder-local-democratico-que-balanco/99782",
+      "source": "esquerda.net",
+      "snippet": "",
+      "published": "20261229T194500Z",
+      "lang": "Portuguese",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Government overrules council over Burtonwood traveller site",
+      "url": "https://www.warringtonguardian.co.uk/news/26846624.government-overrules-council-burtonwood-traveller-site/",
+      "source": "warringtonguardian.co.uk",
+      "snippet": "",
+      "published": "20261229T193000Z",
+      "lang": "English",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Brazil posts narrower - than - expected primary deficit in November",
+      "url": "https://www.933thedrive.com/2026/12/29/brazil-posts-narrower-than-expected-primary-deficit-in-november/",
+      "source": "933thedrive.com",
+      "snippet": "",
+      "published": "20261229T193000Z",
+      "lang": "English",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Prințul Marco a vorbit despre momentul în care a fost agresat pe stradă , în Roma . A alertat de urgență poliția",
+      "url": "https://a1.ro/showbiz/vedete/printul-marco-a-vorbit-despre-momentul-in-care-a-fost-agresat-pe-strada-in-roma-a-alertat-de-urgenta-politia-id1170117.html",
+      "source": "a1.ro",
+      "snippet": "",
+      "published": "20261229T193000Z",
+      "lang": "Romanian",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Po požiari dvojdomu v Jelšave zostalo bez strechy nad hlavou 39 ľudí",
+      "url": "https://www.teraz.sk/regiony/po-poziari-dvojdomu-v-jelsave-zostalo/1018803-clanok.html",
+      "source": "teraz.sk",
+      "snippet": "",
+      "published": "20261229T191500Z",
+      "lang": "Slovak",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Дете на 11 години роди и го докладваха на социалните - Общество Новини Стандарт",
+      "url": "https://www.standartnews.com/balgariya-obshtestvo/bez-lichna-karta-no-bremenna-dete-na-11-godini-rodi-657827.html",
+      "source": "standartnews.com",
+      "snippet": "",
+      "published": "20261229T191500Z",
+      "lang": "Bulgarian",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Bugetul UE pentru perioada 2028 - 2034 , amenințat de calendarul electoral din 2027 . Fondurile de coeziune , esențiale pentru România , ar putea fi afectate",
+      "url": "https://www.romaniatv.net/bugetul-ue-pentru-perioada-2028-2034-amenintat-de-calendarul-electoral-din-2027-fondurile-de-coeziune-esentiale-pentru-romania-ar-putea-fi-afectate_9999751.html",
+      "source": "romaniatv.net",
+      "snippet": "",
+      "published": "20261229T191500Z",
+      "lang": "Romanian",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Σενάρια επιστροφής του Τσιμίκα στην Ιταλία για τη Φιορεντίνα",
+      "url": "https://www.voria.gr/article/senaria-epistrofis-toy-tsimika-stin-italia-gia-ti-fiorentina",
+      "source": "voria.gr",
+      "snippet": "",
+      "published": "20261229T191500Z",
+      "lang": "Greek",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Italia aprobă continuarea ajutorului pentru Ucraina , dar amână noi livrări de arme . Ce i - a promis Meloni lui Salvini",
+      "url": "https://adevarul.ro/stiri-externe/italia-aproba-continuarea-ajutorului-pentru-2582625.html",
+      "source": "adevarul.ro",
+      "snippet": "",
+      "published": "20261229T190000Z",
+      "lang": "Romanian",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Гроза Джорджоне тайны и символы загадочного полотна эпохи Возрождения фото",
+      "url": "https://focus.ua/culture/779823-groza-dzhordzhone-tayny-i-simvoly-zagadochnogo-polotna-epohi-vozrozhdeniya-foto",
+      "source": "focus.ua",
+      "snippet": "",
+      "published": "20261229T183000Z",
+      "lang": "Russian",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Θεσσαλονίκη : Διαμαρτυρία της Συνέλευσης Γυναικών 8 Μάρτη για το σωματείο κατά των αμβλώσεων",
+      "url": "https://www.voria.gr/article/thessaloniki-orgi-tis-syneleysi-gynaikon-8-marti-gia-somateio-kata-ton-ambloseon-sto-horio",
+      "source": "voria.gr",
+      "snippet": "",
+      "published": "20261229T181500Z",
+      "lang": "Greek",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Στο στόχαστρο της Φιορεντίνα ο Τσιμίκας",
+      "url": "https://www.madata.gr/athletic/1003671-sto-stochastro-tis-fiorentina-o-tsimikas.html",
+      "source": "madata.gr",
+      "snippet": "",
+      "published": "20261229T181500Z",
+      "lang": "Greek",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Luar Na Lubre celebra sus 40 años en Madrid con la música celta que enamoró a Mike Oldfield",
+      "url": "https://www.larazon.es/madrid/luar-lubre-celebra-sus-40-anos-madrid-musica-celta-que-enamoro-mike-oldfield_202612296b33e9b7e379b114e4e81751.html",
+      "source": "larazon.es",
+      "snippet": "",
+      "published": "20261229T181500Z",
+      "lang": "Spanish",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Balletto di Milano al Teatro Donizetti di Bergamo in scena con Carmen il 2 gennaio 2027",
+      "url": "https://www.lopinionista.it/balletto-di-milano-al-teatro-donizetti-di-bergamo-in-scena-con-carmen-il-2-gennaio-2027-233743.html",
+      "source": "lopinionista.it",
+      "snippet": "",
+      "published": "20261229T181500Z",
+      "lang": "Italian",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Manchester United ready to accept £50m bid for Amad Diallo",
+      "url": "https://www.teamtalk.com/manchester-united/man-utd-ready-accept-50m-bid-amad-diallo",
+      "source": "teamtalk.com",
+      "snippet": "",
+      "published": "20261229T180000Z",
+      "lang": "English",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "  ทอฟฟี  เล็งคว้า  เฟร์นานเดซ  ปาดหน้าผีแดง",
+      "url": "https://www.dailynews.co.th/news/6475048/",
+      "source": "dailynews.co.th",
+      "snippet": "",
+      "published": "20261229T180000Z",
+      "lang": "Thai",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Дженнифер Лопес рассказала , какую мечту не может исполнить уже 25 лет",
+      "url": "https://muz-tv.ru/news/dzhennifer-lopes-rasskazala-kakuyu-mechtu-ne-mozhet-ispolnit-uzhe-25-let/",
+      "source": "muz-tv.ru",
+      "snippet": "",
+      "published": "20261229T174500Z",
+      "lang": "Russian",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "意媒 ： 法拉利副领队德安布罗西奥有望升任领队",
+      "url": "https://www.163.com/dy/article/LFC1IBFR0549BAP0.html",
+      "source": "163.com",
+      "snippet": "",
+      "published": "20261229T174500Z",
+      "lang": "Chinese",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Гроза Джорджоне таємниці та знаки таємничого полотна часів Відродження фото",
+      "url": "https://focus.ua/uk/culture/779823-groza-dzhordzhone-tayemnici-ta-znaki-tayemnichogo-polotna-chasiv-vidrodzhennya-foto",
+      "source": "focus.ua",
+      "snippet": "",
+      "published": "20261229T174500Z",
+      "lang": "Ukrainian",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Sefer Pasha : Qazim Bej Vlora , misteret që kanë rrethuar jetën dhe vdekjen e një prej djemve të Ismail Qemalit , inxhinier ndërtimi",
+      "url": "https://telegraf.al/aktualitet/sefer-pasha-qazim-bej-vlora-misteret-qe-kane-rrethuar-jeten-dhe-vdekjen-e-nje-prej-djemve-te-ismail-qemalit-inxhinier-ndertimi/",
+      "source": "telegraf.al",
+      "snippet": "",
+      "published": "20261229T164500Z",
+      "lang": "Albanian",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Pier Paolo Pasolini murder inquiry reopened in Rome amid new evidence",
+      "url": "https://www.the-independent.com/arts-entertainment/films/news/pier-paolo-pasolini-murder-reopened-italy-b3109412.html",
+      "source": "the-independent.com",
+      "snippet": "",
+      "published": "20261229T163000Z",
+      "lang": "English",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Плес медведа у Румунији : Како зимске поворке у Команештију чувају традицију стару вековима",
+      "url": "https://www.rts.rs/magazin/Zanimljivosti/6117473/rumunija-festival-medveda.html",
+      "source": "rts.rs",
+      "snippet": "",
+      "published": "20261229T163000Z",
+      "lang": "Serbian",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Τσιμίκας : Στόχος της Φιορεντίνα ο Έλληνας μπακ της Λίβερπουλ",
+      "url": "https://www.inewsgr.com/97/tsimikas-stochos-tis-fiorentina-o-ellinas-bak-tis-liverpoul.htm",
+      "source": "inewsgr.com",
+      "snippet": "",
+      "published": "20261229T161500Z",
+      "lang": "Greek",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Identificato il minorenne che era alla guida dellauto che ha speronato una Volante della Questura di Catanzaro",
+      "url": "https://www.catanzaroinforma.it/cronaca/2026/12/29/identificato-il-minorenne-che-era-alla-guida-dellauto-che-ha-speronato-una-volante-della-questura-di-catanzaro/438521/",
+      "source": "catanzaroinforma.it",
+      "snippet": "",
+      "published": "20261229T161500Z",
+      "lang": "Italian",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Erika L . Freiberg",
+      "url": "https://www.hudsonstarobserver.com/obituaries/erika-l-freiberg/article_1705875d-b2f3-5889-a79f-9da60148b22a.html",
+      "source": "hudsonstarobserver.com",
+      "snippet": "",
+      "published": "20261229T154500Z",
+      "lang": "English",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "ตำนานนางเอก AV ญี่ปุ่น เปิดค่าตัวถ่าย 12 เรื่อง เกือบ 100 ล้าน แต่ได้เงินจริงเท่าไหร่ ? ",
+      "url": "https://www.sanook.com/news/9916982/",
+      "source": "sanook.com",
+      "snippet": "",
+      "published": "20261229T154500Z",
+      "lang": "Thai",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Dal 30 dicembre CINDERELLA ON ICE , con THE IMPERIAL ICE STARS al Teatro Stabile del Friuli Venezia Giulia TRIESTE",
+      "url": "https://ildiscorso.it/dal-30-dicembre-cinderella-on-ice-con-the-imperial-ice-stars-al-teatro-stabile-del-friuli-venezia-giulia-trieste/",
+      "source": "ildiscorso.it",
+      "snippet": "",
+      "published": "20261229T153000Z",
+      "lang": "Italian",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Δύο συλλήψεις σε αστυνομική επιχείρηση στη Μεσσηνία",
+      "url": "https://eleftheriaonline.gr/local/koinonia/astynomika/item/365063-dyo-syllipseis-se-astynomiki-epixeirisi-sti-messinia",
+      "source": "eleftheriaonline.gr",
+      "snippet": "",
+      "published": "20261229T153000Z",
+      "lang": "Greek",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Vụ Hứa Minh Đạt , Quách Ngọc Tuyên bị khởi tố : Sở Văn hóa TP . HCM lên",
+      "url": "https://kenh14.vn/vu-hua-minh-dat-quach-ngoc-tuyen-bi-khoi-to-so-van-hoa-tphcm-len-tieng-21526122919141967.chn",
+      "source": "kenh14.vn",
+      "snippet": "",
+      "published": "20261229T153000Z",
+      "lang": "Vietnamese",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Афіша Національної опери України на січень 2027 року – що подивитися Київські Новини",
+      "url": "https://tsn.ua/lady/news/kiev/vid-snihovoyi-korolevy-do-shchedryka-chym-dyvuvatyme-natsionalna-opera-ukrayiny-u-sichni-3255639.html",
+      "source": "tsn.ua",
+      "snippet": "",
+      "published": "20261229T153000Z",
+      "lang": "Ukrainian",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Magia mitteleuropea a Sorrento per il Capodanno",
+      "url": "https://www.positanonews.it/2026/12/magia-mitteleuropea-a-sorrento-per-il-capodanno/3871998",
+      "source": "positanonews.it",
+      "snippet": "",
+      "published": "20261229T151500Z",
+      "lang": "Italian",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "PH masih teguh , mengapa tidak lantik TPM baharu ? ",
+      "url": "https://harakahdaily.net/2026/12/29/ph-masih-teguh-mengapa-tidak-lantik-tpm-baharu/",
+      "source": "harakahdaily.net",
+      "snippet": "",
+      "published": "20261229T150000Z",
+      "lang": "Malay",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Tronul Lui Irod și Plânsul Rahelei » Curierul Zilei",
+      "url": "https://curier.ro/2026/12/29/tronul-lui-irod-si-plansul-rahelei/",
+      "source": "curier.ro",
+      "snippet": "",
+      "published": "20261229T144500Z",
+      "lang": "Romanian",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Traditi dalle confidenze di un ricercato : così sono state sgominate le bande rom che svaligiavano le gioiellerie I NOMI",
+      "url": "https://www.lagazzettadelmezzogiorno.it/news/foggia/2268498/traditi-dalle-confidenze-di-un-ricercato-cosi-sono-state-sgominate-le-bande-rom-che-svaligiavano-le-gioiellerie-i-nomi.html",
+      "source": "lagazzettadelmezzogiorno.it",
+      "snippet": "",
+      "published": "20261229T144500Z",
+      "lang": "Italian",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Italia miraton dekretin për ndihmën për Ukrainën deri në vitin 2027 , por pa armë të reja para zgjedhjeve",
+      "url": "https://24-ore.com/italia-miraton-dekretin-per-ndihmen-per-ukrainen-deri-ne-vitin-2027-por-pa-arme-te-reja-para-zgjedhjeve/",
+      "source": "24-ore.com",
+      "snippet": "",
+      "published": "20261229T144500Z",
+      "lang": "Albanian",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "ในหลวง พระราชินี ทรงพระสุหร่ายพระพุทธรูปคันธารราฐ และสมโภชพระพุทธสหิงหงษา",
+      "url": "https://www.dailynews.co.th/news/6474857/",
+      "source": "dailynews.co.th",
+      "snippet": "",
+      "published": "20261229T141500Z",
+      "lang": "Thai",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Ajutor de 40 . 000 de lei , aprobat de Consiliul Local Suceava pentru familia rănită în explozia din Burdujeni",
+      "url": "https://www.monitorulsv.ro/ajutor-de-40000-de-lei-aprobat-de-consiliul-local-suceava-pentru-familia-ranita-in-explozia-din-burdujeni_dad1cf/",
+      "source": "monitorulsv.ro",
+      "snippet": "",
+      "published": "20261229T141500Z",
+      "lang": "Romanian",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Українці зможуть отримувати свідоцтва про державну реєстрацію актів цивільного стану українського зразка на підставі іноземних документів – Уряд схвалив законопроєкт Мін  юсту",
+      "url": "https://chp.com.ua/all-news/item/103359-ukrajintsi-zmozhut-otrimuvati-svidotstva-pro-derzhavnu-reestratsiyu-aktiv-tsivilnogo-stanu-ukrajinskogo-zrazka-na-pidstavi-inozemnikh-dokumentiv-uryad-skhvaliv-zakonoproekt-min-yustu",
+      "source": "chp.com.ua",
+      "snippet": "",
+      "published": "20261229T141500Z",
+      "lang": "Ukrainian",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "จีนเผชิญบททดสอบ เมื่อพันธมิตรคิวบาถูกสหรัฐบีบหนัก",
+      "url": "https://www.dailynews.co.th/news/6474930/",
+      "source": "dailynews.co.th",
+      "snippet": "",
+      "published": "20261229T141500Z",
+      "lang": "Thai",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Crisil Ratings : Microfinance faces an El Niño check , stronger earnings offer umbrella",
+      "url": "https://www.equitybulls.com/news/381291/crisil-ratings-microfinance-faces-el-ni-o-check",
+      "source": "equitybulls.com",
+      "snippet": "",
+      "published": "20261229T141500Z",
+      "lang": "English",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Khuyến cáo sau khi Quách Ngọc Tuyên , Hứa Minh Đạt và Hiếu Hiền bị bắt",
+      "url": "https://tienphong.vn/khuyen-cao-sau-khi-quach-ngoc-tuyen-hua-minh-dat-va-hieu-hien-bi-bat-post1907438.tpo",
+      "source": "tienphong.vn",
+      "snippet": "",
+      "published": "20261229T141500Z",
+      "lang": "Vietnamese",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Crisil Ratings : Housing finance profitability seen healthy with RoMA at 2 % next fiscal",
+      "url": "https://www.equitybulls.com/news/381287/crisil-ratings-housing-finance-profitability-seen-healthy",
+      "source": "equitybulls.com",
+      "snippet": "",
+      "published": "20261229T141500Z",
+      "lang": "English",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Közoktatás : Veszélybe került a 22 nehéz sorsú diáknak otthont adó nyírteleki Kedvesház Kollégium működése",
+      "url": "https://eduline.hu/kozoktatas/20261229_nyirtelek-kedveshaz-kollegium-mukodes-fennmaradas",
+      "source": "eduline.hu",
+      "snippet": "",
+      "published": "20261229T140000Z",
+      "lang": "Hungarian",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Secretul unei inimi mai sănătoase s - ar putea ascunde chiar în bucătărie . Studiu : gătitul acasă , asociat cu un risc cardiovascular mai mic cu până la 39 % ",
+      "url": "https://www.stiripesurse.ro/secretul-unei-inimi-mai-sanatoase-s-ar-putea-ascunde-chiar-in-bucatarie-studiu-gatitul-acasa-asociat-cu-un-risc-cardiovascular-mai-mic-cu-pana-la-39_3947919",
+      "source": "stiripesurse.ro",
+      "snippet": "",
+      "published": "20261229T134500Z",
+      "lang": "Romanian",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Gelu Duminică atrage atenția asupra rasismului după atacul din Bucureșt",
+      "url": "https://www.stiripesurse.ro/gelu-duminica-rasism-atacator-bucuresti-infractiuni-etnia_3947908",
+      "source": "stiripesurse.ro",
+      "snippet": "",
+      "published": "20261229T134500Z",
+      "lang": "Romanian",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Vụ Hứa Minh Đạt , Quách Ngọc Tuyên bị khởi tố : Sở Văn hóa TP . HCM lên tiếng",
+      "url": "https://cafebiz.vn/vu-hua-minh-dat-quach-ngoc-tuyen-bi-khoi-to-so-van-hoa-tphcm-len-tieng-17626122918495331.chn",
+      "source": "cafebiz.vn",
+      "snippet": "",
+      "published": "20261229T131500Z",
+      "lang": "Vietnamese",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Demonstrace roku 2026 : na obranu veřejných institucí a proti krajní pravici",
+      "url": "https://denikreferendum.cz/clanek/239767-demonstrace-roku-2026-naobranu-verejnych-instituci-aproti-krajni-pravici",
+      "source": "denikreferendum.cz",
+      "snippet": "",
+      "published": "20261229T131500Z",
+      "lang": "Czech",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Man Utd reach final decision on Dorgu exit as Romano names two  priority  signings",
+      "url": "https://www.teamtalk.com/manchester-united/man-utd-transfers-fabrizio-romano-reach-final-decision-patrick-dorgu-exit-priority-signings",
+      "source": "teamtalk.com",
+      "snippet": "",
+      "published": "20261229T130000Z",
+      "lang": "English",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "สินเชื่อพรอมิสพาลูกค้าไปร็อก ร่วมเป็นสปอนเซอร์คอนเสิร์ตครั้งประวัติศาสตร์  ไทยประกันชีวิต presents BIG ASS คอนเสิร์ตใหญ่ ก่อนตาย  ",
+      "url": "https://www.newswit.com/th/iehpro2ot7asoxp7im4w2xbjsq8xcv3o",
+      "source": "newswit.com",
+      "snippet": "",
+      "published": "20261229T130000Z",
+      "lang": "Thai",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Dennis Man , aproape de transferul carierei . E dorit de liderul din Serie A",
+      "url": "https://ziare.com/serie-a/lazio-roma-dennis-man-psv-eindhoven-2056298",
+      "source": "ziare.com",
+      "snippet": "",
+      "published": "20261229T121500Z",
+      "lang": "Romanian",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Четири деценије од смрти Тарковског : „ Време и сећање растворени су једно у другом  | Филм и ТВ",
+      "url": "https://www.rts.rs/magazin/film-i-tv/6116772/andrej-tarkovski-filmovi-godisnjica.html",
+      "source": "rts.rs",
+      "snippet": "",
+      "published": "20261229T120000Z",
+      "lang": "Serbian",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Bulles , cotillons , dancefloor ou table gourmande  : où passer le réveillon de la Saint - Sylvestre à Montpellier  ? ",
+      "url": "https://www.midilibre.fr/2026/12/29/bulles-cotillons-dancefloor-ou-table-gourmande-ou-passer-le-reveillon-de-la-saint-sylvestre-a-montpellier-13722557.php",
+      "source": "midilibre.fr",
+      "snippet": "",
+      "published": "20261229T114500Z",
+      "lang": "French",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "SMILE . al , aty ku cdo buzeqeshje ka historine e saj - Syri",
+      "url": "https://www.syri.net/sociale/939099/smile-al-aty-ku-cdo-buzeqeshje-ka-historine-e-saj/",
+      "source": "syri.net",
+      "snippet": "",
+      "published": "20261229T114500Z",
+      "lang": "Albanian",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Willie Colón dice que no se encuentra bien tras accidente de tránsito – Telemundo 52",
+      "url": "https://www.telemundo52.com/entretenimiento/entretenimiento-destacados/salsero-willie-colon-hospitalizado-accidente-carolina-norte/2178364/",
+      "source": "telemundo52.com",
+      "snippet": "",
+      "published": "20261229T111500Z",
+      "lang": "Spanish",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Dónde se puede ver en Cataluña el concierto de Fin de Año en directo",
+      "url": "https://www.larazon.es/cataluna/donde-puede-ver-cataluna-concierto-fin-ano-directo_202612296b338fa2ca3ee244ee0f16d3.html",
+      "source": "larazon.es",
+      "snippet": "",
+      "published": "20261229T111500Z",
+      "lang": "Spanish",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Kult : Ezekkel a magyar filmekkel rúghatjuk be 2027 - et",
+      "url": "https://hvg.hu/kultura/20261229_magyar-filmek-megjelenes-2027-pogany-indulo-egyke-zajkapitany",
+      "source": "hvg.hu",
+      "snippet": "",
+      "published": "20261229T111500Z",
+      "lang": "Hungarian",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "สินเชื่อพรอมิสพาลูกค้าไปร็อก ร่วมเป็นสปอนเซอร์คอนเสิร์ตครั้งประวัติศาสตร์",
+      "url": "https://www.ryt9.com/s/iqml/12865714",
+      "source": "ryt9.com",
+      "snippet": "",
+      "published": "20261229T110000Z",
+      "lang": "Thai",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "บอร์ด กสทช . นัดพิเศษ ปลด  ไตรรัตน์  พ้นรักษาการเลขาฯ เดินหน้าสรรหาใหม่",
+      "url": "https://www.ryt9.com/s/iq/12865717",
+      "source": "ryt9.com",
+      "snippet": "",
+      "published": "20261229T110000Z",
+      "lang": "Thai",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Sevilla dará la bienvenida a 2027 con dos conciertos de Año Nuevo en el Teatro de la Maestranza",
+      "url": "https://www.sevillaactualidad.com/cultura/603316-sevilla-dara-la-bienvenida-a-2027-con-dos-conciertos-de-ano-nuevo-en-el-teatro-de-la-maestranza/",
+      "source": "sevillaactualidad.com",
+      "snippet": "",
+      "published": "20261229T104500Z",
+      "lang": "Spanish",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Avrupadan Washingtona  Kübadan elinizi çekin  protestoları : Pariste ABD bayrağı yakıldı",
+      "url": "https://anlatilaninotesi.com.tr/20261229/avrupadan-washingtona-kubadan-elinizi-cekin-protestolari-pariste-abd-bayragi-yakildi-1111339226.html",
+      "source": "anlatilaninotesi.com.tr",
+      "snippet": "",
+      "published": "20261229T104500Z",
+      "lang": "Turkish",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Incydent przy kasie .  Nawrzeszczała na niego . Biedronka reaguje",
+      "url": "https://kobieta.wp.pl/awantura-o-bulki-w-biedronce-tak-zachowala-sie-ekspedientka-7366763144317408a",
+      "source": "kobieta.wp.pl",
+      "snippet": "",
+      "published": "20261229T104500Z",
+      "lang": "Polish",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Young livestock agents build careers in North Queensland | North Queensland Register",
+      "url": "https://www.northqueenslandregister.com.au/story/9405110/young-livestock-agents-build-careers-in-north-queensland/",
+      "source": "northqueenslandregister.com.au",
+      "snippet": "",
+      "published": "20261229T101500Z",
+      "lang": "English",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Не просто виїхати й зафіксувати , а довести справу до кінця : на Поліссі ліквідували понад 200 стихійних звалищ і стягнули з порушників 27 млн грн",
+      "url": "https://ukrainianwall.com/society/169416-ne-prosto-vijihati-y-zafiksuvati-a-dovesti-spravu-do-kincya-na-polissi-likviduvali-ponad-200-stihiynih-zvalishch-i-styagnuli-z-porushnikiv-27-mln-grn",
+      "source": "ukrainianwall.com",
+      "snippet": "",
+      "published": "20261229T100000Z",
+      "lang": "Ukrainian",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Uniunea Europeană ar putea să nu aibă buget până în 2028",
+      "url": "https://www.stiripesurse.ro/ue-este-la-un-pas-de-implozie-razboiul-dintre-liderii-europei-si-alegerile-ne-conduc-intr-o-situatie-fara-precedent_3947862",
+      "source": "stiripesurse.ro",
+      "snippet": "",
+      "published": "20261229T100000Z",
+      "lang": "Romanian",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Kamaszok pingáltak Zágonban",
+      "url": "https://www.3szek.ro/load/cikk/243113/kamaszok-pingaltak-zagonban",
+      "source": "3szek.ro",
+      "snippet": "",
+      "published": "20261229T100000Z",
+      "lang": "Hungarian",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "İrem Derici 40 . yaşını yabancı şarkılarla sahnede kutlayacak",
+      "url": "https://www.aydinses.com/irem-derici-40-yasini-yabanci-sarkilarla-sahnede-kutlayacak",
+      "source": "aydinses.com",
+      "snippet": "",
+      "published": "20261229T093000Z",
+      "lang": "Turkish",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Quách Ngọc Tuyên , Hứa Minh Đạt bị bắt : Sở Văn hóa lên tiếng việc gỡ phim giang hồ",
+      "url": "https://baomoi.com/quach-ngoc-tuyen-hua-minh-dat-bi-bat-so-van-hoa-len-tieng-viec-go-phim-giang-ho-c56876075.epi",
+      "source": "baomoi.com",
+      "snippet": "",
+      "published": "20261229T093000Z",
+      "lang": "Vietnamese",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Xét xử giang hồ mạng  Tế điên Nam Định  ",
+      "url": "https://baomoi.com/xet-xu-giang-ho-mang-te-dien-nam-dinh-c56875941.epi",
+      "source": "baomoi.com",
+      "snippet": "",
+      "published": "20261229T093000Z",
+      "lang": "Vietnamese",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Vânători , pescari și … neveste ! ",
+      "url": "https://www.monitorulsv.ro/vanatori-pescari-si-neveste/",
+      "source": "monitorulsv.ro",
+      "snippet": "",
+      "published": "20261229T093000Z",
+      "lang": "Romanian",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "  Boozy perfume are trending - and these are the 9 Id add straight to my basket",
+      "url": "https://www.aol.co.uk/articles/boozy-perfumes-trending-9-id-090000000.html",
+      "source": "aol.co.uk",
+      "snippet": "",
+      "published": "20261229T093000Z",
+      "lang": "English",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Lợi dụng danh nghĩa sáng tạo nghệ thuật để lồng ghép các hành vi vi phạm : Cần bị ngăn chặn và xử lý nghiêm",
+      "url": "https://tuoitre.vn/loi-dung-danh-nghia-sang-tao-nghe-thuat-de-long-ghep-cac-hanh-vi-vi-pham-can-bi-ngan-chan-va-xu-ly-nghiem-1002612291542542.htm",
+      "source": "tuoitre.vn",
+      "snippet": "",
+      "published": "20261229T093000Z",
+      "lang": "Vietnamese",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Pa marrëveshje , pa buxhet ? Katër skenarët për financat e BE - së , ndërsa Evropa po hyn në sezonin zgjedhor",
+      "url": "https://www.botasot.info/evrope-bota/2563550/pa-marreveshje-pa-buxhet-kater-skenaret-per-financat-e-be-se-ndersa-evropa-po-hyn-ne-sezonin-zgjedhor/",
+      "source": "botasot.info",
+      "snippet": "",
+      "published": "20261229T093000Z",
+      "lang": "Albanian",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Loạt phim giang hồ của Việt Hương , Nam Thư  bốc hơi , Sở VH - TT TP . HCM nói gì ? ",
+      "url": "https://thanhnien.vn/loat-phim-giang-ho-cua-viet-huong-nam-thu-boc-hoi-so-vh-tt-tphcm-noi-gi-185261229145914064.htm",
+      "source": "thanhnien.vn",
+      "snippet": "",
+      "published": "20261229T093000Z",
+      "lang": "Vietnamese",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Graçanicë : Tre persona dyshohet se sulmuan një burrë në gjumë dhe i grabitën 120 euro , arrestohet njëri prej tyre",
+      "url": "https://www.botasot.info/kronike-lajme/2563543/gracanice-tre-persona-dyshohet-se-sulmuan-nje-burre-ne-gjume-dhe-i-grabiten-120-euro-arrestohet-njeri-prej-tyre/",
+      "source": "botasot.info",
+      "snippet": "",
+      "published": "20261229T091500Z",
+      "lang": "Albanian",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Proteste de amploare în mai multe orașe europene față de atacurile SUA asupra Cubei",
+      "url": "https://adevarul.ro/stiri-externe/europa/proteste-de-amploare-in-mai-multe-orase-europene-2582446.html",
+      "source": "adevarul.ro",
+      "snippet": "",
+      "published": "20261229T091500Z",
+      "lang": "Romanian",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "ปี 70 ธุรกิจไทยต้องเจออะไร ? เปิด 10 เทรนด์ความยั่งยืนต้องจับตา",
+      "url": "https://www.dailynews.co.th/news/6471375/",
+      "source": "dailynews.co.th",
+      "snippet": "",
+      "published": "20261229T090000Z",
+      "lang": "Thai",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Federico Chiesa i ofrohet Romës , ndërsa largimi nga Liverpooli është afër",
+      "url": "https://gazetablic.com/federico-chiesa-i-ofrohet-romes-ndersa-largimi-nga-liverpooli-eshte-afer/",
+      "source": "gazetablic.com",
+      "snippet": "",
+      "published": "20261229T090000Z",
+      "lang": "Albanian",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Tre persona hyjnë në shtëpi dhe sulmojnë një burrë në gjumë në Graçanicë , i grabitin 120 euro",
+      "url": "https://telegrafi.com/tre-persona-hyjne-ne-shtepi-dhe-sulmojne-nje-burre-ne-gjume-ne-gracanice-i-grabitin-120-euro/",
+      "source": "telegrafi.com",
+      "snippet": "",
+      "published": "20261229T090000Z",
+      "lang": "Albanian",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "ที่สุดคืนข้ามปี ! บิวกิ้น - พีพี - เจฟ นำทัพ  centralwOrld Bangkok Countdown 2027  จัดเต็ม ULTIMATE LINE - UP รวมศิลปินตัวท็อปมากที่สุด พร้อมโชว์ EXCLUSIVE ONLY AT centralwOrld",
+      "url": "https://www.newswit.com/th/iehpro2p190qsxgitfxrc20mzw0t5mk7",
+      "source": "newswit.com",
+      "snippet": "",
+      "published": "20261229T090000Z",
+      "lang": "Thai",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "ด่วน ! บอร์ดมีมติเปลี่ยนรักษาการเลขาฯ กสทช .  ไตรรัตน์  เก้าอี้ปลิวหลังนั่งยาวมา 6 ปี ตั้ง  เฉลิมชัย  แทน",
+      "url": "https://www.dailynews.co.th/news/6473845/",
+      "source": "dailynews.co.th",
+      "snippet": "",
+      "published": "20261229T090000Z",
+      "lang": "Thai",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "ที่สุดคืนข้ามปี ! บิวกิ้น - พีพี - เจฟ นำทัพ  centralwOrld Bangkok Countdown 2027  ",
+      "url": "https://www.newswit.com/th/iehpro2wcwxdlz308p89m9zc4a0bd3gz",
+      "source": "newswit.com",
+      "snippet": "",
+      "published": "20261229T090000Z",
+      "lang": "Thai",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "10 nghệ sĩ Việt qua đời trong năm 2026 : Những cuộc chia ly khiến khán giả nghẹn ngào",
+      "url": "https://ngoisao.vn/hau-truong/chuyen-lang-sao/10-nghe-si-viet-qua-doi-trong-nam-2026-nhung-cuoc-chia-ly-khien-khan-gia-nghen-ngao-d498458.html",
+      "source": "ngoisao.vn",
+      "snippet": "",
+      "published": "20261229T083000Z",
+      "lang": "Vietnamese",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Young livestock agents build careers in North Queensland | Queensland Country Life",
+      "url": "https://www.queenslandcountrylife.com.au/story/9405110/young-livestock-agents-build-careers-in-north-queensland/",
+      "source": "queenslandcountrylife.com.au",
+      "snippet": "",
+      "published": "20261229T083000Z",
+      "lang": "English",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Matrimoni forzati Rom , Valentina Vannicola in mostra a Roma con  Amore mio  ",
+      "url": "https://www.ilfattoquotidiano.it/2026/12/29/ho-lavorato-per-cinque-mesi-dinverno-nel-fango-e-al-freddo-cosi-valentina-vannicola-ha-trasformato-le-favole-damore-scritte-dalle-ragazze-rom-in-una-mostra-fotogr/8614691/",
+      "source": "ilfattoquotidiano.it",
+      "snippet": "",
+      "published": "20261229T083000Z",
+      "lang": "Italian",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "  Müşterek  sergisi 31 Aralıka kadar ziyaretçileri ağırlayacak",
+      "url": "https://www.aa.com.tr/tr/kultur/musterek-sergisi-31-aralika-kadar-ziyaretcileri-agirlayacak/4173937",
+      "source": "aa.com.tr",
+      "snippet": "",
+      "published": "20261229T083000Z",
+      "lang": "Turkish",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Scriitorii și poeții , pe frontispiciul școlilor din Moldova . De ce femeile și savanții sunt omagiați mai rar ? ",
+      "url": "https://news.yam.md/ro/story/101793169",
+      "source": "news.yam.md",
+      "snippet": "",
+      "published": "20261229T081500Z",
+      "lang": "Romanian",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "  70 זה צוציקית . את עדיין הילדה הכי יפה בגן : המוזיקאים מברכים את יהודית רביץ",
+      "url": "https://www.ynet.co.il/entertainment/article/sywxpcjgme",
+      "source": "ynet.co.il",
+      "snippet": "",
+      "published": "20261229T081500Z",
+      "lang": "Hebrew",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Quách Ngọc Ngoan : Chưa giải quyết xong nợ nần nhưng không nhận vai bất chấp - Hậu trường phim",
+      "url": "https://vietgiaitri.com/quach-ngoc-ngoan-chua-giai-quyet-xong-no-nan-nhung-khong-nhan-vai-bat-chap-20261229i7845733/",
+      "source": "vietgiaitri.com",
+      "snippet": "",
+      "published": "20261229T081500Z",
+      "lang": "Vietnamese",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Sở Văn hóa nêu lý do phim giang hồ biến mất , xem xét khóa sóng nghệ sĩ - Hậu trường phim",
+      "url": "https://vietgiaitri.com/so-van-hoa-neu-ly-do-phim-giang-ho-bien-mat-xem-xet-khoa-song-nghe-si-20261229i7845742/",
+      "source": "vietgiaitri.com",
+      "snippet": "",
+      "published": "20261229T081500Z",
+      "lang": "Vietnamese",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Alegerile și confruntările politice care vor testa piețele financiare în 2027 . De ce se anunță un an complicat pentru Europa și SUA",
+      "url": "https://www.digi24.ro/stiri/externe/ue/alegerile-si-confruntarile-politice-care-vor-testa-pietele-financiare-in-2027-de-ce-se-anunta-un-an-complicat-pentru-europa-si-sua-4096987",
+      "source": "digi24.ro",
+      "snippet": "",
+      "published": "20261229T080000Z",
+      "lang": "Romanian",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Uniunea Europeană riscă să intre în 2028 fără un nou buget . Patru scenarii și ce ar putea însemna acestea pentru România",
+      "url": "https://www.mediafax.ro/economic/uniunea-europeana-risca-sa-intre-in-2028-fara-un-nou-buget-patru-scenarii-si-ce-ar-putea-insemna-acestea-pentru-romania-23866975",
+      "source": "mediafax.ro",
+      "snippet": "",
+      "published": "20261229T080000Z",
+      "lang": "Romanian",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Lorenzo Silva : Una desesperada esperanza | El Diario Montas",
+      "url": "https://www.eldiariomontanes.es/opinion/lorenzo-silva-desesperada-esperanza-20261229000842-ntrc.html",
+      "source": "eldiariomontanes.es",
+      "snippet": "",
+      "published": "20261229T080000Z",
+      "lang": "Spanish",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Quách Ngọc Ngoan : Chưa giải quyết xong nợ nần nhưng không nhận vai bất",
+      "url": "https://kenh14.vn/quach-ngoc-ngoan-chua-giai-quyet-xong-no-nan-nhung-khong-nhan-vai-bat-chap-215261229121608465.chn",
+      "source": "kenh14.vn",
+      "snippet": "",
+      "published": "20261229T080000Z",
+      "lang": "Vietnamese",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": " « Протасов » в МХТ : Янковский и Пегова о новом спектакле",
+      "url": "https://www.5-tv.ru/news/5101874/anatomia-nescasta-ankovskij-ipegova-sygrali-semejnuu-dramu-vmkht/",
+      "source": "5-tv.ru",
+      "snippet": "",
+      "published": "20261229T073000Z",
+      "lang": "Russian",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Vatikan , Papa Leone bën thirrje për paqe dhe dashuri : Ti shërbejmë njerëzimit aty ku është i plagosur dhe i poshtëruar",
+      "url": "https://telegraf.al/bota-rajoni/vatikan-papa-leone-ben-thirrje-per-paqe-dhe-dashuri-ti-sherbejme-njerezimit-aty-ku-eshte-i-plagosur-dhe-i-poshteruar/",
+      "source": "telegraf.al",
+      "snippet": "",
+      "published": "20261229T073000Z",
+      "lang": "Albanian",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Regizorul Florin Şerban : „ Ridicol an din punct de vedere politic . Cred că filmul românesc a avut unul dintre cei mai buni ani din istorie  ",
+      "url": "https://www.stiripesurse.ro/anul-2026-regizorul-florin-serban_3947846",
+      "source": "stiripesurse.ro",
+      "snippet": "",
+      "published": "20261229T073000Z",
+      "lang": "Romanian",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Franca dhe Rusia protestuan ndaj Italisë për pushtimin e Vlorës më 1914",
+      "url": "https://www.botasot.info/historia-lajme/2563346/franca-dhe-rusia-protestuan-ndaj-italise-per-pushtimin-e-vlores-me-1914/",
+      "source": "botasot.info",
+      "snippet": "",
+      "published": "20261229T071500Z",
+      "lang": "Albanian",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "NYT Connections hints and answers for December 28 , Tips to solve  Connection # 1297 . ",
+      "url": "https://mashable.com/entertainment/nyt-connections-hint-answer-today-december-29-2026",
+      "source": "mashable.com",
+      "snippet": "",
+      "published": "20261229T071500Z",
+      "lang": "English",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Otomotiv sektöründe 2026 : Çinin yükselişi , fabrika kapanışları ve yeni ortaklıklar",
+      "url": "https://www.haberturk.com/ekonomi/otomotivde-dengeleri-degistiren-yil-3938546",
+      "source": "haberturk.com",
+      "snippet": "",
+      "published": "20261229T071500Z",
+      "lang": "Turkish",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Nga xhungla në Evropë , mafia shqiptare në qendër të trafikut të kokainës : Aleanca me  Ndrangheta - n",
+      "url": "https://maska.al/nga-xhungla-ne-evrope-mafia-shqiptare-ne-qender-te-trafikut-te-kokaines-aleanca-me-ndrangheta-n/",
+      "source": "maska.al",
+      "snippet": "",
+      "published": "20261229T071500Z",
+      "lang": "Albanian",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "NYT Connections hints today : Meanings for each word for Dec . 29 , 2026",
+      "url": "https://mashable.com/entertainment/nyt-connections-hints-meanings-december-29-2026",
+      "source": "mashable.com",
+      "snippet": "",
+      "published": "20261229T071500Z",
+      "lang": "English",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Roma , Fenerbahçeli Oosterwoldenin transferi için yeniden harekete geçti ! ",
+      "url": "https://www.haberturk.com/spor/foto/roma-fenerbahceli-oosterwolde-nin-transferi-icin-yeniden-harekete-gecti-3938560",
+      "source": "haberturk.com",
+      "snippet": "",
+      "published": "20261229T071500Z",
+      "lang": "Turkish",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "As I turn 80 , I despair of my generation . But I have real hope for the next | Polly Toynbee",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/29/80-generation-hope-had-it-all-wealth-health-polly-toynbee",
+      "source": "theguardian.com",
+      "snippet": "",
+      "published": "20261229T064500Z",
+      "lang": "English",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Lorenzo Silva : Una desesperada esperanza | El Norte de Castilla",
+      "url": "https://www.elnortedecastilla.es/opinion/lorenzo-silva-desesperada-esperanza-20261229000842-ntrc.html",
+      "source": "elnortedecastilla.es",
+      "snippet": "",
+      "published": "20261229T064500Z",
+      "lang": "Spanish",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": " « Карнавальная ночь »: какие сцены не вошли в фильм 1956 года",
+      "url": "https://life.ru/p/pugovkin-fokusnik-i-polit-kastryulya-kakoy-byla-karnavalnaya-noch-do-pravok",
+      "source": "life.ru",
+      "snippet": "",
+      "published": "20261229T061500Z",
+      "lang": "Russian",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Connections answer today Dec . 29 : hints for puzzle # 1297",
+      "url": "https://www.el-balad.com/17080766",
+      "source": "el-balad.com",
+      "snippet": "",
+      "published": "20261229T061500Z",
+      "lang": "English",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Valeo Foods weighs offloading snacks business after sale of Irish business",
+      "url": "https://www.irishtimes.com/business/2026/12/29/valeo-foods-weighs-offloading-snacks-business-after-sale-of-irish-business/",
+      "source": "irishtimes.com",
+      "snippet": "",
+      "published": "20261229T060000Z",
+      "lang": "English",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Anwar mahu baki setahun penggal dimanfaat sepenuhnya",
+      "url": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/29/anwar-mahu-baki-setahun-penggal-dimanfaat-sepenuhnya",
+      "source": "freemalaysiatoday.com",
+      "snippet": "",
+      "published": "20261229T060000Z",
+      "lang": "Malay",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Sulmi i SHBA në Kubë , mijëra qytetarë protestojnë në kryeqytetet evropiane",
+      "url": "https://pressonline.al/2026/12/29/sulmi-i-shba-ne-kube-mijera-qytetare-protestojne-ne-kryeqytetet-evropiane-vizion-plus/",
+      "source": "pressonline.al",
+      "snippet": "",
+      "published": "20261229T060000Z",
+      "lang": "Albanian",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Anwar , blok Borneo saling kukuh kedudukan selepas krisis BN",
+      "url": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/29/anwar-blok-borneo-saling-kukuh-kedudukan-selepas-krisis-bn",
+      "source": "freemalaysiatoday.com",
+      "snippet": "",
+      "published": "20261229T060000Z",
+      "lang": "Malay",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Gypsy Rose Blanchard Ex on If He Worried After Fight",
+      "url": "https://www.usmagazine.com/celebrity-news/news/gypsy-rose-blanchards-ex-on-if-hes-worried-after-fight/",
+      "source": "usmagazine.com",
+      "snippet": "",
+      "published": "20261229T060000Z",
+      "lang": "English",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Mijëra qytetarë protestojnë në kryeqytetet evropiane kundër sulmeve amerikane në Kubë",
+      "url": "https://www.shqiperia.com/blog/mijera-qytetare-protestojne-ne-kryeqytetet-evropiane-kunder-sulmeve-amerikane-ne-kube/",
+      "source": "shqiperia.com",
+      "snippet": "",
+      "published": "20261229T060000Z",
+      "lang": "Albanian",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "ดูดวงรายวัน 29 ธันวาคม 2569 เช็กดวงวันนี้ ดวงความรัก การงาน การเงิน",
+      "url": "https://horoscope.kapook.com/view/501658",
+      "source": "horoscope.kapook.com",
+      "snippet": "",
+      "published": "20261229T054500Z",
+      "lang": "Thai",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "หนังใหม่ ซีรีส์ใหม่ Netflix มกราคม 2570 ดูหนัง ดูซีรีส์ครบทุกแนว",
+      "url": "https://movie.kapook.com/view/501668",
+      "source": "movie.kapook.com",
+      "snippet": "",
+      "published": "20261229T054500Z",
+      "lang": "Thai",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Kuolys : kultūros žmonės kalba , kad viskas , kas rusiška , – toksiška , tai skamba barbariškai",
+      "url": "https://www.lrt.lt/naujienos/lietuvoje/2/3152118/kuolys-kulturos-zmones-kalba-kad-viskas-kas-rusiska-toksiska-tai-skamba-barbariskai",
+      "source": "lrt.lt",
+      "snippet": "",
+      "published": "20261229T051500Z",
+      "lang": "Lithuanian",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Owen Rahadiyan Bicara Pergerakan Persipura Jayapura di Bursa Transfer",
+      "url": "https://www.jawapos.com/sepak-bola-indonesia/2612290220/owen-rahadiyan-bicara-pergerakan-persipura-jayapura-di-bursa-transfer",
+      "source": "jawapos.com",
+      "snippet": "",
+      "published": "20261229T051500Z",
+      "lang": "Indonesian",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "12 เดือนแห่งแรงกดดัน วิกฤติสหรัฐ - คิวบา ก่อนทรัมป์สั่งเปิดฉากโจมตี",
+      "url": "https://www.dailynews.co.th/news/6472928/",
+      "source": "dailynews.co.th",
+      "snippet": "",
+      "published": "20261229T043000Z",
+      "lang": "Thai",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "  Gılgamış  la nasıl kandırdı ? - Ali Eyüboğlu",
+      "url": "https://www.milliyet.com.tr/yazarlar/ali-eyuboglu/gilgamisla-nasil-kandirdi-7832179",
+      "source": "milliyet.com.tr",
+      "snippet": "",
+      "published": "20261229T043000Z",
+      "lang": "Turkish",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Tuấn  thần đèn  cưỡng đoạt tài sản , ép nạn nhân vào trụ sở xã ký giấy tờ như thế nào ? ",
+      "url": "https://tienphong.vn/tuan-than-den-cuong-doat-tai-san-ep-nan-nhan-vao-tru-so-xa-ky-giay-to-nhu-the-nao-post1905397.tpo",
+      "source": "tienphong.vn",
+      "snippet": "",
+      "published": "20261229T043000Z",
+      "lang": "Vietnamese",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Pier Paolo Pasolini murder mystery reopened after 50 years amid claims filmmaker knew secrets powerful figures feared he would expose",
+      "url": "http://www.femalefirst.co.uk/celebrity/pier-paolo-pasolini-murder-mystery-reopened-after-50-years-amid-claims-filmmaker-knew-secrets-powerful-figures-feared-expose-1455762.html",
+      "source": "femalefirst.co.uk",
+      "snippet": "",
+      "published": "20261229T043000Z",
+      "lang": "English",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "World Today : ประเด็นข่าวต่างประเทศน่าติดตามวันนี้",
+      "url": "https://www.ryt9.com/s/iq/12865535",
+      "source": "ryt9.com",
+      "snippet": "",
+      "published": "20261229T040000Z",
+      "lang": "Thai",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "Huyền thoại võ lâm 2011 tái xuất sau 15 năm : Võ Lâm Cửu Mệnh tung phim AI , đua Top nhận iPhone 18 Pro Max",
+      "url": "https://gamek.vn/huyen-thoai-vo-lam-2011-tai-xuat-sau-15-nam-vo-lam-cuu-menh-tung-phim-ai-dua-top-nhan-iphone-18-pro-max-178261228201738161.chn%20title=",
+      "source": "gamek.vn",
+      "snippet": "",
+      "published": "20261229T040000Z",
+      "lang": "Vietnamese",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
+    {
+      "title": "พบบัญชีใหม่แห่เดิมพัน Polymarket ก่อนสหรัฐฯ ถล่มคิวบา",
+      "url": "https://www.ryt9.com/s/iq/12865558",
+      "source": "ryt9.com",
+      "snippet": "",
+      "published": "20261229T040000Z",
+      "lang": "Thai",
+      "collected_utc": "2026-12-30T07:42:41+00:00"
+    },
     {
       "title": "Slovakia, Roma, and Hungarians",
       "url": "https://rroma.org/slovakia-roma-and-hungarians/?utm_source=rss&utm_medium=rss&utm_campaign=slovakia-roma-and-hungarians",
