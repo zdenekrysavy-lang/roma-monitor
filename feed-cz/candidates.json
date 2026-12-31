@@ -1,38 +1,128 @@
 {
-  "generated_utc": "2026-12-31T02:00:33+00:00",
-  "count": 28,
+  "generated_utc": "2026-12-31T07:47:14+00:00",
+  "count": 37,
   "sources": {
     "profile": "cz",
-    "google_news": 210,
+    "google_news": 222,
     "google_news_status": "ok",
     "gdelt": 0,
     "gdelt_status": "disabled",
     "gdelt_note": "GDELT je v tomto profilu vypnutý",
     "feeds": 1,
     "sections": 0,
-    "news_feeds": 3,
+    "news_feeds": 1,
     "watch": 2,
-    "before_dedup": 73,
-    "total": 59,
-    "skipped_seen": 31,
-    "gn_resolved": 25,
-    "gn_resolve_tried": 25,
+    "before_dedup": 71,
+    "total": 57,
+    "skipped_seen": 46,
+    "gn_resolved": 11,
+    "gn_resolve_tried": 11,
     "dropped_after_resolve": 0,
-    "new": 28,
-    "carried_over": 0,
+    "new": 11,
+    "carried_over": 26,
     "window_start": "2026-12-30T07:47:00+00:00",
-    "publish_run": false,
+    "publish_run": true,
     "vps_trigger": "ok"
   },
   "candidates": [
     {
-      "title": "Z problémové ubytovny v Drahomyšli bude kulturně-kreativní centrum i byty pro seniory, rozhodla obec",
-      "url": "https://www.irozhlas.cz/zpravy-domov/z-problemove-ubytovny-v-drahomysli-bude-kulturne-kreativni-centrum-i-byty-pro_2612302109_aru",
-      "source": "https://www.irozhlas.cz/rss/irozhlas",
-      "snippet": "Obec Lipno letos v září odkoupila problémovou ubytovnu na návsi v Drahomyšli. Ze svého rozpočtu za ni zaplatila 7 600 000 korun. Pod předchozími majiteli ubytovna fungovala od podzimu roku 2025. Místní si ale dlouhodobě stěžovali na hluk a konflikty s některými ubytovanými. V budově chce teď obec vy",
-      "published": "Wed, 30 Dec 2026 21:09:00 +0100",
+      "title": "Dan Drápal / Český rasismus - Křesťan dnes",
+      "url": "https://www.krestandnes.cz/dan-drapal-cesky-rasismus/",
+      "source": "Křesťan dnes",
+      "snippet": "Dan Drápal / Český rasismus Křesťan dnes",
+      "published": "Thu, 31 Dec 2026 07:15:00 GMT",
       "lang": "cs",
-      "collected_utc": "2026-12-31T02:00:33+00:00"
+      "collected_utc": "2026-12-31T07:47:14+00:00"
+    },
+    {
+      "title": "„Kolik Romů máte ve třídách?“ Ředitelé škol opět počítají, řídit se mají vzhledem - Blesk.cz",
+      "url": "https://www.blesk.cz/galerie/zpravy-domaci/806086/kolik-romu-mate-ve-tridach-reditele-skol-opet-pocitaji-ridit-se-maji-vzhledem?foto=7",
+      "source": "Blesk.cz",
+      "snippet": "„Kolik Romů máte ve třídách?“ Ředitelé škol opět počítají, řídit se mají vzhledem Blesk.cz",
+      "published": "Wed, 30 Dec 2026 16:31:33 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-31T07:47:14+00:00"
+    },
+    {
+      "title": "„Ku*vy, táhněte!“ Neonacisté číhali na pochod Prague Pride s nadávkami a vejci - Blesk.cz",
+      "url": "https://www.blesk.cz/galerie/regiony-praha/674095/ku-vy-tahnete-neonaciste-cihali-na-pochod-prague-pride-s-nadavkami-a-vejci?foto=92",
+      "source": "Blesk.cz",
+      "snippet": "„Ku*vy, táhněte!“ Neonacisté číhali na pochod Prague Pride s nadávkami a vejci Blesk.cz",
+      "published": "Wed, 30 Dec 2026 21:44:16 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-31T07:47:14+00:00"
+    },
+    {
+      "title": "Superdávka často lidi vrhá do ještě větší bídy. Rodinám hrozí i ztráta bydlení - Deník.cz",
+      "url": "https://www.denik.cz/ekonomika/superdavka-kritika-lidi-vrha-do-jeste-vetsi-bidy/",
+      "source": "Deník.cz",
+      "snippet": "Superdávka často lidi vrhá do ještě větší bídy. Rodinám hrozí i ztráta bydlení Deník.cz",
+      "published": "Wed, 30 Dec 2026 09:00:59 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-31T07:47:14+00:00"
+    },
+    {
+      "title": "Kdy mám nárok na příspěvek na bydlení? Může mi „pracák“ proplatit jazykový kurz? Odpovědi odbornic z Horké linky! - Blesk.cz",
+      "url": "https://www.blesk.cz/galerie/zpravy-domaci/1003470/kdy-mam-narok-na-prispevek-na-bydleni-muze-mi-pracak-proplatit-jazykovy-kurz-odpovedi-odbornic-z-horke-linky?foto=2",
+      "source": "Blesk.cz",
+      "snippet": "Kdy mám nárok na příspěvek na bydlení? Může mi „pracák“ proplatit jazykový kurz? Odpovědi odbornic z Horké linky! Blesk.cz",
+      "published": "Wed, 30 Dec 2026 23:15:23 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-31T07:47:14+00:00"
+    },
+    {
+      "title": "Špatně spočítaná podpora? Hrají při žádosti o příspěvek na bydlení roli úspory? Další odpovědi Odborníků na telefonu - Blesk.cz",
+      "url": "https://www.blesk.cz/galerie/zpravy-domaci/1231058/spatne-spocitana-podpora-hraji-pri-zadosti-o-prispevek-na-bydleni-roli-uspory-dalsi-odpovedi-odborniku-na-telefonu?foto=4",
+      "source": "Blesk.cz",
+      "snippet": "Špatně spočítaná podpora? Hrají při žádosti o příspěvek na bydlení roli úspory? Další odpovědi Odborníků na telefonu Blesk.cz",
+      "published": "Wed, 30 Dec 2026 15:23:29 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-31T07:47:14+00:00"
+    },
+    {
+      "title": "V Číně skončilo finále ENJOY AI. Mladí soutěžili s roboty i drony - Objevit.cz",
+      "url": "https://www.objevit.cz/v-cine-skoncilo-finale-enjoy-ai-mladi-soutezili-s-roboty-i-drony-t1013686",
+      "source": "Objevit.cz",
+      "snippet": "V Číně skončilo finále ENJOY AI. Mladí soutěžili s roboty i drony Objevit.cz",
+      "published": "Thu, 31 Dec 2026 02:17:24 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-31T07:47:14+00:00"
+    },
+    {
+      "title": "BKW podpoří stavbu bateriového úložiště v Polsku. Investorům zaručí minimální příjem - Objevit.cz",
+      "url": "https://www.objevit.cz/bkw-podpori-stavbu-baterioveho-uloziste-v-polsku-investorum-zaruci-minimalni-prijem-t1013694",
+      "source": "Objevit.cz",
+      "snippet": "BKW podpoří stavbu bateriového úložiště v Polsku. Investorům zaručí minimální příjem Objevit.cz",
+      "published": "Thu, 31 Dec 2026 06:37:35 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-31T07:47:14+00:00"
+    },
+    {
+      "title": "Z problémové ubytovny v Drahomyšli bude kulturně-kreativní centrum i byty pro seniory, rozhodla obec - iROZHLAS",
+      "url": "https://www.irozhlas.cz/zpravy-domov/z-problemove-ubytovny-v-drahomysli-bude-kulturne-kreativni-centrum-i-byty-pro_2612302109_aru",
+      "source": "iROZHLAS",
+      "snippet": "Z problémové ubytovny v Drahomyšli bude kulturně-kreativní centrum i byty pro seniory, rozhodla obec iROZHLAS",
+      "published": "Wed, 30 Dec 2026 20:09:00 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-31T07:47:14+00:00"
+    },
+    {
+      "title": "Ženu s 25letou praxí firma odmítla, případ řešil ombudsman. Za věkovou diskriminaci lze získat odškodnění - Poznatsvet.cz",
+      "url": "https://www.poznatsvet.cz/kultura-a-umeni/zamestnani-po-padesatce-diskriminace-kvuli-veku-odskodneni/",
+      "source": "Poznatsvet.cz",
+      "snippet": "Ženu s 25letou praxí firma odmítla, případ řešil ombudsman. Za věkovou diskriminaci lze získat odškodnění Poznatsvet.cz",
+      "published": "Thu, 31 Dec 2026 04:42:40 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-31T07:47:14+00:00"
+    },
+    {
+      "title": "Muzeum romské kultury shání peníze na portrét romské zpěvačky Věry Bílé – fotogalerie - Plzeňská Drbna",
+      "url": "https://plzenska.drbna.cz/galerie/clanek/538146-muzeum-romske-kultury-shani-penize-na-portret-romske-zpevacky-very-bile.html?zpet=%2Fzpravy%2F16466-muzeum-romske-kultury-shani-penize-na-portret-romske-zpevacky-very-bile.html",
+      "source": "Plzeňská Drbna",
+      "snippet": "Muzeum romské kultury shání peníze na portrét romské zpěvačky Věry Bílé – fotogalerie Plzeňská Drbna",
+      "published": "Wed, 30 Dec 2026 16:52:05 GMT",
+      "lang": "cs",
+      "collected_utc": "2026-12-31T07:47:14+00:00"
     },
     {
       "title": "Maďarskem otřásla vražda devítileté romské dívky. Pachatel ji střelil brokovnicí do hlavy",
@@ -40,15 +130,6 @@
       "source": "https://www.novinky.cz/rss",
       "snippet": "Šestapadesátiletý muž z obce Zalaszentbalázs na západě Maďarska zasáhl ve středu večer výstřelem z nelegálně držené brokovnice devítiletou romskou dívku ze sousedství přímo do hlavy. Navzdory rychlé lékařské pomoci dívka zraněním na místě podlehla.",
       "published": "Wed, 30 Dec 2026 23:48:10 +0100",
-      "lang": "cs",
-      "collected_utc": "2026-12-31T02:00:33+00:00"
-    },
-    {
-      "title": "Superdávka často lidi vrhá do ještě větší bídy. Rodinám hrozí i ztráta bydlení",
-      "url": "https://www.denik.cz/ekonomika/superdavka-kritika-lidi-vrha-do-jeste-vetsi-bidy/?utm_source=rss&utm_medium=feed-vse&utm_campaign=www.denik.cz&utm_content=ekonomika",
-      "source": "https://www.denik.cz/rss/zpravy.html",
-      "snippet": "Superdávka měla zjednodušit systém sociálních dávek a pomoci lidem v nouzi. Místo toho některé domácnosti přivádí do dluhů a připravuje je o střechu nad hlavou. Sociální pracovníci popisují měsíce čekání na peníze, opakované dokládání stejných dokumentů i rodiny, kterým po zaplacení nájmu nezbývá na",
-      "published": "Wed, 30 Dec 2026 10:00:00 +0100",
       "lang": "cs",
       "collected_utc": "2026-12-31T02:00:33+00:00"
     },
