@@ -1,30 +1,345 @@
 {
-  "generated_utc": "2027-01-01T02:07:33+00:00",
-  "count": 351,
+  "generated_utc": "2027-01-01T07:44:09+00:00",
+  "count": 385,
   "sources": {
     "profile": "world",
-    "google_news": 226,
+    "google_news": 228,
     "google_news_status": "ok",
     "gdelt": 250,
     "gdelt_status": "ok",
     "gdelt_note": "",
-    "feeds": 33,
+    "feeds": 34,
     "sections": 4,
     "news_feeds": 0,
     "watch": 7,
-    "before_dedup": 498,
-    "total": 435,
-    "skipped_seen": 61,
-    "gn_resolved": 160,
-    "gn_resolve_tried": 163,
-    "dropped_after_resolve": 23,
-    "new": 351,
-    "carried_over": 0,
+    "before_dedup": 501,
+    "total": 444,
+    "skipped_seen": 409,
+    "gn_resolved": 27,
+    "gn_resolve_tried": 27,
+    "dropped_after_resolve": 0,
+    "new": 35,
+    "carried_over": 350,
     "window_start": "2026-12-31T07:42:56+00:00",
-    "publish_run": false,
+    "publish_run": true,
     "vps_trigger": "ok"
   },
   "candidates": [
+    {
+      "title": "Srećna 2027. godina! Neka nas vode vera, nada i ljubav!",
+      "url": "https://rominfomedia.rs/2027/01/01/srecna-2027-godina-neka-nas-vode-vera-nada-i-ljubav/",
+      "source": "https://rominfomedia.rs/feed/",
+      "snippet": "Nova 2027. godina donosi nove početke, nove nade i priliku da zajedno gradimo bolju budućnost. Redakcija portala ROMinfomedia svim čitaocima, saradnicima i prijateljima želi srećnu, zdravu, mirnu i blagoslovenu Novu godinu! Neka 2027. bude godina u kojoj će biti više ljubavi, solidarnosti, razumevan",
+      "published": "Fri, 01 Jan 2027 05:49:46 +0000",
+      "lang": "sr",
+      "collected_utc": "2027-01-01T07:44:09+00:00"
+    },
+    {
+      "title": "Muž v Maďarsku zastrelil rómske dievča. Na internete zverejňoval rasistické vyhrážky - Refresher News",
+      "url": "https://news.refresher.sk/219427-Muz-v-Madarsku-zastrelil-romske-dievca-Na-internete-zverejnoval-rasisticke-vyhrazky/gallery/1?return=image-1",
+      "source": "Refresher News",
+      "snippet": "Muž v Maďarsku zastrelil rómske dievča. Na internete zverejňoval rasistické vyhrážky Refresher News",
+      "published": "Fri, 01 Jan 2027 05:23:39 GMT",
+      "lang": "sk",
+      "collected_utc": "2027-01-01T07:44:09+00:00"
+    },
+    {
+      "title": "Polícia zásah v Zborove nezvládla, tvrdí splnomocnenec pre Rómov - fotogaléria 1 - Aktuality",
+      "url": "https://www.aktuality.sk/foto/491031/policia-zasah-v-zborove-nezvladla-tvrdi-vladny-splnomocnenec-pre-romov/1/detail/",
+      "source": "Aktuality",
+      "snippet": "Polícia zásah v Zborove nezvládla, tvrdí splnomocnenec pre Rómov - fotogaléria 1 Aktuality",
+      "published": "Thu, 31 Dec 2026 17:19:44 GMT",
+      "lang": "sk",
+      "collected_utc": "2027-01-01T07:44:09+00:00"
+    },
+    {
+      "title": "Kiska: Ak sa nebude dariť Rómom, nebude sa dariť ani Slovensku - fotogaléria 1 - Aktuality",
+      "url": "https://www.aktuality.sk/foto/501221/kiska-ak-sa-nebude-darit-romom-nebude-sa-darit-ani-slovensku/1/detail/",
+      "source": "Aktuality",
+      "snippet": "Kiska: Ak sa nebude dariť Rómom, nebude sa dariť ani Slovensku - fotogaléria 1 Aktuality",
+      "published": "Thu, 31 Dec 2026 12:43:55 GMT",
+      "lang": "sk",
+      "collected_utc": "2027-01-01T07:44:09+00:00"
+    },
+    {
+      "title": "B.Ondruš: Problematiku Rómov splnomocnenec vlády nezvláda - fotogaléria 3 - Aktuality",
+      "url": "https://www.aktuality.sk/foto/194090/b-ondrus-splnomocnenec-vlady-pre-romov-nezvlada-svoju-pracu/3/detail/",
+      "source": "Aktuality",
+      "snippet": "B.Ondruš: Problematiku Rómov splnomocnenec vlády nezvláda - fotogaléria 3 Aktuality",
+      "published": "Thu, 31 Dec 2026 04:46:16 GMT",
+      "lang": "sk",
+      "collected_utc": "2027-01-01T07:44:09+00:00"
+    },
+    {
+      "title": "Konflikty na hranici - Slovenskí Rómovia napádajú rakúskych strážnikov - fotogaléria 1 - Aktuality",
+      "url": "https://www.aktuality.sk/foto/189989/konflikty-na-hranici-slovenski-romovia-napadaju-rakuskych-straznikov/1/detail/",
+      "source": "Aktuality",
+      "snippet": "Konflikty na hranici - Slovenskí Rómovia napádajú rakúskych strážnikov - fotogaléria 1 Aktuality",
+      "published": "Thu, 31 Dec 2026 04:43:29 GMT",
+      "lang": "sk",
+      "collected_utc": "2027-01-01T07:44:09+00:00"
+    },
+    {
+      "title": "DW News. . A 9-year-old Roma girl was shot dead in Hungary, prompting calls for a probe into a racist motive. #dwnews - Facebook",
+      "url": "https://www.facebook.com/deutschewellenews/videos/a-9-year-old-roma-girl-was-shot-dead-in-hungary-prompting-calls-for-a-probe-into/1683996876526068/",
+      "source": "Facebook",
+      "snippet": "DW News. . A 9-year-old Roma girl was shot dead in Hungary, prompting calls for a probe into a racist motive. #dwnews Facebook",
+      "published": "Fri, 01 Jan 2027 05:32:04 GMT",
+      "lang": "en",
+      "collected_utc": "2027-01-01T07:44:09+00:00"
+    },
+    {
+      "title": "Man shoots dead a nine-year-old Roma girl in Hungary - 104.1 WIKY",
+      "url": "https://wiky.com/2026/12/31/man-shoots-dead-a-nine-year-old-roma-girl-in-hungary/",
+      "source": "104.1 WIKY",
+      "snippet": "Man shoots dead a nine-year-old Roma girl in Hungary 104.1 WIKY",
+      "published": "Thu, 31 Dec 2026 08:44:16 GMT",
+      "lang": "en",
+      "collected_utc": "2027-01-01T07:44:09+00:00"
+    },
+    {
+      "title": "Hungary prime minister calls for racism probe in Roma girl killing - qz.com",
+      "url": "https://qz.com/hungary-prime-minister-racism-probe-roma-girl-killing-123126",
+      "source": "qz.com",
+      "snippet": "Hungary prime minister calls for racism probe in Roma girl killing qz.com",
+      "published": "Fri, 01 Jan 2027 04:46:19 GMT",
+      "lang": "en",
+      "collected_utc": "2027-01-01T07:44:09+00:00"
+    },
+    {
+      "title": "Nine-year-old Roma girl shot dead between parents in Hungary - Minute Mirror",
+      "url": "https://minutemirror.com.pk/nine-year-old-roma-girl-shot-dead-between-parents-in-hungary-681985/",
+      "source": "Minute Mirror",
+      "snippet": "Nine-year-old Roma girl shot dead between parents in Hungary Minute Mirror",
+      "published": "Fri, 01 Jan 2027 06:42:22 GMT",
+      "lang": "en",
+      "collected_utc": "2027-01-01T07:44:09+00:00"
+    },
+    {
+      "title": "A roma önkormányzat elnöke: Hat töltény volt a zalaszentbalázsi lövöldöző zsebében - Telex",
+      "url": "https://telex.hu/belfold/2026/12/31/zalaszentbalazs-emberoles-9-eves-roma-lany-helyszini-riport",
+      "source": "Telex",
+      "snippet": "A roma önkormányzat elnöke: Hat töltény volt a zalaszentbalázsi lövöldöző zsebében Telex",
+      "published": "Thu, 31 Dec 2026 12:58:36 GMT",
+      "lang": "hu",
+      "collected_utc": "2027-01-01T07:44:09+00:00"
+    },
+    {
+      "title": "Meggyilkoltak egy kilencéves roma kislányt Zalaszentbalázson – a rasszista indíték kivizsgálását követelik - WMN",
+      "url": "https://wmn.hu/cikk/68924/",
+      "source": "WMN",
+      "snippet": "Meggyilkoltak egy kilencéves roma kislányt Zalaszentbalázson – a rasszista indíték kivizsgálását követelik WMN",
+      "published": "Thu, 31 Dec 2026 09:20:45 GMT",
+      "lang": "hu",
+      "collected_utc": "2027-01-01T07:44:09+00:00"
+    },
+    {
+      "title": "MROÖ: Egy ártatlan gyermek erőszakos halála nem csupán a roma közösség, hanem az egész magyar társadalom tragédiája - Hírstart",
+      "url": "https://www.hirstart.hu/hk/20261231_reagalt_az_orszagos_roma_onkormanyzat_az_egesz_magyar_tarsadalom_tragediaja_a_zalaszentbalazsi_gyermekgyilkossa",
+      "source": "Hírstart",
+      "snippet": "MROÖ: Egy ártatlan gyermek erőszakos halála nem csupán a roma közösség, hanem az egész magyar társadalom tragédiája Hírstart",
+      "published": "Thu, 31 Dec 2026 06:15:20 GMT",
+      "lang": "hu",
+      "collected_utc": "2027-01-01T07:44:09+00:00"
+    },
+    {
+      "title": "❗️A 2010 előtti romagyilkosságok időszakát idézik a történtek — erre hívta fel a figyelmet a Romák Országos Önkormányzatának elnöke és a roma nemzetiségi szószóló! - Facebook",
+      "url": "https://www.facebook.com/deakdanielemez/posts/a-2010-el%C5%91tti-romagyilkoss%C3%A1gok-id%C5%91szak%C3%A1t-id%C3%A9zik-a-t%C3%B6rt%C3%A9ntek-erre-h%C3%ADvta-fel-a-fig/1748334756650547/",
+      "source": "Facebook",
+      "snippet": "❗️A 2010 előtti romagyilkosságok időszakát idézik a történtek — erre hívta fel a figyelmet a Romák Országos Önkormányzatának elnöke és a roma nemzetiségi szószóló! Facebook",
+      "published": "Thu, 31 Dec 2026 12:26:01 GMT",
+      "lang": "hu",
+      "collected_utc": "2027-01-01T07:44:09+00:00"
+    },
+    {
+      "title": "El primer ministro de Hungría pide \"calma\" tras el asesinato a tiros de una niña gitana de 9 años - Telecinco",
+      "url": "https://www.telecinco.es/noticias/sucesos/20261231/primer-ministro-hungria-pide-calma-asesinato-tiros-menor-gitana_18_021083048.html",
+      "source": "Telecinco",
+      "snippet": "El primer ministro de Hungría pide \"calma\" tras el asesinato a tiros de una niña gitana de 9 años Telecinco",
+      "published": "Thu, 31 Dec 2026 17:33:07 GMT",
+      "lang": "es",
+      "collected_utc": "2027-01-01T07:44:09+00:00"
+    },
+    {
+      "title": "Nekane Amaya hoy: a las 22:05 en ETB4 - Mundo Deportivo",
+      "url": "https://www.mundodeportivo.com/guia-tv/programa/nekane-amaya-etb4",
+      "source": "Mundo Deportivo",
+      "snippet": "Nekane Amaya hoy: a las 22:05 en ETB4 Mundo Deportivo",
+      "published": "Fri, 01 Jan 2027 05:05:10 GMT",
+      "lang": "es",
+      "collected_utc": "2027-01-01T07:44:09+00:00"
+    },
+    {
+      "title": "Une fillette rom de 9 ans abattue par un voisin en Hongrie - 20 Minutes",
+      "url": "https://www.20minutes.fr/monde/4272897-20261231-hongrie-fillette-rom-9-ans-abattue-voisin-tenu-propos-racistes-reseaux-sociaux",
+      "source": "20 Minutes",
+      "snippet": "Une fillette rom de 9 ans abattue par un voisin en Hongrie 20 Minutes",
+      "published": "Thu, 31 Dec 2026 12:17:00 GMT",
+      "lang": "fr",
+      "collected_utc": "2027-01-01T07:44:09+00:00"
+    },
+    {
+      "title": "Мъж застреля 9-годишно момиче от ромски произход в Унгария - BulNews",
+      "url": "https://www.bulnews.bg/article/524857",
+      "source": "BulNews",
+      "snippet": "Мъж застреля 9-годишно момиче от ромски произход в Унгария BulNews",
+      "published": "Fri, 01 Jan 2027 07:10:00 GMT",
+      "lang": "bg",
+      "collected_utc": "2027-01-01T07:44:09+00:00"
+    },
+    {
+      "title": "В Заласентбалаж застреляха 9-годишно ромско момиче; имало сигнал за заплахи - https://dunav24.com/",
+      "url": "https://dunav24.com/v-zalasentbalazh-zastrelyaha-9-godishno-romsko-momiche-imalo-signal-za-zaplahi",
+      "source": "https://dunav24.com/",
+      "snippet": "В Заласентбалаж застреляха 9-годишно ромско момиче; имало сигнал за заплахи https://dunav24.com/",
+      "published": "Wed, 30 Dec 2026 08:00:00 GMT",
+      "lang": "bg",
+      "collected_utc": "2027-01-01T07:44:09+00:00"
+    },
+    {
+      "title": "Τραγωδία στην Ουγγαρία: 56χρονος σκότωσε 9χρονη Ρομά μπροστά στους γονείς της - Εξετάζεται ρατσιστικό κίνητρο - HuffPost Greece",
+      "url": "https://www.huffingtonpost.gr/diethnes/tragodia-stin-oungaria-56chronos/",
+      "source": "HuffPost Greece",
+      "snippet": "Τραγωδία στην Ουγγαρία: 56χρονος σκότωσε 9χρονη Ρομά μπροστά στους γονείς της - Εξετάζεται ρατσιστικό κίνητρο HuffPost Greece",
+      "published": "Fri, 01 Jan 2027 06:30:20 GMT",
+      "lang": "el",
+      "collected_utc": "2027-01-01T07:44:09+00:00"
+    },
+    {
+      "title": "Ρατσιστική επίθεση στην Ουγγαρία: 56χρονος σκότωσε εν ψυχρώ 9χρονη Ρομά μπροστά στους γονείς της – Είχαν - Το Κουτί της Πανδώρας",
+      "url": "https://www.koutipandoras.gr/article/ratsistiki-epithesi-stin-oungaria-56chronos-skotose-en-psychro-9chroni-roma-brosta-stous-goneis-tis-eichan-proigithei-apeiles/",
+      "source": "Το Κουτί της Πανδώρας",
+      "snippet": "Ρατσιστική επίθεση στην Ουγγαρία: 56χρονος σκότωσε εν ψυχρώ 9χρονη Ρομά μπροστά στους γονείς της – Είχαν Το Κουτί της Πανδώρας",
+      "published": "Thu, 31 Dec 2026 17:47:29 GMT",
+      "lang": "el",
+      "collected_utc": "2027-01-01T07:44:09+00:00"
+    },
+    {
+      "title": "Uroczystości upamiętniające 85. rocznicę likwidacji obozu cygańskiego w Kuźni Romów | Muzuem Tradycji Niepodległościowych - UMŁ",
+      "url": "https://uml.lodz.pl/lato-w-lodzi/kalendarz-letnich-wydarzen/wydarzenie/uroczystosci-upamietniajace-85-rocznice-likwidacji-obozu-cyganskiego-w-kuzni-romow-muzuem-tradycji-niepodleglosciowych-id188983/2027/01/8/",
+      "source": "UMŁ",
+      "snippet": "Uroczystości upamiętniające 85. rocznicę likwidacji obozu cygańskiego w Kuźni Romów | Muzuem Tradycji Niepodległościowych UMŁ",
+      "published": "Fri, 01 Jan 2027 04:26:01 GMT",
+      "lang": "pl",
+      "collected_utc": "2027-01-01T07:44:09+00:00"
+    },
+    {
+      "title": "Wszystkich Świętych - obchody w tradycji romskiej - Dziennik Zachodni",
+      "url": "https://dziennikzachodni.pl/tak-romowie-obchodza-wszystkich-swietych-w-katowicach-pijemy-wodke-i-jemy-przy-grobach-za-dusze-naszych-bliskich/gh/c1-18915525/7",
+      "source": "Dziennik Zachodni",
+      "snippet": "Wszystkich Świętych - obchody w tradycji romskiej Dziennik Zachodni",
+      "published": "Fri, 01 Jan 2027 03:07:43 GMT",
+      "lang": "pl",
+      "collected_utc": "2027-01-01T07:44:09+00:00"
+    },
+    {
+      "title": "Muzeum Auschwitz odpowiada na artykuł \"Newsweeka\" - wPolityce.pl",
+      "url": "https://wpolityce.pl/media/muzeum-auschwitz-odpowiada-na-artykul-newsweeka,418987",
+      "source": "wPolityce.pl",
+      "snippet": "Muzeum Auschwitz odpowiada na artykuł \"Newsweeka\" wPolityce.pl",
+      "published": "Thu, 31 Dec 2026 20:11:48 GMT",
+      "lang": "pl",
+      "collected_utc": "2027-01-01T07:44:09+00:00"
+    },
+    {
+      "title": "Program tv dla Charlie Chaplin: duch włóczęgi - Pilot WP",
+      "url": "https://pilot.wp.pl/program-tv/film/charlie-chaplin-duch-wloczegi-9f7dac20bffede19f200b9ea38c88e9e",
+      "source": "Pilot WP",
+      "snippet": "Program tv dla Charlie Chaplin: duch włóczęgi Pilot WP",
+      "published": "Fri, 01 Jan 2027 01:47:45 GMT",
+      "lang": "pl",
+      "collected_utc": "2027-01-01T07:44:09+00:00"
+    },
+    {
+      "title": "Pytanie na śniadanie: Patrycja i Tomasz Runo o romskim Sylwestrze i noworocznych tradycjach - TVP VOD",
+      "url": "https://vod.tvp.pl/programy,88/pytanie-na-sniadanie-odcinki,2542729/odcinek-612,S06E612,3677690",
+      "source": "TVP VOD",
+      "snippet": "Pytanie na śniadanie: Patrycja i Tomasz Runo o romskim Sylwestrze i noworocznych tradycjach TVP VOD",
+      "published": "Wed, 30 Dec 2026 08:00:00 GMT",
+      "lang": "pl",
+      "collected_utc": "2027-01-01T07:44:09+00:00"
+    },
+    {
+      "title": "Criança cigana de nove anos morta a tiro na Hungria - Renascença",
+      "url": "https://rr.pt/noticia/mundo/2026/12/31/crianca-cigana-de-nove-anos-morta-a-tiro-na-hungria/499505/",
+      "source": "Renascença",
+      "snippet": "Criança cigana de nove anos morta a tiro na Hungria Renascença",
+      "published": "Thu, 31 Dec 2026 15:14:00 GMT",
+      "lang": "pt",
+      "collected_utc": "2027-01-01T07:44:09+00:00"
+    },
+    {
+      "title": "SD kritiska mot romska gravar på kyrkogård i Malmö - TV4 Nyheterna",
+      "url": "https://www.tv4.se/klipp/va/20913321/sd-kritiska-mot-romska-gravar-pa-kyrkogard-i-malmo",
+      "source": "TV4 Nyheterna",
+      "snippet": "SD kritiska mot romska gravar på kyrkogård i Malmö TV4 Nyheterna",
+      "published": "Thu, 31 Dec 2026 11:49:52 GMT",
+      "lang": "sv",
+      "collected_utc": "2027-01-01T07:44:09+00:00"
+    },
+    {
+      "title": "Λαμία : Άφησε μόνο στο σπίτι ένα μωρό 2 μηνών και απείλησε με μαχαίρι νεωκόρο και εθελοντή στην εκκλησία",
+      "url": "https://kosmoslarissa.gr/ellada/lamia-afise-mono-sto-spiti-ena-moro-2-minon-kai-apeilise-me-machairi-neokoro-kai-ethelonti-stin-ekklisia/",
+      "source": "kosmoslarissa.gr",
+      "snippet": "",
+      "published": "20270101T071500Z",
+      "lang": "Greek",
+      "collected_utc": "2027-01-01T07:44:09+00:00"
+    },
+    {
+      "title": "Persipura Bajak Bek Garudayaksa FC , Aldo Kembali ke Championship",
+      "url": "https://www.jawapos.com/sepak-bola-indonesia/2701010174/persipura-bajak-bek-garudayaksa-fc-aldo-kembali-ke-championship",
+      "source": "jawapos.com",
+      "snippet": "",
+      "published": "20270101T071500Z",
+      "lang": "Indonesian",
+      "collected_utc": "2027-01-01T07:44:09+00:00"
+    },
+    {
+      "title": "QX Ledarstick : Hopefully the Center wants to keep its distance",
+      "url": "https://thecolu.mn/6718/qx-ledarstick-hopefully-the-center-wants-to-keep-its-distance/",
+      "source": "thecolu.mn",
+      "snippet": "",
+      "published": "20270101T071500Z",
+      "lang": "English",
+      "collected_utc": "2027-01-01T07:44:09+00:00"
+    },
+    {
+      "title": "Ουγγαρία : 56χρονος πυροβόλησε και σκότωσε 9χρονη Ρομά",
+      "url": "https://www.philenews.com/kosmos/article/1815479/skines-sok-stin-oungaria-56chronos-pirovolise-ke-skotose-9chroni-roma-brosta-stous-gonis-tis-ichan-proigithi-ratsistikes-apiles/",
+      "source": "philenews.com",
+      "snippet": "",
+      "published": "20270101T063000Z",
+      "lang": "Greek",
+      "collected_utc": "2027-01-01T07:44:09+00:00"
+    },
+    {
+      "title": "Anul nu a început dintotdeauna la 1 ianuarie . Cum au ajuns oamenii să sărbătorească Revelionul în noaptea de 31 decembrie și ce legătură are Roma antică",
+      "url": "https://mesagerul.ro/politica/anul-nu-a-inceput-dintotdeauna-la-1-ianuarie-cum-au-ajuns-oamenii-sa-sarbatoreasca-revelionul-in-noaptea-de-31-decembrie-si-ce-legatura-are-roma-antica",
+      "source": "mesagerul.ro",
+      "snippet": "",
+      "published": "20270101T043000Z",
+      "lang": "Romanian",
+      "collected_utc": "2027-01-01T07:44:09+00:00"
+    },
+    {
+      "title": "Otrasná vražda v Maďarsku . Muž prišiel k susedom a bez varovania zastrelil deväťročné dievčatko",
+      "url": "https://cedarnews.net/slovenske-spravy/1384836/otrasna-vrazda-madarsku-muz-prisiel-susedom-varovania/",
+      "source": "cedarnews.net",
+      "snippet": "",
+      "published": "20270101T034500Z",
+      "lang": "Slovak",
+      "collected_utc": "2027-01-01T07:44:09+00:00"
+    },
+    {
+      "title": "Magyar Péter : most az együttérzésnek , az összefogásnak és a törvényes rend megőrzésének van itt az ideje",
+      "url": "https://marcaliportal.hu/mti-hirek/84796-magyar-peter-most-az-egyutterzesnek-az-osszefogasnak-es-a-torvenyes-rend-megorzesenek-van-itt-az-ideje",
+      "source": "marcaliportal.hu",
+      "snippet": "",
+      "published": "20270101T023000Z",
+      "lang": "Hungarian",
+      "collected_utc": "2027-01-01T07:44:09+00:00"
+    },
     {
       "title": "Happy New-Year!",
       "url": "https://rroma.org/happy-new-year/?utm_source=rss&utm_medium=rss&utm_campaign=happy-new-year",
@@ -1426,15 +1741,6 @@
       "source": "Jornal de Notícias",
       "snippet": "Menina cigana morta a tiro por vizinho na Hungria Jornal de Notícias",
       "published": "Thu, 31 Dec 2026 15:06:00 GMT",
-      "lang": "pt",
-      "collected_utc": "2027-01-01T02:07:33+00:00"
-    },
-    {
-      "title": "Criança cigana de nove anos morta a tiro na Hungria - Renascença",
-      "url": "https://rr.pt/noticia/mundo/2026/12/31/crianca-cigana-de-nove-anos-morta-a-tiro-na-hungria/499505/",
-      "source": "Renascença",
-      "snippet": "Criança cigana de nove anos morta a tiro na Hungria Renascença",
-      "published": "Thu, 31 Dec 2026 15:14:00 GMT",
       "lang": "pt",
       "collected_utc": "2027-01-01T02:07:33+00:00"
     },
