@@ -1,1135 +1,1237 @@
-# Kandidáti — 2026-12-31T07:42:56+00:00 (330 položek)
+# Kandidáti — 2027-01-01T02:07:33+00:00 (351 položek)
 
-_Zdroje: Google News 183 · GDELT 250 (ok) · feedy 31 · watch 3_
+_Zdroje: Google News 226 · GDELT 250 (ok) · feedy 33 · watch 7_
 
-1. **Rómovia zachraňujú jeho hrad, Máriássy vraví: „Sú chytrejší ako ja!“ - Roma Television** — Roma Television [sk]
-   https://romatv.sk/pr%C3%A9mium/r%C3%B3movia-zachra%C5%88uj%C3%BA-jeho-hrad-m%C3%A1ri%C3%A1ssy-vrav%C3%AD-s%C3%BA-chytrej%C5%A1%C3%AD-ako-ja/1401312
-   Rómovia zachraňujú jeho hrad, Máriássy vraví: „Sú chytrejší ako ja!“ Roma Television
+1. **Happy New-Year!** — https://rroma.org/feed/ [en]
+   https://rroma.org/happy-new-year/?utm_source=rss&utm_medium=rss&utm_campaign=happy-new-year
 
-2. **Muž v Maďarsku brokovnicou zastrelil 9-ročné rómske dievča - Denník N** — Denník N [sk]
-   https://dennikn.sk/minuta/6471216/?ref=n3_sticker
+2. **Murder – Western Press** — https://rroma.org/feed/ [en]
+   https://rroma.org/murder-western-press/?utm_source=rss&utm_medium=rss&utm_campaign=murder-western-press
+   A 56-year-old man allegedly entered a neighbor’s home in Zalaszentbalázs, Hungary, and fatally shot a 9-year-old Roma girl in the […]
+
+3. **Murder – Eastern European Press** — https://rroma.org/feed/ [en]
+   https://rroma.org/murder-eastern-european-press/?utm_source=rss&utm_medium=rss&utm_campaign=murder-eastern-european-press
+   A 56-year-old man was arrested after allegedly entering a neighboring home in western Hungary and fatally shooting a 9-year-old Roma […]
+
+4. **Murder – Hungarian Press** — https://rroma.org/feed/ [en]
+   https://rroma.org/37307-2/?utm_source=rss&utm_medium=rss&utm_campaign=37307-2
+   A nine-year-old Roma girl was fatally shot in the head in Zalaszentbalázs on Wednesday evening. Police arrested a 56-year-old man, […]
+
+5. **Zoran Saitović: Koliko puta ste ove godine sebi rekli „Dosta je više!“ – a onda ipak nastavili dalje…** — https://rominfomedia.rs/feed/ [sr]
+   https://rominfomedia.rs/2026/12/31/zoran-saitovic-koliko-puta-ste-ove-godine-sebi-rekli-dosta-je-vise-a-onda-ipak-nastavili-dalje/
+   Koliko puta ste ove godine, makar u sebi, izgovorili: „Dosta je više!“ Dosta je nepravde. Dosta je razočaranja. Dosta je praznih obećanja, neiskrenih ljudi, ćutanja onda kada je trebalo govoriti i bor
+
+6. **Romani kuhinja u Berlinu: Za istim stolom hrana, vera i zajedništvo (Video)** — https://rominfomedia.rs/feed/ [sr]
+   https://rominfomedia.rs/2026/12/31/romani-kuhinja-u-berlinu-za-istim-stolom-hrana-vera-i-zajednistvo-video/
+   Tokom boravka u Berlinu ekipa „Romani kuhinje“ posetila je naše ljude koji žive i rade u Nemačkoj. Jedan od domaćina bila je i Romska crkva Berlin, čiji rad traje već 13 godina i koja okuplja vernike 
+
+7. **Príbeh lásky Róma a Nerómky: Mladí umelci z Košíc otvárajú muzikálom tému predsudkov** — https://romanoforum.dennikn.sk/feed/ [sk]
+   https://romanoforum.dennikn.sk/pribeh-lasky-roma-a-neromky-mladi-umelci-z-kosic-otvaraju-muzikalom-temu-predsudkov/
+   Čo sa stane, keď sa do seba zamilujú dvaja ľudia zo svetov, ktoré si navzájom nerozumejú? Aj túto otázku otvára muzikál Kamiben, ktorý vznikol na Súkromnom hudobnom a dramatickom konzervatóriu v Košic
+
+8. **Neunjähriges Roma-Mädchen getötet – Magyar unterbrach Skiurlaub** — ORF Volksgruppen – Roma [de]
+   https://volksgruppen.orf.at/roma/meldungen/stories/3385705/
+   Budapest (APA) – Wegen eines offenbar rassistisch motivierten Gewaltverbrechens hat der ungarische Ministerpräsident Péter Magyar am Silvestertag seinen Skiurlaub in Österreich unterbrochen. Magyar wo
+
+9. **Neunjähriges Roma-Mädchen in Ungarn erschossen** — ORF Volksgruppen – Roma [de]
+   https://volksgruppen.orf.at/roma/meldungen/stories/3385697/
+   Eine erschütternde Gewalttat sorgt in Ungarn für Bestürzung: In der westungarischen Gemeinde Zalaszentbalázs wurde ein erst neunjähriges Mädchen aus der Roma-Minderheit erschossen. Unter dringendem Ta
+
+10. **Nine-year-old Romani girl shot dead in suspected racist attack in Zalaszentbalázs, Hungary - European Roma Rights Centre** — European Roma Rights Centre [en]
+   https://www.errc.org/news/nine-year-old-romani-girl-shot-dead-in-suspected-racist-attack-in-zalaszentbalazs-hungary
+   Nine-year-old Romani girl shot dead in suspected racist attack in Zalaszentbalázs, Hungary European Roma Rights Centre
+
+11. **V Maďarsku zastrelili deväťročné rómske dievča. Muža zadržala polícia - Roma Television** — Roma Television [sk]
+   https://romatv.sk/krimi/v-ma%C4%8Farsku-zastrelili-dev%C3%A4%C5%A5ro%C4%8Dn%C3%A9-r%C3%B3mske-diev%C4%8Da-mu%C5%BEa-zadr%C5%BEala-pol%C3%ADcia/1401317
+   V Maďarsku zastrelili deväťročné rómske dievča. Muža zadržala polícia Roma Television
+
+12. **Hiri: Vyše 20 prvákov bez školy, vodovod za milióny a rómski stavbári - Roma Television** — Roma Television [sk]
+   https://romatv.sk/slovensko/hiri-vy%C5%A1e-20-prv%C3%A1kov-bez-%C5%A1koly-vodovod-za-mili%C3%B3ny-a-r%C3%B3mski-stavb%C3%A1ri/1401318
+   Hiri: Vyše 20 prvákov bez školy, vodovod za milióny a rómski stavbári Roma Television
+
+13. **Brat Barbary varoval políciu. Premiér žiada preveriť možné pochybenie - Roma Television** — Roma Television [sk]
+   https://romatv.sk/zahrani%C4%8Die/brat-barbary-varoval-pol%C3%ADciu-premi%C3%A9r-%C5%BEiada-preveri%C5%A5-mo%C5%BEn%C3%A9-pochybenie/1401326
+   Brat Barbary varoval políciu. Premiér žiada preveriť možné pochybenie Roma Television
+
+14. **Muž brokovnicou zastrelil deväťročné rómske dievča. Rodina pred vraždou kontaktovala políciu, ľudia idú do ulíc - Pravda** — Pravda [sk]
+   https://www.pravda.sk/spravy/svet/clanok/2107767-muz-brokovnicou-zastrelil-v-madarsku-devatrocne-romske-dievca
+   Muž brokovnicou zastrelil deväťročné rómske dievča. Rodina pred vraždou kontaktovala políciu, ľudia idú do ulíc Pravda
+
+15. **Muž, ktorý v Maďarsku zastrelil deväťročné rómske dievča, sa priznal. Preveria aj postup polície - TA3** — TA3 [sk]
+   https://www.ta3.com/zahranicie/clanok/1090855/v-madarsku-zavrazdili-devatrocne-romske-dievca-tragedii-udajne-predchadzali-rasisticke-vyhrazky
+   Muž, ktorý v Maďarsku zastrelil deväťročné rómske dievča, sa priznal. Preveria aj postup polície TA3
+
+16. **Vražda rómskeho dievčatka v Maďarsku oživila spomienky na sériu rasovo motivovaných útokov a vrážd na Rómov z rokov 2008 až 2009 - Denník N** — Denník N [sk]
+   https://dennikn.sk/minuta/6472046/?ref=n3_sticker
+   Vražda rómskeho dievčatka v Maďarsku oživila spomienky na sériu rasovo motivovaných útokov a vrážd na Rómov z rokov 2008 až 2009 Denník N
+
+17. **Hrôza u našich susedov: Muž s brokovnicou zastrelil deväťročné dievča, mal rasistické vyhrážky - Refresher News** — Refresher News [sk]
+   https://news.refresher.sk/219427-Muz-v-Madarsku-zastrelil-romske-dievca-Na-internete-zverejnoval-rasisticke-vyhrazky
+   Hrôza u našich susedov: Muž s brokovnicou zastrelil deväťročné dievča, mal rasistické vyhrážky Refresher News
+
+18. **Muž v Maďarsku brokovnicou zastrelil 9-ročné rómske dievča - Denník N** — Denník N [sk]
+   https://dennikn.sk/minuta/6471216/?ref=mpm
    Muž v Maďarsku brokovnicou zastrelil 9-ročné rómske dievča Denník N
 
-3. **Tragédia v Maďarsku: Muž zastrelil deväťročné dievča, polícia skúma rasový motív - Noviny.sk** — Noviny.sk [sk]
-   https://www.noviny.sk/krimi/1307438-madarsko-vrazda-devatrocne-romske-dievca-rasisticke-vyhrazky
-   Tragédia v Maďarsku: Muž zastrelil deväťročné dievča, polícia skúma rasový motív Noviny.sk
-
-4. **Ružomberok pripravuje výstavbu sociálnych bytov - rkmagazin.sk** — rkmagazin.sk [sk]
-   https://rkmagazin.sk/ruzomberok-pripravuje-vystavbu-socialnych-bytov/
-   Ružomberok pripravuje výstavbu sociálnych bytov rkmagazin.sk
-
-5. **Ivana Svobodová: Všetko pre čitateľa alebo Ako sme sa spolu zmestili do chatrče v Kolačkove - Denník N** — Denník N [sk]
-   https://dennikn.sk/6468994/ivana-svobodova-vsetko-pre-citatela-alebo-ako-sme-sa-spolu-zmestili-do-chatrce-v-kolackove/
-   Ivana Svobodová: Všetko pre čitateľa alebo Ako sme sa spolu zmestili do chatrče v Kolačkove Denník N
-
-6. **Muž zastrelil dievčatko (†9): Rodina pred tragédiou podala trestné oznámenie - Plus JEDEN DEŇ** — Plus JEDEN DEŇ [sk]
-   https://www1.pluska.sk/spravy/madarsko-muz-brokovnicou-zastrelil-devatrocne-romske-dievca
-   Muž zastrelil dievčatko (†9): Rodina pred tragédiou podala trestné oznámenie Plus JEDEN DEŇ
-
-7. **Brazil’s top court justice denies request to lower ex-President Bolsonaro’s sentence - The Mighty 790 KFGO** — The Mighty 790 KFGO [en]
-   https://kfgo.com/2026/12/30/brazils-supreme-court-justice-denies-request-to-lower-ex-president-bolsonaros-sentence/
-   Brazil’s top court justice denies request to lower ex-President Bolsonaro’s sentence The Mighty 790 KFGO
-
-8. **Man shoots dead a nine-year-old Roma girl in Hungary - Internazionale** — Internazionale [en]
-   https://www.internazionale.it/ultime-notizie-reuters/2026/12/31/man-shoots-dead-a-nine-year-old-roma-girl-in-hungary
-   Man shoots dead a nine-year-old Roma girl in Hungary Internazionale
-
-9. **New Year's "Time": Three beautiful stories to read - vreme.com** — vreme.com [en]
-   https://vreme.com/en/vesti/vreme-novogodisnji-dvobroj-dzejn-ostin-romi-jura-stublic/
-   New Year's "Time": Three beautiful stories to read vreme.com
-
-10. **Gyermekgyilkosság Zalában: megszólalt a magyarországi romák önkormányzata - Infostart** — Infostart [hu]
-   https://infostart.hu/belfold/2026/12/31/gyermekgyilkossag-zalaban-megszolalt-a-magyarorszagi-romak-onkormanyzata
-   Gyermekgyilkosság Zalában: megszólalt a magyarországi romák önkormányzata Infostart
-
-11. **Dobrev Klára: Zalaszentbalázson agyonlőttek egy kilencéves cigány kislányt - reakcio.hu** — reakcio.hu [hu]
-   https://reakcio.hu/20261231-dobrev-klara-zalaszentbalazson-agyonlottek-egy-kilenceves-cigany-kislanyt-kilenceves-volt-minden-egyutterzesem-a-csaladjae-elkepzelni-sem-tudom-mit
-   Dobrev Klára: Zalaszentbalázson agyonlőttek egy kilencéves cigány kislányt reakcio.hu
-
-12. **Agyonlőttek egy kilencéves roma kislányt a magyarországi Zalaszentbalázson - Maszol** — Maszol [hu]
-   https://maszol.ro/kulfold/Agyonlottek-egy-kilenceves-roma-kislanyt-a-magyarorszagi-Zalaszentbalazson
-   Agyonlőttek egy kilencéves roma kislányt a magyarországi Zalaszentbalázson Maszol
-
-13. **Rasszista indítékból lőhettek agyon egy roma kislányt Magyarországon - Erdélyből a világ** — Erdélyből a világ [hu]
-   https://kronika.ro/kulfold/rasszista-inditekbol-lohetett-agyon-egy-roma-kislanyt-egy-ferfi-magyarorszagon
-   Rasszista indítékból lőhettek agyon egy roma kislányt Magyarországon Erdélyből a világ
-
-14. **Belföld - Virrasztást tartanak a Parlament előtt a zalaszentbalázsi kislány emlékére - Index.hu** — Index.hu [hu]
-   https://index.hu/belfold/2026/12/31/zalaszentbalazs-gyilkossag-virrasztas-parlament-kossuth-ter-roma-kislany/
-   Belföld - Virrasztást tartanak a Parlament előtt a zalaszentbalázsi kislány emlékére Index.hu
-
-15. **Bejutottunk, utánajártunk, megírtuk – kedvenc cikkeink 2026-ból - magyarnarancs.hu** — magyarnarancs.hu [hu]
-   https://magyarnarancs.hu/interaktiv/bejutottunk-utanajartunk-megirtuk-kedvenc-cikkeink-2026-bol-280939
-   Bejutottunk, utánajártunk, megírtuk – kedvenc cikkeink 2026-ból magyarnarancs.hu
-
-16. **Zala megyei gyermekgyilkosság: emberölés miatt indítottak büntetőeljárást - 444** — 444 [hu]
-   https://444.hu/2026/12/31/zala-megyei-gyermekgyilkossag-emberoles-miatt-inditottak-buntetoeljarast
-   Zala megyei gyermekgyilkosság: emberölés miatt indítottak büntetőeljárást 444
-
-17. **Engedély nélkül tartott sörétes fegyverrel lőtt le egy kilencéves roma lányt egy 56 éves férfi Zalaszentbalázson - Hírstart** — Hírstart [hu]
-   https://www.hirstart.hu/hk/20261230_magyar_peter_egy_56_eves_ferfi_engedely_nelkuli_soretes_fegyverrel_agyonlott_egy_9_eves_roma_szarmazasu_kislanyt_zalaszentbalazson
-   Engedély nélkül tartott sörétes fegyverrel lőtt le egy kilencéves roma lányt egy 56 éves férfi Zalaszentbalázson Hírstart
-
-18. **Képernyőfotókat gyűjtött a roma önkormányzat a tettes posztjairól - Blikk** — Blikk [hu]
-   https://www.blikk.hu/aktualis/krimi/roma-kislany-gyilkossag-romak-orszagos-onkormanyzata/21e2few
-   Képernyőfotókat gyűjtött a roma önkormányzat a tettes posztjairól Blikk
+19. **Obvinili veliteľa zásahu proti Rómom vo Vrbnici - fotogaléria 2 - Aktuality** — Aktuality [sk]
+   https://www.aktuality.sk/foto/400619/obvinili-velitela-zasahu-proti-romom-vo-vrbnici/2/detail/
+   Obvinili veliteľa zásahu proti Rómom vo Vrbnici - fotogaléria 2 Aktuality
+
+20. **Na západe Maďarska muž zastrelil deväťročné rómske dievča - Štandard** — Štandard [sk]
+   https://standard.sk/1402873/na-zapade-madarska-muz-zastrelil-devatrocne-romske-dievca
+   Na západe Maďarska muž zastrelil deväťročné rómske dievča Štandard
+
+21. **Násilná smrť len 9-ročného dievčatka. Môže za jeho smrť rasová nenávisť? - https://dennikprospekt.sk/** — https://dennikprospekt.sk/ [sk]
+   https://dennikprospekt.sk/spravodajstvo/nasilna-smrt-len-9-rocneho-dievcatka-susednym-madarskom-otriasla-nevidana-tragedia
+   Násilná smrť len 9-ročného dievčatka. Môže za jeho smrť rasová nenávisť? https://dennikprospekt.sk/
+
+22. **Moldava nad Bodvou: Rómovia dostali šancu dokončiť si základné vzdelanie - fotogaléria 1 - Aktuality** — Aktuality [sk]
+   https://www.aktuality.sk/foto/215705/moldava-nad-bodvou-romovia-dostali-sancu-dokoncit-si-zakladne-vzdelanie/1/detail/
+   Moldava nad Bodvou: Rómovia dostali šancu dokončiť si základné vzdelanie - fotogaléria 1 Aktuality
+
+23. **Vražda deväťročného rómskeho dievčatka zatienila koniec roka v Maďarsku (233. deň vlády Tiszy) - Denník N** — Denník N [sk]
+   https://dennikn.sk/6471720/vrazda-devatrocneho-romskeho-dievcatka-zatienila-koniec-roka-v-madarsku-233-den-vlady-tiszy/
+   Vražda deväťročného rómskeho dievčatka zatienila koniec roka v Maďarsku (233. deň vlády Tiszy) Denník N
+
+24. **Rómov diskriminujeme! Tvrdí Amnesty International - fotogaléria 2 - Aktuality** — Aktuality [sk]
+   https://www.aktuality.sk/foto/207176/romov-diskriminujeme-tvrdi-amnesty-international/2/detail/
+   Rómov diskriminujeme! Tvrdí Amnesty International - fotogaléria 2 Aktuality
+
+25. **Prečo tu zhoreli deti? A prečo máme osady, nad ktorými sa zosúva kopec? - týždeň** — týždeň [sk]
+   https://www.tyzden.sk/rozhovory/142415/preco-tu-zhoreli-deti-a-preco-mame-osady-nad-ktorymi-sa-zosuva-kopec/
+   Prečo tu zhoreli deti? A prečo máme osady, nad ktorými sa zosúva kopec? týždeň
+
+26. **Hungary: Man shoots dead 9-year-old Roma girl - DW.com** — DW.com [en]
+   https://www.dw.com/en/hungary-man-shoots-dead-9-year-old-roma-girl/a-80326055
+   Hungary: Man shoots dead 9-year-old Roma girl DW.com
 
-19. **Szörnyű tragédia: Sörétes fegyverrel lőttek fejbe egy 9 éves roma kislányt Zalaszentbalázson - Cs3.hu** — Cs3.hu [hu]
-   https://cs3.hu/2026/12/31/szornyu-tragedia-soretes-fegyverrel-lottek-fejbe-egy-9-eves-roma-kislanyt-zalaszentbalazson/
-   Szörnyű tragédia: Sörétes fegyverrel lőttek fejbe egy 9 éves roma kislányt Zalaszentbalázson Cs3.hu
+27. **Man arrested after 9-year-old Roma girl shot and killed in Hungary, shocking nation - CBC** — CBC [en]
+   https://www.cbc.ca/news/world/roma-girl-killed-hungary-9.7477915
+   Man arrested after 9-year-old Roma girl shot and killed in Hungary, shocking nation CBC
 
-20. **Magyar Péter megszakítja szabadságát a zalaszentbalázsi gyermekgyilkosság miatt, a belügyminiszterrel utazik a helyszínre - ATV.hu** — ATV.hu [hu]
-   https://www.atv.hu/belfold/20261231/zalaszentbalazs-tragedia-magyar-peter/
-   Magyar Péter megszakítja szabadságát a zalaszentbalázsi gyermekgyilkosság miatt, a belügyminiszterrel utazik a helyszínre ATV.hu
+28. **Hungarian police to probe possible racist motive in fatal shooting of 9-year-old Roma girl - WRAL** — WRAL [en]
+   https://www.wral.com/news/ap/7aecb-hungarian-police-to-probe-possible-racist-motive-in-fatal-shooting-of-9-year-old-roma-girl/
+   Hungarian police to probe possible racist motive in fatal shooting of 9-year-old Roma girl WRAL
 
-21. **Mások szaros mosdója, abszolút filmszínház, makulátlan miniszterek – tíz politikusidézettel emlékezünk 2026-ra - 24.hu** — 24.hu [hu]
-   https://24.hu/belfold/2026/12/31/2026-politikai-ev-osszefoglalo-tisza-magyar-peter-orban-viktor/
-   Mások szaros mosdója, abszolút filmszínház, makulátlan miniszterek – tíz politikusidézettel emlékezünk 2026-ra 24.hu
+29. **Roma girl, 9, killed in Hungary, probe launched into suspected racist threats - Anadolu Ajansı** — Anadolu Ajansı [en]
+   https://aa.com.tr/en/europe/roma-girl-9-killed-in-hungary-probe-launched-into-suspected-racist-threats/4177279
+   Roma girl, 9, killed in Hungary, probe launched into suspected racist threats Anadolu Ajansı
 
-22. **Un bărbat a împușcat în cap o fetiță de etnie romă, de 9 ani, în Ungaria. Premierul Magyar: „Sunt profund șocat” - Stirile ProTV** — Stirile ProTV [ro]
-   https://stirileprotv.ro/stiri/international/un-barbat-a-impuscat-in-cap-o-fetita-de-etnie-roma-de-9-ani-in-ungaria-premierul-magyar-sunt-profund-socat.html
-   Un bărbat a împușcat în cap o fetiță de etnie romă, de 9 ani, în Ungaria. Premierul Magyar: „Sunt profund șocat” Stirile ProTV
+30. **Hungary's PM Péter Magyar urges calm after nine-year-old Roma girl's 'horrific' killing - Euronews.com** — Euronews.com [en]
+   https://www.euronews.com/2026/12/31/hungarys-pm-peter-magyar-urges-calm-after-nine-year-old-roma-girls-horrific-killing
+   Hungary's PM Péter Magyar urges calm after nine-year-old Roma girl's 'horrific' killing Euronews.com
 
-23. **VIDEO. Dr. Ana Hamat: Cum era familia în Roma antică: sclavii, clienții și rudele făceau parte dintr-o lume aparte - FocusPress** — FocusPress [ro]
-   https://focuspress.ro/video-dr-ana-hamat-cum-era-familia-in-roma-antica-sclavii-clientii-si-rudele-faceau-parte-dintr-o-lume-aparte-ebb7c5d63/
-   VIDEO. Dr. Ana Hamat: Cum era familia în Roma antică: sclavii, clienții și rudele făceau parte dintr-o lume aparte FocusPress
+31. **Man shoots dead girl, 9, in Hungary, shocking nation - South China Morning Post** — South China Morning Post [en]
+   https://www.scmp.com/news/world/europe/article/3379980/man-shoots-dead-girl-9-hungary-shocking-nation
+   Man shoots dead girl, 9, in Hungary, shocking nation South China Morning Post
 
-24. **31 decembrie 1989. Un act de reparație istorică al statului român: revenirea în legalitate a Bisericii Greco-Catolice - Evenimentul Zilei** — Evenimentul Zilei [ro]
-   https://evz.ro/31-decembrie-1989-revenirea-in-legalitate-a-bisericii-greco-catolice.html
-   31 decembrie 1989. Un act de reparație istorică al statului român: revenirea în legalitate a Bisericii Greco-Catolice Evenimentul Zilei
+32. **Hungary shocked as man shoots dead 9-year-old Roma girl in front of her parents - Nacionale** — Nacionale [en]
+   https://www.nacionale.com/en/articles/hungary-man-shoots-dead-9-year-old-roma-girl
+   Hungary shocked as man shoots dead 9-year-old Roma girl in front of her parents Nacionale
 
-25. **La niña de los peines retratada en el documental "Mujer, gitana y reina del cante" - Canal Sur** — Canal Sur [es]
-   https://www.canalsur.es/rtva/comunicacion/nina-peines-retratada-documental-mujer_1_1464859.html
-   La niña de los peines retratada en el documental "Mujer, gitana y reina del cante" Canal Sur
+33. **Man kills 9-year-old Roma girl in Hungary after alleged racist threats - Al Jazeera** — Al Jazeera [en]
+   https://www.aljazeera.com/news/2026/12/31/man-kills-9-year-old-roma-girl-in-hungary-after-alleged-racist-threats
+   Man kills 9-year-old Roma girl in Hungary after alleged racist threats Al Jazeera
 
-26. **Coincidencias de «Carmona Caña» en el archivo - Melilla Hoy** — Melilla Hoy [es]
-   https://melillahoy.es/sintesis/coincidencias-de-carmona-cana-en-el-archivo/
-   Coincidencias de «Carmona Caña» en el archivo Melilla Hoy
+34. **European Roma Rights Centre demands answers after apparent racist murder of nine-year-old Roma girl - Morning Star | The People’s Daily | Morning Star** — Morning Star | The People’s Daily | Morning Star [en]
+   https://morningstaronline.co.uk/article/european-roma-rights-centre-demands-answers-after-apparent-racist-murder-nine-year-old-roma
+   European Roma Rights Centre demands answers after apparent racist murder of nine-year-old Roma girl Morning Star | The People’s Daily | Morning Star
 
-27. **Enfant de la communauté des gens du voyage du Morbihan : le tribunal de Lorient ordonne son retour auprès de sa tante paternelle - maville.com** — maville.com [fr]
-   https://vannes.maville.com/actu/actudet_-enfant-de-la-communaute-des-gens-du-voyage-du-morbihan-le-tribunal-de-lorient-ordonne-son-retour-aupres-de-sa-tante-paternelle_loc-7630335_actu.Htm
-   Enfant de la communauté des gens du voyage du Morbihan : le tribunal de Lorient ordonne son retour auprès de sa tante paternelle maville.com
+35. **Kelemen Hunor condemns murder in Hungary / UDMR leader denounces hatred against the Roma community - Informat.ro** — Informat.ro [en]
+   https://informat.ro/en/current-affairs/kelemen-hunor-condemns-racist-murder-in-hungary-154389
+   Kelemen Hunor condemns murder in Hungary / UDMR leader denounces hatred against the Roma community Informat.ro
 
-28. **Au lendemain de la rixe en Bretagne, les gens du voyage ont évacué dans le calme l’aire d’accueil fermée par la préfecture - Ouest-France** — Ouest-France [fr]
-   https://www.ouest-france.fr/societe/faits-divers/au-lendemain-de-la-rixe-en-bretagne-les-gens-du-voyage-ont-evacue-dans-le-calme-laire-daccueil-fermee-par-la-prefecture-5fdb1a06-0466-11f2-a857-f1736a6d7287
-   Au lendemain de la rixe en Bretagne, les gens du voyage ont évacué dans le calme l’aire d’accueil fermée par la préfecture Ouest-France
+36. **Nine-year-old Roma girl shot dead in western Hungary - Latest news from Azerbaijan** — Latest news from Azerbaijan [en]
+   https://news.az/news/nine-year-old-roma-girl-shot-dead-in-western-hungary
+   Nine-year-old Roma girl shot dead in western Hungary Latest news from Azerbaijan
 
-29. **Убиха 9-годишно ромско момиче в Унгария, Мадяр бил "разтърсен" - Fakti.bg** — Fakti.bg [bg]
-   https://fakti.bg/krimi/1116228-ubiha-9-godishno-romsko-momiche-v-ungaria-madar-bil-raztarsen
-   Убиха 9-годишно ромско момиче в Унгария, Мадяр бил "разтърсен" Fakti.bg
+37. **Hungarian Prime Minister Cut Short His Vacation Abroad Due to the Murder of a Child — Reuters - UA.NEWS** — UA.NEWS [en]
+   https://ua.news/en/world/premier-ugorshchini-terminovo-perervav-zakordonnii-vidpochinok-cherez-ubivstvo-ditini-reuters
+   Hungarian Prime Minister Cut Short His Vacation Abroad Due to the Murder of a Child — Reuters UA.NEWS
 
-30. **Τραγική κατάληξη σε φωτιά εντός οικισμού Ρομά στον Τύρναβο, 75χρονη βρέθηκε απανθρακωμένη - ProtoThema** — ProtoThema [el]
-   https://www.protothema.gr/greece/article/1935557/tragiki-katalixi-se-fotia-edos-oikismou-roma-ston-turnavo-75hroni-vrethike-apanthrakomeni/
-   Τραγική κατάληξη σε φωτιά εντός οικισμού Ρομά στον Τύρναβο, 75χρονη βρέθηκε απανθρακωμένη ProtoThema
+38. **Hungarian PM urges calm after Roma girl's 'horrific' killing - Saudi Gazette** — Saudi Gazette [en]
+   https://saudigazette.com.sa/article/667361/world/hungarys-pm-peter-magyar-urges-calm-after-roma-girls-horrific-killing
+   Hungarian PM urges calm after Roma girl's 'horrific' killing Saudi Gazette
 
-31. **The Voice: Ο 19χρονος Ρομά που συγκίνησε με τη φωνή του(vid) - Sigmalive** — Sigmalive [el]
-   https://www.sigmalive.com/lifestyle/showbiz/386904/the-voice-o-19xronos-roma-pou-sygkinise-me-ti-foni-touvid?__hstc=60035122.2d2dda845881b6516c33848bb94ef1ea.1483488000343.1483488000344.1483488000345.1&__hssc=60035122.1.1483488000346&__hsfp=528229161
-   The Voice: Ο 19χρονος Ρομά που συγκίνησε με τη φωνή του(vid) Sigmalive
+39. **Hungary’s PM seeks police review after Roma girl, nine, shot dead - Antigua News** — Antigua News [en]
+   https://antigua.news/2026/12/31/hungary-roma-girl-shooting-police-response-peter-magyar
+   Hungary’s PM seeks police review after Roma girl, nine, shot dead Antigua News
 
-32. **Τραγωδία στον Τύρναβο - Νεκρός 75χρονος από φωτιά σε σπίτι - Skai.gr** — Skai.gr [el]
-   https://www.skai.gr/news/greece/tyrnavos-larisas-nekros-75xronos-apo-fotia-se-oikia
-   Τραγωδία στον Τύρναβο - Νεκρός 75χρονος από φωτιά σε σπίτι Skai.gr
+40. **Brazil’s Supreme Court justice denies request to lower ex-President Bolsonaro’s sentence - ThePrint** — ThePrint [en]
+   https://theprint.in/world/brazils-supreme-court-justice-denies-request-to-lower-ex-president-bolsonaros-sentence/3140587/
+   Brazil’s Supreme Court justice denies request to lower ex-President Bolsonaro’s sentence ThePrint
 
-33. **Τύρναβος: Φωτιά σε σπίτι σε οικισμό Ρομά – Γυναίκα ανασύρθηκε απανθρακωμένη - Lawandorder.gr** — Lawandorder.gr [el]
-   https://lawandorder.gr/tyrnavos-fotia-se-spiti-se-oikismo-roma-31-12/
-   Τύρναβος: Φωτιά σε σπίτι σε οικισμό Ρομά – Γυναίκα ανασύρθηκε απανθρακωμένη Lawandorder.gr
+41. **Beyond the mas: Turning Carnival talent into careers - Trinidad Guardian** — Trinidad Guardian [en]
+   http://www.guardian.co.tt/article/beyond-the-mas-turning-carnival-talent-into-careers-6.2.2697829.ea7a06099d
+   Beyond the mas: Turning Carnival talent into careers Trinidad Guardian
 
-34. **Πάτρα: Στέγαση και ένταξη Ρομά με μετεγκαταστάσεις σε σπίτια αλλά με προκαταλήψεις - PatraPress.gr** — PatraPress.gr [el]
-   https://patrapress.gr/patra-stegasi-kai-entaxi-roma-me-metegkatastaseis-se-spitia-alla-me-prokatalipseis/
-   Πάτρα: Στέγαση και ένταξη Ρομά με μετεγκαταστάσεις σε σπίτια αλλά με προκαταλήψεις PatraPress.gr
+42. **Hungarian arrested on suspicion of racially motivated killing of 9-year-old Roma girl; Péter Magyar cancels holiday because of the case - Periskopi** — Periskopi [en]
+   https://periskopi.com/en/2026/12/hungarian-arrested-suspicion-racially-motivated-killing-9-roma-girl-peter-magyar-cancels
+   Hungarian arrested on suspicion of racially motivated killing of 9-year-old Roma girl; Péter Magyar cancels holiday because of the case Periskopi
 
-35. **Local content fundamentem inwestycji energetycznych. PGE stawia na polskich dostawców. - Express Ilustrowany** — Express Ilustrowany [pl]
-   https://expressilustrowany.pl/local-content-fundamentem-inwestycji-energetycznych-pge-stawia-na-polskich-dostawcow/gh/c3p2-29522601/2
-   Local content fundamentem inwestycji energetycznych. PGE stawia na polskich dostawców. Express Ilustrowany
+43. **„Ami most történt, az kivégzés volt” – a roma önkormányzat elnöke szerint a család „bűne” az volt, hogy cigányok - Index.hu** — Index.hu [hu]
+   https://index.hu/belfold/2026/12/31/zalaszentbalazs-gyilkossag-kislany-roma-dancs-mihaly/
+   „Ami most történt, az kivégzés volt” – a roma önkormányzat elnöke szerint a család „bűne” az volt, hogy cigányok Index.hu
 
-36. **Elektryfikacja Magistrali Podsudeckiej. Plan jest, ale kasa nie jest pewna - terazprudnik.pl** — terazprudnik.pl [pl]
-   https://terazprudnik.pl/pl/19_gminy/806_powiat/113165_elektryfikacja-magistrali-podsudeckiej-plan-jest-ale-kasa-nie-jest-pewna.html
-   Elektryfikacja Magistrali Podsudeckiej. Plan jest, ale kasa nie jest pewna terazprudnik.pl
+44. **Horváth Aladár: A cigány-roma népet is be kell engedni a köztársaság sáncai közé - Kontroll** — Kontroll [hu]
+   https://kontroll.hu/belfold/horvath-aladar-a-cigany-roma-nepet-is-be-kell-engedni-a-koztarsasag-sancai-koze/
+   Horváth Aladár: A cigány-roma népet is be kell engedni a köztársaság sáncai közé Kontroll
 
-37. **Polska i Ukraina skoncentrowane na partnerstwie gospodarczym. „Doświadczenie, jakie Ukraina może zaoferować, jest czymś wyjątkowym” - Gazeta Pomorska** — Gazeta Pomorska [pl]
-   https://pomorska.pl/polska-i-ukraina-skoncentrowane-na-partnerstwie-gospodarczym-doswiadczenie-jakie-ukraina-moze-zaoferowac-jest-czyms-wyjatkowym/gh/c1p2-29524191/4
-   Polska i Ukraina skoncentrowane na partnerstwie gospodarczym. „Doświadczenie, jakie Ukraina może zaoferować, jest czymś wyjątkowym” Gazeta Pomorska
+45. **Kilenc év – meggyilkoltak egy zalaszentbalázsi cigány kislányt - Szombat Online** — Szombat Online [hu]
+   https://www.szombat.org/politika/kilenc-ev/
+   Kilenc év – meggyilkoltak egy zalaszentbalázsi cigány kislányt Szombat Online
 
-38. **Manifestacja poparcia dla Karola Nawrockiego w sprawie TK - Express Ilustrowany** — Express Ilustrowany [pl]
-   https://expressilustrowany.pl/manifestacja-przed-urzedem-wojewodzkim-w-lodzi-na-piotrkowskiej-protestowalo-kilkaset-osob/gh/c1p2-29551425/6
-   Manifestacja poparcia dla Karola Nawrockiego w sprawie TK Express Ilustrowany
+46. **Meggyilkoltak egy kilencéves roma kislányt Zalaszentbalázson – a rasszista indíték kivizsgálását követelik - WMN** — WMN [hu]
+   https://wmn.hu/wmn-szuro/68924-zalaszentbalazs-gyermekgyilkossag-roma-kislany-rasszista-fenyegetesek
+   Meggyilkoltak egy kilencéves roma kislányt Zalaszentbalázson – a rasszista indíték kivizsgálását követelik WMN
 
-39. **Plebiscyt Sportowy 2026. Dwa tygodnie głosowania za nami! Oto aktualni liderzy w naszym regionie. Sprawdź, kto prowadzi - Gazeta Pomorska** — Gazeta Pomorska [pl]
-   https://pomorska.pl/plebiscyt-sportowy-2026-dwa-tygodnie-glosowania-za-nami-oto-aktualni-liderzy-w-naszym-regionie-sprawdz-kto-prowadzi/gh/c2-19147491/4
-   Plebiscyt Sportowy 2026. Dwa tygodnie głosowania za nami! Oto aktualni liderzy w naszym regionie. Sprawdź, kto prowadzi Gazeta Pomorska
+47. **A magyarországi romák elnöke, Mihaly Dancs, „kivégzésnek” nevezte egy 9 éves roma kislány meggyilkolását - Informat.ro** — Informat.ro [hu]
+   https://informat.ro/hu/internacionalis/egy-roma-kislany-meggyilkolasat-kivegzeskent-irtak-le-magyarorszagon-154385
+   A magyarországi romák elnöke, Mihaly Dancs, „kivégzésnek” nevezte egy 9 éves roma kislány meggyilkolását Informat.ro
 
-40. **Milion złotych strat i zarzut podpalenia. Śledztwo w sprawie pożaru świetlicy w gm. Lubraniec - Gazeta Pomorska** — Gazeta Pomorska [pl]
-   https://pomorska.pl/milion-zlotych-strat-i-zarzut-podpalenia-trwa-sledztwo-w-sprawie-pozaru-swietlicy-w-gm-lubraniec/gh/c16p2-29479523/4
-   Milion złotych strat i zarzut podpalenia. Śledztwo w sprawie pożaru świetlicy w gm. Lubraniec Gazeta Pomorska
+48. **Dancs Mihály: ez kivégzés volt – videó - Infostart** — Infostart [hu]
+   https://infostart.hu/belfold/2026/12/31/dancs-mihaly-ez-kivegzes-volt-video
+   Dancs Mihály: ez kivégzés volt – videó Infostart
 
-41. **Czy trzeba nawozić skrzydłokwiat? - Gazeta Pomorska** — Gazeta Pomorska [pl]
-   https://pomorska.pl/czym-nawozic-skrzydlokwiat-w-styczniu-domowa-odzywka-pomoze-mu-odzyskac-kondycje/gh/c9p2-29628141/2
-   Czy trzeba nawozić skrzydłokwiat? Gazeta Pomorska
+49. **Kelemen Hunor elítéli a magyarországi gyilkosságot / Az RMDSZ elnöke elítéli a roma közösség elleni gyűlöletet - Informat.ro** — Informat.ro [hu]
+   https://informat.ro/hu/aktualis/kelemen-hunor-elitelte-a-magyarorszagi-rasszista-gyilkossagot-154389
+   Kelemen Hunor elítéli a magyarországi gyilkosságot / Az RMDSZ elnöke elítéli a roma közösség elleni gyűlöletet Informat.ro
 
-42. **Baralho cigano: veja as previsões de janeiro de 2027 para os 12 signos - Portal EdiCase** — Portal EdiCase [pt]
-   https://portaledicase.com/baralho-cigano-veja-as-previsoes-de-janeiro-de-2027-para-os-12-signos/
-   Baralho cigano: veja as previsões de janeiro de 2027 para os 12 signos Portal EdiCase
+50. **Lelőtt egy 9 éves roma kislányt egy férfi Zalaszentbalázson - BBC** — BBC [hu]
+   https://www.bbc.com/magyarul/articles/c67005187wzpo
+   Lelőtt egy 9 éves roma kislányt egy férfi Zalaszentbalázson BBC
 
-43. **V Maďarsku zavraždili deväťročné rómske dievča , podozrivý pred útokom zverejňoval rasistické vyhrážky** — hn24.hnonline.sk [Slovak]
-   https://hn24.hnonline.sk/hn24/96321009-v-madarsku-zavrazdili-devatrocne-romske-dievca-podozrivy-pred-utokom-zverejnoval-rasisticke-vyhrazky
+51. **Felfoghatatlan tragédia. 
 
-44. **Magyar Péter hazautazik a zalaszentbalázsi gyerekgyilkosság miattmiatt** — blikk.hu [Hungarian]
-   https://www.blikk.hu/politika/magyar-politika/magyar-peter-zalaszentbalazs-belugyminiszter/8wkljej
+Magyar Péter miniszterelnök adott hírt elsőként arról, hogy fejbe lőttek egy kilencéves, roma származású kislányt Zalaszentbalázson.
 
-45. **Vie quotidienne . Prix de l  énergie , retraites , timbres et colis ... Tout ce qui change dès le 1er janvier** — estrepublicain.fr [French]
-   https://www.estrepublicain.fr/magazine-lifestyle/2026/12/31/prix-de-l-energie-retraites-timbres-et-colis-tout-ce-qui-change-des-le-1er-janvier
+Figyelmeztetés nélkül lőtte fejbe sörétes puskával áldozatát egy 56 éves férfi, aki a miniszterelnök szerint feltehetően már előző nap rasszista, fenyegető posztokat tett közzé. A gyerekgyilkosság gyanúsítottját elfogták a rendőrök.
 
-46. **Φωτιά σε σπίτι στον Τύρναβο - Ηλικιωμένη ανασύρθηκε απανθρακωμένη** — inewsgr.com [Greek]
-   https://www.inewsgr.com/184/fotia-se-spiti-ston-tyrnavo--ilikiomeni-anasyrthike-apanthrakomeni.htm
+Őszinte részvétünk a kilencéves kislány családjának.
 
-47. **Τραγωδία στον Τύρναβο : Απανθρακώθηκε γυναίκα μέσα στο σπίτι της** — newsbomb.gr [Greek]
-   https://www.newsbomb.gr/ellada/story/1786799/tragodia-ston-tyrnavo-apanthrakothike-gynaika-mesa-sto-spiti-tis
+A rasszizmusnak, a gyűlöletnek és az erőszaknak nincs helye Magyarországon!
 
-48. **Novogodišnje „ Vreme : Tri lepe priče za čitanje** — vreme.com [Serbian]
-   https://vreme.com/vesti/vreme-novogodisnji-dvobroj-dzejn-ostin-romi-jura-stublic/
+Fotó: Pozsonyi Zita/ Blikk - Facebook** — Facebook [hu]
+   https://www.facebook.com/Csepel.info/posts/felfoghatatlan-trag%C3%A9dia-magyar-p%C3%A9ter-minisztereln%C3%B6k-adott-h%C3%ADrt-els%C5%91k%C3%A9nt-arr%C3%B3l-ho/1671008985067733/
+   Felfoghatatlan tragédia. Magyar Péter miniszterelnök adott hírt elsőként arról, hogy fejbe lőttek egy kilencéves, roma származású kislányt Zalaszentbalázson. Figyelmeztetés nélkül lőtte fejbe sörétes 
 
-49. **Muž v obci Zalaszentbalázs zastrelil rómske dievča († 9 ): Polícia už 56 - ročného útočníka zadržala** — topky.sk [Slovak]
-   https://www.topky.sk/cl/11/9593641/Muz-v-obci-Zalaszentbalazs-zastrelil-romske-dievca---9---Policia-uz-56-rocneho-utocnika-zadrzala
+52. **Megszólalt a zalaszentbalázsi lelőtt kislány édesanyja a tragédiáról - Portfolio.hu** — Portfolio.hu [hu]
+   https://www.portfolio.hu/gazdasag/20261231/megszolalt-a-zalaszentbalazsi-lelott-kislany-edesanyja-a-tragediarol-886463
+   Megszólalt a zalaszentbalázsi lelőtt kislány édesanyja a tragédiáról Portfolio.hu
 
-50. **Названы худшие сочетания алкоголя за новогодним столом** — news.day.az [Russian]
-   https://news.day.az/gurmaniya/1878946.html
+53. **Aba-Horváth István: „kivégzésre készült a férfi, a romagyilkosságokat idézik a történtek és rettegnek a közösségeink” - Dehir** — Dehir [hu]
+   https://dehir.hu/debrecen/aba-horvath-istvan-a-18-evvel-ezelotti-romagyilkossagokat-idezik-a-tortentek-rettegneknek-a-kozossegeink/2026/12/31/
+   Aba-Horváth István: „kivégzésre készült a férfi, a romagyilkosságokat idézik a történtek és rettegnek a közösségeink” Dehir
 
-51. **พร้อมมั้ยวันนี้ ! รวมทุกเรื่องต้องรู้ ก่อนเช็กอิน centralwOrld Bangkok cOuntdOwn 2027 The Original** — dailynews.co.th [Thai]
-   https://www.dailynews.co.th/news/6478221/
+54. **„Ez kegyetlenség, ilyen nincs” – a tragédia totálisan letaglózta a helyieket és egész Magyarországot - Index.hu** — Index.hu [hu]
+   https://index.hu/belfold/2026/12/31/zalaszentbalazs-gyermekgyilkossag-magyar-peter-rendorseg-roma-tragedia/
+   „Ez kegyetlenség, ilyen nincs” – a tragédia totálisan letaglózta a helyieket és egész Magyarországot Index.hu
 
-52. **Лучшие отечественные фильмы - сказки 2026 года - подборки фильмов на Фильм Про** — filmpro.ru [Russian]
-   https://www.filmpro.ru/materials/81213
+55. **Ungaria: Președintele Autoguvernării Naționale a Romilor califică drept 'o execuție' uciderea unei fetițe de etnie romă - Agerpres** — Agerpres [ro]
+   https://agerpres.ro/social-extern/2026/12/31/ungaria-presedintele-autoguvernarii-nationale-a-romilor-califica-drept-o-executie-uciderea-unei-feti--1626748
+   Ungaria: Președintele Autoguvernării Naționale a Romilor califică drept 'o execuție' uciderea unei fetițe de etnie romă Agerpres
 
-53. **Kis Grófó megszólalt a zalaszentbalázsi gyerekgyilkosságról** — blikk.hu [Hungarian]
-   https://www.blikk.hu/sztarvilag/hazai-sztarok/zalaszentbalazsi-gyerekgyilkossag-kisgrofo/hl7r3d4
+56. **Premierul Ungariei face apel la calm după uciderea „îngrozitoare” a unei fetițe de etnie romă - radioromania.ro** — radioromania.ro [ro]
+   https://www.radioromania.ro/Actualitate/premierul-ungariei-face-apel-la-calm-dupa-uciderea-ingrozitoare-a-unei-fetite-de-etnie-roma-id255504.html
+   Premierul Ungariei face apel la calm după uciderea „îngrozitoare” a unei fetițe de etnie romă radioromania.ro
 
-54. **Toroczkai László megszólalt a zalaszentbalázsi tragédiáról** — blikk.hu [Hungarian]
-   https://www.blikk.hu/politika/magyar-politika/toroczkai-laszlo-gyermekgyilkossag-zalaszentbalazs-magyar-peter/qgs2lq4
+57. **Premierul Ungariei, Péter Magyar, face apel la calm după ce o fetiță de 9 ani de etnie romă a fost ucisă în propria casă - Rador** — Rador [ro]
+   https://www.rador.ro/2026/12/31/premierul-ungariei-peter-magyar-face-apel-la-calm-dupa-ce-o-fetita-de-9-ani-de-etnie-roma-a-fost-ucisa-in-propria-casa/
+   Premierul Ungariei, Péter Magyar, face apel la calm după ce o fetiță de 9 ani de etnie romă a fost ucisă în propria casă Rador
 
-55. **Man fatally shoots 9 - year - old Roma girl in Hungary after alleged racist threats** — nbcnews.com [English]
-   https://www.nbcnews.com/world/hungary/man-fatally-shoots-9-year-old-roma-girl-hungary-alleged-racist-threats-rcna617188
+58. **Fetiță romă de 9 ani, împușcată mortal în Ungaria. „A fost o execuție”. Premierul și președintele s-au deplasat în satul crimei - HotNews.ro** — HotNews.ro [ro]
+   https://hotnews.ro/fetita-roma-de-9-ani-impuscata-mortal-in-ungaria-a-fost-o-executie-premierul-si-presedintele-s-au-deplasat-in-satul-crimei-2446552
+   Fetiță romă de 9 ani, împușcată mortal în Ungaria. „A fost o execuție”. Premierul și președintele s-au deplasat în satul crimei HotNews.ro
 
-56. **2027 seyahat trendleri ve öngörüleri :  Detourist ve  un - adulting  ** — tr.euronews.com [Turkish]
-   https://tr.euronews.com/2026/12/31/2027-seyahat-trendleri-ve-ongoruleri-detourists-ve-un-adulting
+59. **Răsturnare de situație în cazul uciderii fetiței rome din Ungaria: Care ar fi fost, de fapt, motivul crimei - Digi24** — Digi24 [ro]
+   https://www.digi24.ro/stiri/externe/rasturnare-de-situatie-in-cazul-uciderii-fetitei-rome-din-ungaria-care-ar-fi-fost-de-fapt-motivul-crimei-4101709
+   Răsturnare de situație în cazul uciderii fetiței rome din Ungaria: Care ar fi fost, de fapt, motivul crimei Digi24
 
-57. **Allerta caldo . Sabato 29 Agosto chiuse le Riserve di Cofano e dello Zingaro** — trapanioggi.it [Italian]
-   https://trapanioggi.it/allerta-caldo-sabato-29-agosto-chiuse-le-riserve-di-cofano-e-dello-zingaro/
+60. **Un bărbat din Ungaria a împușcat mortal o fetiță de etnie romă în vârstă de 9 ani, șocând întreaga națiune / Premierul ungar și-a întrerupt vacanța la schi - G4Media** — G4Media [ro]
+   https://www.g4media.ro/un-barbat-din-ungaria-a-impuscat-mortal-o-fetita-de-etnie-roma-in-varsta-de-9-ani-socand-intreaga-natiune-premierul-ungar-si-a-intrerupt-vacanta-la-schi.html
+   Un bărbat din Ungaria a împușcat mortal o fetiță de etnie romă în vârstă de 9 ani, șocând întreaga națiune / Premierul ungar și-a întrerupt vacanța la schi G4Media
 
-58. **Vì sao Đông Phương Bất Bại vẫn ám ảnh màn ảnh Hoa ngữ sau hơn 3 thập kỷ ? ** — gamek.vn [Vietnamese]
-   https://gamek.vn/vi-sao-dong-phuong-bat-bai-van-am-anh-man-anh-hoa-ngu-sau-hon-3-thap-ky-178261230160358241.chn%20title=
+61. **Incitare impotriva romilor - Ziare.com** — Ziare.com [ro]
+   https://ziare.com/incitare-impotriva-romilor/
+   Incitare impotriva romilor Ziare.com
 
-59. **De ce se mănâncă 12 boabe de struguri la miezul nopții de Revelion . Ce semnificație are obiceiul pentru anul 2027** — digi24.ro [Romanian]
-   https://www.digi24.ro/magazin/de-ce-se-mananca-12-boabe-de-struguri-la-miezul-noptii-de-revelion-ce-semnificatie-are-obiceiul-pentru-anul-2027-4100209
+62. **Premierul Péter Magyar face apel la calm după uciderea unei fetiţe rome în vârstă de 9 ani, un caz ce pare să aibă un caracter rasist - News.ro** — News.ro [ro]
+   https://www.news.ro/externe/premierul-p-ter-magyar-face-apel-la-calm-dupa-uciderea-unei-fetite-rome-in-varsta-de-9-ani-un-caz-ce-pare-sa-aiba-un-caracter-rasist-1922405531092026121523106030
+   Premierul Péter Magyar face apel la calm după uciderea unei fetiţe rome în vârstă de 9 ani, un caz ce pare să aibă un caracter rasist News.ro
 
-60. **2027 yılında balıklar kendiyle daha iyi ilişki kuracak** — posta.com.tr [Turkish]
-   https://www.posta.com.tr/yazarlar/filiz-ozkol/2027-yilinda-baliklar-kendiyle-daha-iyi-iliski-kuracak-3082738
+63. **O fetiță romă de 9 ani, împușcată mortal de un vecin în Ungaria. Se afla în pat cu părinții. Familia reclamase amenințările rasiste - Spotmedia.ro** — Spotmedia.ro [ro]
+   https://spotmedia.ro/stiri/eveniment/o-fetita-roma-de-9-ani-impuscata-mortal-de-un-vecin-in-ungaria-se-afla-in-pat-cu-parintii-familia-reclamase-amenintarile-rasiste
+   O fetiță romă de 9 ani, împușcată mortal de un vecin în Ungaria. Se afla în pat cu părinții. Familia reclamase amenințările rasiste Spotmedia.ro
 
-61. **Românii aleg soarele și vacanțele exotice de Revelion : Care este țara preferată și care sunt destinațiile - surpriză în top** — digi24.ro [Romanian]
-   https://www.digi24.ro/magazin/timp-liber/vacante/romanii-aleg-soarele-si-vacantele-exotice-de-revelion-care-este-tara-preferata-si-care-sunt-destinatiile-surpriza-in-top-4100351
+64. **Ce le-a spus polițiștilor bărbatul care a ucis o fetiță romă în Ungaria. Era deranjat de muzica și de câinele vecinilor - Adevarul.ro** — Adevarul.ro [ro]
+   https://adevarul.ro/stiri-externe/europa/ce-le-a-spus-politistilor-barbatul-care-a-ucis-o-2583106.html
+   Ce le-a spus polițiștilor bărbatul care a ucis o fetiță romă în Ungaria. Era deranjat de muzica și de câinele vecinilor Adevarul.ro
 
-62. **Vražda deväťročného dievčaťa otriasla Maďarskom . Premiér Magyar je zhrozený - Svet - Správy** — pravda.sk [Slovak]
-   https://www.pravda.sk/spravy/svet/clanok/2107767-muz-brokovnicou-zastrelil-v-madarsku-devatrocne-romske-dievca
+65. **Bărbat arestat în Ungaria după ce a împușcat o fetiță de etnie romă. Peter Magyar anunță că poliția va examina orice potențial motiv rasist din spatele crimei - Mediafax** — Mediafax [ro]
+   https://www.mediafax.ro/stirile-zilei/barbat-arestat-in-ungaria-dupa-ce-a-impuscat-o-fetita-de-etnie-roma-peter-magyar-anunta-ca-politia-va-examina-orice-potential-motiv-rasist-din-spatele-crimei-23868163
+   Bărbat arestat în Ungaria după ce a împușcat o fetiță de etnie romă. Peter Magyar anunță că poliția va examina orice potențial motiv rasist din spatele crimei Mediafax
 
-63. ** ¿ Dónde será enterrado el papa Francisco ? No será en el Vaticano** — telemundo40.com [Spanish]
-   https://www.telemundo40.com/especiales/religion-y-espiritualidad/donde-sera-enterrado-el-papa-francisco-no-sera-en-el-vaticano/2440188/
+66. **Tragedie în Ungaria: O fetiță romă de 9 ani a fost împușcată mortal în fața părinților. Suspectul era vecinul familiei - Jurnalul** — Jurnalul [ro]
+   https://jurnalul.ro/stiri/externe/fetita-roma-9-ani-impuscata-mortal-ungaria-vecin-arestat-1053550.html
+   Tragedie în Ungaria: O fetiță romă de 9 ani a fost împușcată mortal în fața părinților. Suspectul era vecinul familiei Jurnalul
 
-64. **Nowy Targ . 30 lat z historią małej ojczyzny** — krakow.gosc.pl [Polish]
-   https://krakow.gosc.pl/doc/10012974.Nowy-Targ-30-lat-z-historia-malej-ojczyzny
+67. **Ungaria – O fetiță de nouă ani de etnie romă, împușcată mortal în vestul țării - Rador** — Rador [ro]
+   https://www.rador.ro/2026/12/31/ungaria-o-fetita-de-noua-ani-de-etnie-roma-impuscata-mortal-in-vestul-tarii/
+   Ungaria – O fetiță de nouă ani de etnie romă, împușcată mortal în vestul țării Rador
 
-65. **Americké intervence od roku 1945 : Od Korey po Venezuelu , za demokracii i za ropu** — denik.cz [Czech]
-   https://www.denik.cz/historie/americke-intervence-od-roku-1945-korea-vietnam-persky-zaliv-venezuela-kuba/
+68. **Ungaria: Patru arme de foc, capturate în locuința autorului uciderii unei fete rome în vârstă de nouă ani - Agerpres** — Agerpres [ro]
+   https://agerpres.ro/social-extern/2026/12/31/ungaria-patru-arme-de-foc-capturate-in-locuinta-autorului-uciderii-unei-fete-rome-in-varsta-de-noua---1626750
+   Ungaria: Patru arme de foc, capturate în locuința autorului uciderii unei fete rome în vârstă de nouă ani Agerpres
 
-66. **Từng khiến cả châu Á say mê , mỹ nhân lấy đại gia rồi biến mất khỏi showbiz , cuộc sống tuổi 72 gây chú ý** — vietgiaitri.com [Vietnamese]
-   https://vietgiaitri.com/tung-khien-ca-chau-a-say-me-my-nhan-lay-dai-gia-roi-bien-mat-khoi-showbiz-cuoc-song-tuoi-72-gay-chu-y-20261231i7847298/
+69. **„Condamn cu fermitate incitarea împotriva comunității rome”. Reacția lui Kelemen Hunor, după crima care a... - Digi24** — Digi24 [ro]
+   https://www.digi24.ro/stiri/actualitate/politica/condamn-cu-fermitate-incitarea-impotriva-comunitatii-rome-reactia-lui-kelemen-hunor-dupa-crima-care-a-zguduit-ungaria-4101583
+   „Condamn cu fermitate incitarea împotriva comunității rome”. Reacția lui Kelemen Hunor, după crima care a... Digi24
 
-67. **Muere el actor Carlos Robles a los 46 años tras sufrir un accidente laboral** — sintesis.mx [Spanish]
-   https://sintesis.mx/2026/12/30/muere-el-actor-carlos-robles/
+70. **Poliția ungară exclude pista rasistă după uciderea fetiței de 9 ani de etnie romă. Cum și-a motivat... - Ziare.com** — Ziare.com [ro]
+   https://ziare.com/crima-ungaria/politia-ungara-exclude-pista-rasista-2056705
+   Poliția ungară exclude pista rasistă după uciderea fetiței de 9 ani de etnie romă. Cum și-a motivat... Ziare.com
 
-68. **古美代表激烈交锋 美在安理会遭广泛批评** — world.qianlong.com [Chinese]
-   https://world.qianlong.com/2026/1231/8769699.shtml
+71. **Kelemen Hunor, după ce o fetiţă de 9 ani a fost ucisă în Ungaria: Am fost profund zguduit / Condamn cu fermitate incitarea împotriva romilor şi toate formele de discurs care instigă la ură - News.ro** — News.ro [ro]
+   https://www.news.ro/politic-intern/kelemen-hunor-dupa-ce-o-fetita-de-9-ani-a-fost-ucisa-in-ungaria-am-fost-profund-zguduit-condamn-cu-fermitate-incitarea-impotriva-romilor-si-toate-formele-de-discurs-care-instiga-la-ura-1922402731002026121623106228
+   Kelemen Hunor, după ce o fetiţă de 9 ani a fost ucisă în Ungaria: Am fost profund zguduit / Condamn cu fermitate incitarea împotriva romilor şi toate formele de discurs care instigă la ură News.ro
 
-69. **Từng khiến cả châu Á say mê , mỹ nhân lấy đại gia rồi biến mất khỏi** — kenh14.vn [Vietnamese]
-   https://kenh14.vn/tung-khien-ca-chau-a-say-me-my-nhan-lay-dai-gia-roi-bien-mat-khoi-showbiz-cuoc-song-tuoi-72-gay-chu-y-215261231074005242.chn
+72. **O crimă zguduie Ungaria. O fetiță romă de 9 ani a fost împușcată în casa ei de un vecin. Poliția vorbește... - Digi24** — Digi24 [ro]
+   https://www.digi24.ro/stiri/externe/ue/o-crima-zguduie-ungaria-o-fetita-roma-de-9-ani-a-fost-impuscata-in-casa-ei-de-un-vecin-politia-vorbeste-de-motivatie-rasista-4101557
+   O crimă zguduie Ungaria. O fetiță romă de 9 ani a fost împușcată în casa ei de un vecin. Poliția vorbește... Digi24
 
-70. **10 sự kiện văn hóa Việt Nam năm 2026** — baomoi.com [Vietnamese]
-   https://baomoi.com/10-su-kien-van-hoa-viet-nam-nam-2026-c56889322.epi
+73. **Etichetă: fetiță de nouă ani de etnie romă - Rador** — Rador [ro]
+   https://www.rador.ro/etichete/fetita-de-noua-ani-de-etnie-roma/
+   Etichetă: fetiță de nouă ani de etnie romă Rador
 
-71. **İhlas Koleji Genel Müdürü Hakkı Okur : Bizim işimiz çocukların yıldızını parlatmak** — turkiyegazetesi.com.tr [Turkish]
-   https://www.turkiyegazetesi.com.tr/egitim/ihlas-koleji-genel-muduru-hakki-okur-bizim-isimiz-cocuklarin-yildizini-parlatmak-1839521
+74. **Kelemen Hunor condamnă crima din Ungaria / Liderul UDMR denunță ura împotriva comunității rome - Informat.ro** — Informat.ro [ro]
+   https://informat.ro/actualitate/kelemen-hunor-condamna-crima-ungaria-udmr-plangere-penala-154389
+   Kelemen Hunor condamnă crima din Ungaria / Liderul UDMR denunță ura împotriva comunității rome Informat.ro
 
-72. **Successful Settlement** — https://rroma.org/feed/ [en]
-   https://rroma.org/successful-settlement/?utm_source=rss&utm_medium=rss&utm_campaign=successful-settlement
-   Pušča, a Roma settlement in Slovenia, is presented as one of the country’s most successful examples of Roma inclusion; it […]
+75. **Asesinan a tiros a una niña gitana de 9 años en Hungría - Euronews.com** — Euronews.com [es]
+   https://es.euronews.com/2026/12/31/hungria-investiga-el-asesinato-de-una-nina-gitana-de-nueve-anos-como-posible-crimen-racist
+   Asesinan a tiros a una niña gitana de 9 años en Hungría Euronews.com
 
-73. **Postwar Killings** — https://rroma.org/feed/ [en]
-   https://rroma.org/postwar-killings/?utm_source=rss&utm_medium=rss&utm_campaign=postwar-killings
-   The Justice and Peace Commission of the Slovenian Bishops’ Conference says burying 3,450 victims of postwar killings, whose remains were […]
+76. **Concierto Romaní de Año Nuevo 2027 - RTVE.es** — RTVE.es [es]
+   https://www.rtve.es/play/audios/gitanos/concierto-romani-ano-nuevo-2027/17378581/
+   Concierto Romaní de Año Nuevo 2027 RTVE.es
 
-74. **Roma in Hungary** — https://rroma.org/feed/ [en]
-   https://rroma.org/roma-in-hungary-5/?utm_source=rss&utm_medium=rss&utm_campaign=roma-in-hungary-5
-   Roma media leaders Kadét Ernő and Szegedi Dezső say the 2026 government change challenged assumptions that Roma voters’ political choices […]
+77. **Primer ministro de Hungría interrumpe vacaciones tras asesinato de niña gitana por supuestos motivos racistas - Mundo UR** — Mundo UR [es]
+   https://mundour.com/2026/12/31/primer-ministro-de-hungria-interrumpe-vacaciones-tras-asesinato-de-nina-gitana-por-supuestos-motivos-racistas/
+   Primer ministro de Hungría interrumpe vacaciones tras asesinato de niña gitana por supuestos motivos racistas Mundo UR
 
-75. **Croatian Roma Settlement** — https://rroma.org/feed/ [en]
-   https://rroma.org/croatian-roma-settlement/?utm_source=rss&utm_medium=rss&utm_campaign=croatian-roma-settlement
-   Deputy mayor Rajko Kovačić outlined past and planned work in Pribislavec’s Roma settlement, including waste collection, playground improvements, sewer-network planning, […]
+78. **La Nochevieja en casa de la familia Flores: “Después de comer las uvas todo es cantar y bailar. Las gitanas cantan villancicos que no puedes parar de llorar” - Lecturas** — Lecturas [es]
+   https://www.lecturas.com/actualidad/nochevieja-casa-familia-flores-despues-comer-uvas-todo-es-cantar-y-bailar-gitanas-cantan-villancicos-que-no-puedes-parar-llorar_203624
+   La Nochevieja en casa de la familia Flores: “Después de comer las uvas todo es cantar y bailar. Las gitanas cantan villancicos que no puedes parar de llorar” Lecturas
 
-76. **Jedna osoba povređena u saobraćajnoj nezgodi u Leskovcu: Policija upozorava na opasnosti tokom praznika** — https://rominfomedia.rs/feed/ [sr]
-   https://rominfomedia.rs/2026/12/30/jedna-osoba-povredjena-u-saobracajnoj-nezgodi-u-leskovcu-policija-upozorava-na-opasnosti-tokom-praznika/
-   Na putevima na području Policijske uprave Leskovac tokom prethodnog dana dogodila se jedna saobraćajna nezgoda u kojoj je jedna osoba zadobila lake telesne povrede, saopštila je policija. U susret nov
+79. **VIDEO | Recordada gitana de MasterChef realiza especial acción con su hija: "Yo no estaba muy convencida" - Mamás Bellas** — Mamás Bellas [es]
+   https://www.mamasbellas.com/destacado-1/recordada-gitana-de-masterchef-realiza-especial-accion-con-su-hija/
+   VIDEO | Recordada gitana de MasterChef realiza especial acción con su hija: "Yo no estaba muy convencida" Mamás Bellas
 
-77. **Cvetanović čestitao Novu godinu** — https://rominfomedia.rs/feed/ [sr]
-   https://rominfomedia.rs/2026/12/30/cvetanovic-cestitao-novu-godinu/
-   Gradonačelnik Leskovca dr Goran Cvetanović uputio je novogodišnju čestitku svim sugrađanima, poželeći im dobro zdravlje, ličnu i porodičnu sreću, uspeh i više razloga za slavlje u 2027. godini. U svoj
+80. **Vídeo. Asesinan a tiros a una niña gitana de 9 años en Hungría - Euronews.com** — Euronews.com [es]
+   https://es.euronews.com/video/2026/12/31/hungria-investiga-el-asesinato-de-una-nina-gitana-de-nueve-anos-como-posible-crimen-racist
+   Vídeo. Asesinan a tiros a una niña gitana de 9 años en Hungría Euronews.com
 
-78. **Isplate iz budžeta Grada Leskovca** — https://rominfomedia.rs/feed/ [sr]
-   https://rominfomedia.rs/2026/12/30/isplate-iz-budzeta-grada-leskovca-126/
-   Iz budžeta Grada Leskovca danas je isplaćeno ukupno 46.542.372 dinara za različite namene, među kojima su nabavka polupodzemnih kontejnera, postavljanje dečijeg mobilijara i teretane na otvorenom, odr
+81. **Asesinan a una niña gitana en Hungría tras amenazas racistas - TV Azteca** — TV Azteca [es]
+   https://www.tvazteca.com/aztecanoticias/asesinan-a-una-nina-gitana-en-hungria-frente-a-sus-padres-y-su-familia-ya-habia-denunciado-al-vecino/
+   Asesinan a una niña gitana en Hungría tras amenazas racistas TV Azteca
 
-79. **Novogodišnja „Romani kuhinja“ stiže iz Berlina – premijera samo na YouTube kanal ROMinfomedia** — https://rominfomedia.rs/feed/ [sr]
-   https://rominfomedia.rs/2026/12/30/novogodisnja-romani-kuhinja-stize-iz-berlina-premijera-samo-na-youtube-kanal-rominfomedia/
-   Romska kuhinja nije samo pripremanje hrane. Ona je deo porodične tradicije, kulture, sećanja i identiteta koji se prenosi sa generacije na generaciju. Upravo tu posebnu vezu između hrane, običaja i ro
+82. **La "perrita protagonista" y el "gitano cantor", dos historias que dejaron una sonrisa en el último día de 2026 en Tucumán - La Gaceta** — La Gaceta [es]
+   https://www.lagaceta.com.ar/nota/1169265/sociedad/perrita-protagonista-gitano-cantor-dos-historias-dejaron-sonrisa-ultimo-dia-2026-tucuman.html
+   La "perrita protagonista" y el "gitano cantor", dos historias que dejaron una sonrisa en el último día de 2026 en Tucumán La Gaceta
 
-80. **Rómov by nemala reprezentovať len hudba a tanec, potrebujeme ukázať silu nášho jazyka, hovorí výtvarník Martin Kaleja** — https://romanoforum.dennikn.sk/feed/ [sk]
-   https://romanoforum.dennikn.sk/romov-by-nemala-reprezentovat-len-hudba-a-tanec-potrebujeme-ukazat-silu-nasho-jazyka-hovori-vytvarnik-martin-kaleja/
-   Maľovanie náboženských motívov je pre mňa ako keď si človek pri spovedi potrebuje vyčistiť dušu, opisuje umelec.
+83. **Elevaron a juicio la causa de la peluquera que se quitó la vida tras una estafa de gitanas - Política del Sur** — Política del Sur [es]
+   https://politicadelsur.com/nota/98580/elevaron-a-juicio-la-causa-de-la-peluquera-que-se-quito-la-vida-tras-una-estafa-de-gitanas/
+   Elevaron a juicio la causa de la peluquera que se quitó la vida tras una estafa de gitanas Política del Sur
 
-81. **Školám chýbajú asistenti učiteľa. Rezort ich chce takmer strojnásobiť - Roma Television** — Roma Television [sk]
-   https://romatv.sk/slovensko/%C5%A1kol%C3%A1m-ch%C3%BDbaj%C3%BA-asistenti-u%C4%8Dite%C4%BEa-rezort-ich-chce-takmer-strojn%C3%A1sobi%C5%A5/1401314
-   Školám chýbajú asistenti učiteľa. Rezort ich chce takmer strojnásobiť Roma Television
+84. **El primer ministro de Hungría pide "calma" tras el asesinato a tiros de una niña gitana de 9 años - Yahoo** — Yahoo [es]
+   https://es-us.noticias.yahoo.com/ministro-hungr%C3%ADa-pide-calma-asesinato-170327025.html
+   El primer ministro de Hungría pide "calma" tras el asesinato a tiros de una niña gitana de 9 años Yahoo
 
-82. **[multi] Pohreb - Rómska rozlúčka 963 | Veľkolepý pohreb pani Emílie - Noviny.sk** — Noviny.sk [sk]
-   https://www.noviny.sk/galeria/33541-velkolepy-pohreb-pani-emilie/3c4fe1ad-e352-4a52-b7cd-132a0fec1f25?back_url=https%3A%2F%2Fwww.noviny.sk%2Fgaleria%2F33541-velkolepy-pohreb-pani-emilie%2F49b20048-ee68-4eea-9a37-21397ddf6c60
-   [multi] Pohreb - Rómska rozlúčka 963 | Veľkolepý pohreb pani Emílie Noviny.sk
+85. **Un hombre mata a tiros a una niña romaní en Hungría en un posible crimen racista - EL PAÍS** — EL PAÍS [es]
+   https://elpais.com/internacional/2026-12-31/un-hombre-mata-a-tiros-a-una-nina-romani-en-hungria-en-un-posible-crimen-racista.html
+   Un hombre mata a tiros a una niña romaní en Hungría en un posible crimen racista EL PAÍS
 
-83. **Rómsky holokaust: Najnovšie správy - tnlive.sk** — tnlive.sk [sk]
-   https://tnlive.sk/publicistika/tema/21998-romsky-holokaust
-   Rómsky holokaust: Najnovšie správy tnlive.sk
+86. **Primer ministro de Hungría pide investigación sobre racismo en el asesinato de una niña gitana. - es.qz.com** — es.qz.com [es]
+   https://es.qz.com/hungary-prime-minister-racism-probe-roma-girl-killing-123126
+   Primer ministro de Hungría pide investigación sobre racismo en el asesinato de una niña gitana. es.qz.com
 
-84. **Rómska reforma bude financovaná hlavne z eurofondov, hovorí Kaliňák - fotogaléria 1 - Aktuality** — Aktuality [sk]
-   https://www.aktuality.sk/foto/222631/romska-reforma-bude-financovana-hlavne-z-eurofondov-hovori-kalinak/1/detail/
-   Rómska reforma bude financovaná hlavne z eurofondov, hovorí Kaliňák - fotogaléria 1 Aktuality
+87. **José Sánchez Rojas y Julio Romero de Torres: una amistad de 20 años - La Crónica de Salamanca** — La Crónica de Salamanca [es]
+   https://lacronicadesalamanca.com/704268-jose-sanchez-rojas-julio-romero-torres-amistad-20-anos/
+   José Sánchez Rojas y Julio Romero de Torres: una amistad de 20 años La Crónica de Salamanca
 
-85. **Slovensku hrozí miliónová pokuta, zmeny na papieri už nestačia. Odborník upozorňuje na nevyužitý potenciál rómskych detí - fotogaléria 1 - Aktuality** — Aktuality [sk]
-   https://www.aktuality.sk/fotogaleria/4ACp47l/slovensko-moze-prist-o-miliony-odbornik-vysvetluje-preco-sa-diskriminaciu-romskych-deti-nedari-zastavit/
-   Slovensku hrozí miliónová pokuta, zmeny na papieri už nestačia. Odborník upozorňuje na nevyužitý potenciál rómskych detí - fotogaléria 1 Aktuality
-
-86. **Košický súd opäť oslobodil policajtov v kauze šikany rómskych chlapcov - fotogaléria 1 - Aktuality** — Aktuality [sk]
-   https://www.aktuality.sk/foto/XvaoqS5/kosicky-sud-opat-oslobodil-policajtov-v-kauze-sikany-romskych-chlapcov/1/detail/
-   Košický súd opäť oslobodil policajtov v kauze šikany rómskych chlapcov - fotogaléria 1 Aktuality
-
-87. **Extrémista na internete osočoval Rómov a Maďarov, dostal podmienku - fotogaléria 1 - Aktuality** — Aktuality [sk]
-   https://www.aktuality.sk/foto/411809/revucan-na-internete-osocoval-romov-a-madarov-dnes-ho-odsudili/1/detail/
-   Extrémista na internete osočoval Rómov a Maďarov, dostal podmienku - fotogaléria 1 Aktuality
-
-88. **Súdne pojednávanie na Okresnom súde v Košiciach - tnlive.sk** — tnlive.sk [sk]
-   https://tnlive.sk/domace/galeria/10654-kauza-policajnej-razie-kosicky-sud-oslobodil-dalsich-troch-romov/931244b9-7f5f-413e-a643-dcdfa1f44059
-   Súdne pojednávanie na Okresnom súde v Košiciach tnlive.sk
-
-89. **Požehnanie od Svätého Otca Františka na sídlisku Luník IX v Košiciach. - tnlive.sk** — tnlive.sk [sk]
-   https://tnlive.sk/domace/galeria/11514-obrazom-papez-frantisek-na-luniku-ix-romovia-sa-ho-nevedeli-dockat/f33b1200-01ec-4327-b172-948aa876afe3
-   Požehnanie od Svätého Otca Františka na sídlisku Luník IX v Košiciach. tnlive.sk
-
-90. **Sídlisko Luník IX pred návštevou pápeža. - tnlive.sk** — tnlive.sk [sk]
-   https://tnlive.sk/domace/galeria/11514-obrazom-papez-frantisek-na-luniku-ix-romovia-sa-ho-nevedeli-dockat/b3b5f320-902d-4cce-8550-a47a76d76836
-   Sídlisko Luník IX pred návštevou pápeža. tnlive.sk
-
-91. **Diagnosis is just the start: Are autistic Romani children in the Czech Republic recognized in time? - Romea.cz** — Romea.cz [en]
-   https://romea.cz/en/czech-republic/diagnosis-is-just-the-start-are-autistic-romani-children-in-the-czech-republic-recognized-in-time/
-   Diagnosis is just the start: Are autistic Romani children in the Czech Republic recognized in time? Romea.cz
-
-92. **Michigan State hockey defeats Lindenwood in GLI semifinal - Columbus Ledger-Enquirer** — Columbus Ledger-Enquirer [en]
-   https://www.ledger-enquirer.com/sports/article318788147.html
-   Michigan State hockey defeats Lindenwood in GLI semifinal Columbus Ledger-Enquirer
-
-93. **Kobra Murat, as you know! The gold dazzled, the dollars flew in the air. - Haberler.com** — Haberler.com [en]
-   https://en.haberler.com/kobra-murat-as-you-know-the-gold-dazzled-the-2368882/
-   Kobra Murat, as you know! The gold dazzled, the dollars flew in the air. Haberler.com
-
-94. **Brazil’s top court justice denies request to lower ex-President Bolsonaro’s sentence - WTVB** — WTVB [en]
-   https://wtvbam.com/2026/12/30/brazils-supreme-court-justice-denies-request-to-lower-ex-president-bolsonaros-sentence/
-   Brazil’s top court justice denies request to lower ex-President Bolsonaro’s sentence WTVB
-
-95. **Brazil's Supreme Court justice denies request to lower ex-President Bolsonaro's sentence - Tri-City Herald** — Tri-City Herald [en]
-   https://www.tri-cityherald.com/news/nation-world/world/article318798594.html
-   Brazil's Supreme Court justice denies request to lower ex-President Bolsonaro's sentence Tri-City Herald
-
-96. **Lula brings back Maranhao to lead lender Banco do Brasil amid earnings crisis - 740 The FAN** — 740 The FAN [en]
-   https://740thefan.com/2026/12/29/lula-brings-back-maranhao-to-lead-lender-banco-do-brasil-amid-earnings-crisis/
-   Lula brings back Maranhao to lead lender Banco do Brasil amid earnings crisis 740 The FAN
-
-97. **China’s JD in talks to buy minority stake in Brazil’s Magazine Luiza, Valor reports - WTAQ** — WTAQ [en]
-   https://wtaq.com/2026/12/28/chinas-jd-in-talks-to-buy-minority-stake-in-brazils-magazine-luiza-valor-reports/
-   China’s JD in talks to buy minority stake in Brazil’s Magazine Luiza, Valor reports WTAQ
-
-98. **Brazil’s Lula unveils additional group of ministers for next term - WTVB** — WTVB [en]
-   https://wtvbam.com/2026/12/30/brazils-lula-unveils-additional-group-of-ministers-for-next-term/
-   Brazil’s Lula unveils additional group of ministers for next term WTVB
-
-99. **TRIBE Hotel Coming to Milan Near Linate Airport - https://safariindia.com/** — https://safariindia.com/ [en]
-   https://safariindia.com/tribe-hotel-coming-to-milan-near-linate-airport/
-   TRIBE Hotel Coming to Milan Near Linate Airport https://safariindia.com/
-
-100. **MROÖ: Egy ártatlan gyermek erőszakos halála nem csupán a roma közösség, hanem az egész magyar társadalom tragédiája - Telex** — Telex [hu]
-   https://telex.hu/belfold/2026/12/30/magyarorszagi-romak-orszagos-onkormanyzata-zalaszentbalazs-gyilkossag-kilenceves-lany
-   MROÖ: Egy ártatlan gyermek erőszakos halála nem csupán a roma közösség, hanem az egész magyar társadalom tragédiája Telex
-
-101. **Sörétes fegyverrel lőttek fejbe egy kilencéves cigány kislányt Zalaszentbalázson - reakcio.hu** — reakcio.hu [hu]
-   https://reakcio.hu/20261230-soretes-fegyverrel-lottek-fejbe-egy-kilenceves-cigany-kislanyt-zalaszentbalazson/
-   Sörétes fegyverrel lőttek fejbe egy kilencéves cigány kislányt Zalaszentbalázson reakcio.hu
-
-102. **Magyar Péter: Egy 56 éves férfi engedély nélküli sörétes fegyverrel agyonlőtt egy 9 éves roma származású kislányt Zalaszentbalázson - 444** — 444 [hu]
-   https://444.hu/2026/12/30/magyar-peter-egy-56-eves-ferfi-engedely-nelkuli-soretes-fegyverrel-agyonlott-egy-9-eves-roma-szarmazasu-kislanyt-zalaszentbalazson
-   Magyar Péter: Egy 56 éves férfi engedély nélküli sörétes fegyverrel agyonlőtt egy 9 éves roma származású kislányt Zalaszentbalázson 444
-
-103. **Vicc: Egy csatarnás (csatornával kereskedő) cigány a falu utcáján andalogva… - Bikuci.hu** — Bikuci.hu [hu]
-   https://www.bikuci.hu/vicc-egy-csatarnas-csatornaval-kereskedo-cigany-a-falu-utcajan-andalogva/
-   Vicc: Egy csatarnás (csatornával kereskedő) cigány a falu utcáján andalogva… Bikuci.hu
-
-104. **Opțional istoria romilor, din 2027: ce ar învăța elevii - Tribuna Învățământului** — Tribuna Învățământului [ro]
-   https://tribunainvatamantului.ro/optional-istoria-romilor-2027-2028/
-   Opțional istoria romilor, din 2027: ce ar învăța elevii Tribuna Învățământului
-
-105. **RETROSPECTIVĂ | Personalitățile de la care Republica Moldova și-a luat rămas-bun în 2026 - Radio Moldova** — Radio Moldova [ro]
-   https://radiomoldova.md/p/93061/retrospectiva--personalitatile-de-la-care-republica-moldova-si-a-luat-ramas-bun-in-2026
-   RETROSPECTIVĂ | Personalitățile de la care Republica Moldova și-a luat rămas-bun în 2026 Radio Moldova
-
-106. **Arhiva video - Pagina 13090 - Stirile ProTV** — Stirile ProTV [ro]
-   https://stirileprotv.ro/video/arhiva/?page=13090
-   Arhiva video - Pagina 13090 Stirile ProTV
-
-107. **EU.România.20/Gelu Duminică: La 20 de ani de la aderare, locul în care te naști și resursele părinților continuă să influențeze șansele în viață - Agerpres** — Agerpres [ro]
-   https://agerpres.ro/politic/2026/12/30/eu-romania-20-gelu-duminica-la-20-de-ani-de-la-aderare-locul-in-care-te-nasti-si-resursele-parintilo--1626357
-   EU.România.20/Gelu Duminică: La 20 de ani de la aderare, locul în care te naști și resursele părinților continuă să influențeze șansele în viață Agerpres
-
-108. **Marcela de pe Instagram, la Muzeul Național al Țăranului Român - Curatorial** — Curatorial [ro]
-   https://curatorial.ro/arta/marcela-de-pe-instagram-la-muzeul-national-al-taranului-roman/
-   Marcela de pe Instagram, la Muzeul Național al Țăranului Român Curatorial
-
-109. **De ce etnie este, de fapt, Prințul Marco Dăscăliuc. A recunoscut totul abia acum - Stiri Directe** — Stiri Directe [ro]
-   https://www.stiridirecte.ro/de-ce-etnie-este-de-fapt-printul-marco-dascaliuc-a-recunoscut-totul-abia-acum-290734
-   De ce etnie este, de fapt, Prințul Marco Dăscăliuc. A recunoscut totul abia acum Stiri Directe
-
-110. **GALERIE FOTO: Proprietarii lor le-au abandonat de frica unui… blestem! Am filmat palatele-fantomă din Arad - Cancan** — Cancan [ro]
-   https://www.cancan.ro/poze/proprietarii-lor-le-au-abandonat-de-frica-unui-blestem-am-filmat-palatele-fantoma-din-arad-17751408?pic=26
-   GALERIE FOTO: Proprietarii lor le-au abandonat de frica unui… blestem! Am filmat palatele-fantomă din Arad Cancan
-
-111. **Au apărut primele imagini din timpul altercației de la Roma. Prințul Marco a făcut public totul - Cancan** — Cancan [ro]
-   https://www.cancan.ro/au-aparut-primele-imagini-din-timpul-altercatiei-de-la-roma-printul-marco-a-facut-public-totul-21573424
-   Au apărut primele imagini din timpul altercației de la Roma. Prințul Marco a făcut public totul Cancan
-
-112. **La juez amplía los delitos contra 'El Gitano' por matar a Verónica: "Esa mujer va a ser mi ruina, no me importa pagar 23 años" - El Español** — El Español [es]
-   https://www.elespanol.com/reportajes/20261230/jueza-amplia-delitos-gitano-matar-veronica-mujer-va-ruina-no-importa-pagar-anos/1003744510951_0.html
-   La juez amplía los delitos contra 'El Gitano' por matar a Verónica: "Esa mujer va a ser mi ruina, no me importa pagar 23 años" El Español
-
-113. **Murió el actor español Carlos Robles tras caer desde un tejado a 10 metros de altura: Participó en series como Águila Roja, El Internado, Mi gitana y Mar de plástico - Noticia al Dia** — Noticia al Dia [es]
-   https://noticialdia.com/entretenimiento/farandula/murio-el-actor-espanol-carlos-robles-tras-caer-desde-un-tejado-a-10-metros-de-altura-participo-en-series-como-aguila-roja-el-internado-mi-gitana-y-mar-de-plastico/
+88. **Murió el actor español Carlos Robles tras caer desde un tejado a 10 metros de altura: Participó en series como Águila Roja, El Internado, Mi gitana y Mar de plástico - Noticia al Dia** — Noticia al Dia [es]
+   https://www.noticialdia.com/entretenimiento/farandula/murio-el-actor-espanol-carlos-robles-tras-caer-desde-un-tejado-a-10-metros-de-altura-participo-en-series-como-aguila-roja-el-internado-mi-gitana-y-mar-de-plastico/
    Murió el actor español Carlos Robles tras caer desde un tejado a 10 metros de altura: Participó en series como Águila Roja, El Internado, Mi gitana y Mar de plástico Noticia al Dia
 
-114. **Melli afronta su gran prueba de fuego en el COAC con una chirigota en solitario y la comparsa de los gitanos - COPE** — COPE [es]
-   https://www.cope.es/emisoras/andalucia/cadiz-provincia/cadiz/carnaval/noticias/melli-afronta-gran-prueba-fuego-coac-chirigota-solitario-comparsa-gitanos-20261230_3501730.html
-   Melli afronta su gran prueba de fuego en el COAC con una chirigota en solitario y la comparsa de los gitanos COPE
-
-115. **La Sociedad Española de Puan conmemoró sus 140 años con la presentación del ballet ‘Pasión Gitana’ - Crónicas de la Emigración** — Crónicas de la Emigración [es]
-   https://www.cronicasdelaemigracion.com/cronicas/sociedad-espanola-puan-conmemoro-140-anos-presentacion-ballet-pasion-gitana/20261230114329134442.html
-   La Sociedad Española de Puan conmemoró sus 140 años con la presentación del ballet ‘Pasión Gitana’ Crónicas de la Emigración
-
-116. **La Gitana Totis, la curandera de Altamira que ha realizado rituales hasta para creyentes de Chicago - El Sol de México** — El Sol de México [es]
-   https://oem.com.mx/elsoldetampico/local/la-gitana-totis-la-curandera-de-altamira-que-ha-realizado-rituales-hasta-para-creyentes-de-chicago-33763699
-   La Gitana Totis, la curandera de Altamira que ha realizado rituales hasta para creyentes de Chicago El Sol de México
-
-117. **Jesús Selma 'Melli' afronta su gran prueba de fuego en el COAC con chirigota y comparsa: «Estoy nervioso e ilusionado» - La Voz Digital** — La Voz Digital [es]
-   https://www.lavozdigital.es/carnaval/jesus-selma-melli-afronta-gran-prueba-fuego-20261230124731-ntv.html
-   Jesús Selma 'Melli' afronta su gran prueba de fuego en el COAC con chirigota y comparsa: «Estoy nervioso e ilusionado» La Voz Digital
-
-118. **La última predicción del año de la Gitana del Cronicazo trae un número de Quiniela para cada signo - Crónica** — Crónica [es]
-   https://www.cronica.com.ar/numerosydestino/la-ultima-prediccion-del-ano-de-la-gitana-del-cronicazo-trae-un-numero-de-quiniela-para-cada-signo/
-   La última predicción del año de la Gitana del Cronicazo trae un número de Quiniela para cada signo Crónica
-
-119. **Cuenta regresiva para el 2027 con un Cronicazo nuevo: estos son los números de la Gitana para la Quiniela - Crónica** — Crónica [es]
-   https://www.cronica.com.ar/numerosydestino/cuenta-regresiva-para-el-2027-con-un-cronicazo-nuevo-estos-son-los-numeros-de-la-gitana-para-la-quiniela/
-   Cuenta regresiva para el 2027 con un Cronicazo nuevo: estos son los números de la Gitana para la Quiniela Crónica
-
-120. **Hoy se puede donar sangre en Utrera, Castilleja de la Cuesta y Palomares del Río - AION SUR** — AION SUR [es]
-   https://www.aionsur.com/hoy-se-puede-donar-sangre-en-utrera-castilleja-de-la-cuesta-y-palomares-del-rio/
-   Hoy se puede donar sangre en Utrera, Castilleja de la Cuesta y Palomares del Río AION SUR
-
-121. **Riofrío de Aliste se prepara para recibir el Año Nuevo entre diablos, máscaras y el ancestral ritual de Los Carochos - ZA3.0** — ZA3.0 [es]
-   https://zamora3punto0.com/riofrio-de-aliste-se-prepara-para-recibir-el-ano-nuevo-entre-diablos-mascaras-y-el-ancestral-ritual-de-los-carochos/
-   Riofrío de Aliste se prepara para recibir el Año Nuevo entre diablos, máscaras y el ancestral ritual de Los Carochos ZA3.0
-
-122. **Communauté des gens du voyage dans le Morbihan : le tribunal ordonne le placement de l'enfant présumé violenté chez sa tante - CNews** — CNews [fr]
-   https://www.cnews.fr/france/2026-12-30/communaute-des-gens-du-voyage-dans-le-morbihan-le-tribunal-ordonne-le-placement
-   Communauté des gens du voyage dans le Morbihan : le tribunal ordonne le placement de l'enfant présumé violenté chez sa tante CNews
-
-123. **Gens du voyage du Morbihan, le tribunal place l’enfant chez sa tante - 20 Minutes** — 20 Minutes [fr]
-   https://www.20minutes.fr/justice/4272816-20261230-enfant-place-communaute-gens-voyage-tribunal-ordonne-placement-chez-tante
-   Gens du voyage du Morbihan, le tribunal place l’enfant chez sa tante 20 Minutes
-
-124. **Gens du voyage dans le Morbihan : l'enfant placé sera accueilli par sa tante pour une durée de six mois - ici.fr** — ici.fr [fr]
-   https://www.ici.fr/bretagne/morbihan-56/gens-du-voyage-dans-le-morbihan-l-enfant-est-place-chez-sa-tante-pour-une-duree-de-six-mois-6144732
-   Gens du voyage dans le Morbihan : l'enfant placé sera accueilli par sa tante pour une durée de six mois ici.fr
-
-125. **« Une situation complètement apaisée » : l’enfant de la communauté des gens du voyage du Morbihan confié à sa tante - Le Télégramme** — Le Télégramme [fr]
-   https://www.letelegramme.fr/morbihan/lorient-56100/une-situation-completement-apaisee-lenfant-de-la-communaute-des-gens-du-voyage-du-morbihan-confie-a-sa-tante-7187491.php
-   « Une situation complètement apaisée » : l’enfant de la communauté des gens du voyage du Morbihan confié à sa tante Le Télégramme
-
-126. **Enfant de la communauté des gens du voyage du Morbihan : le tribunal de Lorient maintient son placement, il est confié à sa tante paternelle - Ouest-France** — Ouest-France [fr]
-   https://www.ouest-france.fr/societe/justice/enfant-de-la-communaute-des-gens-du-voyage-du-morbihan-le-tribunal-de-lorient-ordonne-son-retour-aupres-de-sa-tante-paternelle-a7571fe2-0466-11f2-a857-f1736a6d7287
-   Enfant de la communauté des gens du voyage du Morbihan : le tribunal de Lorient maintient son placement, il est confié à sa tante paternelle Ouest-France
-
-127. **Enfant placé de la communauté des gens du voyage : Le tribunal ordonne le placement chez sa tante - Yahoo Actualités** — Yahoo Actualités [fr]
-   https://fr.news.yahoo.com/enfant-plac%C3%A9-communaut%C3%A9-gens-voyage-190427409.html
-   Enfant placé de la communauté des gens du voyage : Le tribunal ordonne le placement chez sa tante Yahoo Actualités
-
-128. **Protection de l’enfance : dans le Morbihan, le jeune Denzel restera chez sa tante - Libération** — Libération [fr]
-   https://www.liberation.fr/societe/familles/protection-de-lenfance-dans-le-morbihan-le-jeune-denzel-restera-chez-sa-tante-20261230_62LUV3R7I5HFHP3SVD6I3RWSPM/
-   Protection de l’enfance : dans le Morbihan, le jeune Denzel restera chez sa tante Libération
-
-129. **Départ des gens du voyage de l'aire accueil à Lamballe - Orange Actualités** — Orange Actualités [fr]
-   https://actu.orange.fr/videos/actu-locale/depart-des-gens-du-voyage-de-l-aire-accueil-a-lamballe-CNT000002ujT4J.html
-   Départ des gens du voyage de l'aire accueil à Lamballe Orange Actualités
-
-130. **Au lendemain de la rixe en Bretagne, les gens du voyage ont évacué dans le calme l’aire d’accueil fermée par la préfecture - maville.com** — maville.com [fr]
-   https://redon.maville.com/actu/actudet_-au-lendemain-de-la-rixe-en-bretagne-les-gens-du-voyage-ont-evacue-dans-le-calme-l-aire-d-accueil-fermee-par-la-prefecture_region-7630310_actu.Htm
-   Au lendemain de la rixe en Bretagne, les gens du voyage ont évacué dans le calme l’aire d’accueil fermée par la préfecture maville.com
-
-131. **Enfant de la communauté des gens du voyage du Morbihan : le tribunal de Lorient ordonne son retour auprès de sa tante paternelle - maville.com** — maville.com [fr]
-   https://redon.maville.com/actu/actudet_-enfant-de-la-communaute-des-gens-du-voyage-du-morbihan-le-tribunal-de-lorient-ordonne-son-retour-aupres-de-sa-tante-paternelle_region-7630335_actu.Htm
-   Enfant de la communauté des gens du voyage du Morbihan : le tribunal de Lorient ordonne son retour auprès de sa tante paternelle maville.com
-
-132. **Gens du voyage : le juge des enfants confirme le placement du petit Denzel chez sa tante - France 3 Régions** — France 3 Régions [fr]
-   https://france3-regions.franceinfo.fr/bretagne/morbihan/lorient/gens-du-voyage-la-decision-judiciaire-concernant-le-placement-du-petit-denzel-devrait-tomber-dans-la-soiree-3473498.html
-   Gens du voyage : le juge des enfants confirme le placement du petit Denzel chez sa tante France 3 Régions
-
-133. **VIDÉO. Enfant de la communauté des gens du voyage du Morbihan placé : la décision du tribunal de Lorient attendue dans la soirée - Ouest-France** — Ouest-France [fr]
-   https://www.ouest-france.fr/societe/justice/video-enfant-de-la-communaute-des-gens-du-voyage-du-morbihan-place-le-pere-s-exprime-36da726a-da47-49da-ab4b-0cfb90cec418
-   VIDÉO. Enfant de la communauté des gens du voyage du Morbihan placé : la décision du tribunal de Lorient attendue dans la soirée Ouest-France
-
-134. **Enfant de la communauté des gens du voyage du Morbihan placé : un important dispositif de sécurité déployé devant le tribunal de Lorient - Ouest-France** — Ouest-France [fr]
-   https://www.ouest-france.fr/societe/justice/enfant-de-la-communaute-des-gens-du-voyage-du-morbihan-place-un-important-dispositif-de-securite-deploye-devant-le-tribunal-de-lorient-0bf65bd4-0449-11f2-9efb-48a3d252f214
-   Enfant de la communauté des gens du voyage du Morbihan placé : un important dispositif de sécurité déployé devant le tribunal de Lorient Ouest-France
-
-135. **Тръмп подозира, че част от въоръжението на Куба може да е с ирански произход - Cross.bg** — Cross.bg [bg]
-   https://www.cross.bg/trump-kyba-prezident-1813916.html
-   Тръмп подозира, че част от въоръжението на Куба може да е с ирански произход Cross.bg
-
-136. **Глоби без адрес – съдебни решения не пристигат, а ромските деца в Битоля не се връщат на училище - Слободен печат** — Слободен печат [bg]
-   https://www.slobodenpecat.mk/bg/kazni-bez-adresa-sudski-odluki-ne-stignuvaat-a-romski-deca-vo-bitola-ne-se-vrakjaat-na-uchilishte/
-   Глоби без адрес – съдебни решения не пристигат, а ромските деца в Битоля не се връщат на училище Слободен печат
-
-137. **Масов бой в центъра на Бургас, има арестувани - Флагман.Бг** — Флагман.Бг [bg]
-   https://www.flagman.bg/article/397230
-   Масов бой в центъра на Бургас, има арестувани Флагман.Бг
-
-138. **Шок на Стефановден: 12-годишно дете роди в Смолян - Новините без цензура** — Новините без цензура [bg]
-   https://www.mignews.info/shok-na-stefanovden-12-godishno-dete-rodi-v-smolyan/
-   Шок на Стефановден: 12-годишно дете роди в Смолян Новините без цензура
-
-139. **«Τρουφάκια κι Αγάπη» για παιδιά στο Παράρτημα Ρομά Κηπακίου του Δήμου Τρικκαίων - Δήμος Τρικκαίων** — Δήμος Τρικκαίων [el]
-   https://trikalacity.gr/troyfakia-ki-agapi-gia-paidia-sto-parartima-roma-kipakioy-toy-dimoy-trikkaion/
-   «Τρουφάκια κι Αγάπη» για παιδιά στο Παράρτημα Ρομά Κηπακίου του Δήμου Τρικκαίων Δήμος Τρικκαίων
-
-140. **Βίντεο ντοκουμέντο από την καταδίωξη των δύο Ρομά στον Κολωνό με πυροβολισμούς και τραυματισμούς αστυνομικών - ProtoThema** — ProtoThema [el]
-   https://www.protothema.gr/greece/article/1935229/katadioxi-roma-ston-kolono-video-dokoumedo-apo-to-epeisodio-me-tous-purovolismous-kai-tous-traumatismous-astunomikon/
-   Βίντεο ντοκουμέντο από την καταδίωξη των δύο Ρομά στον Κολωνό με πυροβολισμούς και τραυματισμούς αστυνομικών ProtoThema
-
-141. **Πάτρα: Πέντε νοικοκυριά του Ριγανοκάμπου βρήκαν σπίτι – Τα εμπόδια στη στέγαση των Ρομά - Pelop.gr** — Pelop.gr [el]
-   https://pelop.gr/patra-roma-riganokampos-vrachneika-stegastiki-entaxi/
-   Πάτρα: Πέντε νοικοκυριά του Ριγανοκάμπου βρήκαν σπίτι – Τα εμπόδια στη στέγαση των Ρομά Pelop.gr
-
-142. **Η στιγμή που ακούγονται οι πυροβολισμοί στην επεισοδιακή καταδίωξη των δύο Ρομά με το κλεμμένο ΙΧ στον Κολωνό, δείτε βίντεο - ProtoThema** — ProtoThema [el]
-   https://www.protothema.gr/greece/article/1935321/i-stigmi-pou-akougodai-oi-purovolismoi-kata-tin-epeisodiaki-katadioxi-klemmenou-ih-ston-kolono-deite-video/
-   Η στιγμή που ακούγονται οι πυροβολισμοί στην επεισοδιακή καταδίωξη των δύο Ρομά με το κλεμμένο ΙΧ στον Κολωνό, δείτε βίντεο ProtoThema
-
-143. **Από ληστείες και απάτες τύπου ΔΕΔΔΗΕ, μέχρι απόπειρα ανθρωποκτονίας: Οι απανωτές συλλήψεις των Ρομά στην καταδίωξη του Κολωνού - ProtoThema** — ProtoThema [el]
-   https://www.protothema.gr/greece/article/1935395/apo-listeies-kai-apates-mehri-apopeira-anthropoktonias-oi-apanotes-sullipseis-ton-roma-stin-katadioxi-tou-kolonou/
-   Από ληστείες και απάτες τύπου ΔΕΔΔΗΕ, μέχρι απόπειρα ανθρωποκτονίας: Οι απανωτές συλλήψεις των Ρομά στην καταδίωξη του Κολωνού ProtoThema
-
-144. **Φαρ ουέστ στον Κολωνό: Πυροβολισμοί στα λάστιχα, μία σύλληψη Ρομά και ανθρωποκυνηγητό στα στενά - MeaCulpa.gr - Howl.Link** — Howl.Link [el]
-   https://t.co/PZJbDu7cB6
-   Φαρ ουέστ στον Κολωνό: Πυροβολισμοί στα λάστιχα, μία σύλληψη Ρομά και ανθρωποκυνηγητό στα στενά - MeaCulpa.gr Howl.Link
-
-145. **Επεισοδιακή καταδίωξη Ρομά στο κέντρο της Αθήνας: Αστυνομικοί πυροβόλησαν στα λάστιχα για να τους σταματήσουν, με παρελθόν σε απάτες τύπου ΔΕΔΔΗΕ οι δύο δράστες - ProtoThema** — ProtoThema [el]
-   https://www.protothema.gr/greece/article/1935179/katadioxi-sto-kedro-tis-athinas-to-eskase-o-odigos-sunelifthi-o-sunodigos/
-   Επεισοδιακή καταδίωξη Ρομά στο κέντρο της Αθήνας: Αστυνομικοί πυροβόλησαν στα λάστιχα για να τους σταματήσουν, με παρελθόν σε απάτες τύπου ΔΕΔΔΗΕ οι δύο δράστες ProtoThema
-
-146. **Καταδίωξη στον Κολωνό: Βίντεο από την ακινητοποίηση του αυτοκινήτου με τους δύο Ρομά μέσα στη λαϊκή αγορά - ProtoThema** — ProtoThema [el]
-   https://www.protothema.gr/greece/article/1935276/katadioxi-roma-ston-kolono-video-apo-tin-akinitopoiisi-tou-autokinitou-mesa-sti-laiki-agora/
-   Καταδίωξη στον Κολωνό: Βίντεο από την ακινητοποίηση του αυτοκινήτου με τους δύο Ρομά μέσα στη λαϊκή αγορά ProtoThema
-
-147. **Πώς έγινε η επεισοδιακή καταδίωξη με πυροβολισμούς και τρεις τραυματίες στον Κολωνό – Μία σύλληψη - News.gr** — News.gr [el]
-   https://www.news.gr/ellada/article/4277993/pos-egine-i-episodiaki-katadioxi-me-pirovolismous-ke-tris-travmaties-sto-kolono.html
-   Πώς έγινε η επεισοδιακή καταδίωξη με πυροβολισμούς και τρεις τραυματίες στον Κολωνό – Μία σύλληψη News.gr
+89. **El último Cronicazo del año, con los números para jugarle a la Quiniela antes del 2027 - Crónica - Firme junto al pueblo - Crónica** — Crónica [es]
+   https://www.cronica.com.ar/numerosydestino/llego-el-ultimo-cronicazo-del-ano-con-los-numeros-para-jugarle-a-la-quiniela-antes-del-2027/
+   El último Cronicazo del año, con los números para jugarle a la Quiniela antes del 2027 - Crónica - Firme junto al pueblo Crónica
+
+90. **Pourquoi l’enfant des gens du voyage dans le Morbihan reste juridiquement placé malgré son accueil chez sa tante - Le Télégramme** — Le Télégramme [fr]
+   https://www.letelegramme.fr/bretagne/toutes-les-infos/pourquoi-lenfant-des-gens-du-voyage-dans-le-morbihan-reste-juridiquement-place-malgre-son-accueil-chez-sa-tante-7187720.php
+   Pourquoi l’enfant des gens du voyage dans le Morbihan reste juridiquement placé malgré son accueil chez sa tante Le Télégramme
+
+91. **Enfant placé chez les gens du voyage : quelle décision de justice après les blocages dans le Morbihan ? - Actu.fr** — Actu.fr [fr]
+   https://actu.fr/bretagne/lorient_56121/enfant-place-chez-les-gens-du-voyage-quelle-decision-de-justice-apres-les-blocages-dans-le-morbihan_65237680.html
+   Enfant placé chez les gens du voyage : quelle décision de justice après les blocages dans le Morbihan ? Actu.fr
+
+92. **« C’était un guet-apens, ils nous sont tombés dessus » : un des hommes blessés dans une rixe entre gens du voyage en Bretagne témoigne - Ouest-France** — Ouest-France [fr]
+   https://www.ouest-france.fr/societe/faits-divers/cetait-un-guet-apens-ils-nous-sont-tombes-dessus-un-des-hommes-blesses-dans-une-rixe-entre-gens-du-voyage-en-bretagne-temoigne-0c410d44-052c-11f2-a857-f1736a6d7287
+   « C’était un guet-apens, ils nous sont tombés dessus » : un des hommes blessés dans une rixe entre gens du voyage en Bretagne témoigne Ouest-France
+
+93. **« Relâchés aussi vite qu’ils volent » : face à la délinquance des gens du voyage, la colère du monde rural - Valeurs actuelles** — Valeurs actuelles [fr]
+   https://www.valeursactuelles.com/clubvaleurs/regions/hauts-de-france/nd/na/societe/relaches-aussi-vite-quils-volent-face-a-la-delinquance-des-gens-du-voyage-la-colere-du-monde-rural
+   « Relâchés aussi vite qu’ils volent » : face à la délinquance des gens du voyage, la colère du monde rural Valeurs actuelles
+
+94. **Hongrie: une fillette rom de 9 ans tuée par balle, une enquête ouverte - Anadolu Ajansı** — Anadolu Ajansı [fr]
+   https://www.aa.com.tr/fr/politique/hongrie-une-fillette-rom-de-9-ans-tu%C3%A9e-par-balle-une-enqu%C3%AAte-ouverte/4177404
+   Hongrie: une fillette rom de 9 ans tuée par balle, une enquête ouverte Anadolu Ajansı
+
+95. **Une enfant rom de 9 ans tuée en Hongrie, le pays sous le choc - Euronews.com** — Euronews.com [fr]
+   https://fr.euronews.com/2026/12/31/une-enfant-rom-de-9-ans-tuee-en-hongrie-le-pays-sous-le-choc
+   Une enfant rom de 9 ans tuée en Hongrie, le pays sous le choc Euronews.com
+
+96. **L’émotion gagne la Hongrie après le meurtre « incompréhensible » d’une fille rom de 9 ans - Le HuffPost** — Le HuffPost [fr]
+   https://www.huffingtonpost.fr/international/article/l-emotion-gagne-la-hongrie-apres-le-meurtre-incomprehensible-d-une-fille-rom-de-9-ans_381383.html
+   L’émotion gagne la Hongrie après le meurtre « incompréhensible » d’une fille rom de 9 ans Le HuffPost
+
+97. **En Hongrie, le Premier ministre appelle au calme après le meurtre "horrible" d'une fillette rom - franceinfo** — franceinfo [fr]
+   https://www.franceinfo.fr/monde/europe/en-hongrie-le-premier-ministre-appelle-au-calme-apres-le-meurtre-horrible-d-une-fillette-rom_8351456.html
+   En Hongrie, le Premier ministre appelle au calme après le meurtre "horrible" d'une fillette rom franceinfo
+
+98. **Hongrie : Péter Magyar appelle au calme après le meurtre d’une fillette rom de neuf ans - Le Figaro** — Le Figaro [fr]
+   https://www.lefigaro.fr/international/hongrie-peter-magyar-appelle-au-calme-apres-le-meurtre-d-une-fillette-rom-de-neuf-ans-20261231
+   Hongrie : Péter Magyar appelle au calme après le meurtre d’une fillette rom de neuf ans Le Figaro
+
+99. **Antiziganismus: Mutmaßlich rassistischer Mord an einer neunjährigen Roma in Ungarn - DIE ZEIT** — DIE ZEIT [de]
+   https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/ungarn-zalaszentbalazs-roma-maedchen-schuss-rassismus-peter-magyar-gxe
+   Antiziganismus: Mutmaßlich rassistischer Mord an einer neunjährigen Roma in Ungarn DIE ZEIT
+
+100. **„Er zielte auf uns, traf aber sie“: Tödlicher Angriff auf Roma-Mädchen schockiert Ungarn - Frankfurter Rundschau** — Frankfurter Rundschau [de]
+   https://www.fr.de/politik/schuss-auf-roma-maedchen-rassistische-tat-in-ungarn-zr-94660468.html
+   „Er zielte auf uns, traf aber sie“: Tödlicher Angriff auf Roma-Mädchen schockiert Ungarn Frankfurter Rundschau
+
+101. **Roma-Mädchen (9) in Ungarn erschossen: Magyar bricht Skiurlaub in Österreich ab - KOSMO | Eine starke Verbindung!** — KOSMO | Eine starke Verbindung! [de]
+   https://www.kosmo.at/roma-maedchen-9-in-ungarn-erschossen-magyar-bricht-skiurlaub-in-oesterreich-ab/
+   Roma-Mädchen (9) in Ungarn erschossen: Magyar bricht Skiurlaub in Österreich ab KOSMO | Eine starke Verbindung!
+
+102. **Kelemen Hunor condanna il crimine in Ungheria / Il leader dell’UDMR denuncia l’odio contro la comunità rom - Informat.ro** — Informat.ro [it]
+   https://informat.ro/it/attualita/kelemen-hunor-condanna-il-crimine-razzista-in-ungheria-154389
+   Kelemen Hunor condanna il crimine in Ungheria / Il leader dell’UDMR denuncia l’odio contro la comunità rom Informat.ro
+
+103. **Bimba di 9 anni uccisa con un colpo di fucile alla testa: fermato un 56enne, il sospetto dell’odio razziale - Lo Strillone** — Lo Strillone [it]
+   https://www.lostrillone.tv/news/cronaca/570522/bimba-di-9-anni-uccisa-con-un-colpo-di-fucile-alla-testa-fermato-un-56enne-il-sospetto-dellodio-razziale.html
+   Bimba di 9 anni uccisa con un colpo di fucile alla testa: fermato un 56enne, il sospetto dell’odio razziale Lo Strillone
+
+104. **Унгарец с расистки възгледи застреля дете от ромски произход - Dnevnik.bg** — Dnevnik.bg [bg]
+   https://www.dnevnik.bg/sviat/2026/12/31/4996890_ungarec_s_rasistki_vuzgledi_zastrelia_dete_ot_romski/
+   Унгарец с расистки възгледи застреля дете от ромски произход Dnevnik.bg
+
+105. **В Унгария мъж на 56 години е застрелял деветгодишно момиче от ромски произход - БНТ Новини** — БНТ Новини [bg]
+   https://bntnews.bg/news/v-ungariya-mazh-na-56-godini-e-zastrelyal-devetgodishno-momiche-ot-romski-proizhod-1429825news.html
+   В Унгария мъж на 56 години е застрелял деветгодишно момиче от ромски произход БНТ Новини
+
+106. **Унгарската полиция предполага, че съседски спор е в основата на убийството на момиче от ромски произход - БТА** — БТА [bg]
+   https://www.bta.bg/bg/news/world/1275935-ungarskata-politsiya-predpolaga-che-sasedski-spor-e-v-osnovata-na-ubiystvoto-na
+   Унгарската полиция предполага, че съседски спор е в основата на убийството на момиче от ромски произход БТА
+
+107. **Убийството на деветгодишно момиче от ромски произход потресе Унгария - Таралеж: Истината има значение** — Таралеж: Истината има значение [bg]
+   https://taralej.bg/svqt/ubiystvoto-na-devetgodishno-momiche-ot-romski-proizhod-potrese-ungariq
+   Убийството на деветгодишно момиче от ромски произход потресе Унгария Таралеж: Истината има значение
+
+108. **Мъж застреля 9-годишно ромско момиче от упор, убийството потресе Унгария - marica.bg** — marica.bg [bg]
+   https://www.marica.bg/svqt/maj-zastrelq-9-godishno-romsko-momiche-ot-upor-ubiystvoto-potrese-ungariq
+   Мъж застреля 9-годишно ромско момиче от упор, убийството потресе Унгария marica.bg
+
+109. **Мъж застреля 9-годишно ромско момиче в Унгария ден след сигнал за заплахи - DUNAVMOST.com** — DUNAVMOST.com [bg]
+   https://www.dunavmost.com/novini/mazh-zastrelya-9-godishno-romsko-momiche-v-ungariya-den-sled-signal-za-zaplahi
+   Мъж застреля 9-годишно ромско момиче в Унгария ден след сигнал за заплахи DUNAVMOST.com
+
+110. **В Унгария застреляха 9-годишно дете от ромски произход - www.24chasa.bg** — www.24chasa.bg [bg]
+   https://www.24chasa.bg/mezhdunarodni/article/24183185
+   В Унгария застреляха 9-годишно дете от ромски произход www.24chasa.bg
+
+111. **Мъж застреля 9-годишно момиче от ромски произход в Унгария - Труд** — Труд [bg]
+   https://trud.bg/a/articles/%D0%BC%D1%8A%D0%B6-%D0%B7%D0%B0%D1%81%D1%82%D1%80%D0%B5%D0%BB%D1%8F-9%D0%B3%D0%BE%D0%B4%D0%B8%D1%88%D0%BD%D0%BE-%D0%BC%D0%BE%D0%BC%D0%B8%D1%87%D0%B5-%D0%BE%D1%82-%D1%80%D0%BE%D0%BC%D1%81%D0%BA%D0%B8-%D0%BF%D1%80%D0%BE%D0%B8%D0%B7%D1%85%D0%BE%D0%B4-%D0%B2-%D1%83%D0%BD%D0%B3%D0%B0%D1%80%D0%B8%D1%8F
+   Мъж застреля 9-годишно момиче от ромски произход в Унгария Труд
+
+112. **Убийство на 9-годишно момиче разтърси Унгария, премиерът прекъсна отпуската си - Bgonair** — Bgonair [bg]
+   https://www.bgonair.bg/a/4-world/441058-ubiystvo-na-9-godishno-momiche-raztarsi-ungariya-premierat-prekasna-otpuskata-si
+   Убийство на 9-годишно момиче разтърси Унгария, премиерът прекъсна отпуската си Bgonair
+
+113. **Унгария в шок: Мъж застреля 9-годишно дете пред очите на родителите му - Vesti.bg** — Vesti.bg [bg]
+   https://www.vesti.bg/sviat/ungariia-v-shok-myzh-zastrelia-9-godishno-dete-pred-ochite-na-roditelite-mu-6280360
+   Унгария в шок: Мъж застреля 9-годишно дете пред очите на родителите му Vesti.bg
+
+114. **Унгария е потресена от убийството на 9-годишно ромско момиче - News24sofia.eu** — News24sofia.eu [bg]
+   https://news24sofia.eu/ungariq-e-potresena-ot-ubiystvoto-na-9-godishno-romsko-momiche
+   Унгария е потресена от убийството на 9-годишно ромско момиче News24sofia.eu
+
+115. **Мъж застреля 9-годишно момиче с незаконно оръжие в Унгария, Мадяр е "дълбоко потресен" - News.bg** — News.bg [bg]
+   https://news.bg/int-politics/mazh-zastrelya-9-godishno-momiche-s-nezakonno-orazhie-v-ungariya-madyar-e-dalboko-potresen.html
+   Мъж застреля 9-годишно момиче с незаконно оръжие в Унгария, Мадяр е "дълбоко потресен" News.bg
+
+116. **9-годишно дете бе убито в Унгария, вероятният мотив е расизъм - Евроком** — Евроком [bg]
+   https://eurocom.bg/2026/12/31/9-godishno-dete-be-ubito-v-ungariya-veroyatniyat-motiv-e-rasizam/
+   9-годишно дете бе убито в Унгария, вероятният мотив е расизъм Евроком
+
+117. **Неонацист уби 9-годишно ромско дете в Унгария - Lupa BG** — Lupa BG [bg]
+   https://lupa.bg/news/neonacist-ubi-9-godishno-romsko-dete-v-ungariya_442162news.html
+   Неонацист уби 9-годишно ромско дете в Унгария Lupa BG
+
+118. **Черна Нова година в Унгария: Мъж с незаконна пушка застреля 9-годишно момиче без предупреждение (ВИДЕО) - SafeNews.bg** — SafeNews.bg [bg]
+   https://safenews.bg/cherna-nova-godina-v-ungariya-mazh-s-nezakonna-pushka-zastrelya-9-godishno-momiche-bez-preduprezhdenie-video/
+   Черна Нова година в Унгария: Мъж с незаконна пушка застреля 9-годишно момиче без предупреждение (ВИДЕО) SafeNews.bg
+
+119. **56-годишен мъж е задържан след стрелба в Унгария, при която загина 9-годишно ромско момиче - Ruse news** — Ruse news [bg]
+   https://ruse.news/index.php/2026/12/31/56-godishen-mazh-e-zadarzhan-sled-strelba-v-ungariya-pri-koyato-zagina-9-godishno-romsko-momiche/
+   56-годишен мъж е задържан след стрелба в Унгария, при която загина 9-годишно ромско момиче Ruse news
+
+120. **Εν ψυχρώ δολοφονία 9χρονης Ρομά στην Ουγγαρία - «Έρευνα σε βάθος» υπόσχεται ο Μαγιάρ - Skai.gr** — Skai.gr [el]
+   https://www.skai.gr/news/world/en-psyxro-dolofonia-9xronis-roma-stin-ouggaria-ereyna-se-vathos-yposxetai-o-magiar
+   Εν ψυχρώ δολοφονία 9χρονης Ρομά στην Ουγγαρία - «Έρευνα σε βάθος» υπόσχεται ο Μαγιάρ Skai.gr
+
+121. **Ουγγαρία: Οργή για την εν ψυχρώ δολοφονία 9χρονης Ρομά - Ερευνώνται ρατσιστικά κίνητρα - Ελεύθερος Τύπος** — Ελεύθερος Τύπος [el]
+   https://www.eleftherostypos.gr/diethni/oungaria-orgi-gia-tin-en-psychro-dolofonia-9chronis-roma-erevnontai-ratsistika-kinitra
+   Ουγγαρία: Οργή για την εν ψυχρώ δολοφονία 9χρονης Ρομά - Ερευνώνται ρατσιστικά κίνητρα Ελεύθερος Τύπος
+
+122. **Ουγγαρία: Η οικογένεια της 9χρονης Ρομά είχε καταγγείλει τον ύποπτο μία ημέρα πριν από τη δολοφονία - LiFO** — LiFO [el]
+   https://www.lifo.gr/now/world/oyggaria-i-oikogeneia-tis-9hronis-roma-eihe-kataggeilei-ton-ypopto-mia-imera-prin-apo-ti
+   Ουγγαρία: Η οικογένεια της 9χρονης Ρομά είχε καταγγείλει τον ύποπτο μία ημέρα πριν από τη δολοφονία LiFO
+
+123. **Σοκαριστική εν ψυχρώ δολοφονία 9χρονου παιδιού Ρομά στην Ουγγαρία - Euronews.com** — Euronews.com [el]
+   https://gr.euronews.com/2026/12/31/sokaristikh-en-cyxrv-dolofonia-9xronoy-paidioy-roma-oyggaria
+   Σοκαριστική εν ψυχρώ δολοφονία 9χρονου παιδιού Ρομά στην Ουγγαρία Euronews.com
+
+124. **Ουγγαρία: 56χρονος πυροβόλησε και σκότωσε 9χρονο κορίτσι Ρομά μέσα στο σπίτι του - kathimerini** — kathimerini [el]
+   https://www.kathimerini.gr/world/564686461/oyggaria-56chronos-pyrovolise-kai-skotose-9chrono-koritsi-roma-mesa-sto-spiti-toy/
+   Ουγγαρία: 56χρονος πυροβόλησε και σκότωσε 9χρονο κορίτσι Ρομά μέσα στο σπίτι του kathimerini
+
+125. **Σοκ στην Ουγγαρία από τη δολοφονία 9χρονου κοριτσιού Ρομά - Zougla** — Zougla [el]
+   https://www.zougla.gr/kosmos/sok-stin-oungaria-apo-ti-dolofonia-9chronou-koritsiou-roma/
+   Σοκ στην Ουγγαρία από τη δολοφονία 9χρονου κοριτσιού Ρομά Zougla
+
+126. **Ουγγαρία: Η δολοφονία 9χρονης Ρομά γυρίζει τη χώρα σε σκοτεινές εποχές - 56χρονος πυροβόλησε το παιδί στο κεφάλι - The TOC** — The TOC [el]
+   https://www.thetoc.gr/diethni/article/ouggaria-i-dolofonia-9xronis-roma-gurizei-ti-xora-se-skoteines-epoxes---56xronos-purobolise-to-paidi-sto-kefali/
+   Ουγγαρία: Η δολοφονία 9χρονης Ρομά γυρίζει τη χώρα σε σκοτεινές εποχές - 56χρονος πυροβόλησε το παιδί στο κεφάλι The TOC
+
+127. **«Πάγωσε» η Ουγγαρία: 56χρονος δολοφόνησε εν ψυχρώ 9χρονη Ρομά - Φόβοι για κύμα ρατσιστικής βίας, αγνοήθηκαν οι καταγγελίες για τα απειλητικά μηνύματα του δράστη - ProtoThema** — ProtoThema [el]
+   https://news.google.com/rss/articles/CBMi8gFBVV95cUxOdW1JT3pkbGduU3d0TGFFUE1ZRWlTREU0eXdVVWlfOXI3T1BIY0NrUG02M1pCZENrRnFlZE1rNndNdlQ2YWd1N1JMMFVhNjdVX3BuQ0FsTFJ3dEhOMFdIZjhQdlFfVUk2VkpUOVpQTGVnbGIwOW1abVRsTzdhRm1lZDd4R1U5U1N3N2cxTm5EQjVoQTlrYkV1eVhEM3NyY05hcmtIVXFULXRzSkVEVHQ5MEo4R2tyMHU4aHlWQU42b1NrbWZiUTdMMzY2Tno5dTJ1WURrSjg4NXAzTjQyMWJNTGYxTXp2S21jQ2lMMGIxQ0hrUQ?oc=5
+   «Πάγωσε» η Ουγγαρία: 56χρονος δολοφόνησε εν ψυχρώ 9χρονη Ρομά - Φόβοι για κύμα ρατσιστικής βίας, αγνοήθηκαν οι καταγγελίες για τα απειλητικά μηνύματα του δράστη ProtoThema
+
+128. **«Ψυχραιμία» ζητά ο πρωθυπουργός μετά την εν ψυχρώ δολοφονία της 9χρονης Ρομά - Avgi** — Avgi [el]
+   https://www.avgi.gr/diethni/534384_psyhraimia-zita-o-prothypoyrgos-meta-tin-en-psyhro-dolofonia-tis-9hronis-roma
+   «Ψυχραιμία» ζητά ο πρωθυπουργός μετά την εν ψυχρώ δολοφονία της 9χρονης Ρομά Avgi
+
+129. **Ουγγαρία: 56χρονος πυροβόλησε και σκότωσε εννιάχρονο κορίτσι Ρομά – Σοκ στη χώρα - η ναυτεμπορικη** — η ναυτεμπορικη [el]
+   https://www.naftemporiki.gr/kosmos/2210375/oyggaria-56chronos-pyrovolise-kai-skotose-enniachrono-koritsi-roma-sok-sti-chora/
+   Ουγγαρία: 56χρονος πυροβόλησε και σκότωσε εννιάχρονο κορίτσι Ρομά – Σοκ στη χώρα η ναυτεμπορικη
+
+130. **Ουγγαρία: Δολοφονία 9χρονης Ρομά – Στο μικροσκόπιο ρατσιστικά κίνητρα - Aftodioikisi.gr** — Aftodioikisi.gr [el]
+   https://www.aftodioikisi.gr/diethni/oyggaria-dolofonia-9chronis-roma-sto-mikroskopio-ratsistika-kinitra/
+   Ουγγαρία: Δολοφονία 9χρονης Ρομά – Στο μικροσκόπιο ρατσιστικά κίνητρα Aftodioikisi.gr
+
+131. **Ουγγαρία: Νεκρό από πυροβολισμό εννιάχρονο κορίτσι Ρομά – Εξετάζεται το ενδεχόμενο ρατσιστικού κινήτρου - ΠΟΛΙΤΗΣ** — ΠΟΛΙΤΗΣ [el]
+   https://www.politis.com.cy/politis-news/kosmos/1091515/oughghros-prothipoyrghos-kali-se-psikhraimia-meta-ton-thanato-enniakhronis-roma
+   Ουγγαρία: Νεκρό από πυροβολισμό εννιάχρονο κορίτσι Ρομά – Εξετάζεται το ενδεχόμενο ρατσιστικού κινήτρου ΠΟΛΙΤΗΣ
+
+132. **Ούγγρος πρωθυπουργός: Ψυχραιμία και πλήρης έρευνα για τη δολοφονία 9χρονης - BusinessDaily** — BusinessDaily [el]
+   https://news.google.com/rss/articles/CBMinwJBVV95cUxPOURIV3d1V2gyM2dnRFNnRnZrZWdiMjRZeGNGNzFyZ0QyNVFWRDFaSWkzblRrbWVqaUR2VDg5TmhVNWRKUk9reFVBY2xqSmNuZlVUYXNZYkJabkRnY1RTYmtUSU4xZWFscE1qTjRoZjQyZkpEM0h3b2tJX1UzMXVYYVZtZ0FQVFdRZW9CbGxKdEIxa2NXOFdRZDZUT0lEbUVyTkRUcERzZlRXX3d5aHZvTjZkVlVMMTVqT2tXYXJ1UjJoQ3c1a2RQZktzN1k4SXZhYTdNRnJZbWZhcUNYaHFhdGFMM1RKWGVnX0xTV0w5aW5STE0yWG5BcEVNNkhtSGRtaGgxSGpSM2ZRd2JONnZNYncyUF9KcVRaMzFoQ21uRQ?oc=5
+   Ούγγρος πρωθυπουργός: Ψυχραιμία και πλήρης έρευνα για τη δολοφονία 9χρονης BusinessDaily
+
+133. **Ουγγαρία: 56χρονος σκότωσε εν ψυχρώ 9χρονη Ρομά – Είχαν προηγηθεί ρατσιστικά μηνύματα - News 24/7** — News 24/7 [el]
+   https://www.news247.gr/kosmos/oungaria-56xronos-skotose-en-psixro-9xroni-roma-exetazetai-to-ratsistiko-kinitro/
+   Ουγγαρία: 56χρονος σκότωσε εν ψυχρώ 9χρονη Ρομά – Είχαν προηγηθεί ρατσιστικά μηνύματα News 24/7
+
+134. **Λαμία: Ρομά απείλησε με μαχαίρι νεοκόρα και εθελοντή. Βρήκαν το βρέφος του σε άθλια κατάσταση - STAR Κεντρικής Ελλάδας - Web TV** — STAR Κεντρικής Ελλάδας - Web TV [el]
+   https://digitalstar.gr/media/6b3656e64f84fb/
+   Λαμία: Ρομά απείλησε με μαχαίρι νεοκόρα και εθελοντή. Βρήκαν το βρέφος του σε άθλια κατάσταση STAR Κεντρικής Ελλάδας - Web TV
+
+135. **Κολωνός: Σε καταυλισμούς Ρομά ψάχνουν τον οδηγό του αυτοκινήτου της επεισοδιακής καταδίωξης - Athens Voice** — Athens Voice [el]
+   https://www.athensvoice.gr/epikairotita/ellada/1006781/kolonos-se-kataulismous-roma-psahnoun-ton-odigo-tou-autokinitou-tis-epeisodiakis-katadioxis/
+   Κολωνός: Σε καταυλισμούς Ρομά ψάχνουν τον οδηγό του αυτοκινήτου της επεισοδιακής καταδίωξης Athens Voice
+
+136. **Ουγγαρία: Άνδρας σκότωσε εννιάχρονη Ρομά μέσα στο σπίτι της - SBC TV** — SBC TV [el]
+   https://news.google.com/rss/articles/CBMizgFBVV95cUxNRzA0NS11ZHJWTHNZRzBiZUFWRTBJempfcFBEd3dzdGctekRpVFhheS1meU9VSTVCU0x4ekZCNHlXUlEyUDFwMGdVakpGY24wVlBIVFI4UHhNcXF2aEFRUGpBNlFhMlVJbFpTeUtSSmFHemI2bXowenRQSjE1al91bXpyM3BXa3RZNU83TlZfWnR4OVJKYndwSlBjUkRQVkdQMENKNnAwTW1teXRrRWc2Ny14MDNSOVl2RFlnakhXWlZ1VEx1TVRKYlZ0UlhZQQ?oc=5
+   Ουγγαρία: Άνδρας σκότωσε εννιάχρονη Ρομά μέσα στο σπίτι της SBC TV
+
+137. **Ουγγαρία / Σοκ από τη δολοφονία 9χρονου κοριτσιού Ρομά – Ο δράστης είχε ανεβάσει ρατσιστικά μηνύματα - Avgi** — Avgi [el]
+   https://www.avgi.gr/diethni/534357_sok-apo-ti-dolofonia-9hronoy-koritsioy-roma-o-drastis-eihe-anebasei-ratsistika
+   Ουγγαρία / Σοκ από τη δολοφονία 9χρονου κοριτσιού Ρομά – Ο δράστης είχε ανεβάσει ρατσιστικά μηνύματα Avgi
+
+138. **Φρίκη στην Ουγγαρία: 56χρονος δολοφόνησε 9χρονη Ρομά, είχε κάνει ρατσιστικές αναρτήσεις στα social media - ProtoThema** — ProtoThema [el]
+   https://www.protothema.gr/world/article/1935607/friki-stin-ouggaria-56hronos-dolofonise-9hroni-roma-eihe-kanei-ratsistikes-anartiseis-sta-social-media/
+   Φρίκη στην Ουγγαρία: 56χρονος δολοφόνησε 9χρονη Ρομά, είχε κάνει ρατσιστικές αναρτήσεις στα social media ProtoThema
+
+139. **Wstrząsająca zbrodnia na Węgrzech. 56-latek odgrażał się w sieci, potem zrealizował plan - Interia Wydarzenia** — Interia Wydarzenia [pl]
+   https://wydarzenia.interia.pl/zagranica/news-wstrzasajaca-zbrodnia-na-wegrzech-bedzie-sledztwo-cos-niepoj,nId,23594839
+   Wstrząsająca zbrodnia na Węgrzech. 56-latek odgrażał się w sieci, potem zrealizował plan Interia Wydarzenia
+
+140. **Mężczyzna śmiertelnie postrzelił 9-letnią dziewczynkę na Węgrzech - BBC** — BBC [pl]
+   https://www.bbc.com/polska/articles/ck877prvp52po
+   Mężczyzna śmiertelnie postrzelił 9-letnią dziewczynkę na Węgrzech BBC
+
+141. **Węgry: premier apeluje o spokój po „potwornym” zabójstwie Romki - Euronews.com** — Euronews.com [pl]
+   https://pl.euronews.com/2026/12/31/zabojstwo-romskiego-dziecka-w-zalaszentbalazs-premier-wegier-przerwal-urlop-w-austrii
+   Węgry: premier apeluje o spokój po „potwornym” zabójstwie Romki Euronews.com
+
+142. **Tak mieszka Don Vasyl w Ciechocinku. Wnętrza domu Króla Cyganów opływają w luksus - Gazeta Pomorska** — Gazeta Pomorska [pl]
+   https://pomorska.pl/jak-mieszka-don-vasyl-luksusowe-wnetrza-domu-krola-cyganow-w-ciechocinku/ar/c9p2-29544697
+   Tak mieszka Don Vasyl w Ciechocinku. Wnętrza domu Króla Cyganów opływają w luksus Gazeta Pomorska
+
+143. **Węgry wstrząśnięte zabójstwem romskiej dziewczynki. Premier zabrał głos - Wiadomości Onet** — Wiadomości Onet [pl]
+   https://wiadomosci.onet.pl/swiat/wegry-wstrzasniete-zabojstwem-romskiej-dziewczynki-premier-zabral-glos/lmxx2my
+   Węgry wstrząśnięte zabójstwem romskiej dziewczynki. Premier zabrał głos Wiadomości Onet
+
+144. **Zastrzelono dziewięcioletnią dziewczynkę. Premier Węgier ujawnia, co mogło poprzedzić zbrodnię - Rzeczpospolita** — Rzeczpospolita [pl]
+   https://www.rp.pl/przestepczosc/art45703391-dziewieciolatka-zastrzelona-na-wegrzech-premier-mowi-o-rasistowskich-grozbach
+   Zastrzelono dziewięcioletnią dziewczynkę. Premier Węgier ujawnia, co mogło poprzedzić zbrodnię Rzeczpospolita
+
+145. **9-letnia dziewczynka zastrzelona na Węgrzech. Sprawca zatrzymany • Kraj i świat - Polskie Radio Rzeszów** — Polskie Radio Rzeszów [pl]
+   https://radio.rzeszow.pl/387079/9-letnia-dziewczynka-zastrzelona-na-wegrzech-sprawca-zatrzymany/
+   9-letnia dziewczynka zastrzelona na Węgrzech. Sprawca zatrzymany • Kraj i świat Polskie Radio Rzeszów
+
+146. **Zabójstwo 9-latki na Węgrzech. Premier apeluje o jedność - WP Wiadomości** — WP Wiadomości [pl]
+   https://wiadomosci.wp.pl/zabojstwo-9-latki-na-wegrzech-premier-apeluje-o-jednosc-7367560787278304a
+   Zabójstwo 9-latki na Węgrzech. Premier apeluje o jedność WP Wiadomości
+
+147. **Don Vasyl ma troje dzieci. Syn Dziani nazywany jest „łamaczem kobiecych serc” - Gazeta Pomorska** — Gazeta Pomorska [pl]
+   https://pomorska.pl/don-vasyl-ma-troje-dzieci-syn-dziani-nazywany-jest-lamaczem-kobiecych-serc/ar/c1p2-29423099
+   Don Vasyl ma troje dzieci. Syn Dziani nazywany jest „łamaczem kobiecych serc” Gazeta Pomorska
+
+148. **Mężczyzna zastrzelił dziewięcioletnią romską dziewczynkę na Węgrzech — Cyprus Mail - UA.NEWS** — UA.NEWS [pl]
+   https://ua.news/pl/dovkolo-svitu/v-ugorshchini-cholovik-zastreliv-deviatirichnu-romsku-divchinku-cyprus-mail
+   Mężczyzna zastrzelił dziewięcioletnią romską dziewczynkę na Węgrzech — Cyprus Mail UA.NEWS
 
-148. **Αστυνομική καταδίωξη με πυροβολισμούς στο κέντρο της Αθήνας -Οχημα δεν σταμάτησε σε σήμα, ανέπτυξε ταχύτητα και έκανε ελιγμούς - Skai.gr** — Skai.gr [el]
-   https://www.skai.gr/news/greece/katadioksi-me-pyrovolismo-ston-kolono-synelifthi-o-synodigos-anthropokynigito-gia-ton-odig
-   Αστυνομική καταδίωξη με πυροβολισμούς στο κέντρο της Αθήνας -Οχημα δεν σταμάτησε σε σήμα, ανέπτυξε ταχύτητα και έκανε ελιγμούς Skai.gr
+149. **Premier Węgier ujawnia: Rodzina zgłosiła groźby dzień przed zabójstwem dziewięciolatki - Rzeczpospolita** — Rzeczpospolita [pl]
+   https://www.rp.pl/przestepczosc/art45703391-rodzina-zglosila-policji-grozby-nastepnego-dnia-zastrzelono-dziewiecioletnia-dziewczynke
+   Premier Węgier ujawnia: Rodzina zgłosiła groźby dzień przed zabójstwem dziewięciolatki Rzeczpospolita
 
-149. **Δήμος Παύλου Μελά: 6 προσλήψεις με συμβάσεις έως 12 μήνες - Aftodioikisi.gr** — Aftodioikisi.gr [el]
-   https://www.aftodioikisi.gr/proslipseis/dimos-payloy-mela-6-proslipseis-me-symvaseis-eos-12-mines/
-   Δήμος Παύλου Μελά: 6 προσλήψεις με συμβάσεις έως 12 μήνες Aftodioikisi.gr
+150. **Premier Węgier natychmiast przerwał urlop za granicą w związku z zabójstwem dziecka — Reuters - UA.NEWS** — UA.NEWS [pl]
+   https://ua.news/pl/world/premier-ugorshchini-terminovo-perervav-zakordonnii-vidpochinok-cherez-ubivstvo-ditini-reuters
+   Premier Węgier natychmiast przerwał urlop za granicą w związku z zabójstwem dziecka — Reuters UA.NEWS
 
-150. **Περιφέρεια Νοτίου Αιγαίου: Πρόσθετη χρηματοδότηση για τέσσερις κοινωνικές δομές στα Δωδεκάνησα - ThePresident** — ThePresident [el]
-   https://www.thepresident.gr/2026/12/30/perifereia-notioy-aigaioy-prostheti-chrimatodotisi-tesseris-koinonikes-domes/
-   Περιφέρεια Νοτίου Αιγαίου: Πρόσθετη χρηματοδότηση για τέσσερις κοινωνικές δομές στα Δωδεκάνησα ThePresident
+151. **Sylwester z Polsatem 2026/2027 - oto kto wystąpi. Zobacz program i listę wykonawców - Gazeta Pomorska** — Gazeta Pomorska [pl]
+   https://pomorska.pl/sylwester-z-polsatem-2026-2027-oto-kto-wystapi-zobacz-program-i-liste-wykonawcow/gh/c13p2-29645559/2
+   Sylwester z Polsatem 2026/2027 - oto kto wystąpi. Zobacz program i listę wykonawców Gazeta Pomorska
 
-151. **Πάτρα: 19 οικογένειες Ρομά άφησαν πίσω τους τους καταυλισμούς και βρήκαν στέγη - dete.gr** — dete.gr [el]
-   https://dete.gr/patra-19-oikogeneies-roma-afisan-piso-tous-tous-katavlismous-kai-vrikan-stegi/
-   Πάτρα: 19 οικογένειες Ρομά άφησαν πίσω τους τους καταυλισμούς και βρήκαν στέγη dete.gr
+152. **Nowa Energia 2026. Regionalne Forum Ekonomiczne w Kielcach. Zobacz relację i najlepsze zdjęcia - Gazeta Pomorska** — Gazeta Pomorska [pl]
+   https://pomorska.pl/nowa-energia-2026-regionalne-forum-ekonomiczne-w-kielcach-zobacz-relacje-i-najlepsze-zdjecia/gh/c3p2-29548917/2
+   Nowa Energia 2026. Regionalne Forum Ekonomiczne w Kielcach. Zobacz relację i najlepsze zdjęcia Gazeta Pomorska
 
-152. **Κινηματογραφική καταδίωξη στον Κολωνό: Πυροβολισμοί στα λάστιχα, μία σύλληψη Ρομά και ανθρωποκυνηγητό στα στενά - Lawandorder.gr** — Lawandorder.gr [el]
-   https://lawandorder.gr/megali-astynomiki-katadioxi-ston-kolono-pyrovolismoi-sta-lasticha-mia-syllipsi-roma-kai-anthropokynigito-sta-stena/
-   Κινηματογραφική καταδίωξη στον Κολωνό: Πυροβολισμοί στα λάστιχα, μία σύλληψη Ρομά και ανθρωποκυνηγητό στα στενά Lawandorder.gr
+153. **Zwrot w sprawie kamienic w Ciechocinku. Nadzór budowlany uchylił wcześniejsze rozstrzygnięcie - Gazeta Pomorska** — Gazeta Pomorska [pl]
+   https://pomorska.pl/jest-decyzja-w-sprawie-kolejnej-kamienicy-w-ciechocinku-nadzor-budowlany-uchylil-wczesniejsze-rozstrzygniecie/gh/c1p2-29611151
+   Zwrot w sprawie kamienic w Ciechocinku. Nadzór budowlany uchylił wcześniejsze rozstrzygnięcie Gazeta Pomorska
 
-153. **Κολωνός: Κινηματογραφική καταδίωξη Ρομά και άγριο ανθρωποκυνηγητό με πυροβολισμούς στο κέντρο της Αθήνας- Προσπάθησαν να εμβολίσουν μηχανές της ΔΙΑΣ - Europost.gr** — Europost.gr [el]
-   https://europost.gr/kolonos-kinimatografiki-katadioxi-roma-kai-agrio-anthropokynigito-me-pyrovolismoys-sto-kentro-tis-athinas-prospathisan-na-emvolisoyn-michanes-tis-dias/
-   Κολωνός: Κινηματογραφική καταδίωξη Ρομά και άγριο ανθρωποκυνηγητό με πυροβολισμούς στο κέντρο της Αθήνας- Προσπάθησαν να εμβολίσουν μηχανές της ΔΙΑΣ Europost.gr
+154. **Homem mata menina cigana de nove anos na Hungria - Público** — Público [pt]
+   https://www.publico.pt/2026/12/31/mundo/noticia/homem-mata-menina-cigana-nove-anos-hungria-2199925
+   Homem mata menina cigana de nove anos na Hungria Público
 
-154. **Καταδίωξη Ρομά στον Κολωνό: Τρεις τραυματίες, οι δύο αστυνομικοί – Aνθρωποκυνηγητό για τον οδηγό - Lawandorder.gr** — Lawandorder.gr [el]
-   https://lawandorder.gr/katadioxi-roma-ston-kolono-treis-travmaties-oi-dyo-astynomikoi-anthropokynigito-gia-ton-odigo/
-   Καταδίωξη Ρομά στον Κολωνό: Τρεις τραυματίες, οι δύο αστυνομικοί – Aνθρωποκυνηγητό για τον οδηγό Lawandorder.gr
+155. **Menina de etnia cigana morta na Hungria por homem suspeito de publicar insultos racistas - SIC Notícias** — SIC Notícias [pt]
+   https://sicnoticias.pt/mundo/2026-12-31-menina-de-etnia-cigana-morta-na-hungria-por-homem-suspeito-de-publicar-insultos-racistas-f04bf631
+   Menina de etnia cigana morta na Hungria por homem suspeito de publicar insultos racistas SIC Notícias
 
-155. **Καταδίωξη ΙΧ με Ρομά στον Κολωνό: «Έπεσαν» πυροβολισμοί – Μία σύλληψη - Pronews.gr** — Pronews.gr [el]
-   https://www.pronews.gr/amyna-asfaleia/esoteriki-asfaleia/katadioksi-ix-me-roma-ston-kolono-epesan-pyrovolismoi-mia-syllipsi/
-   Καταδίωξη ΙΧ με Ρομά στον Κολωνό: «Έπεσαν» πυροβολισμοί – Μία σύλληψη Pronews.gr
+156. **Menina cigana morta a tiro por vizinho na Hungria - Jornal de Notícias** — Jornal de Notícias [pt]
+   https://www.jn.pt/mundo/artigo/menina-cigana-morta-a-tiro-por-vizinho-na-hungria/18164490
+   Menina cigana morta a tiro por vizinho na Hungria Jornal de Notícias
 
-156. **Jak mieszka Don Vasyl w Ciechocinku? Wnętrza domu Króla Cyganów opływają w luksus - Gazeta Pomorska** — Gazeta Pomorska [pl]
-   https://pomorska.pl/jak-mieszka-don-vasyl-w-ciechocinku-wnetrza-domu-krola-cyganow-oplywaja-w-luksus/ar/c9p2-29544697
-   Jak mieszka Don Vasyl w Ciechocinku? Wnętrza domu Króla Cyganów opływają w luksus Gazeta Pomorska
+157. **Criança cigana de nove anos morta a tiro na Hungria - Renascença** — Renascença [pt]
+   https://rr.pt/noticia/mundo/2026/12/31/crianca-cigana-de-nove-anos-morta-a-tiro-na-hungria/499505/
+   Criança cigana de nove anos morta a tiro na Hungria Renascença
 
-157. **Don Vasyl ma troje dzieci. O synu Dzianim mówiono, że jest „łamaczem kobiecych serc” - Portal i.pl** — Portal i.pl [pl]
-   https://i.pl/don-vasyl-ma-troje-dzieci-o-synu-dzianim-mowiono-ze-jest-lamaczem-kobiecych-serc/ar/c1p2-29423099
-   Don Vasyl ma troje dzieci. O synu Dzianim mówiono, że jest „łamaczem kobiecych serc” Portal i.pl
+158. **Homem mata menina cigana de 9 anos a tiros na Hungria, afirma primeiro-ministro - CNN Brasil** — CNN Brasil [pt]
+   https://www.cnnbrasil.com.br/internacional/homem-mata-menina-cigana-de-9-anos-a-tiros-na-hungria-afirma-primeiro-ministro/
+   Homem mata menina cigana de 9 anos a tiros na Hungria, afirma primeiro-ministro CNN Brasil
 
-158. **Węgry: 56-latek zatrzymany po zastrzeleniu 9-letniej romskiej dziewczynki - upday News** — upday News [pl]
-   https://www.upday.com/pl/wegry-56-latek-zatrzymany-po-zastrzeleniu-9-letniej-romskiej-dziewczynki/3g110hm
-   Węgry: 56-latek zatrzymany po zastrzeleniu 9-letniej romskiej dziewczynki upday News
+159. **Premiê interrompe férias após assassinato de menina cigana na Hungria - UOL Notícias** — UOL Notícias [pt]
+   https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/31/premie-interrompe-ferias-apos-morte-de-menina-cigana-na-hungria.ghtm
+   Premiê interrompe férias após assassinato de menina cigana na Hungria UOL Notícias
 
-159. **Mucha, Rozenek, Doda, Sandra Kubicka w bikini. Najmodniejsze stroje kąpielowe 2026. To jest teraz modne - Express Ilustrowany** — Express Ilustrowany [pl]
-   https://expressilustrowany.pl/mucha-rozenek-doda-sandra-kubicka-w-bikini-najmodniejsze-stroje-kapielowe-2026-to-jest-teraz-modne/gh/c6p2-29185827/10
-   Mucha, Rozenek, Doda, Sandra Kubicka w bikini. Najmodniejsze stroje kąpielowe 2026. To jest teraz modne Express Ilustrowany
+160. **A raridade evolutiva do Jacu-cigano, o ‘pássaro fedorento’ da Amazônia que come como uma vaca - Tribuna Popular** — Tribuna Popular [pt]
+   https://tribunapopular.com.br/a-raridade-evolutiva-do-jacu-cigano-o-passaro-fedorento-da-amazonia-que-come-como-uma-vaca/
+   A raridade evolutiva do Jacu-cigano, o ‘pássaro fedorento’ da Amazônia que come como uma vaca Tribuna Popular
 
-160. **Jak wygląda dom Dona Vasyla w Ciechocinku? Wewnątrz czerwone ściany i złocone meble - Nowości Dziennik Toruński** — Nowości Dziennik Toruński [pl]
-   https://nowosci.com.pl/jak-wyglada-dom-dona-vasyla-w-ciechocinku-wewnatrz-czerwone-sciany-i-zlocone-meble/ar/c9p2-29503627
-   Jak wygląda dom Dona Vasyla w Ciechocinku? Wewnątrz czerwone ściany i złocone meble Nowości Dziennik Toruński
+161. **Adolescentes de Trindade anunciam intenção de casamento e vídeo viraliza com quase 800 mil visualizações - Diário da Manhã** — Diário da Manhã [pt]
+   https://www.dm.com.br/cotidiano/adolescentes-de-trindade-anunciam-intencao-de-casamento-e-video-viraliza-com-quase-800-mil-visualizacoes/
+   Adolescentes de Trindade anunciam intenção de casamento e vídeo viraliza com quase 800 mil visualizações Diário da Manhã
 
-161. **Tak luksusowo mieszka Don Vasyl. Zobacz bogate wnętrza domu artysty! - GP24** — GP24 [pl]
-   https://gp24.pl/zloto-krysztaly-i-cyganska-dusza-tak-wyglada-luksusowa-rezydencja-dona-vasyla-30-12-2026/gh/c9p2-29417133?gp24_gallerybutton_top=
-   Tak luksusowo mieszka Don Vasyl. Zobacz bogate wnętrza domu artysty! GP24
+162. **#ciganovladimir #foryou | TikTok - Howl.Link** — Howl.Link [pt]
+   https://t.co/Q0j4Pr2Ihg
+   #ciganovladimir #foryou | TikTok Howl.Link
 
-162. **Zbrodnia w Skrzyszowie. Tamtej nocy nie szczekały psy, a sprawca znał zwyczaje rodziny - Express Ilustrowany** — Express Ilustrowany [pl]
-   https://expressilustrowany.pl/zbrodnia-w-skrzyszowie-tamtej-nocy-nie-szczekaly-psy-a-sprawca-znal-zwyczaje-rodziny/gh/c1p2-29499333/2
-   Zbrodnia w Skrzyszowie. Tamtej nocy nie szczekały psy, a sprawca znał zwyczaje rodziny Express Ilustrowany
+163. **Filhote desta ave da Amazônia sobe em árvore com garras nas asas e nada antes de voar, e a origem dela ainda é um enigma para a ciência - Super Rádio Tupi** — Super Rádio Tupi [pt]
+   https://www.tupi.fm/bichos/filhote-desta-ave-amazonia-sobe-arvore-garras-asas/
+   Filhote desta ave da Amazônia sobe em árvore com garras nas asas e nada antes de voar, e a origem dela ainda é um enigma para a ciência Super Rádio Tupi
 
-163. **Żona Łukasza Skorupskiego to włoska bogini!. Modelka nie stroni od odważnych sesji. Ochoczo zrzuca ciuszki - Express Ilustrowany** — Express Ilustrowany [pl]
-   https://expressilustrowany.pl/zona-lukasza-skorupskiego-to-wloska-bogini-modelka-nie-stroni-od-odwaznych-sesji-ochoczo-zrzuca-ciuszki/gh/c2-16904895
-   Żona Łukasza Skorupskiego to włoska bogini!. Modelka nie stroni od odważnych sesji. Ochoczo zrzuca ciuszki Express Ilustrowany
+164. **Menina cigana de 9 anos é morta a tiros dentro de casa na Hungria - Fato Amazônico** — Fato Amazônico [pt]
+   https://fatoamazonico.com.br/menina-cigana-de-9-anos-e-morta-a-tiros-dentro-de-casa-na-hungria/
+   Menina cigana de 9 anos é morta a tiros dentro de casa na Hungria Fato Amazônico
 
-164. **Budżet obywatelski nie dla miasta - terazprudnik.pl** — terazprudnik.pl [pl]
-   https://terazprudnik.pl/pl/19_gminy/788_prudnik/113114_budzet-obywatelski-nie-dla-miasta.html
-   Budżet obywatelski nie dla miasta terazprudnik.pl
+165. **Homem mata menina cigana de 9 anos em ato racista na Hungria - boca.com.br** — boca.com.br [pt]
+   https://boca.com.br/justica/homem-mata-menina-cigana-hungria
+   Homem mata menina cigana de 9 anos em ato racista na Hungria boca.com.br
 
-165. **Piaskowy blond z refleksami - Gazeta Pomorska** — Gazeta Pomorska [pl]
-   https://pomorska.pl/modne-odcienie-blond-na-zime-2026-27-pomysly-na-fryzury-dla-wlosow-krotkich-i-dlugich/gh/c6p2-29583241/4
-   Piaskowy blond z refleksami Gazeta Pomorska
+166. **Nio-årig flicka skjuten till döds i Ungern av en 56-årig man - Sveriges Radio** — Sveriges Radio [sv]
+   https://www.sverigesradio.se/artikel/nio-arig-flicka-skjuten-till-dods-i-ungern-av-en-56-arig-man
+   Nio-årig flicka skjuten till döds i Ungern av en 56-årig man Sveriges Radio
 
-166. **Czy wszystkie emerytury będą zwolnione z podatku w 2027 roku? Oto aktualne wyliczenia - Gazeta Pomorska** — Gazeta Pomorska [pl]
-   https://pomorska.pl/czy-wszystkie-emerytury-beda-zwolnione-z-podatku-w-2027-roku-oto-aktualne-wyliczenia/gh/c1p2-29634491/4
-   Czy wszystkie emerytury będą zwolnione z podatku w 2027 roku? Oto aktualne wyliczenia Gazeta Pomorska
+167. **Man sköt ihjäl nioårig flicka – misstänks ha hotat familjen - Dagens Nyheter** — Dagens Nyheter [sv]
+   https://www.dn.se/varlden/man-skot-ihjal-nioarig-flicka-misstanks-ha-hotat-familjen/
+   Man sköt ihjäl nioårig flicka – misstänks ha hotat familjen Dagens Nyheter
 
-167. **Przyszłość pracy, cyberbezpieczeństwo i pokaz mody robotów – podsumowanie 10. edycji Masters & Robots - Gazeta Pomorska** — Gazeta Pomorska [pl]
-   https://pomorska.pl/przyszlosc-pracy-cyberbezpieczenstwo-i-pokaz-mody-robotow-podsumowanie-10-edycji-masters-robots/gh/c3p2-29480037/3
-   Przyszłość pracy, cyberbezpieczeństwo i pokaz mody robotów – podsumowanie 10. edycji Masters & Robots Gazeta Pomorska
+168. **Nioårigt barn i Ungern sköts ihjäl framför sina föräldrar - Omni – Alla nyheter. Alla perspektiv.** — Omni – Alla nyheter. Alla perspektiv. [sv]
+   https://omni.se/nioarigt-barn-i-ungern-skots-ihjal-framfor-sina-foraldrar/a/JnEkqm?page=3
+   Nioårigt barn i Ungern sköts ihjäl framför sina föräldrar Omni – Alla nyheter. Alla perspektiv.
 
-168. **Baralho cigano: veja as previsões de janeiro de 2027 para os 12 signos - CartaCapital** — CartaCapital [pt]
-   https://www.cartacapital.com.br/astrologia/baralho-cigano-veja-as-previsoes-de-janeiro-de-2027-para-os-12-signos/
-   Baralho cigano: veja as previsões de janeiro de 2027 para os 12 signos CartaCapital
+169. **Magyar: En chock för alla – det här får inte hända - Omni – Alla nyheter. Alla perspektiv.** — Omni – Alla nyheter. Alla perspektiv. [sv]
+   https://omni.se/magyar-en-chock-for-alla-det-har-far-inte-handa/a/pMp7XV
+   Magyar: En chock för alla – det här får inte hända Omni – Alla nyheter. Alla perspektiv.
 
-169. **“Sempre quis ter uma vida diferente” - Jornal O Almeirinense** — Jornal O Almeirinense [pt]
-   https://www.almeirinense.com/2026/12/30/sempre-quis-ter-uma-vida-diferente/
-   “Sempre quis ter uma vida diferente” Jornal O Almeirinense
+170. **Nioårig romsk flicka dödad i Ungern – krav på att utreda rasistiskt motiv - HurBra.se** — HurBra.se [sv]
+   https://hurbra.se/ungern-romsk-flicka-mord-zalaszentbalazs/
+   Nioårig romsk flicka dödad i Ungern – krav på att utreda rasistiskt motiv HurBra.se
 
-170. **Portaria 23/2026 (DOU): Prorroga o período de duração do Grupo de Trabalho para acompanhamento… - atlaspublico.com.br** — atlaspublico.com.br [pt]
-   https://atlaspublico.com.br/regulacao/dou/portaria-n-23-de-14-de-dezembro-de-2026-1076128
-   Portaria 23/2026 (DOU): Prorroga o período de duração do Grupo de Trabalho para acompanhamento… atlaspublico.com.br
+171. **Mies ampui 9-vuotiaan tytön haulikolla kuoliaaksi Unkarissa - Ilta-Sanomat** — Ilta-Sanomat [fi]
+   https://www.is.fi/ulkomaat/art-2000012512605.html
+   Mies ampui 9-vuotiaan tytön haulikolla kuoliaaksi Unkarissa Ilta-Sanomat
 
-171. **Nevimata - nyheter för romer - Sveriges Radio** — Sveriges Radio [sv]
-   https://www.sverigesradio.se/avsnitt/2898806
-   Nevimata - nyheter för romer Sveriges Radio
+172. **Unkarissa järjetön väkivallan teko – mies ampui naapurinsa pienen tytön hengiltä - Yle** — Yle [fi]
+   https://yle.fi/a/74-20264680
+   Unkarissa järjetön väkivallan teko – mies ampui naapurinsa pienen tytön hengiltä Yle
 
-172. **Рома у неизвесној завршници славила у Сарајеву** — zurnal.politika.rs [Serbian]
-   https://zurnal.politika.rs/scc/clanak/273458/kosarka/evrokup/roma-u-neizvesnoj-zavrsnici-slavila-u-sarajevu
+173. **Pope Leo XIV on New Year Eve : Mary teaches us an  attitude of grateful remembrance  – Catholic World Report** — catholicworldreport.com [English]
+   https://www.catholicworldreport.com/2026/12/31/pope-leo-xiv-on-new-years-eve-mary-teaches-us-an-attitude-of-grateful-remembrance/
 
-173. **Мадьяр заявил о потрясении убийством девятилетней цыганки жителем Венгрии :: Новости дня / ВЗГЛЯД** — vz.ru [Russian]
-   https://vz.ru/news/2026/12/31/1496051.html
+174. **Ngắm những ngôi nhà cổ trăm tuổi hiếm hoi còn lại ở TP . HCM** — thanhnien.vn [Vietnamese]
+   https://thanhnien.vn/ngam-nhung-ngoi-nha-co-tram-tuoi-hiem-hoi-con-lai-o-tphcm-185261231000310739.htm
 
-174. **古美代表激烈交锋 美在安理会遭广泛批评** — baijiahao.baidu.com [Chinese]
-   https://baijiahao.baidu.com/s?id=1886051604807975761
+175. **Šokas Vengrijoje : po įtariamų rasistinių grasinimų nušauta devynmetė romų mergaitė** — lrt.lt [Lithuanian]
+   https://www.lrt.lt/naujienos/pasaulyje/6/3161319/sokas-vengrijoje-po-itariamu-rasistiniu-grasinimu-nusauta-devynmete-romu-mergaite
 
-175. **Panmure CFA calls for replacement of its ageing fire tanker | The Standard** — standard.net.au [English]
-   https://www.standard.net.au/story/9415219/panmure-cfa-calls-for-replacement-of-its-ageing-fire-tanker/
+176. **Krim makabër në Hungari / 56 - vjeçari vret me armë zjarri një vajzë të mitur , kryeministri ndërpret pushimet dhe shkon në vendngjarje** — top-channel.tv [Albanian]
+   https://top-channel.tv/2026/12/31/krim-makaber-ne-hungari-56-vjecari-vret-me-arme-zjarri-nje-vajze-te-mitur-kryeministri-nderpret-pushimet-dhe-shkon-ne-vendngjarje/
 
-176. **Vì sao có một phiên bản nữ chính khác trong Căn nhà không mái che ? - Phim việt** — vietgiaitri.com [Vietnamese]
-   https://vietgiaitri.com/vi-sao-co-mot-phien-ban-nu-chinh-khac-trong-can-nha-khong-mai-che-20261231i7847085/
+177. **Popiežius paragino žvelgti į pasaulį kenčiančiųjų akimis** — lrt.lt [Lithuanian]
+   https://www.lrt.lt/naujienos/pasaulyje/6/3161356/popiezius-paragino-zvelgti-i-pasauli-kencianciuju-akimis
 
-177. **Things to do in Salida** — themountainmail.com [English]
-   https://www.themountainmail.com/things_to_do/things-to-do-in-salida/article_f846d8fa-5842-4e02-a37b-52a9e99c7e96.html
+178. **Fenerbahçe renew interest in Atlético Ademola Lookman** — punchng.com [English]
+   https://punchng.com/fenerbahce-renew-lookman-interest/
 
-178. **ITALI – Rritje dhjetëfish e sulmeve kibernetike ndaj bankave dhe sektorëve strategjikë** — ata.gov.al [Albanian]
-   https://ata.gov.al/2026/12/30/itali-rritje-dhjetefish-e-sulmeve-kibernetike-ndaj-bankave-dhe-sektoreve-strategjike/
+179. **Streljal v zrak in se skril v hišo , policisti vstopili ter mu zasegli plinsko pištolo** — slovenskenovice.delo.si [Slovenian]
+   https://slovenskenovice.delo.si/novice/kronika/doma/streljal-v-zrak-in-se-skril-v-hiso-policisti-vstopili-ter-mu-zasegli-plinsko-pistolo
 
-179. **  Kur shan me këtë surrat …, Rike Roçi shpërthen ndaj Xhelal Mziut pas komentit fyes  gabel  ndaj Myrto Uzunit – Pa Dorashka** — padorashka.com [Albanian]
-   https://padorashka.com/kur-shan-me-kete-surrat-rike-roci-shperthen-ndaj-xhelal-mziut-pas-komentit-fyes-gabel-ndaj-myrto-uzunit/
+180. **匈牙利9歲羅姆女童遭鄰居槍殺 總理馬札爾 ： 須徹查種族動機** — n.yam.com [Chinese]
+   https://n.yam.com/Article/20270101962235
 
-180. **Gyermekgyilkosság Zalaszentbalázson - Tucatnyian gyűltek össze a zalaszentbalázsi ház előtt** — webradio.hu [Hungarian]
-   https://webradio.hu/hirek/kek-hirek/gyermekgyilkossag-zalaszentbalazson-tucatnyian-gyultek-ossze-a-zalaszentbalazsi-haz-elott
+181. **La música estrena el año en Valencia | Las Provincias** — lasprovincias.es [Spanish]
+   https://www.lasprovincias.es/planes/musica-estrena-ano-valencia-20261231233009-nt.html
 
-181. **Magyar Péter : agyonlőttek egy kilencéves roma kislányt Zalaszentbalázson** — webradio.hu [Hungarian]
-   https://webradio.hu/hirek/kek-hirek/magyar-peter-agyonlottek-egy-kilenceves-roma-kislanyt-zalaszentbalazson
+182. **Tugán Sójiev debuta en el Concierto de Año Nuevo** — rtve.es [Spanish]
+   https://www.rtve.es/noticias/20261231/tugan-sojiev-debuta-concierto-ano-nuevo/17377394.shtml
 
-182. **Megrázó gyilkosság Zalaszentbalázson : egy 9 éves roma kislányt lõttek agyon , a gyanúsítottat elfogták** — gondola.hu [Hungarian]
-   https://gondola.hu/hirek/megrazo-gyilkossag-zalaszentbalazson-egy-9-eves-roma-kislanyt-lottek-agyon-a-gyanusitottat-322610
+183. **1 ianuarie : Ziua în care s - a născut Vasile Milea . Moartea care a grăbit căderea lui Ceaușescu** — adevarul.ro [Romanian]
+   https://adevarul.ro/istoria-zilei/1-ianuarie-ziua-in-care-s-a-nascut-vasile-milea-2582289.html
 
-183. **Felicitări de Anul Nou 2027 pe care să le trimiţi celor dragi : Un An Nou plin de bucurii ! ** — romaniatv.net [Romanian]
-   https://www.romaniatv.net/felicitari-de-anul-nou-2027-pe-care-sa-le-trimiti-celor-dragi-un-an-nou-plin-de-bucurii_10001074.html
+184. **Ring in 2027 With Jimi Hendrix Historic Fillmore Performance** — wrif.com [English]
+   https://wrif.com/2026/12/31/ring-in-2027-with-jimi-hendrixs-historic-fillmore-performance/
 
-184. **Rusia enviará hasta 4 . 000 soldados más al enclave de Kaliningrado** — infobae.com [Spanish]
-   https://www.infobae.com/america/mundo/2026/12/30/alerta-en-la-otan-rusia-prepara-el-despliegue-de-4000-soldados-adicionales-en-su-enclave-de-kaliningrado/
+185. **Trump and Jeffrey Epstein Past Ties Face Fresh Scrutiny in New Report** — radaronline.com [English]
+   https://radaronline.com/p/trump-jeffrey-epstein-past-ties-prez-number-masseuse/
 
-185. **Man fatally shoots 9 - year - old Roma girl in Hungary after alleged racist threats** — thegazette.com [English]
-   http://www.thegazette.com/news/world/man-fatally-shoots-9-year-old-roma-girl-in-hungary-after-alleged-racist-threats/article_02d4550b-9073-5cee-879e-d57170967d84.html
+186. **Gyermekgyilkosság : senki sem sejthette , miről szól Magyar Péter utolsó megszólalása 2026 - ban** — vg.hu [Hungarian]
+   https://www.vg.hu/kozelet/2026/12/magyar-peter-zalaszentbalazs-gyilkossag-beszed
 
-186. **Maďarskem otřásla vražda devítileté romské dívky . Pachatel ji střelil brokovnicí do hlavy** — novinky.cz [Czech]
-   https://www.novinky.cz/clanek/zahranicni-evropa-madarskem-otrasla-vrazda-devitilete-romske-divky-pachatel-ji-strelil-brokovnici-do-hlavy-40616199
+187. **Τα ευχάριστα και δυσάρεστα που συνέβησαν στη Ρόδο - Δημοκρατική της Ρόδου** — dimokratiki.gr [Greek]
+   https://www.dimokratiki.gr/01-01-2017/ta-efcharista-ke-disaresta-pou-sinevisan-sti-rodo/
 
-187. **  Sishte e lehtë të kthehesha aty , Erjon Vishkulli tregon çfarë përjetoi kur shkoi sërish në vendin ku mbeti i plagosur : Më motivoi ...! ** — mapo.al [Albanian]
-   https://mapo.al/s-ishte-e-lehte-te-kthehesha-aty-erjon-vishkulli-tregon-cfare-perjetoi-kur-shkoi-serish-ne-vendin-ku-mbeti-i-plagosur-me-motivoi-i7274387
+188. **Άφωνη η Ουγγαρία από τη δολοφονία 9χρονης Ρομά από 56χρονο σε χωριό** — newsbomb.gr [Greek]
+   https://www.newsbomb.gr/kosmos/story/1786965/afoni-i-ouggaria-apo-ti-dolofonia-9xronis-roma-apo-56xrono-se-xorio
 
-188. **  Nuk ishte e lehtë të kthehesha aty , Erjon Vishkulli tregon çfarë përjetoi kur shkoi sërish në vendin ku u plagos : Më motivoi reagimi i shqiptarëve – Balkanweb . com – News24** — balkanweb.com [Albanian]
-   https://www.balkanweb.com/nuk-ishte-e-lehte-te-kthehesha-aty-erjon-vishkulli-tregon-cfare-perjetoi-kur-shkoi-serish-ne-vendin-ku-u-plagos-me-motivoi-reagimi-i-shqiptareve/
+189. **Кукеры в Банновке Одесской области : болгарские традиции и обряд** — odessa-life.od.ua [Russian]
+   https://odessa-life.od.ua/article/kukery-vyglyadyat-zhutko-no-nesut-dobro-zhiteli-bannovki-pozhertvovali-dlya-nih-vse-svoi-shuby
 
-189. **Program de sărbători la MNAR : Expoziția „ El Greco . Migrantul  poate fi vizitată zilnic între 3 și 10 ianuarie 2027** — historia.ro [Romanian]
-   https://historia.ro/sectiune/timp-liber/program-de-sarbatori-la-mnar-expozitia-el-greco-2582919.html
+190. **Tragjedi në Tirnavo : një trup gjendet i karbonizuar pas zjarrit në një shtëpi në vendbanimin rom** — 24-ore.com [Albanian]
+   https://24-ore.com/tragjedi-ne-tirnavo-nje-trup-gjendet-i-karbonizuar-pas-zjarrit-ne-nje-shtepi-ne-vendbanimin-rom/
 
-190. **  Для чего козе баян ? 11 литературных коз , козлов и козлят в год Огненной Козы** — rg.ru [Russian]
-   https://rg.ru/2026/12/31/dlia-chego-koze-baian-11-literaturnyh-koz-kozlov-i-kozliat-v-god-ognennoj-kozy.html
+191. **Rombakan Kabinet : Cabaran Politik Anwar Ibrahim** — beritaharian.sg [Malay]
+   https://www.beritaharian.sg/malaysia/rombakan-kabinet-gugur-zahid-belum-jamin-kedudukan-anwar-lebih-selesa
 
-191. **Itthon : Agyonlőttek egy kilencéves roma kislányt Zalaszentbalázson** — hvg.hu [Hungarian]
-   https://hvg.hu/itthon/20261230_gyerekgyilkossag-zalaszentbalazs-magyar-peter
+192. **Gyász Zalában** — parameter.sk [Hungarian]
+   https://parameter.sk/1417280/gyasz-zalaban/
 
-192. **  หงส์แดง  บุกแซงถลุง  สิงห์ผงาด  10 ตัวยับคาถ้ำ** — dailynews.co.th [Thai]
-   https://www.dailynews.co.th/news/6477487/
+193. **Η Ρόμα « δένει » τον Ντόνιελ Μάλεν έως το 2032 με αυξημένες αποδοχές** — inewsgr.com [Greek]
+   https://www.inewsgr.com/182/i-roma-denei-ton-ntoniel-malen-eos-to-2032-me-afximenes-apodoches.htm
 
-193. **Από ληστείες και απάτες τύπου ΔΕΔΔΗΕ , μέχρι απόπειρα ανθρωποκτονίας : Οι απανωτές συλλήψεις των Ρομά στην καταδίωξη του Κολωνού - Εφημερίδα  Στόχος  ** — stoxos.gr [Greek]
-   https://www.stoxos.gr/2026/12/blog-post_9554.html
+194. **Mađarski premijer pozvao na empatiju i jedinstvo nakon ubistva romske devojčice** — tanjug.rs [Serbian]
+   https://www.tanjug.rs/region/politika/311097/madarski-premijer-pozvao-na-empatiju-i-jedinstvo-nakon-ubistva-romske-devojcice/vest
 
-194. **V romskih naseljih obsežna policijska akcija , odjeknili so streli** — delo.si [Slovenian]
-   https://www.delo.si/novice/slovenija/na-obmocju-dolenjske-in-bele-krajine-obsezna-policijska-akcija
+195. **Gyermekgyilkosság Zalában : Szomszédok között megromlott viszony vezetett a gyilkossághoz** — vajma.info [Hungarian]
+   https://www.vajma.info/cikk/magyarorszag/28473/Gyermekgyilkossag-Zalaban-Szomszedok-kozott-megromlott-viszony-vezetett-a-gyilkossaghoz.html
 
-195. **Na območju Dolenjske in Bele krajine poteka obsežna policijska akcija** — zurnal24.si [Slovenian]
-   https://www.zurnal24.si/slovenija/dramaticne-razmere-na-dolenjskem-na-terenu-vec-kot-50-policistov-470716
+196. **Hungarian police to probe possible racist motive in fatal shooting of Roma girl** — abcnews.com [English]
+   https://abcnews.com/International/wireStory/hungarian-police-probe-racist-motive-fatal-shooting-9-139285524
 
-196. **Sfinţii Petru şi Pavel . Obiceiuri şi tradiţii la români - Actualitatea Prahoveană** — actualitateaprahoveana.ro [Romanian]
-   https://actualitateaprahoveana.ro/aph-cultural/64467-sfintii-petru-si-pavel-obiceiuri-si-traditii-la-romani/
+197. **Muškarac ubio devetogodišnju Romkinju u Mađarskoj posle rasističkih pretnji** — danas.rs [Serbian]
+   https://www.danas.rs/svet/muskarac-ubio-devetogodisnju-romkinju-u-madjarskoj-posle-rasistickih-pretnji/
 
-197. **Magyar Péter : Fejbe lőttek egy kilencéves , roma származású kislányt , aki életét vesztette** — klubradio.hu [Hungarian]
-   https://www.klubradio.hu/hirek/magyar-peter-fejbe-lottek-egy-kilenceves-roma-szarmazasu-kislanyt-aki-eletet-vesztette-166769
+198. **Hungarian police to probe possible racist motive in fatal shooting of 9 - year - old Roma girl** — vindy.com [English]
+   https://www.vindy.com/news/2026/12/hungarian-police-to-probe-possible-racist-motive-in-fatal-shooting-of-9-year-old-roma-girl/
 
-198. **Policisti na širšem območju Dolenjske in Bele krajine izvajajo poostren nadzor** — rtvslo.si [Slovenian]
-   https://www.rtvslo.si/crna-kronika/policisti-na-sirsem-obmocju-dolenjske-in-bele-krajine-izvajajo-poostren-nadzor/804778
+199. **Prețuri uluitoare în noaptea de Revelion pentru o cină** — stiripesurse.ro [Romanian]
+   https://www.stiripesurse.ro/revelion-la-preturi-exorbitante-unde-costa-aproape-13000-de-euro-o-cina-in-doi_3948402
 
-199. **İrem Derici , 40 . Yaşını Konserle Kutlayacak** — haberaktuel.com [Turkish]
-   https://www.haberaktuel.com/irem-derici-40-yasini-konserle-kutlayacak-3554338
+200. **Убийство 9 - летней цыганской девочки в Венгрии что об этом известно - 31 декабря 2026** — fontanka.ru [Russian]
+   https://www.fontanka.ru/2026/12/31/76873367/
 
-200. **Kegyetlen gyilkosság Zalaszentbalázson , egy kilencéves roma kislányt lőttek fejbe – Magyar Péter is megszólalt** — economx.hu [Hungarian]
-   https://www.economx.hu/belfold/2026/12/30/gyilkossag-kilenceves-kislany/
+201. ** „ Să privim lumea de jos , prin ochii celor care suferă . Îndemnul Papei pentru credincioși , la sfârșit de an** — hotnews.ro [Romanian]
+   https://hotnews.ro/sa-privim-lumea-de-jos-prin-ochii-celor-care-sufera-indemnul-papei-leon-pentru-credinciosi-la-sfarsit-de-an-2446810
 
-201. **Bateriile externe în avion : noile reguli aduc restricții importante pentru pasageri** — business24.ro [Romanian]
-   https://business24.ro/baterii-externe/baterii-externe-avion-reguli-restrictii-pasageri-1680414
+202. **Volodimir Zelenszkij : nincs szükség arra , hogy acélból legyünk vagy fáradhatatlanok** — cedarnews.net [Hungarian]
+   https://cedarnews.net/magyar-hirek/1383373/volodimir-zelenszkij-nincs-szukseg-arra-acelbol-legyunk/
 
-202. **Fejbe lőttek egy kilencéves roma kislányt Zalaszentbalázson , Magyar Péter is megszólalt** — portfolio.hu [Hungarian]
-   https://www.portfolio.hu/gazdasag/20261230/fejbe-lottek-egy-kilenceves-roma-kislanyt-zalaszentbalazson-magyar-peter-is-megszolalt-886377
+203. **Podezřelý ze zastřelení romské dívky se přiznal , uvedla maďarská policie** — ceskenoviny.cz [Czech]
+   https://www.ceskenoviny.cz/zpravy/podezrely-ze-zastreleni-romske-divky-se-priznal-uvedla-madarska-policie/2921304
 
-203. **Dolazak pape Lava XIV . povijesni je za Hrvatsku : Odluka o Stepincu u njegovim je rukama** — dnevno.hr [Croatian]
-   https://www.dnevno.hr/vjera/dolazak-pape-lava-xiv-povijesni-je-za-hrvatsku-odluka-o-stepincu-u-njegovim-je-rukama-3510288/
+204. **ITALI – Pezullohet shërbimi bankar online për bankat e lidhura me CSE pas sulmit kibernetik** — ata.gov.al [Albanian]
+   https://ata.gov.al/2026/12/31/itali-pezullohet-sherbimi-bankar-online-per-bankat-e-lidhura-me-cse-pas-sulmit-kibernetik/
 
-204. **UMJETNICA GODINE u BiH Selma Selman : U Lyonu je od čelika stvorila cvijeće , a u Bergamu izložila obiteljsku fotografiju iz rata** — vecernji.ba [Croatian]
-   https://www.vecernji.ba/vijesti/umjetnica-godine-u-bih-selma-selman-u-lyonu-je-od-celika-stvorila-cvijece-a-u-bergamu-izlozila-obiteljsku-fotografiju-iz-rata-2027019
+205. **HUNGARI – Magyar bën thirrje për qetësi pas vrasjes së 9 - vjeçares rome** — ata.gov.al [Albanian]
+   https://ata.gov.al/2026/12/31/hungari-magyar-ben-thirrje-per-qetesi-pas-vrasjes-se-9-vjecareje-rome/
 
-205. **Obsežna policijska akcija na Dolenjskem in v Beli krajini : vmes so zaslišali tudi streljanje** — slovenskenovice.delo.si [Slovenian]
-   https://slovenskenovice.delo.si/novice/kronika/doma/obsezna-policijska-akcija-na-dolenjskem-in-v-beli-krajini-med-nadzorom-zaslisali-streljanje
+206. **FOKUS – Evropa i jep lamtumirën 2026 - ës me shpresën për paqe e prosperitet** — ata.gov.al [Albanian]
+   https://ata.gov.al/2026/12/31/fokus-evropa-i-jep-lamtumiren-2026-es-me-shpresen-per-paqe-e-prosperitet/
 
-206. **法媒 ： 法国正考虑在乌克兰领空拦截俄罗斯导弹** — world.qianlong.com [Chinese]
-   https://world.qianlong.com/2026/1231/8769707.shtml
+207. **Šokujúci prípad z Maďarska : deväťročnú Barbaru zasiahol výstrel do hlavy , premiér preveruje chyby polície** — aktuality.sk [Slovak]
+   https://www.aktuality.sk/clanok/ZL5a6jR/sokujuci-pripad-z-madarska-devatrocnu-barbaru-zasiahol-vystrel-do-hlavy-premier-preveruje-chyby-policie/
 
-207. **V času policijske varnostne akcije v romskem naselju odjeknili streli** — 24ur.com [Slovenian]
-   https://www.24ur.com/novice/crna-kronika/v-romskem-naselju-vec-hisnih-preiskav.html
+208. **Evropa i jep lamtumirën 2026 - ës me shpresën për paqe e prosperitet** — 24-ore.com [Albanian]
+   https://24-ore.com/evropa-i-jep-lamtumiren-2026-es-me-shpresen-per-paqe-e-prosperitet/
 
-208. **Leopards , parrots , and elephants : The surprising history of papal animals** — ewtnnews.com [English]
-   https://www.ewtnnews.com/vatican/leopards-parrots-and-elephants-the-surprising-history-of-papal-animals
+209. **Itthon : Kivizsgálják , szakszerűen jártak - e el a járőrök a gyermekgyilkosság előtt , a nyomozást áttették az NNI - hez** — hvg.hu [Hungarian]
+   https://hvg.hu/itthon/20261231_zalaszentbalazsi-gyermekgyilkossag-nni-nyomoz-az-orfk-vizsalja-az-intekzedesek-szakszeruseget
 
-209. **A £2 . 5bn Hertfordshire data centre plans to be reconsidered** — whtimes.co.uk [English]
-   https://www.whtimes.co.uk/news/26856039.rejected-2-5bn-watford-data-centre-plans-reconsidered/
+210. **Itthon : Letartóztatásba került a zalaszentbalázsi gyerekgyilkos** — hvg.hu [Hungarian]
+   https://hvg.hu/itthon/20261231_zalaszentbalazsi-gyermekgyilkossag-letartoztatasban-az-elkoveto
 
-210. **Las muertes más impactantes de 2026 : actores , cantantes y deportistas que fallecieron este año** — publimetro.com.mx [Spanish]
-   https://www.publimetro.com.mx/entretenimiento/2026/12/30/las-muertes-mas-impactantes-de-2026-actores-cantantes-y-deportistas-que-fallecieron-este-ano/
+211. ** « Смотрите на цвет и запах »: полицейские о том , как не купить паленый алкоголь** — tatar-inform.ru [Russian]
+   https://www.tatar-inform.ru/news/smotrite-na-cvet-i-zapax-policeiskie-o-tom-kak-ne-kupit-palenyi-alkogol-6053992
 
-211. **New Year 2027 Honours : John Paitai named ONZM for services to Māori and education** — nzherald.co.nz [English]
-   https://www.nzherald.co.nz/northern-advocate/news/new-year-2027-honours-john-paitai-named-onzm-for-services-to-maori-and-education/N7JF3WF7OVACLBZAP4GME2TFHI/
+212. **Tidworth Royal Mail demolition among latest planning plans** — salisburyjournal.co.uk [English]
+   https://www.salisburyjournal.co.uk/news/26849409.tidworth-royal-mail-demolition-among-latest-planning-plans/
 
-212. **YOUth Călărași : activități gratuite pentru cel puțin 1 . 580 de tineri** — romaniapozitiva.ro [Romanian]
-   https://www.romaniapozitiva.ro/oameni-si-comunitati/youth-calarasi-activitati-gratuite-pentru-cel-putin-1-580-de-tineri/
+213. **Αναβρασμός στην Ουγγαρία για τη δολοφονία 9χρονης Ρομά μέσα στο σπίτι της – « Ψυχραιμία » ζητά ο Μάγιαρ** — inewsgr.com [Greek]
+   https://www.inewsgr.com/441/anavrasmos-stin-oungaria-gia-ti-dolofonia-9chronis-roma-mesa-sto-spiti-tis--psychraimia-zita-o-magiar.htm
 
-213. **Muere el actor Carlos Robles en un accidente durante un rodaje** — diariolibre.com [Spanish]
-   https://www.diariolibre.com/revista/cultura/2026/12/30/muere-el-actor-carlos-robles-en-un-accidente-durante-un-rodaje/3762347
+214. **Itthon : „ Szörnyűséges és gyáva tett  – Iványi Gábor a zalaszentbalázsi gyilkosságról** — hvg.hu [Hungarian]
+   https://hvg.hu/itthon/20261231_zalaszentbalazsi-gyerekgyikossag-ivanyi-gabor-velemenye-egyutterzes-szembenezes-felzarkoztatas
 
-214. **26 labi 2026 . gada notikumi – kas šogad nonāca  Delfi  uzmanības lokā** — delfi.lv [Latvian]
-   https://www.delfi.lv/193/politics/120147983/26-labi-2026-gada-notikumi-kas-sogad-nonaca-delfi-uzmanibas-loka
+215. **Ουγγαρία : Πυροβόλησε και σκότωσε 9χρονη Ρομά – Είχαν προηγηθεί ρατσιστικές απειλές και καταγγελία στην Αστυνομία** — cyprusnews.eu [Greek]
+   https://cyprusnews.eu/dialogos-kosmos/oungaria-pyrovolise-kai-skotose-9chroni-roma-eichan-proigithei-ratsistikes-apeiles-kai-katangelia-stin-astynomia/
 
-215. **Falleció trabajador tras caer de edificio , era actor español** — tiempo.com.mx [Spanish]
-   https://www.tiempo.com.mx/crealo/espana-identificar-trabajador-fallecer-caer-edificio-actor-accion-robles/
+216. **Noi detalii în cazul fetiței ucise în Ungaria . Fratele victimei ceruse ajutorul poliției** — protv.md [Romanian]
+   https://protv.md/international/noi-detalii-in-cazul-fetitei-ucise-in-ungaria-fratele-victimei-ceruse-ajutorul-politiei---2775424.html
 
-216. **Антония Петрова за конфискуваното Ферари : Не дължим обяснение за начина , по който живеем** — burgas24.bg [Bulgarian]
-   https://www.burgas24.bg/novini/interesno/Antoniya-Petrova-za-konfiskuvanoto-Ferari-Ne-dulzhim-obyasnenie-za-nachina-po-koito-zhiveem-3079512
+217. **Podezřelý ze zastřelení romské dívky se k činu přiznal , uvedla maďarská policie** — ceskenoviny.cz [Czech]
+   https://www.ceskenoviny.cz/zpravy/podezrely-ze-zastreleni-romske-divky-se-k-cinu-priznal-uvedla-madarska-policie/2921304
 
-217. **U BT încheie anul 2026 cu o victorie importantă în grupa B a BKT EuroCup** — ziarulfaclia.ro [Romanian]
-   https://ziarulfaclia.ro/u-bt-incheie-anul-2026-cu-o-victorie-importanta-in-grupa-b-a-bkt-eurocup/
+218. **Maďarská policie vyšetřuje vraždu romské dívky . Podezřelý je ve vazbě** — denik.cz [Czech]
+   https://www.denik.cz/evropa/madarska-policie-vysetruje-vrazdu-romske-divky-podezrely-je-ve-vazbe/
 
-218. **New Year 2027 fireworks in the UAE : Where to watch displays in Dubai , Abu Dhabi and beyond** — thenationalnews.com [English]
-   https://www.thenationalnews.com/lifestyle/things-to-do/2026/12/30/dubai-fireworks-2027-abu-dhabi-nye-uae-locations-where-to-watch/
+219. **Oυγγαρία : Ο πρωθυπουργός υπόσχεται έρευνα σε βάθος μετά την εν ψυχρώ δολοφονία 9χρονης στο σπίτι της** — tanea.gr [Greek]
+   https://www.tanea.gr/2026/12/31/world/oyggaria-o-prothypourgos-yposxetai-ereyna-se-vathos-meta-tin-en-psyxro-dolofonia-9xronis-sto-spiti-tis/
 
-219. **Brazil top court justice denies request to lower ex - President Bolsonaro sentence** — ksevradio.com [English]
-   https://ksevradio.com/brazils-top-court-justice-denies-request-to-lower-ex-president-bolsonaros-sentence/
+220. **Патријарх Порфирије 4 . јануара служи парастос жртвама погрома у Бачкој** — rtrs.tv [Serbian]
+   https://www.rtrs.tv/vijesti/vijest.php?id=673308
 
-220. **ดื่มกาแฟ vs ไม่ดื่มกาแฟ ใครอายุยืนกว่ากัน ? คำตอบที่หลายคนเซอร์ไพรส์** — sanook.com [Thai]
-   https://www.sanook.com/news/9917114/
+221. **Brutální vražda Barbary ( 9 ): Útočník holčičku popravil brokovnicí** — blesk.cz [Czech]
+   https://www.blesk.cz/clanek/zpravy-krimi/855887/brutalni-vrazda-barbary-9-utocnik-holcicku-zastrelil-brokovnici.html
 
-221. **La ROSS da la bienvenida al 2027 con un Concierto de Año Nuevo dedicado a la opereta y los clásicos europeos** — abc.es [Spanish]
-   https://www.abc.es/queplan/sevilla/conciertos/ross-bienvenida-2027-concierto-ano-nuevo-dedicado-20261230201029-nts.html
+222. **Everything New on Netflix in January 2027** — thewrap.com [English]
+   https://www.thewrap.com/creative-content/what-to-watch/everything-new-on-netflix-in-january-2027/
 
-222. **Lucrările Consiliului ARACIS din luna decembrie 2026 - ** — amosnews.ro [Romanian]
-   https://www.amosnews.ro/lucrarile-consiliului-aracis-din-luna-decembrie-2026/
+223. **Atë Gjergj Fishta , gurthemeli i qenësishëm i vetëdijes sonë kombëtare – Dielli** — gazetadielli.com [Albanian]
+   https://gazetadielli.com/ate-gjergj-fishta-gurthemeli-i-qenesishem-i-vetedijes-sone-kombetare/
 
-223. **Jimi Hendrix Performance with Band Of Gypsys at the Fillmore East on Jan . 1 , 1970 Will Stream on New Year Day** — jambands.com [English]
-   https://jambands.com/news/jimi-hendrixs-performance-with-band-of-gypsys-at-the-fillmore-east-on-jan-1-1970-will-stream-on-new-years-day
+224. **Δολοφονία 9χρονης Ρομά στην Ουγγαρία : Στο μικροσκόπιο τα ρατσιστικά κίνητρα** — sigmalive.com [Greek]
+   https://www.sigmalive.com/news/international/1343958/dolofonia-9khronis-roma-stin-oyghgharia-sto-mikroskopio-ta-ratsistika-kinitra
 
-224. **Muere Carlos Robles , actor de series como  Águila Roja  o  El internado , en un accidente laboral en Toledo** — ondacero.es [Spanish]
-   https://www.ondacero.es/noticias/cultura/muere-carlos-robles-actor-series-como-aguila-roja-internado-accidente-laboral-toledo_202612306b350ea1ca3ee244ee103b25.html
+225. **Poliția ungară suspectează o dispută între vecini în cazul uciderii unei fetițe rome , nu o motivație rasistă** — agerpres.ro [Romanian]
+   https://agerpres.ro/social-extern/2026/12/31/politia-ungara-suspecteaza-o-disputa-intre-vecini-in-cazul-uciderii-unei-fetite-rome-nu-o-motivatie---1626808
 
-225. **Chevy Is  Not Done  With The C8 Corvette** — motor1.com [English]
-   https://www.motor1.com/news/820499/chevy-not-done-c8-corvette/
+226. **Gyermekgyilkosság : hatalmas fordulat történt , már nem a rendőrség nyomoz** — vg.hu [Hungarian]
+   https://www.vg.hu/kozelet/2026/12/rendorseg-zalaszentbalazs-gyilkossag-nni-nyomozas
 
-226. **New on Peacock in January 2027 : All the new shows and movies to watch** — tomsguide.com [English]
-   https://www.tomsguide.com/entertainment/peacock/new-on-peacock-in-january-2027-all-the-new-shows-and-movies-to-watch
+227. **Φωτιά σε σπίτι στον Τύρναβο με τραγική κατάληξη – Εντοπίστηκε νεκρή γυναίκα** — kosmoslarissa.gr [Greek]
+   https://kosmoslarissa.gr/topika/fotia-se-spiti-ston-tyrnavo-me-tragiki-katalixi-entopistike-nekri-gynaika/
 
-227. **V manj kot mesecu dni dva primera : rodili komaj 11 - in 12 - letni deklici** — 24ur.com [Slovenian]
-   https://www.24ur.com/novice/tujina/v-manj-kot-mesecu-dni-dva-primera-rodili-komaj-11-in-12-letni-deklici.html
+228. **Mai multe bănci din Italia își suspendă serviciile digitale până pe 4 ianuarie : „ Nu dorim să ne asumăm niciun risc  ** — digi24.ro [Romanian]
+   https://www.digi24.ro/stiri/externe/mai-multe-banci-din-italia-isi-suspenda-serviciile-digitale-pana-pe-4-ianuarie-nu-dorim-sa-ne-asumam-niciun-risc-4101751
 
-228. **Easy ways to spice up your holiday with healthy foods** — hampshirereview.com [English]
-   https://www.hampshirereview.com/living/article_e4c465e3-d87a-4700-98cc-3d2781dd44ec.html
+229. **Noi reguli la bordul avioanelor de la 1 ianuarie 2027 : restricții pentru bateriile externe în bagaje** — monitoruldegalati.ro [Romanian]
+   https://www.monitoruldegalati.ro/national/noi-reguli-la-bordul-avioanelor-de-la-1-ianuarie-2027-restrictii-pentru-bateriile-externe-in-bagaje.html
 
-229. **Національна опера розпочне 2027 рік балетом  Снігова королева  ** — interfax.com.ua [Ukrainian]
-   https://interfax.com.ua/news/culture/1260137.html
+230. **Назван возможный мотив убийства 9 - летней девочки в Венгрии** — vesti.ru [Russian]
+   https://www.vesti.ru/ns/nazvan-vozmozhnyj-motiv-ubijstva-9-letnej-devochki-v-vengrii
 
-230. **Άγρια καταδίωξη με τραυματίες και πυροβολισμούς στο Κολωνό** — inewsgr.com [Greek]
-   https://www.inewsgr.com/374/agria-katadioxi-me-travmaties-kai-pyrovolismous-sto-kolono.htm
+231. **Λαμία : Ρομά απείλησε με μαχαίρι νεωκόρο και εθελοντή σε ναό** — inewsgr.com [Greek]
+   https://www.inewsgr.com/441/lamia-roma-apeilise-me-machairi-neokoro-kai-ethelonti-se-nao.htm
 
-231. **Beşiktaş 8 buçuk milyona göndermişti ! Tottenham 40 milyon euroya talip oldu** — spor.haber7.com [Turkish]
-   https://spor.haber7.com/futbol/haber/3689303-besiktas-8-bucuk-milyona-gondermisti-tottenham-40-milyon-euroya-talip-oldu
+232. **Патријарх Порфирије служи парастос жртвама рације у Чуругу** — politika.rs [Serbian]
+   https://www.politika.rs/scc/clanak/815988/patrijarh-porfirije-sluzi-parastos-zrtvama-racije-u-curugu
 
-232. **Ξάνθη : Υπάλληλος ΚΕΠ αντιλήφθηκε πιθανή ηλεκτρονική απάτη και ειδοποίησε την ΕΛ . ΑΣ . ** — inewsgr.com [Greek]
-   https://www.inewsgr.com/441/xanthi-ypallilos-kep-antilifthike-pithani-ilektroniki-apati-kai-eidopoiise-tin-elas.htm
+233. **George Soros To Put Fund Under Open Society Foundations** — worthynews.com [English]
+   https://www.worthynews.com/120132-george-soros-open-society-investment-empire
 
-233. **Federico Chiesa drejt largimit nga Liverpooli , nis negociatat me klubin e Serie A** — telegrafi.com [Albanian]
-   https://telegrafi.com/federico-chiesa-drejt-largimit-nga-liverpooli-nis-negociatat-me-klubin-e-serie-a/
+234. **Kelemen Hunor reacționează după crima din Ungaria , în care o copilă de 9 ani a fost împușcată în cap : „ Condamn cu fermitate incitarea împotriva romilor  ** — ziare.com [Romanian]
+   https://ziare.com/crima-ungaria-romani/kelemen-hunor-reactie-dupa-ucidere-fetita-roma-2056704
 
-234. **Rejected £2 . 5bn Watford data centre plans to be reconsidered** — watfordobserver.co.uk [English]
-   https://www.watfordobserver.co.uk/news/26855694.rejected-2-5bn-watford-data-centre-plans-reconsidered/
+235. **Brooklyn becomes a center of political power as Jeffries and Schumer take the reins in Congress** — latimes.com [English]
+   https://www.latimes.com/world-nation/story/2026-12-31/brooklyn-becomes-center-of-political-power-as-jeffries-schumer-take-reins-in-congress
 
-235. **Encamp destina 454 . 335 euros addicionals a la remodelació de les Bons** — diariandorra.ad [Catalan]
-   https://www.diariandorra.ad/parroquies/261230/encamp-destina-454-335-euros-addicionals-remodelacio-les-bons_212010.html
+236. **Noteworthy 12 / 30 / 26 - 1 / 6 / 27 : It Toledo time - Santa Monica Mirror** — smmirror.com [English]
+   https://smmirror.com/toledo-diamond-at-harvelles-and-remembering-mike-love/
 
-236. **Opština Bar obezbijedila više od 1 . 150 novogodišnjih paketića za najmlađe :: Društvo :: RTCG - Radio Televizija Crne Gore** — rtcg.me [Bosnian]
-   https://rtcg.me/vijesti/drustvo/918576/opstina-bar-obezbijedila-vise-od-1150-novogodisnjih-paketica-za-najmladje.html
+237. **Мадяр перервав відпустку в Австрії через убивство 9 - річної ромської дівчинки** — eurointegration.com.ua [Ukrainian]
+   https://www.eurointegration.com.ua/news/2026/12/31/7253107/
 
-237. **Egy titokzatos előadó a Csallóközből – ki rejtőzik a rászorulókat segítő Soulmaker maszkja mögött ? ( FOTÓK ) ** — parameter.sk [Hungarian]
-   https://parameter.sk/1417072/egy-titokzatos-eloado-a-csallokozbol-ki-rejtozik-a-raszorulokat-segito-soulmaker-maszkja-mogott-fotok/
+238. **A bíróság elrendelte a zalaszentbalázsi gyilkos letartóztatását** — 444.hu [Hungarian]
+   https://444.hu/2026/12/31/a-birosag-elrendelte-a-zalaszentbalazsi-gyilkos-letartoztatasat
 
-238. **Liverpool : Real Madrid reach decision on selling Alvaro Carreras for â ‚ ¬50m in January** — teamtalk.com [English]
-   https://www.teamtalk.com/liverpool/transfer-news-alvaro-carreras-real-madrid-reach-decision-january-sale-e50-million
+239. **Λαμία : Άφησε μόνο στο σπίτι ένα μωρό 2 μηνών και απείλησε με μαχαίρι νεωκόρο και εθελοντή στην εκκλησία** — inewsgr.com [Greek]
+   https://www.inewsgr.com/93/lamia-afise-mono-sto-spiti-ena-moro-2-minon-kai-apeilise-me-machairi-neokoro-kai-ethelonti-stin-ekklisia.htm
 
-239. **  Më vjen keq për situatën , takimi me Ramën spontan , reagon Uzuni : Fjala  gabel  nuk më prek , Shqipëria e të gjithëve ! ** — vloranews.com [Albanian]
-   https://www.vloranews.com/me-vjen-keq-per-situaten-takimi-me-ramen-spontan-reagon-uzuni-fjala-gabel-nuk-me-prek-shqiperia-e-te-gjitheve/
+240. **Neighbour feud ends in fatal shooting - The Budapest Times** — budapesttimes.hu [English]
+   https://www.budapesttimes.hu/hungary/neighbour-feud-ends-in-fatal-shooting/
 
-240. **Komenti racist i Mziut , reagon Uzuni : Sdo ti përgjigjem ofendimit me ofendim , madhështia e një njeriu qëndron tek edukata – TV FESTA** — tvfesta.mk [Albanian]
-   https://tvfesta.mk/komenti-racist-i-mziut-reagon-uzuni-sdo-ti-pergjigjem-ofendimit-me-ofendim-madheshtia-e-nje-njeriu-qendron-tek-edukata/
+241. **Bellido : entre la herencia presupuestal y la expectativa de cambio** — jornada.com.pe [Spanish]
+   https://jornada.com.pe/bellido-entre-la-herencia-presupuestal-y-la-expectativa-de-cambio-opinion/
 
-241. **ITALI – Besimi i konsumatorëve bie në nivelin më të ulët në tre vitet e fundit** — ata.gov.al [Albanian]
-   https://ata.gov.al/2026/12/30/itali-besimi-i-konsumatoreve-bie-ne-nivelin-me-te-ulet-ne-tre-vitet-e-fundit/
+242. **On sest laissé emporter par  La Vraie Nature des hommes  , de Ruben Barrouk , un roman deau et de musique** — sudouest.fr [French]
+   https://www.sudouest.fr/culture/litterature/on-s-est-laisse-emporter-par-la-vraie-nature-des-hommes-de-ruben-barrouk-un-roman-d-eau-et-de-musique-32051226.php
 
-242. **Sulmet kibernetike në Itali u dhjetëfishuan në tremujorin e fundit , 1 . 422 incidente me ndikim të konfirmuar** — 24-ore.com [Albanian]
-   https://24-ore.com/italia-sulmet-kibernetike-1422-incidente-tremujori-i-fundit-2026/
+243. **Conmoción en Hungría : vecino mata a niña tras amenazas racistas en Facebook** — crhoy.com [Spanish]
+   https://crhoy.com:443/mundo/vecino-mata-a-balazos-a-nina-de-9-anos-tras-amenazar-a-su-familia-en-redes-sociales/
 
-243. **La casa granadina de Federico García Lorca donde los Javis rodaron  La bola negra : en pleno centro de la ciudad , rodeada de naturaleza y con un gran valor histórico** — vanitatis.elconfidencial.com [Spanish]
-   https://www.vanitatis.elconfidencial.com/estilo/ocio/2026-12-30/la-bola-negra-casa-verano-lorca-huerta-san-vicente-granada-rodaje-los-javis-1qrt_4437942/
+244. **Унгария е потресена от убийството на деветгодишно момиче** — dariknews.bg [Bulgarian]
+   https://dariknews.bg/novini/sviat/ungariia-e-potresena-ot-ubijstvoto-na-devetgodishno-momiche-2475877
 
-244. ** ¿ Quién era Carlos Robles ? Identifican a trabajador fallecido como el actor de  Águila Roja  ** — excelsior.com.mx [Spanish]
-   https://www.excelsior.com.mx/espectaculos/quien-era-carlos-robles-identifican-trabajador-fallecido-como-actor-aguila-roja
+245. **Ουγγαρία : Εν ψυχρώ δολοφονία 9χρονης από 56χρονο γείτονα – Ερευνώνται ρατσιστικά κίνητρα** — cyprusnews.eu [Greek]
+   https://cyprusnews.eu/vima-kosmos/oungaria-en-psychro-dolofonia-9chronis-apo-56chrono-geitona-erevnontai-ratsistika-kinitra/
 
-245. **Chàng trai quê An Giang lớp 9 nghỉ học vì nhà nghèo , nay có tài sản hàng chục tỷ , lập di chúc vì sợ mất đột ngột** — vietgiaitri.com [Vietnamese]
-   https://vietgiaitri.com/chang-trai-que-an-giang-lop-9-nghi-hoc-vi-nha-ngheo-nay-co-tai-san-hang-chuc-ty-lap-di-chuc-vi-so-mat-dot-ngot-20261230i7846917/
+246. **Crimă cu posibilă motivație rasistă în Ungaria : o fetiță romă de 9 ani , împușcată de un vecin în propria casă** — protv.md [Romanian]
+   https://protv.md/international/crima-cu-posibila-motivatie-rasista-in-ungaria-o-fetita-roma-de-9-ani-impuscata-de-un-vecin-in-propria-casa---2775410.html
 
-246. **Las personalidades culturales fallecidas en 2026** — europapress.es [Spanish]
-   https://www.europapress.es/cultura/exposiciones-00131/noticia-personalidades-culturales-fallecidas-2026-20261230171257.html
+247. **New Songs You Need to Hear : SAULT , Dijon , Serengeti , & more** — pastemagazine.com [English]
+   https://www.pastemagazine.com/music/best-new-songs/best-new-songs-december-31-2026
 
-247. **Κολωνός : Βίντεο ντοκουμέντα από την καταδίωξη – Οι ελιγμοί του αυτοκινήτου και η στιγμή που πέφτει πάνω σε μηχανή** — kosmoslarissa.gr [Greek]
-   https://kosmoslarissa.gr/ellada/kolonos-vinteo-ntokoumenta-apo-tin-katadioxi-oi-eligmoi-tou-aftokinitou-kai-i-stigmi-pou-peftei-pano-se-michani/
+248. **Prima le minacce razziste , poi uccide una bambina rom** — tio.ch [Italian]
+   https://www.tio.ch/dal-mondo/cronaca/1971226/rom-bambina-ungheria-polizia-anni
 
-248. **Κολωνός : Δύο Ρομά πίσω από την επεισοδιακή καταδίωξη – Επέβαιναν σε κλεμμένο αυτοκίνητο** — inewsgr.com [Greek]
-   https://www.inewsgr.com/441/kolonos-dyo-roma-piso-apo-tin-epeisodiaki-katadioxi--epevainan-se-klemmeno-aftokinito.htm
+249. **A gyűlölet végzett a 9 éves zalaszentbalázsi kislánnyal** — divany.hu [Hungarian]
+   https://divany.hu/eletem/zalaszentbalazsi-9-eves-kislany-gyulolet/
 
-249. **El telón que cayó en 2026 : figuras dominicanas e internacionales que partieron este año** — eldia.com.do [Spanish]
-   https://eldia.com.do/el-telon-que-cayo-en-2026-figuras-dominicanas-e-internacionales-que-partieron-este-ano/
+250. **Gewalttat erschüttert Ungarn – Roma - Mädchen ( 9 ) getötet – Magyar bricht Skiurlaub ab** — heute.at [German]
+   https://www.heute.at/s/roma-maedchen-9-getoetet-magyar-bricht-skiurlaub-ab-120304355
 
-250. **Gazeta italiane REPUBBLICA : Paratë e kokainës nga Roma po ndërtojnë kullat e Tiranës** — telegraf.al [Albanian]
-   https://telegraf.al/aktualitet/gazeta-italiane-repubblica-parate-e-kokaines-nga-roma-po-ndertojne-kullat-e-tiranes/
+251. **Убиство дјевојчице узнемирило Мађарску : Полиција открила нове детаље** — glassrpske.com [Serbian]
+   https://www.glassrpske.com/cir/novosti/svijet/ubistvo-djevojcice-uznemirilo-madjarsku-policija-otkrila-nove-detalje/669350
 
-251. **Η στιγμή που ακούγονται οι πυροβολισμοί στην επεισοδιακή καταδίωξη των δύο Ρομά με το κλεμμένο ΙΧ στον Κολωνό** — inewsgr.com [Greek]
-   https://www.inewsgr.com/375/i-stigmi-pou-akougontai-oi-pyrovolismoi-stin-epeisodiaki-katadioxi-ton-dyo-roma-me-to-klemmeno-ich-ston-kolono.htm
+252. **West Coast Cookbook & Speakeasy Daily Special , Metro Shrimp & Grits Thursdays 8am PT / 11am ET** — dailykos.com [English]
+   https://www.dailykos.com/stories/2026/12/31/800149081/community/west-coast-cookbook-speakeasy-daily-special-metro-shrimp-grits-thursdays-8am-pt-11am-et/
 
-252. **Η θέση του Παναθηναϊκού για τα σενάρια περί Κουλιεράκη** — madata.gr [Greek]
-   https://www.madata.gr/athletic/1003801-i-thesi-toy-panathinaikoy-gia-ta-senaria-peri-koylieraki.html
+253. **Мадяр терміново повертається до Угорщини через убивство дитини** — glavcom.ua [Ukrainian]
+   https://glavcom.ua/world/observe/madjar-terminovo-povertajetsja-do-uhorshchini-cherez-ubivstvo-ditini-1166225.html
 
-253. **Rituais de Ano Novo : o que fazer para começar 2027** — portalodia.com [Portuguese]
-   https://portalodia.com/noticias/geral/rituais-de-ano-novo-o-que-fazer-para-comecar-2027-600005544.html
+254. **Zalaszentbalázsi gyilkosság : a Nemzeti Nyomozó Iroda veszi át a nyomozást** — portfolio.hu [Hungarian]
+   https://www.portfolio.hu/gazdasag/20261231/zalaszentbalazsi-gyilkossag-a-nemzeti-nyomozo-iroda-veszi-at-a-nyomozast-886515
 
-254. **Βίντεο ντοκουμέντα από την καταδίωξη στον Κολωνό - Οι ελιγμοί του αυτοκινήτου και η στιγμή που πέφτει πάνω σε μηχανή** — madata.gr [Greek]
-   https://www.madata.gr/epikairotita/social/1003797-vinteo-ntokoymenta-apo-tin-katadioxi-ston-kolono-oi-eligmoi-toy-aytokinitoy-kai-i-stigmi-poy-peftei-pano-se-michani.html
+255. **Letartóztatták a zalai gyermekgyilkosság gyanúsítottját** — blikk.hu [Hungarian]
+   https://www.blikk.hu/aktualis/krimi/zalaszentbalazsi-tragedia-gyermekgyilkossag-letarzoztatas/tm029mq
 
-255. **Ultrașii îi întorc spatele lui Lazio ! » Greva se reia** — gsp.ro [Romanian]
-   https://www.gsp.ro/international/campionate/avantaj-inter-chivu-lazio-din-nou-fara-suporteri-greva-olimpico-fiorentina-1013740.html
+256. **Ungarn : Mutmaßlicher Rassist tötet neun Jahre altes Roma - Mädchen** — rtl.de [German]
+   https://www.rtl.de/news/ungarn-mutmasslicher-rassist-toetet-neun-jahre-altes-roma-maedchen-id31692153.html
 
-256. **Παναθηναϊκός για Κουλιεράκη : « Κανένα ενδιαφέρον » ** — inewsgr.com [Greek]
-   https://www.inewsgr.com/97/panathinaikos-gia-koulieraki-kanena-endiaferon.htm
+257. **Ουγγαρία : Εν ψυχρώ δολοφονία 9χρονης από 56χρονο γείτονα - Ερευνώνται ρατσιστικά κίνητρα** — tovima.gr [Greek]
+   https://www.tovima.gr/2026/12/31/world/ouggaria-en-psyxro-dolofonia-9xronis-apo-56xrono-geitona-ereynontai-ratsistika-kinitra/
 
-257. **BBC ： 布里斯托尔城若无缘拉姆塞 ， 或将威尔希尔列为备选** — 163.com [Chinese]
-   https://www.163.com/dy/article/LFE9UFGU0549BAP0.html
+258. **Újabb fejlemények a zalaszentbalázsi tragédia kapcsán** — magyarhirlap.hu [Hungarian]
+   https://magyarhirlap.hu/bunugy/20261231-ujabb-fejlemenyek-a-zalaszentbalazsi-tragedia-kapcsan
 
-258. **Les meilleurs films de 2026 selon la rédaction du « Point »… et ceux pour lesquels on réclame le remboursement de notre place** — lepoint.fr [French]
-   https://www.lepoint.fr/culture/les-meilleurs-films-de-2026-selon-la-redaction-du-point-et-ceux-pour-lesquels-on-reclame-le-XWQ424FB7FBVFFXHANCUXRPRHY/
+259. **Убийство на 9 - годишно момиче потресе Унгария - Новини от Dnes . bg** — dnes.bg [Bulgarian]
+   https://www.dnes.bg/a/2-svyat/747661-ubiystvo-na-9-godishno-momiche-potrese-ungariya
 
-259. **Muere Carlos Robles , actor de series como  Águila Roja  o  El Internado , a los 46 años** — marca.com [Spanish]
-   https://www.marca.com/tiramillas/series/2026/12/30/muere-carlos-robles-actor-series-aguila-roja-internado-46-anos.html
+260. **10 sự kiện nổi bật năm 2026 : Những dấu ấn trên hành trình phát triển đất nước** — vtv.vn [Vietnamese]
+   https://vtv.vn/10-su-kien-noi-bat-nam-2026-nhung-dau-an-tren-hanh-trinh-phat-trien-dat-nuoc-100261231211805301.htm
 
-260. **Willie Colón : canciones icónicas de la salsa dura y urbana que marcaron generaciones** — pulzo.com [Spanish]
-   https://www.pulzo.com/entretenimiento/willie-colon-canciones-iconicas-de-la-salsa-dura-y-urbana-que-marcaron-generaciones-PP5390224A
+261. **Foggia , droga , assalti a blindati e atm , furti dauto : 278 arresti in 31 blitz delle forze dellordine** — lagazzettadelmezzogiorno.it [Italian]
+   https://www.lagazzettadelmezzogiorno.it/news/foggia/2271291/foggia-droga-assalti-a-blindati-e-atm-furti-dauto-278-arresti-in-31-blitz-delle-forze-dellordine.html
 
-261. **Revelionul 2026 – 2027 în străinătate : Egiptul , capitalele europene și destinațiile exotice , în topul preferințelor românilor - ** — amosnews.ro [Romanian]
-   https://www.amosnews.ro/revelionul-2026-2027-in-strainatate-egiptul-capitalele-europene-si-destinatiile-exotice-in-topul-preferintelor-romanilor/
+262. **Hungary PM urges calm after Roma girl  horrific  killing** — timesofmalta.com [English]
+   https://timesofmalta.com/article/hungary-pm-urges-calm-roma-girl-horrific-killing.1139321
 
-262. **𝗙𝗮𝗺𝗶𝗹𝗷𝗮 𝗔𝗟𝗕𝗔𝗡𝗜 – 𝗻𝗷𝗲̈ 𝗽𝗮𝗽𝗲̈ , 𝗸𝗮𝘁𝗲̈𝗿 𝗸𝗮𝗿𝗱𝗶𝗻𝗮𝗹𝗲̈ 𝗱𝗵𝗲 𝗿𝗿𝗲̈𝗻𝗷𝗲̈ 𝗮𝗿𝗯𝗲̈𝗻𝗼𝗿𝗲 𝗻𝗲̈ 𝘇𝗲𝗺𝗲̈𝗿 𝘁𝗲̈ 𝗥𝗼𝗺𝗲̈𝘀 … – Dielli** — gazetadielli.com [Albanian]
-   https://gazetadielli.com/%F0%9D%97%99%F0%9D%97%AE%F0%9D%97%BA%F0%9D%97%B6%F0%9D%97%B9%F0%9D%97%B7%F0%9D%97%AE-%F0%9D%97%94%F0%9D%97%9F%F0%9D%97%95%F0%9D%97%94%F0%9D%97%A1%F0%9D%97%9C-%F0%9D%97%BB%F0%9D%97%B7/
+263. **A cigányellenesség Magyarországon és Szlovákiában is politikai termék** — parameter.sk [Hungarian]
+   https://parameter.sk/1417256/a-ciganyellenesseg-magyarorszagon-es-szlovakiaban-is-politikai-termek/
 
-263. **所有核心技術參數指標 、 政策量化里程碑 ， 以及台灣與國際關鍵企業供應鏈版圖** — n.yam.com [Chinese]
-   https://n.yam.com/Article/20261230386729
+264. **Calendar ortodox IANUARIE 2027 : Sărbătorile religioase , zilele cu cruce roșie și zilele de post din prima lună a anului** — ziarulunirea.ro [Romanian]
+   https://ziarulunirea.ro/calendar-ortodox-ianuarie-2027-sarbatorile-religioase-zilele-cu-cruce-rosie-si-zilele-de-post-din-prima-luna-a-anului-1024228/
 
-264. **Собянин открыл « мост - парус » через Москву - реку на западе города** — mskagency.ru [Russian]
-   https://www.mskagency.ru/materials/3581417
+265. **Gyermekgyilkosság Zalaszentbalázson - Magyar Péter : nem történhet még egy ilyen tragédia Magyarországon** — webradio.hu [Hungarian]
+   https://webradio.hu/hirek/kek-hirek/gyermekgyilkossag-zalaszentbalazson-magyar-peter-nem-tortenhet-meg-egy-ilyen-tragedia-magyarorszagon
 
-265. **Man United are expected to abandon pursuit of a new left - back** — caughtoffside.com [English]
-   https://www.caughtoffside.com/2026/12/30/man-united-make-transfer-u-turn-impressive-performances/
+266. **Na Madžarskem sosed umoril devetletno Romkinjo** — zurnal24.si [Slovenian]
+   https://www.zurnal24.si/svet/umor-madzarska-preiskava-devetletnica-romi-rasizem-470757
 
-266. **Jayden Oosterwolde için sunulan teklif ortaya çıktı ! Fenerbahçe ile Roma arasındaki fark 4 milyon Euro** — milliyet.com.tr [Turkish]
-   https://www.milliyet.com.tr/skorer/jayden-oosterwolde-icin-sunulan-teklif-ortaya-cikti-fenerbahce-ile-roma-arasindaki-fark-4-milyon-euro-7834747
+267. **Wizz Air pierde alt proces pentru că a refuzat să ofere despăgubiri pasagerilor unui zbor anulat** — ziare.com [Romanian]
+   https://ziare.com/wizz-air/pierde-proces-refuz-despagubiri-zbor-anulat-2056681
 
-267. **  ทรัมป์  ระบุการเจรจากับคิวบาเป็นไปด้วยดี อ้างอาวุธบางส่วนอาจมาจากอิหร่าน** — prachatai.com [Thai]
-   https://prachatai.com/journal/2026/12/119942
+268. **Πολιτισμός : Ένα αφιέρωμα σε όσους μας αποχαιρέτισαν το 2026 στην Ελλάδα και τον κόσμο και στα σημαίνοντα καλλιτεχνικά συμβάντα της χρονιάς στην Δυτική Ελλάδα** — thebest.gr [Greek]
+   https://www.thebest.gr/article/858305-politismos-ena-afieroma-se-osous-mas-apochairetisan-to-2026-stin-ellada-kai-ton-kosmo-kai-sta-simainonta-kallitechnika-sumbanta-tis-chronias-stin-dutiki-ellada
 
-268. **Άγρια καταδίωξη με τραυματίες και πυροβολισμούς στον Κολωνό** — sofokleousin.gr [Greek]
-   https://www.sofokleousin.gr/epikairotita/ellada/agria-katadioksi-me-traymaties-kai-pyrovolismous-ston-kolono
+269. **В Угорщині чоловік з рушниці застрелив дев  ятирічну ромську дівчинку** — ukrinform.ua [Ukrainian]
+   https://www.ukrinform.ua/rubric-world/4200746-v-ugorsini-colovik-z-rusnici-zastreliv-devatiricnu-romsku-divcinku.html
 
-269. **Go fast , points de deal , assassinats  : les femmes montent en grade dans le crime** — lepoint.fr [French]
-   https://www.lepoint.fr/societe/go-fast-points-de-deal-assassinats-les-femmes-montent-en-grade-dans-le-crime-7VTBYAC3D5B5DGVVTDCBBMHVOQ/
+270. **V Maďarsku zastrelili rómske dievča († 9 ): Magyar sľúbil vyšetrenie , preveria aj rasistický motív** — topky.sk [Slovak]
+   https://www.topky.sk/cl/11/9594229/V-Madarsku-zastrelili-romske-dievca---9---Magyar-slubil-vysetrenie--preveria-aj-rasisticky-motiv
 
-270. **Américo :  Cuando hay una canción buena , solamente queda rendirse ante ella  ** — extra.ec [Spanish]
-   https://www.extra.ec/noticia/farandula/americo-cumbia-hoy-dia-viviendo-momento-exitoso-172265.html
+271. **Magyar rendőrség : a szomszédok között megromlott viszony vezetett a gyerekgyilkossághoz** — maszol.ro [Hungarian]
+   https://maszol.ro/kulfold/Magyar-rendorseg-a-szomszedok-kozott-megromlott-viszony-vezetett-a-gyerekgyilkossaghoz
 
-271. **Secvențe epice emoționante într - o fermecătoare scriere confesivă** — rasunetul.ro [Romanian]
-   https://rasunetul.ro/secvente-epice-emotionante-intr-o-fermecatoare-scriere-confesiva
+272. **Rodent droppings , flies found in Tennessee Valley eateries | Local News** — local3news.com [English]
+   https://www.local3news.com/local-news/rodent-droppings-live-flies-and-moldy-food-found-during-inspection-rounds/article_1824b3cf-6adc-4000-8e53-f2c3d80731c8.html
 
-272. **Πρόσθετη χρηματοδότηση 216 . 000 ευρώ από την Περιφέρεια για τη συνέχιση της λειτουργίας τεσσάρων κοινωνικών δομών στα Δωδεκάνησα** — skaikritis.gr [Greek]
-   https://www.skaikritis.gr/prostheti-chrimatodotisi-216-000-evro-apo-tin-perifereia-gia-ti-synechisi-tis-leitourgias-tessaron-koinonikon-domon-sta-dodekanisa/
+273. **Tragedie în Ungaria : o fetiță romă de 9 ani a fost împușcată mortal în propria casă , după amenințări rasiste semnalate poliției** — libertatea.ro [Romanian]
+   https://www.libertatea.ro/stiri/tragedie-ungaria-fetita-roma-9-ani-impuscata-mortal-casa-amenintari-rasiste-y8r4zlx
 
-273. **86 vite nga ndarja prej jetës së Atë Gjergj Fishtës , gjigantit të letrave shqipe – faxweb** — faxweb.al [Albanian]
-   https://faxweb.al/86-vite-nga-ndarja-prej-jetes-se-ate-gjergj-fishtes-gjigantit-te-letrave-shqipe/
+274. **Il nostro  uomo dellanno  è il poliziotto ferito di Milano** — liberoquotidiano.it [Italian]
+   https://www.liberoquotidiano.it/news/italia/il-nostro-uomo-dellanno-e-il-poliziotto-ferito-di-milano/
 
-274. **Καταδίωξη στον Κολωνό : Βίντεο από την ακινητοποίηση του αυτοκινήτου με τους δύο Ρομά μέσα στη λαϊκή αγορά** — cyprusnews.eu [Greek]
-   https://cyprusnews.eu/protothema-ellada/katadioxi-ston-kolono-vinteo-apo-tin-akinitopoiisi-tou-aftokinitou-me-tous-dyo-roma-mesa-sti-laiki-agora/
+275. **Novogodišnja akcija Limont Bosske Company - pomozi I onima čije ime ne znaš** — sremskenovine.co.rs [Bosnian]
+   https://www.sremskenovine.co.rs/2026/12/novogodisnja-akcija-limont-bosske-company-pomozi-i-onima-cije-ime-ne-znas/
 
-275. **Prins în Finlanda și dus în Italia , un român acuzat că a atacat un youtuber în metroul din Roma a dispărut din nou** — jurnalul.ro [Romanian]
-   https://jurnalul.ro/stiri/observator/marian-florin-bratu-cicalone-disparut-arest-domiciliu-1053437.html
+276. **Maďarský premiér prisľúbil vyšetrenie vraždy rómskeho dievčaťa** — teraz.sk [Slovak]
+   https://www.teraz.sk/zahranicie/madarsko-magyar-prislubil-vysetreni/1019276-clanok.html
 
-276. **Carl Frampton sums up Anthony Joshua chances against the other three heavyweight champions** — boxingnewsonline.net [English]
-   https://boxingnewsonline.net/news/frampton-on-joshua-vs-other-champions/
+277. **Nach rassistischen Drohungen : Roma - Mädchen in Ungarn getötet** — gmx.ch [German]
+   https://www.gmx.ch/magazine/politik/rassistischen-drohungen-roma-maedchen-ungarn-getoetet-43102134
 
-277. **ROMË – Papa Leone u bën thirrje SHBA - së dhe Kubës të angazhohen në dialog konstruktiv** — ata.gov.al [Albanian]
-   https://ata.gov.al/2026/12/30/rome-papa-leone-u-ben-thirrje-shba-se-dhe-kubes-te-angazhohen-ne-dialog-konstruktiv/
+278. **2026  da kaybettiğimiz yıldızlar : sanat ve eğlence dünyasına veda** — tr.euronews.com [Turkish]
+   https://tr.euronews.com/2026/12/31/2026da-kaybettigimiz-yildizlar-sanat-ve-eglence-dunyasina-veda
 
-278. **La Repubblica : Nga rrugët e Romës te kullat e Tiranës , si riinvestohen paratë e trafikut të drogës në Shqipëri** — report-tv.al [Albanian]
-   https://report-tv.al/lajm/la-repubblica-nga-rruget-e-romes-te-kullat-e-tiranes-si-riinvestohen-parate-e-trafikut-te-droges-ne-shqiperi
+279. **Φρίκη στην Ουγγαρία : Άνδρας δολοφόνησε 9χρονη Ρομά – Εσπευσμένα στη χώρα ο Magyar , φόβοι για έκρηξη βίας** — bankingnews.gr [Greek]
+   https://www.bankingnews.gr/diethni/articles/920249/phrike-sten-oungaria-andras-dolophonese-9chrone-roma-espeusmena-ste-chora-o-magyar-phoboi-gia-ekrexe-bias
 
-279. **Κολωνός : Βίντεο ντοκουμέντα από την καταδίωξη – Η στιγμή που το αυτοκίνητο πέφτει πάνω σε μηχανή με δύο επιβαίνοντες** — inewsgr.com [Greek]
-   https://www.inewsgr.com/93/kolonos-vinteo-ntokoumenta-apo-tin-katadioxi--i-stigmi-pou-to-aftokinito-peftei-pano-se-michani-me-dyo-epivainontes.htm
+280. **Un hombre mata a tiros a una niña romaní de nueve años en Hungría** — eldiariomontanes.es [Spanish]
+   https://www.eldiariomontanes.es/internacional/europa/hombre-mata-tiros-nina-romani-nueve-anos-20261231130243-ntrc.html
 
-280. **Vyriausybė pritarė mediacijos įteisinimui baudžiamajame procese** — lrt.lt [Lithuanian]
-   https://www.lrt.lt/naujienos/lietuvoje/2/3160218/vyriausybe-pritare-mediacijos-iteisinimui-baudziamajame-procese
+281. **Man Arrested After Fatal Shooting of Roma Girl , 9** — newser.com [English]
+   https://www.newser.com/story/402554/man-arrested-after-fatal-shooting-of-roma-girl-9.html
 
-281. **City break . Dar în România . Ce e musai de vizitat în Craiova ? Ne spune Vlad Drăgulescu , directorul artistic al Teatrului Naţional din Craiova şi totodată directorul Festivalului Shakespeare** — da.zf.ro [Romanian]
-   https://da.zf.ro/dupa-afaceri/travel/city-break-dar-in-romania-ce-e-musai-de-vizitat-in-craiova-ne-spune-vlad-dragulescu-directorul-artistic-al-teatrului-national-din-craiova-si-totodata-directorul-festivalului-shakespeare-23173093
+282. **Asesinan a tiros a una niña romaní de 9 años en Hungría ; investigan posible móvil racista** — elsoldesantiago.com [Spanish]
+   https://elsoldesantiago.com/asesinan-a-tiros-a-una-nina-romani-de-9-anos-en-hungria-investigan-posible-movil-racista/
 
-282. **City break . Dar în România . Cum arată un weekend perfect petrecut la Oradea şi în împrejurimi ? Ne spune Alexandru Chira , director general al Visit Oradea** — da.zf.ro [Romanian]
-   https://da.zf.ro/dupa-afaceri/travel/city-break-dar-in-romania-cum-arata-un-weekend-perfect-petrecut-la-oradea-si-in-imprejurimi-ne-spune-alexandru-chira-director-general-al-visit-oradea-23175501
+283. **O que os astros reservam para Lula e Janja em 2027** — veja.abril.com.br [Portuguese]
+   https://veja.abril.com.br/cultura/o-que-os-astros-reservam-para-lula-e-janja-em-2027/
 
-283. **Путин поздравил Трампа с Новым годом – кому еще он направил праздничные поздравления** — 24tv.ua [Russian]
-   https://24tv.ua/ru/putin-pozdravil-trampa-s-novym-godom-komu-eshhe-on-napravil-prazdnichnye-pozdravlenija_n3235875
+284. **Węgry w szoku po morderstwie dziewięcioletniej Romki** — cedarnews.net [Polish]
+   https://cedarnews.net/polski/1381544/wegry-szoku-morderstwie-dziewiecioletniej-romki/
 
-284. **Επεισοδιακή καταδίωξη Ρομά με πυροβολισμούς – Τρεις αστυνομικοί της ΔΙ . ΑΣ . και ένας πολίτης τραυματίες** — focusfm.gr [Greek]
-   https://www.focusfm.gr/epeisodiaki-katadioxi-roma-me-pyrovolismoys-treis-astynomikoi-kai-enas-politis-traymaties/
+285. **Gyertyagyújtással emlékeztek a Zalaszentbalázson meggyilkolt kislányra a Fidesz képviselői** — origo.hu [Hungarian]
+   https://www.origo.hu/belpol/2026/12/zalaszentbalazsi-gyilkossag-gyertyagyujtas-fidesz
 
-285. **Unde petrec românii trecerea dintre ani . Cererea pentru Maldive s - a triplat , în timp ce Vietnamul și Filipinele intră pentru prima dată în topul românilor** — business24.ro [Romanian]
-   https://business24.ro/vacante/romanii-petrec-revelion-destinatii-exotice-1680309
+286. **Hungarian police rule out racist motive in killing of Roma girl** — bignewsnetwork.com [English]
+   http://www.bignewsnetwork.com/news/279535676/hungarian-police-rule-out-racist-motive-in-killing-of-roma-girl
 
-286. **Дефицит кубинских сигар и рома может поднять цены** — kommersant.ru [Russian]
-   https://www.kommersant.ru/doc/9226950
+287. **Що покаже Національна опера України у січні 2027 - прем  єри , святкові концерти , класика , балет** — izvestia.kiev.ua [Ukrainian]
+   https://izvestia.kiev.ua/item/show/163579
 
-287. **Unde petrec românii Revelionul 2026 – 2027 în străinătate : Egiptul domină charterele , iar cererea pentru Maldive și Thailanda a explodat** — libertatea.ro [Romanian]
-   https://www.libertatea.ro/lifestyle/destinatii-externe-revelion-2026-2027-turisti-romani-egipt-maldive-thailanda-anat-rs49tpm
+288. **Какой был « Оливье » до революции : оригинальный рецепт с рябчиками и трюфелями** — vm.ru [Russian]
+   https://vm.ru/society/1386146-ot-piratov-do-ermitazha-kak-issledovatel-vosstanovil-recept-nastoyashego-olive
 
-288. **Κολωνός : Βίντεο ντοκουμέντο από την καταδίωξη – Η στιγμή που το αυτοκίνητο πέφτει πάνω σε μηχανή με δύο επιβαίνοντες** — inewsgr.com [Greek]
-   https://www.inewsgr.com/93/kolonos-vinteo-ntokoumento-apo-tin-katadioxi--i-stigmi-pou-to-aftokinito-peftei-pano-se-michani-me-dyo-epivainontes.htm
+289. **Shakespeare Globe emëron Tina Gharavi - n skenaristen e parë rezidente : do të zhvillojë një film për „ vitet e humbura  të Shakespeare - it – 24 ore** — 24-ore.com [Albanian]
+   https://24-ore.com/shakespeares-globe-emeron-tina-gharavi-n-skenaristen-e-pare-rezidente-do-te-zhvilloje-nje-film-per-vitet-e-humbura-te-shakespeare-it/
 
-289. **Italia hap qendër të specializuar për të ndihmuar fëmijët që vuajnë nga varësia ndaj internetit** — geekroom.al [Albanian]
-   https://geekroom.al/entertainment/italia-hap-qender-te-specializuar-per-te-ndihmuar-femijet-qe-vuajne-nga-varesia-ndaj-internetit/
+290. **Madžarsko pretresel domnevno rasistično motiviran umor devetletne Rominje** — siol.net [Slovenian]
+   https://siol.net/novice/svet/madzarsko-pretresel-domnevno-rasisticno-motiviran-umor-devetletne-rominje-709859
 
-290. **Κολωνός : Κινηματογραφική καταδίωξη με πυροβολισμούς - Tρεις τραυματίες** — thebest.gr [Greek]
-   https://www.thebest.gr/article/858409-kolonos-kinimatografiki-katadioxi-me-purobolismous-treis-traumaties
+291. **Megszólalt a rendőrség a zalaszentbalázsi gyilkosságról : a rossz szomszédi viszony vezethetett a tragédiához** — penzcentrum.hu [Hungarian]
+   https://www.penzcentrum.hu/gazdasag/20261231/megszolalt-a-rendorseg-a-zalaszentbalazsi-gyilkossagrol-a-rossz-szomszedi-viszony-vezethetett-a-tragediahoz-1211601
 
-291. **Σκηνές Φαρ Ουέστ στον Κολωνό - Καταδίωξη με πυροβολισμούς - Ελαφρά τραυματίες δύο αστυνομικοί κι ένας πολίτης ( Βίντεο ) ** — newpost.gr [Greek]
-   https://newpost.gr/eidiseis/katadioxi-prin-apo-ligo-sto-kentro-tis-athinas-anafores-gia-pyrovolismoys/
+292. **Aurul Vasluiului : primarii gospodari , antreprenorii de top și campioana care au ridicat județul în 2026 - Vremea noua** — vremeanoua.ro [Romanian]
+   https://vremeanoua.ro/aurul-vasluiului-primarii-gospodari-antreprenorii-de-top-si-campioana-care-au-ridicat-judetul-in-2026/
 
-292. **Πώς έγινε η άγρια καταδίωξη με πυροβολισμούς στον Κολωνό - Τρεις τραυματίες** — athensvoice.gr [Greek]
-   https://www.athensvoice.gr/epikairotita/koinonia/1006570/pos-egine-i-agria-katadioxi-me-purovolismous-ston-kolono-treis-traumaties/
+293. **Zalaszentbalázsi gyilkosság : fegyvereket halmozott fel az elkövető , elmondta , miért gyilkolt** — portfolio.hu [Hungarian]
+   https://www.portfolio.hu/gazdasag/20261231/zalaszentbalazsi-gyilkossag-fegyvereket-halmozott-fel-az-elkoveto-elmondta-miert-gyilkolt-886493
 
-293. **Lituania busca recomponer sus lazos con China pese a las tensiones por Taiwán** — es.euronews.com [Spanish]
-   https://es.euronews.com/2026/12/30/lituania-busca-recomponer-sus-lazos-con-china-pese-a-las-tensiones-por-taiwan
+294. **Zločin čisto blizu slovenske meje : Moški ubil 9 - letno deklico , domnevni motiv pa grozljiv** — vecer.com [Slovenian]
+   https://vecer.com/kronika/umor-madzarska-deklica-rasizem-10504364
 
-294. **Muere Carlos Robles , actor de Águila Roja , tras caer desde un tejado en Toledo** — heraldo.es [Spanish]
-   https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/30/muere-carlos-robles-actor-aguila-roja-caer-tejado-toledo-causa-previsible-evitable-2080841.html
+295. **Fatal shooting of 9 - year - old Roma girl shocks Hungary** — thenews.com.pk [English]
+   https://www.thenews.com.pk/latest/1429792-shooting-of
 
-295. **Καταδίωξη με πυροβολισμούς στον Κολωνό - Συνελήφθη ο συνοδηγός , αναζητείται ο οδηγός** — madata.gr [Greek]
-   https://www.madata.gr/epikairotita/social/1003772-katadioxi-me-pyrovolismoys-ston-kolono-synelifthi-o-synodigos-anaziteitai-o-odigos.html
+296. **Φρίκη στην Ουγγαρία : 56χρονος δολοφόνησε 9χρονο κοριτσάκι** — tothemaonline.com [Greek]
+   https://www.tothemaonline.com/Article/484040/frikh-sthn-oyggaria-56hronos-dolofonhse-9hrono-koritsaki-
 
-296. **Путин поздравил Трампа с наступающим Новым годом** — 5-tv.ru [Russian]
-   https://www.5-tv.ru/news/5102124/putin-pozdravil-trampa-snastupausim-novym-godom-aii/
+297. **  Kolega Reberšek , kje pa je poziv k odstopu ministra ? ** — vecer.com [Slovenian]
+   https://vecer.com/slovenija/matej-grah-aleksander-rebersek-romi-10504360
 
-297. **Επεισοδιακή καταδίωξη Ρομά στο κέντρο της Αθήνας : Αστυνομικοί πυροβόλησαν στα λάστιχα για να τους σταματήσουν , με παρελθόν σε απάτες τύπου ΔΕΔΔΗΕ οι δύο δράστες** — inewsgr.com [Greek]
-   https://www.inewsgr.com/500/epeisodiaki-katadioxi-roma-sto-kentro-tis-athinas-astynomikoi-pyrovolisan-sta-lasticha-gia-na-tous-stamatisoun-me-parelthon-se-apates-typou-deddie-oi-dyo-drastes.htm
+298. **S puško vstopil v hišo sosedov in ustrelil devetletno romsko deklico** — 24ur.com [Slovenian]
+   https://www.24ur.com/novice/tujina/s-pusko-vstopil-v-hiso-sosedov-in-ustrelil-devetletno-deklico.html
 
-298. **Καταδίωξη στον Κολωνό με πυροβολισμούς εναντίον Ρομά : Τρεις τραυματίες , αναζητείται ο οδηγός** — inewsgr.com [Greek]
-   https://www.inewsgr.com/441/katadioxi-ston-kolono-me-pyrovolismous-enantion-roma-treis-travmaties-anaziteitai-o-odigos.htm
+299. **Na jihozápadě Maďarska muž zastřelil devítiletou romskou dívku , oznámil Magyar** — ceskenoviny.cz [Czech]
+   https://www.ceskenoviny.cz/zpravy/na-jihozapade-madarska-muz-zastrelil-devitiletou-romskou-divku-oznamil-magyar/2921304
 
-299. **Κολωνός : Κινηματογραφική καταδίωξη με πυροβολισμούς , τέσσερις τραυματίες** — newsit.gr [Greek]
-   https://www.newsit.gr/ellada/kolonos-kinimatografiki-katadioksi-me-pyrovolismous-tesseris-traymaties-synelifthi-ena-atomo/4859234/
+300. **Ramona Bădescu , prima reacție după ce spus că și - ar fi scos două coaste pentru o talie subțire . Ce spune actrița despre intervenția estetică** — csid.ro [Romanian]
+   https://www.csid.ro/lifestyle/vedete/ramona-badescu-prima-reactie-dupa-ce-spus-ca-si-ar-fi-scos-doua-coaste-pentru-o-talie-subtire-ce-spune-actrita-despre-interventia-estetica-21390076/
 
-300. **Muere a los 47 años el actor Carlos Robles ( Águila Roja ) al caer desde un tejado** — periodistadigital.com [Spanish]
-   https://www.periodistadigital.com/gente/20261230/muere-47-anos-actor-carlos-robles-aguila-roja-caer-tejado-noticia-689405281096/
+301. **Премьер Венгрии прервал отпуск из - за убийства цыганской девочки** — ria.ru [Russian]
+   https://ria.ru/20261231/vengriya-2142726402.html
 
-301. **Κολωνός : Καταδίωξη μετά απο άρνηση οδηγού να σταματήσει σε έλεγχο αστυνομικών** — inewsgr.com [Greek]
-   https://www.inewsgr.com/486/kolonos-katadioxi-meta-apo-arnisi-odigou-na-stamatisei-se-elegcho-astynomikon.htm
+302. **Itthon : Mit lehet tudni a zalaszentbalázsi gyerekgyilkosságról ? ** — hvg.hu [Hungarian]
+   https://hvg.hu/itthon/20261231_zalaszentbalazs-gyerekgyilkossag-osszefoglalo-baka-magyar-posfai-rendorseg
 
-302. **Topul preferinţelor românilor pentru Revelionul în străinătate . Egiptul este lider pe segmentul vacanţelor charter** — antena3.ro [Romanian]
-   https://www.antena3.ro/life/travel/topul-preferintelor-romanilor-pentru-revelionul-in-strainatate-egiptul-este-lider-pe-segmentul-vacantelor-charter-816505.html
+303. **Венгерская полиция взяла под стражу убившего девятилетнюю девочку мужчину** — rg.ru [Russian]
+   https://rg.ru/2026/12/31/vengerskaia-policiia-vziala-pod-strazhu-ubivshego-deviatiletniuiu-devochku-muzhchinu.html
 
-303. **Românii aleg Egiptul și Maldivele pentru vacanța de Revelion** — stiripesurse.ro [Romanian]
-   https://www.stiripesurse.ro/destinatia-favorita-de-vacanta-a-romanilor-in-perioada-de-revelion_3948122
+304. **Itthon : Magyar Péter Zalaszentbalázson : Négy engedély nélkül tartott lőfegyvert is találtak az elkövetőnél** — hvg.hu [Hungarian]
+   https://hvg.hu/itthon/20261231_magyar-peter-zalaszentbalazson-mindenben-tamogatja-az-allam-a-csaladot
 
-304. **เช็กดวงประจำวันที่ 30 ธ . ค . 69 ราศีที่ดาวศรีสถิต  มังกร  ราศีที่ดาวกาลีสถิต  สิงห์  ** — dailynews.co.th [Thai]
-   https://www.dailynews.co.th/articles/6472796/
+305. **Clint Eastwood , Michael Caine , Dolly Parton , Bonnie Tyler y otras grandes pérdidas de la cultura de este 2026** — lavozdegalicia.es [Spanish]
+   https://www.lavozdegalicia.es/noticia/cultura/2026/12/31/clint-eastwood-michael-caine-dolly-parton-bonnie-tyle-grandes-perdidas-cultura-2026/00031798715877723470193.htm
 
-305. **O istorie culturală a lecturii . Plimbarea ca exercițiu pregătitor al lecturii** — observatorcultural.ro [Romanian]
-   https://www.observatorcultural.ro/articol/o-istorie-culturala-a-lecturii-plimbarea-ca-exercitiu-pregatitor-al-lecturii/
+306. **Itthon : A zalai gyerekgyilkosság hírére bejelentette a kormány , hogy társadalmi érzékenyítő kampányt indít jövőre** — hvg.hu [Hungarian]
+   https://hvg.hu/itthon/20261231_zalaszentbalazs-gyerekgyilkossag-tarsadalmi-erzekenyites-szocialis-csaladugyi-miniszterium-allamtitkar
 
-306. **PN gabungan terbaik selamatkan negara – Rafique** — harakahdaily.net [Malay]
-   https://harakahdaily.net/2026/12/30/pn-gabungan-terbaik-selamatkan-negara-rafique/
+307. **Itthon : Orbán a zalaszentbalázsi gyilkosságról : Te jó ég ! Borszasztó tragédia** — hvg.hu [Hungarian]
+   https://hvg.hu/itthon/20261231_orban-zalaszentbalazsi-gyerekgyilkossag-reszvetnyilvanitas
 
-307. **De ce îl iubim pe Bruno Mazzoni | Observator Cultural** — observatorcultural.ro [Romanian]
-   https://www.observatorcultural.ro/articol/de-ce-il-iubim-pe-bruno-mazzoni/
+308. **Liderul UDMR , Kelemen Hunor , reacționează :  Am fost zguduit  ** — stiripesurse.ro [Romanian]
+   https://www.stiripesurse.ro/udmr-kelemen-hunor-reactioneaza-veste_3948349
 
-308. ** „ Nu cred că există o dimensiune etică a scrisului  ** — observatorcultural.ro [Romanian]
-   https://www.observatorcultural.ro/articol/nu-cred-ca-exista-o-dimensiune-etica-a-scrisului/
+309. **Itthon : Magyar Péter elítélte azokat , akik zalaszentbalázsi gyilkosság idején is „ csak uszítanak és dezinformálnak  ** — hvg.hu [Hungarian]
+   https://hvg.hu/itthon/20261231_gyerekgyilkossag-zalaszentbalazs-magyar-peter-az-uszitas-ellen
 
-309. **Κολωνός : Μία σύλληψη μετά από καταδίωξη με πυροβολισμό – Αναζητείται ο οδηγός** — kathimerini.gr [Greek]
-   https://www.kathimerini.gr/society/564684031/kolonos-astynomiki-katadioxi-me-pyrovolismo-mia-syllipsi-anaziteitai-o-odigos/
+310. **Zalai gyermekgyilkosság – Magyar Péter átfogó vizsgálatot sürget** — bumm.sk [Hungarian]
+   https://www.bumm.sk/2026/12/31/zalai-gyermekgyilkossag-magyar-peter-atfogo-vizsgalatot-surget
 
-310. **Muere el actor Carlos Robles a los 46 años en un trágico accidente laboral** — larazon.es [Spanish]
-   https://www.larazon.es/gente/famosos/muere-actor-carlos-robles-46-anos-tragico-accidente-laboral_202612306b34c36eca3ee244ee0fdd5c.html
+311. **Петер Мадьяр призывает к спокойствию после « ужасающего » убийства 9 - летней девочки - цыганки** — ru.euronews.com [Russian]
+   https://ru.euronews.com/2026/12/31/ru-hungarys-pm-peter-magyar-urges-calm-after-nine-year-old-roma-girls-horrific-killing
 
-311. **ประวัติแบรนด์ 30 ปี  Acne Studio จักรวาลที่มีมากกว่า  แฟชั่น  ** — springnews.co.th [Thai]
-   https://www.springnews.co.th/lifestyle/spring-life/866213
+312. **O fetiță romă de 9 ani din Ungaria a fost împușcată mortal : se vorbește de o „ execuție  rasistă** — stiripesurse.ro [Romanian]
+   https://www.stiripesurse.ro/o-fetita-roma-de-9-ani-din-ungaraia-a-fost-impuscata-mortal-se-vorbeste-de-o-executie-rasista_3948343
 
-312. **Путин поздравил президента США Трампа с Новым годом** — aif.ru [Russian]
-   https://aif.ru/politics/putin-pozdravil-prezidenta-ssha-trampa-s-novym-godom
+313. **Kush do ta presë i pari vitin 2027 në botë dhe kush i fundit ? ** — tvkoha.tv [Albanian]
+   https://tvkoha.tv/kush-do-ta-prese-i-pari-vitin-2027-ne-bote-dhe-kush-i-fundit/
 
-313. **Путин поздравил Шрёдера , Назарбаева и других экс - лидеров с Новым годом** — life.ru [Russian]
-   https://life.ru/p/putin-pozdravil-shredera-nazarbaeva-i-drugih-eks-liderov-s-novym-godom
+314. **Itthon : Véget ért a rendőrségi intézkedés Zalaszentbalázson , újra járható a 74 - es főút a településen** — hvg.hu [Hungarian]
+   https://hvg.hu/itthon/20261231_rendorsegi-intezkedes-vege-zalaszentbalazs-kozlekedes-74-es-fout
 
-314. **Muere el actor Carlos Robles ( Águila Roja ,  Mar de plástico ) a los 46 años tras caer desde el tejado de una nave industrial mientras trabajaba** — elconfidencial.com [Spanish]
-   https://www.elconfidencial.com/television/2026-12-30/1qrt-muere-carlos-robles-aguila-roja-46-anos-caer-tejado-nave-industrial_4496079/
+315. **Φρίκη στην Ουγγαρία : 9χρονη Ρομά νεκρή από πυρά γείτονα , είχαν προηγηθεί ρατσιστικές απειλές** — dnews.gr [Greek]
+   https://www.dnews.gr/eidhseis/kosmos/631382/friki-stin-ouggaria-9xroni-roma-nekri-apo-pyra-geitona-eixan-proigithei-ratsistikes-apeiles
 
-315. **Avrupa havaalanları ve otelleri : yılbaşı havai fişeklerinden kaçan evcil hayvanlara sığınak** — tr.euronews.com [Turkish]
-   https://tr.euronews.com/2026/12/30/avrupa-havaalanlari-ve-otelleri-yilbasi-havai-fiseklerinden-kacan-evcil-hayvanlara-siginak
+316. **Itthon : Rendőrségi sajtótájékoztató : Az elkövető büntetlen előéletű és megbánást tanúsított** — hvg.hu [Hungarian]
+   https://hvg.hu/itthon/20261231_rendorsegi-sajtotajekoztato-az-elkoveto-buntetlen-eloeletu
 
-316. **Η Περιφέρεια Νοτίου Αιγαίου ενισχύει τη χρηματοδότηση και διασφαλίζει τη συνέχεια λειτουργίας τεσσάρων κοινωνικών δομών στα Δωδεκάνησα** — dimokratiki.gr [Greek]
-   https://www.dimokratiki.gr/30-12-2026/i-periferia-notiou-egeou-enischyi-ti-chrimatodotisi-ke-diasfalizi-ti-synechia-litourgias-tessaron-kinonikon-domon-sta-dodekanisa/
+317. **Φρίκη στην Ουγγαρία : 56χρονος πυροβόλησε και σκότωσε 9χρονο κορίτσι μπροστά στους γονείς του** — tanea.gr [Greek]
+   https://www.tanea.gr/2026/12/31/world/friki-stin-ouggaria-56xronos-pyrovolise-kai-skotose-9xrono-koritsi-mprosta-stous-goneis-tou/
 
-317. **Calendar ortodox 31 decembrie 2026 . Slujbă la cumpăna dintre ani . Cruce neagră la încheierea sărbătorilor Crăciunului** — ziarulprofit.ro [Romanian]
-   https://www.ziarulprofit.ro/calendar-ortodox-31-decembrie-2026-slujba-la-cumpana-dintre-ani-cruce-neagra-la-incheierea-sarbatorilor-craciunului/
+318. **Bubar sekarang atau setahun lagi : Apakah harganya ? ** — freemalaysiatoday.com [Malay]
+   https://www.freemalaysiatoday.com/category/bahasa/pandangan/2026/12/31/bubar-sekarang-atau-setahun-lagi-apakah-harganya
 
-318. **Zwycięskie zakończenie roku . PGE El - Volt MKS Lublin pokonał Pszczółki z Gniezna** — dziennikwschodni.pl [Polish]
-   https://www.dziennikwschodni.pl:443/artykul/395291,zwycieskie-zakonczenie-roku-pge-el-volt-mks-lublin-pokonal-pszczolki-z-gniezna
+319. **Мађар : Заплијењено оружје након убиства ромске дјевојчице** — glassrpske.com [Serbian]
+   https://www.glassrpske.com/cir/novosti/svijet/madjar-zaplijenjeno-oruzje-nakon-ubistva-romske-djevojcice/669313
 
-319. **Egiptul , capitalele europene şi destinaţiile exotice , în topul preferinţelor românilor pentru Revelionul 2026 - 2027** — bursa.ro [Romanian]
-   https://www.bursa.ro/egiptul-capitalele-europene-si-destinatiile-exotice-in-topul-preferintelor-romanilor-pentru-revelionul-2026-2027-07795165
+320. **Jutarnji list - Mađarska u šoku : Muškarac ušetao u kuću susjeda i ubio 9 - godišnju djevojčicu pucnjem u glavu** — jutarnji.hr [Croatian]
+   https://www.jutarnji.hr/vijesti/svijet/madarska-u-soku-muskarac-usetao-u-kucu-susjeda-i-ubio-9-godisnju-djevojcicu-pucnjem-u-glavu-15779457
 
-320. **Man Utd could be without eight players vs Sunderland in brutal squad update** — aol.co.uk [English]
-   https://www.aol.co.uk/articles/man-utd-could-without-eight-083800000.html
+321. **  Ash and Crayon : The Ukrainian children rebuilding lives shattered by war** — jpost.com [English]
+   https://www.jpost.com/international/article-919963
 
-321. **Δωδεκάνησα : Πρόσθετη χρηματοδότηση 216 . 000 ευρώ για τέσσερα Κέντρα Κοινότητας** — skai.gr [Greek]
-   https://www.skai.gr/news/greece/dodekanisa-prostheti-xrimatodotisi-216000-eyro-gia-tessera-kentra-koinotitas
+322. **Brooklyn becomes a center of political power as Jeffries and Schumer take the reins in Congress – WTOP News** — wtop.com [English]
+   https://wtop.com/national/2026/12/brooklyn-becomes-a-center-of-political-power-as-jeffries-and-schumer-take-the-reins-in-congress-2/
 
-322. **Огонь забрал жизни шестерых в Тюменской области 30 декабря : что известно о смертельных пожарах | Тюменская область** — fedpress.ru [Russian]
-   https://fedpress.ru/article/3465874
+323. **Az országos rendőrfőkapitány is megszólalt a zalaszentbalázsi tragédiáról** — blikk.hu [Hungarian]
+   https://www.blikk.hu/aktualis/krimi/zalaszentbalazsi-gyermekgyilkossag-rendorseg-sajtotajekoztato/5npfy91
 
-323. **Шекспир отдыхает : Пятый канал открывает год премьерой иронического детектива « Закон и понятия » ** — 5-tv.ru [Russian]
-   https://www.5-tv.ru/news/5102036/sekspir-otdykhaet-patyj-kanal-otkryvaet-god-premeroj-ironiceskogo-detektiva-zakon-iponatia/
+324. **Horor u našem susjedstvu : Upao u kuću i ubio curicu dok je ležala između roditelja** — net.hr [Croatian]
+   https://net.hr/danas/svijet/horor-u-nasem-susjedstvu-upao-u-kucu-i-ubio-curicu-dok-je-lezala-izmedu-roditelja-078d0ed0-051b-11f2-96ed-9600040c8f8e
 
-324. **ทรัมป์เปิดศึกวาทะคลองปานามา ผู้นำปานามาย้ำไม่คืนอธิปไตยให้สหรัฐ** — dailynews.co.th [Thai]
-   https://www.dailynews.co.th/news/6476197/
+325. **Barbara ( 9 ) je ležala s roditeljima i gledala TV . Susjed im uletio u kuću i upucao djevojčicu** — vecernji.hr [Croatian]
+   https://www.vecernji.hr/vijesti/nezapamcen-zlocin-potresao-madarsku-upao-susjedima-u-kucu-i-ubio-djevojcicu-9-magyar-hitno-prekinuo-odmor-2027252
 
-325. **As hate crimes reach record high in Northern Ireland , Belfast is fighting back** — independent.co.uk [English]
-   https://www.independent.co.uk/news/uk/home-news/belfast-race-riots-hate-crimes-peak-b3098955.html
+326. **Ekstremist u Mađarskoj ubio Romkinju ( 9 ). Zemlja u šoku , sutra bdjenje u Budimpešti** — index.hr [Croatian]
+   https://www.index.hr/vijesti/clanak/ekstremist-u-madjarskoj-ubio-romkinju-9-zemlja-u-soku-sutra-bdjenje-u-budimpesti/2874730.aspx
 
-326. **Coșmar pentru o româncă de 18 ani , plecată la Roma de majorat . Iubitul a obligat - o să se prostitueze , iar mesajele către mamă au salvat - o** — jurnalul.ro [Romanian]
-   https://jurnalul.ro/stiri/observator/romanca-18-ani-exploatata-roma-iubit-arestat-1053423.html
+327. **Magyar Péter Zalaszentbalázson : Nem történhet még egy ilyen tragédia Magyarországon** — 444.hu [Hungarian]
+   https://444.hu/2026/12/31/magyar-peter-zalaszentbalazson-nem-tortenhet-meg-egy-ilyen-tragedia-magyarorszagon
 
-327. **Imena koja su nas napustila 2026 . godine : Poslednje zvezde Juge su otišle , pevačica sahranjena posle 14 dana** — telegraf.rs [Serbian]
-   https://www.telegraf.rs/jetset/vesti-jetset/4460343-poslednje-zvezde-juge-su-otisle-pevacica-sahranjena-posle-14-dana-imena-koja-su-nas-napustila-2026-godine
+328. **В европейской стране расправились с девятилетней девочкой на почве расовой ненависти** — lenta.ru [Russian]
+   https://lenta.ru/news/2026/12/31/v-evropeyskoy-strane-ubili-tsyganskuyu-devochku-na-pochve-rasovoy-nenavisti/
 
-328. **  Предстоит отмывать страну от нынешней грязи . В России Новый год за решеткой встречают тысячи политзэков** — svoboda.org [Russian]
-   https://www.svoboda.org/a/v-rossii-novyy-god-za-reshetkoy-vstrechayut-tysyachi-politzekov/33930062.html
+329. **La piste du mobile raciste étudiée après  lhorrible  meurtre dune fillette rom en Hongrie , le Premier ministre appelle  au calme  ** — bfmtv.com [French]
+   https://www.bfmtv.com/international/europe/la-piste-du-mobile-racistee-etudiee-apres-l-horrible-meurtre-d-une-fillette-rom-en-hongrie-le-premier-ministre-appelle-au-calme_AD-202612310330.html
 
-329. **Muere el actor Carlos Robles ( Águila Roja ) tras caer desde un tejado mientras trabajaba** — 20minutos.es [Spanish]
-   https://www.20minutos.es/gente/muere-actor-carlos-robles-aguila-roja-tras-caer-desde-un-tejado-mientras-trabajaba_7078948_0.html
+330. **Zalaszentbalázson történt gyermekgyilkosság : sajtótájékoztatót tart a rendőrség – élőben az Origón ! ** — origo.hu [Hungarian]
+   https://www.origo.hu/belpol/2026/12/zalaszentbalazsi-gyermekgyilkossag-sajtotajekoztato-a-rendorseg
 
-330. **นานาชาติรุมยำสหรัฐฯ กลางเวที UNSC ปมโจมตีคิวบา** — ryt9.com [Thai]
-   https://www.ryt9.com/s/iq/12865826
+331. **Zalaszentbalázsi gyermekgyilkosság : Bódi Csaba videóban üzent a meggyilkolt kislány családjának : felajánlotta a segítségét** — origo.hu [Hungarian]
+   https://www.origo.hu/teve/2026/12/zalaszentbalazsi-gyermekgyilkossag-bodi-csaba-segitseg
+
+332. **สหรัฐยกระดับความปลอดภัยการบิน บังคับติดตั้งระบบเตือนภัยภายในปี 2574** — dailynews.co.th [Thai]
+   https://www.dailynews.co.th/news/6479196/
+
+333. **A Mi Hazánk is elítélte a zalaszentbalázsi rasszista gyilkosságot** — 444.hu [Hungarian]
+   https://444.hu/2026/12/31/a-mi-hazank-is-elitelte-a-zalaszentbalazsi-rasszista-gyilkossagot
+
+334. **La comunidad evangélica en CyL también celebra la Navidad | Todas las noticias de Palencia** — diariopalentino.es [Spanish]
+   https://www.diariopalentino.es/noticia/z52058b17-3519-4a69-870e55e3cd1a7bae/202612/la-comunidad-evangelica-en-cyl-tambien-celebra-la-navidad
+
+335. **Премьер Венгрии прервал отпуск из - за убийства 9 - летней цыганки** — vesti.ru [Russian]
+   https://www.vesti.ru/ns/premer-vengrii-prerval-otpusk-iz-za-ubijstva-9-letnej-cyganki
+
+336. **Strašan zločin u susjedstvu : Muškarac upao u kuću i pred roditeljima ubio djevojčicu ( 9 ) ** — dnevnik.hr [Croatian]
+   https://dnevnik.hr/vijesti/svijet/strava-u-susjedstvu-usao-susjedima-u-kucu-i-ubio-djevojcicu-9-dok-je-lezala-izmedju-roditelja---1024112.html
+
+337. **U Mađarskoj ubijena devetogodišnja romska devojčica , uhapšen osumnjičeni** — tanjug.rs [Serbian]
+   https://www.tanjug.rs/photo-gallery/ab2df813-292a-4ee2-8a66-c182115b0150
+
+338. **Cảnh ngộp thở của Quách Ngọc Ngoan và bạn diễn 10X được quay ra sao ? ** — thanhnien.vn [Vietnamese]
+   https://thanhnien.vn/canh-ngop-tho-cua-quach-ngoc-ngoan-va-ban-dien-10x-duoc-quay-ra-sao-185261229190107065.htm
+
+339. **Magyar Péter : Nem történhet még egy ilyen tragédia Magyarországon** — ujszo.com [Hungarian]
+   https://ujszo.com/kulfold/magyar-peter-legfontosabb-hogy-mindenki-orizze-meg-nyugalmat
+
+340. **Crima care șochează Ungaria : Un individ care publica mesaje rasiste ar fi împușcat mortal o copilă romă , de 9 ani** — news.yam.md [Romanian]
+   https://news.yam.md/ro/story/102370470
+
+341. **Romadan Donyell Malen kararý ! ** — sporx.com [Turkish]
+   https://www.sporx.com/www.sporx.com/roma-dan-donyell-malen-karari-SXHBQ1189617SXQ
+
+342. **Hongrie : le Premier ministre appelle au calme après le meurtre  horrible  dune fillette rom** — sudouest.fr [French]
+   https://www.sudouest.fr/societe/racisme/hongrie-le-premier-ministre-appelle-au-calme-apres-le-meurtre-horrible-d-une-fillette-rom-32071877.php
+
+343. **Adoption Options : Finding your new  furry friend  ** — upnorthlive.com [English]
+   https://upnorthlive.com/news/local/adoption-options-finding-your-new-furry-friend-12-28-2026
+
+344. **Венгрия потрясена расистским убийством 9 - летней девочки** — news.israelinfo.co.il [Russian]
+   https://news.israelinfo.co.il/151565
+
+345. **Időzített bomba volt Barbi gyilkosa a faluban élők szerint , ilyennek ismerték V . Endrét** — blikk.hu [Hungarian]
+   https://www.blikk.hu/aktualis/krimi/barbi-gyilkosa-zalaszentbalazs-gyerekgyilkossag/n9wyz04
+
+346. **Užas u Mađarskoj : Muškarac ( 56 ) ubio 9 - godišnju Romkinju** — 24sata.hr [Croatian]
+   https://www.24sata.hr/news/uzas-u-madarskoj-muskarac-56-ubio-9-godisnju-romkinju-1179352
+
+347. **Orbán Viktor is reagált a zalaszentbalázsi gyermekgyilkosságra** — blikk.hu [Hungarian]
+   https://www.blikk.hu/aktualis/krimi/zalaszentbalazsi-gyermekgyilkossag-orban-viktor-reakcio/qr600c8
+
+348. **ตร . คาด 1 แสนคน ร่วมงานเคานต์ดาวน์เซ็นทรัลเวิลด์** — thaipbs.or.th [Thai]
+   https://www.thaipbs.or.th/news/content/575037
+
+349. **Vražda rómskeho dievčatka je podľa Polláka obrovskou výstrahou pre Slovensko , poukázal na kontrast medzi Magyarom a Ficom - Domáce - Správy** — pravda.sk [Slovak]
+   https://www.pravda.sk/spravy/domace/clanok/2108079-vrazda-romskeho-dievcatka-v-madarsku-je-podla-pollaka-obrovskou-vystrahou-pre-slovensko-poukazal-na-kontrast-medzi-magyarom-a-ficom
+
+350. **Убијена деветогодишња ромска девојчица , Мађар затражио свеобухватну истрагу** — politika.rs [Serbian]
+   https://www.politika.rs/scc/clanak/815908/ubijena-devetogodisnja-romska-devojcica-madar-zatrazio-sveobuhvatnu-istragu
+
+351. **Sau một năm Bộ Công an  tổng lực , người dân được gì và mất gì ? – Tiếng Việt** — rfa.org [Vietnamese]
+   https://www.rfa.org:443/vietnamese/trong-nuoc/2026/12/31/cong-an-bat-2026-so-vu/
