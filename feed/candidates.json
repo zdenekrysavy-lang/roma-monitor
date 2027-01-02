@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2027-01-02T02:15:09+00:00",
-  "count": 259,
+  "generated_utc": "2027-01-02T07:42:42+00:00",
+  "count": 284,
   "sources": {
     "profile": "world",
     "google_news": 230,
@@ -13,18 +13,270 @@
     "news_feeds": 0,
     "watch": 6,
     "before_dedup": 501,
-    "total": 459,
-    "skipped_seen": 196,
-    "gn_resolved": 69,
-    "gn_resolve_tried": 69,
-    "dropped_after_resolve": 4,
-    "new": 259,
-    "carried_over": 0,
+    "total": 456,
+    "skipped_seen": 428,
+    "gn_resolved": 18,
+    "gn_resolve_tried": 18,
+    "dropped_after_resolve": 0,
+    "new": 28,
+    "carried_over": 256,
     "window_start": "2027-01-01T07:44:09+00:00",
-    "publish_run": false,
+    "publish_run": true,
     "vps_trigger": "ok"
   },
   "candidates": [
+    {
+      "title": "OBRAZOM: Pápež František na Luníku IX. Rómovia sa ho nevedeli dočkať | Galéria - tnlive.sk",
+      "url": "https://tnlive.sk/domace/galeria/11514-obrazom-papez-frantisek-na-luniku-ix-romovia-sa-ho-nevedeli-dockat/26c512df-a38a-4861-b020-fc1cb763841a?back_url=%2Fdomace%2Fclanok%2F138018-obrazom-papez-frantisek-na-luniku-ix-romovia-sa-ho-nevedeli-dockat",
+      "source": "tnlive.sk",
+      "snippet": "OBRAZOM: Pápež František na Luníku IX. Rómovia sa ho nevedeli dočkať | Galéria tnlive.sk",
+      "published": "Sat, 02 Jan 2027 04:26:27 GMT",
+      "lang": "sk",
+      "collected_utc": "2027-01-02T07:42:42+00:00"
+    },
+    {
+      "title": "Hrôza v Maďarsku: Muž zavraždil rómske dievčatko († 9), silné slová premiéra - https://dennikprospekt.sk/",
+      "url": "https://dennikprospekt.sk/spravodajstvo/hroza-v-madarsku-muz-zavrazdil-romske-dievcatko-9-silne-slova-premiera",
+      "source": "https://dennikprospekt.sk/",
+      "snippet": "Hrôza v Maďarsku: Muž zavraždil rómske dievčatko († 9), silné slová premiéra https://dennikprospekt.sk/",
+      "published": "Fri, 01 Jan 2027 18:00:00 GMT",
+      "lang": "sk",
+      "collected_utc": "2027-01-02T07:42:42+00:00"
+    },
+    {
+      "title": "Je potrebné, aby sa Rómom darilo, vyhlásil Kiska počas návštevy osady - fotogaléria 1 - Aktuality",
+      "url": "https://www.aktuality.sk/foto/490076/je-potrebne-aby-sa-romom-darilo-vyhlasil-kiska-pocas-navstevy-osady/1/detail/",
+      "source": "Aktuality",
+      "snippet": "Je potrebné, aby sa Rómom darilo, vyhlásil Kiska počas návštevy osady - fotogaléria 1 Aktuality",
+      "published": "Fri, 01 Jan 2027 14:24:16 GMT",
+      "lang": "sk",
+      "collected_utc": "2027-01-02T07:42:42+00:00"
+    },
+    {
+      "title": "Maďarskom otriasla hrozná tragédia: Muž zastrelil rómske dievča (†9)! Desivé informácie - Život",
+      "url": "https://zivot.pluska.sk/reportaze/madarskom-otriasla-hrozna-tragedia-muz-zastrelil-romske-dievca-9-desive-informacie",
+      "source": "Život",
+      "snippet": "Maďarskom otriasla hrozná tragédia: Muž zastrelil rómske dievča (†9)! Desivé informácie Život",
+      "published": "Thu, 31 Dec 2026 07:57:00 GMT",
+      "lang": "sk",
+      "collected_utc": "2027-01-02T07:42:42+00:00"
+    },
+    {
+      "title": "Šokujúci prípad z Maďarska: deväťročnú Barbaru zasiahol výstrel do hlavy, premiér preveruje chyby polície - Aktuality",
+      "url": "https://www.aktuality.sk/clanok/ZL5a6jR/sokujuci-pripad-z-madarska-devatrocnu-barbaru-zasiahol-vystrel-do-hlavy-premier-preveruje-chyby-policie/",
+      "source": "Aktuality",
+      "snippet": "Šokujúci prípad z Maďarska: deväťročnú Barbaru zasiahol výstrel do hlavy, premiér preveruje chyby polície Aktuality",
+      "published": "Thu, 31 Dec 2026 19:09:43 GMT",
+      "lang": "sk",
+      "collected_utc": "2027-01-02T07:42:42+00:00"
+    },
+    {
+      "title": "Hungarians hold candlelit vigil for slain Roma girl - The Straits Times",
+      "url": "https://www.straitstimes.com/world/europe/hungarians-hold-candlelit-vigil-for-slain-roma-girl",
+      "source": "The Straits Times",
+      "snippet": "Hungarians hold candlelit vigil for slain Roma girl The Straits Times",
+      "published": "Fri, 01 Jan 2027 18:50:00 GMT",
+      "lang": "en",
+      "collected_utc": "2027-01-02T07:42:42+00:00"
+    },
+    {
+      "title": "Roma girl, 9, killed in Hungary, probe launched into suspected racist threats - Anadolu Ajansı",
+      "url": "https://www.aa.com.tr/en/europe/roma-girl-9-killed-in-hungary-probe-launched-into-suspected-racist-threats/4177279",
+      "source": "Anadolu Ajansı",
+      "snippet": "Roma girl, 9, killed in Hungary, probe launched into suspected racist threats Anadolu Ajansı",
+      "published": "Thu, 31 Dec 2026 15:50:15 GMT",
+      "lang": "en",
+      "collected_utc": "2027-01-02T07:42:42+00:00"
+    },
+    {
+      "title": "Hungary rocked by killing of nine-year-old Roma girl in suspected hate crime - TVP World",
+      "url": "https://tvpworld.com/97311161/hungary-rocked-by-killing-of-nine-year-old-roma-girl-in-suspected-hate-crime",
+      "source": "TVP World",
+      "snippet": "Hungary rocked by killing of nine-year-old Roma girl in suspected hate crime TVP World",
+      "published": "Thu, 31 Dec 2026 11:00:00 GMT",
+      "lang": "en",
+      "collected_utc": "2027-01-02T07:42:42+00:00"
+    },
+    {
+      "title": "Hungarian police arrest man after nine-year-old Roma girl shot and killed - AOL.ca",
+      "url": "https://www.aol.ca/articles/hungarian-police-arrest-man-nine-110531000.html",
+      "source": "AOL.ca",
+      "snippet": "Hungarian police arrest man after nine-year-old Roma girl shot and killed AOL.ca",
+      "published": "Thu, 31 Dec 2026 14:17:03 GMT",
+      "lang": "en",
+      "collected_utc": "2027-01-02T07:42:42+00:00"
+    },
+    {
+      "title": "Egész Magyarország gyászolja Barbarát, a lelőtt 9 éves roma lányt - Euronews.com",
+      "url": "https://hu.euronews.com/2027/01/01/egesz-magyarorszag-gyaszolja-barbarat-a-lelott-9-eves-roma-lanyt",
+      "source": "Euronews.com",
+      "snippet": "Egész Magyarország gyászolja Barbarát, a lelőtt 9 éves roma lányt Euronews.com",
+      "published": "Fri, 01 Jan 2027 20:21:27 GMT",
+      "lang": "hu",
+      "collected_utc": "2027-01-02T07:42:42+00:00"
+    },
+    {
+      "title": "Közös a felelősségünk a zalaszentbalázsi gyilkosság után, a gesztuspolitika már kevés - | hvg.hu",
+      "url": "https://hvg.hu/360/20270101_kozos-felelosseg-zalaszentbalazsi-gyilkossag-gesztuspolitika",
+      "source": "| hvg.hu",
+      "snippet": "Közös a felelősségünk a zalaszentbalázsi gyilkosság után, a gesztuspolitika már kevés | hvg.hu",
+      "published": "Fri, 01 Jan 2027 19:09:56 GMT",
+      "lang": "hu",
+      "collected_utc": "2027-01-02T07:42:42+00:00"
+    },
+    {
+      "title": "Megemlékezéseket tartottak országszerte a zalaszentbalázsi gyerekgyilkosság áldozatának emlékére - 444",
+      "url": "https://444.hu/2027/01/01/megemlekezeseket-tartottak-orszagszerte-a-zalaszentbalazsi-gyerekgyilkossag-aldozatanak-emlekere",
+      "source": "444",
+      "snippet": "Megemlékezéseket tartottak országszerte a zalaszentbalázsi gyerekgyilkosság áldozatának emlékére 444",
+      "published": "Fri, 01 Jan 2027 19:01:56 GMT",
+      "lang": "hu",
+      "collected_utc": "2027-01-02T07:42:42+00:00"
+    },
+    {
+      "title": "José Heredia Maya, 80 años del nacimiento del poeta que llevó a los escenarios la voz del pueblo gitano - El Placer de la Lectura",
+      "url": "https://elplacerdelalectura.com/2027/01/jose-heredia-maya-80-anos-del-nacimiento-del-poeta-que-llevo-a-los-escenarios-la-voz-del-pueblo-gitano.html",
+      "source": "El Placer de la Lectura",
+      "snippet": "José Heredia Maya, 80 años del nacimiento del poeta que llevó a los escenarios la voz del pueblo gitano El Placer de la Lectura",
+      "published": "Sat, 02 Jan 2027 06:01:34 GMT",
+      "lang": "es",
+      "collected_utc": "2027-01-02T07:42:42+00:00"
+    },
+    {
+      "title": "Asesinan a Niña Gitana de 9 Años en Hungría; Investigan Posible Móvil Racista - N+",
+      "url": "https://www.nmas.com.mx/seguridad/asesinatos/foro-tv-asesinato-nina-gitana-nueve-anos-hungria-investigan-racismo-video/",
+      "source": "N+",
+      "snippet": "Asesinan a Niña Gitana de 9 Años en Hungría; Investigan Posible Móvil Racista N+",
+      "published": "Sat, 02 Jan 2027 06:05:38 GMT",
+      "lang": "es",
+      "collected_utc": "2027-01-02T07:42:42+00:00"
+    },
+    {
+      "title": "Llegó el primer Cronicazo de 2027: los números de la suerte de este viernes 1 de enero - Crónica",
+      "url": "https://www.cronica.com.ar/numerosydestino/llego-el-primer-cronicazo-de-2027-los-numeros-de-la-suerte-de-este-viernes-1-de-enero/",
+      "source": "Crónica",
+      "snippet": "Llegó el primer Cronicazo de 2027: los números de la suerte de este viernes 1 de enero Crónica",
+      "published": "Fri, 01 Jan 2027 16:55:00 GMT",
+      "lang": "es",
+      "collected_utc": "2027-01-02T07:42:42+00:00"
+    },
+    {
+      "title": "В първия ден на новата година! Разлог е \"Старчевата\", кукери гонят злото със страховити маски - Струма",
+      "url": "https://www.struma.com/obshtestvo/v-purviya-den-na-novata-godina-razlog-e-starchevata-kukeri_253646/",
+      "source": "Струма",
+      "snippet": "В първия ден на новата година! Разлог е \"Старчевата\", кукери гонят злото със страховити маски Струма",
+      "published": "Thu, 31 Dec 2026 08:57:00 GMT",
+      "lang": "bg",
+      "collected_utc": "2027-01-02T07:42:42+00:00"
+    },
+    {
+      "title": "Ουγγαρία: Αγρυπνία για την 9χρονη Ρομά που δολοφονήθηκε μπροστά στα μάτια των γονιών της - η ναυτεμπορικη",
+      "url": "https://www.naftemporiki.gr/kosmos/2210733/oyggaria-agrypnia-gia-ti-dolofonia-tis-9chronis-roma-mprosta-sta-matia-ton-gonion-tis/",
+      "source": "η ναυτεμπορικη",
+      "snippet": "Ουγγαρία: Αγρυπνία για την 9χρονη Ρομά που δολοφονήθηκε μπροστά στα μάτια των γονιών της η ναυτεμπορικη",
+      "published": "Fri, 01 Jan 2027 21:18:51 GMT",
+      "lang": "el",
+      "collected_utc": "2027-01-02T07:42:42+00:00"
+    },
+    {
+      "title": "Αποτρόπαιο ρατσιστικό έγκλημα στην Ουγγαρία: 56χρονος σκότωσε 9χρονη Ρομά - Την πυροβόλησε στο κεφάλι - Documento - Documento",
+      "url": "https://www.documentonews.gr/article/apotropaio-ratsistiko-egklima-stin-oungaria-56chronos-boukare-se-spiti-kai-skotose-9chroni-roma/",
+      "source": "Documento",
+      "snippet": "Αποτρόπαιο ρατσιστικό έγκλημα στην Ουγγαρία: 56χρονος σκότωσε 9χρονη Ρομά - Την πυροβόλησε στο κεφάλι - Documento Documento",
+      "published": "Thu, 31 Dec 2026 10:52:41 GMT",
+      "lang": "el",
+      "collected_utc": "2027-01-02T07:42:42+00:00"
+    },
+    {
+      "title": "Sona Mohapatra welcomes 2027 with  Devi  series celebrating beauty as an act of defiance",
+      "url": "https://www.prokerala.com/news/articles/a1856385.html",
+      "source": "prokerala.com",
+      "snippet": "",
+      "published": "20270102T070000Z",
+      "lang": "English",
+      "collected_utc": "2027-01-02T07:42:42+00:00"
+    },
+    {
+      "title": "Αγρυπνία με κεριά για την 9χρονη Ρομά που δολοφονήθηκε μπροστά στους γονείς της στην Ουγγαρία : « Είναι μια τραγωδία για την κοινωνία », δείτε φωτογραφίες",
+      "url": "https://www.achaianews.gr/index.php/%CF%8C%CE%BB%CE%B1-%CF%84%CE%B1-%CE%BD%CE%AD%CE%B1-h/%CE%BA%CF%8C%CF%83%CE%BC%CE%BF%CF%82/238872-9-e463182c",
+      "source": "achaianews.gr",
+      "snippet": "",
+      "published": "20270102T070000Z",
+      "lang": "Greek",
+      "collected_utc": "2027-01-02T07:42:42+00:00"
+    },
+    {
+      "title": "2027 QCL Bush Bachelor and Bachelorette crowned at Bell races | Queensland Country Life",
+      "url": "https://www.queenslandcountrylife.com.au/story/9416295/2027-qcl-bush-bachelor-and-bachelorette-crowned-at-bell-races/",
+      "source": "queenslandcountrylife.com.au",
+      "snippet": "",
+      "published": "20270102T064500Z",
+      "lang": "English",
+      "collected_utc": "2027-01-02T07:42:42+00:00"
+    },
+    {
+      "title": "Overnight News Digest : News otherwhere",
+      "url": "https://www.dailykos.com/stories/2027/1/1/800149612/community/overnight-news-digest-news-otherwhere/",
+      "source": "dailykos.com",
+      "snippet": "",
+      "published": "20270102T064500Z",
+      "lang": "English",
+      "collected_utc": "2027-01-02T07:42:42+00:00"
+    },
+    {
+      "title": "Entsetzen in Ungarn : Neunjähriges Mädchen im eigenen Haus erschossen",
+      "url": "https://www.gmx.ch/magazine/panorama/verbrechen-vermisste/entsetzen-ungarn-neunjaehriges-maedchen-haus-erschossen-43104110",
+      "source": "gmx.ch",
+      "snippet": "",
+      "published": "20270102T064500Z",
+      "lang": "German",
+      "collected_utc": "2027-01-02T07:42:42+00:00"
+    },
+    {
+      "title": "AP News in Brief at 12 : 04 a . m . EST",
+      "url": "https://www.idahostatejournal.com/news/national/ap-news-in-brief-at-12-04-a-m-est/article_57f1ae0e-9b25-5e6f-9354-c72006f91178.html",
+      "source": "idahostatejournal.com",
+      "snippet": "",
+      "published": "20270102T064500Z",
+      "lang": "English",
+      "collected_utc": "2027-01-02T07:42:42+00:00"
+    },
+    {
+      "title": "Pártpolitikai ügy lett a zalaszentbalázsi tragédia ? ",
+      "url": "https://www.blikk.hu/aktualis/belfold/zalaszentbalazsi-tragedia-velrmeny-szavazas-magyar-peter-toroczkai-laszlo/0b33e5j",
+      "source": "blikk.hu",
+      "snippet": "",
+      "published": "20270102T063000Z",
+      "lang": "Hungarian",
+      "collected_utc": "2027-01-02T07:42:42+00:00"
+    },
+    {
+      "title": "Fresh plans for Traveller site called in to committee | The Wiltshire Gazette and Herald",
+      "url": "https://www.gazetteandherald.co.uk/news/26859353.fresh-plans-traveller-site-called-committee/",
+      "source": "gazetteandherald.co.uk",
+      "snippet": "",
+      "published": "20270102T061500Z",
+      "lang": "English",
+      "collected_utc": "2027-01-02T07:42:42+00:00"
+    },
+    {
+      "title": "Fresh plans for Traveller site called in to committee",
+      "url": "https://www.swindonadvertiser.co.uk/news/26859353.fresh-plans-traveller-site-called-committee/",
+      "source": "swindonadvertiser.co.uk",
+      "snippet": "",
+      "published": "20270102T060000Z",
+      "lang": "English",
+      "collected_utc": "2027-01-02T07:42:42+00:00"
+    },
+    {
+      "title": "Bουδαπέστη : Εκατοντάδες σε αγρυπνία για το 9χρονο κορίτσι Ρομά που δολοφονήθηκε εν ψυχρώ μπροστά στους γονείς του ( Βίντεο ) ",
+      "url": "https://www.skaikritis.gr/boudapesti-ekatontades-se-agrypnia-gia-to-9chrono-koritsi-roma-pou-dolofonithike-en-psychro-brosta-stous-goneis-tou-vinteo/",
+      "source": "skaikritis.gr",
+      "snippet": "",
+      "published": "20270102T030000Z",
+      "lang": "Greek",
+      "collected_utc": "2027-01-02T07:42:42+00:00"
+    },
     {
       "title": "Léránt Barbi",
       "url": "https://rroma.org/lerant-barbi/?utm_source=rss&utm_medium=rss&utm_campaign=lerant-barbi",
@@ -220,15 +472,6 @@
       "source": "WTAQ",
       "snippet": "Brazil’s Lula unveils additional group of ministers for next term WTAQ",
       "published": "Thu, 31 Dec 2026 03:51:46 GMT",
-      "lang": "en",
-      "collected_utc": "2027-01-02T02:15:09+00:00"
-    },
-    {
-      "title": "Hungarians hold candlelit vigil for slain Roma girl - The Straits Times",
-      "url": "https://www.straitstimes.com/world/europe/hungarians-hold-candlelit-vigil-for-slain-roma-girl?ref=latest",
-      "source": "The Straits Times",
-      "snippet": "Hungarians hold candlelit vigil for slain Roma girl The Straits Times",
-      "published": "Fri, 01 Jan 2027 18:50:00 GMT",
       "lang": "en",
       "collected_utc": "2027-01-02T02:15:09+00:00"
     },
@@ -863,15 +1106,6 @@
       "collected_utc": "2027-01-02T02:15:09+00:00"
     },
     {
-      "title": "Megemlékezéseket tartottak országszerte a zalaszentbalázsi gyerekgyilkosság áldozatának emlékére",
-      "url": "https://444.hu/2027/01/01/megemlekezeseket-tartottak-orszagszerte-a-zalaszentbalazsi-gyerekgyilkossag-aldozatanak-emlekere",
-      "source": "444.hu",
-      "snippet": "",
-      "published": "20270101T201500Z",
-      "lang": "Hungarian",
-      "collected_utc": "2027-01-02T02:15:09+00:00"
-    },
-    {
       "title": "Romská zábava se zvrhla v bitku : Zasáhla tamní miss ! ",
       "url": "https://www.blesk.cz/clanek/zpravy-krimi/855744/romska-zabava-se-zvrhla-v-bitku-zasahla-tamni-miss-a-mela-se-strhla-i-na-internetu.html",
       "source": "blesk.cz",
@@ -1193,15 +1427,6 @@
       "snippet": "",
       "published": "20270101T180000Z",
       "lang": "German",
-      "collected_utc": "2027-01-02T02:15:09+00:00"
-    },
-    {
-      "title": "Llegó el primer Cronicazo de 2027 : los números de la suerte de este viernes 1 de enero",
-      "url": "https://www.cronica.com.ar/numerosydestino/llego-el-primer-cronicazo-de-2027-los-numeros-de-la-suerte-de-este-viernes-1-de-enero/",
-      "source": "cronica.com.ar",
-      "snippet": "",
-      "published": "20270101T174500Z",
-      "lang": "Spanish",
       "collected_utc": "2027-01-02T02:15:09+00:00"
     },
     {
